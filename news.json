@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-11-28",
-  "preparedAt": "2026-11-28T22:56:31.460290+00:00",
+  "edition": "2026-11-29",
+  "preparedAt": "2026-11-28T23:55:28.921400+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -94,7 +94,7 @@
       ],
       "publishedAt": "2026-11-28T11:00:15+00:00",
       "updatedAt": "2026-11-28T11:00:15+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -132,7 +132,7 @@
       "provenance": "article-extract",
       "summaryInput": "541f875f5e90286143221a2bfca94e1a21d4d240a45befcbf23585b9410c11b1",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-28T11:00:20.127974+00:00",
+      "enrichedAt": "2026-11-28T23:55:28.921400+00:00",
       "context": null
     },
     {
@@ -330,8 +330,8 @@
         "A Wall Street, vers 17h50, le Dow Jones reculait de 1,13%, l'indice Nasdaq de 1,72% et le S&P 500 perdait 1,29%.",
         "Les surtaxes imposées sur les produits en provenance de dizaines de partenaires commerciaux des Etats-Unis commenceront à être collectées le jeudi 7 août, soit sept jours après la date initialement annoncée."
       ],
-      "publishedAt": "2026-11-28T22:54:42+00:00",
-      "updatedAt": "2026-11-28T22:54:42+00:00",
+      "publishedAt": "2026-11-28T23:54:10+00:00",
+      "updatedAt": "2026-11-28T23:54:10+00:00",
       "importance": 69,
       "sources": [
         {
@@ -344,7 +344,7 @@
       "provenance": "article-extract",
       "summaryInput": "f5623c6673acc5ccf7f7c89a0b584120ff4d3d86f63c5301631e4a73a80681fd",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-28T11:00:20.127974+00:00",
+      "enrichedAt": "2026-11-28T23:55:28.921400+00:00",
       "context": null
     },
     {
@@ -488,7 +488,7 @@
       ],
       "publishedAt": "2026-11-27T23:30:14+00:00",
       "updatedAt": "2026-11-27T23:30:14+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -789,7 +789,7 @@
       ],
       "publishedAt": "2026-11-26T23:03:14+00:00",
       "updatedAt": "2026-11-26T23:03:14+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1082,27 +1082,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-6532763071ab8b16aa",
+      "id": "rss-68c08542a12eae0e73",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Manifestations contre les violences faites aux femmes : à Paris, plusieurs milliers de personnes défilent dans deux cortèges distincts",
+      "title": "Présidentielle 2027 : Teddy Riner, un candidat hors système en quête de crédibilité",
       "bullets": [
-        "Des personnes se sont rassemblées place de la République pour une manifestation « contre les violences de genre social et d’Etat », tandis que le cortège parti du Panthéon vers place d’Italie plaçait au cœur de son défilé le vote définitif de la proposition de loi intégrale contre les violences…"
+        "L’effet de surprise autour du champion olympique, qui collectionne ces derniers jours les déclarations approximatives et les lieux communs, a laissé place au doute.",
+        "Son entourage se défend de toute naïveté et montre du doigt les commentateurs prompts à s’en prendre à ceux « qui ne sont pas du sérail…"
       ],
-      "publishedAt": "2026-11-28T15:22:41+00:00",
-      "updatedAt": "2026-11-28T15:22:41+00:00",
+      "publishedAt": "2026-11-28T12:30:16+00:00",
+      "updatedAt": "2026-11-28T12:30:16+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/28/presidentielle-2027-teddy-riner-un-candidat-hors-systeme-en-quete-de-credibilite_6816104_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-28",
       "provenance": "rss-excerpt",
-      "summaryInput": "884dc88256bb7106a9bd20f340b68bf8a4b419962ed84b8d239a3251ef76087a",
+      "summaryInput": "3b8c1fe63dfb4180e46065155309c7b0965fd449c830015144b422991074ef5f",
       "detailLevel": "preview"
     }
   ],
@@ -1183,7 +1184,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
