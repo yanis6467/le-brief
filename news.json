@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T17:57:09.470017+00:00",
+  "preparedAt": "2026-11-29T19:09:31.096654+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -82,6 +82,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ed3bf5916085369a98",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "bullets": [
+        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
+        "Dans nos exploitations, les coûts de production ont flambé.",
+        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+      ],
+      "publishedAt": "2026-11-29T14:48:54+00:00",
+      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "context": null
     },
     {
       "id": "rss-830856b63663a72216",
@@ -191,6 +219,34 @@
       "context": null
     },
     {
+      "id": "rss-698d329898d44a14f9",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le Sénat approuve la partie \"recettes\" du budget 2027, avant une semaine de négociations politiques pour trouver un compromis",
+      "bullets": [
+        "Le Sénat a adopté la partie \"recettes\" du projet de budget de l'Etat pour 2027 après l'avoir modifiée dimanche 29 novembre.",
+        "A 194 voix contre 119, les sénateurs ont donné leur feu vert à cette première partie du budget, qui ambitionne de ramener le déficit à 5% du produit intérieur brut en 2027, moyennant d'importants efforts.",
+        "Ces discussions à Matignon lui permettront de mesurer le risque inhérent à l'utilisation de l'article 49.3 pour faire passer son budget dans les prochaines semaines."
+      ],
+      "publishedAt": "2026-11-29T18:06:38+00:00",
+      "updatedAt": "2026-11-29T18:06:38+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "7f18cb7c5ec91dabddca0a0e957ae35b7d12843a3d6e4dcef5e6abcfb5d4fbb9",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T19:09:31.096654+00:00",
+      "context": null
+    },
+    {
       "id": "rss-b7f2438fe4c78bb4e6",
       "revision": 1,
       "category": "eco",
@@ -219,6 +275,30 @@
       "context": null
     },
     {
+      "id": "rss-42b38dbd6ff98ce8e8",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+      "bullets": [
+        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
+      ],
+      "publishedAt": "2026-11-29T08:30:24+00:00",
+      "updatedAt": "2026-11-29T08:30:24+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-82a010ceae8098fda4",
       "revision": 1,
       "category": "eco",
@@ -230,7 +310,7 @@
       ],
       "publishedAt": "2026-11-29T07:00:00+00:00",
       "updatedAt": "2026-11-29T07:00:00+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -241,87 +321,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "fac3c6af52007f10caa336e92f6a4a291bdca6a44d5c0701aadf2bd428bea145",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7af744c372bbc3e84f",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
-      "bullets": [
-        "Le Sénat a voté ce samedi 28 novembre pour instaurer une contribution journalière pour les détenus qui travaillent ou en ont les moyens, une initiative de la droite à laquelle le gouvernement ne s'est pas opposé.",
-        "En 2024, le coût moyen d’une journée de détention s’élevait à 129,33 euros, selon le ministère de la Justice.",
-        "À titre d'exemple, une première demande de titre de séjour coûterait 600 euros au lieu de 300 actuellement au demandeur, un montant déjà relevé lors du précédent budget."
-      ],
-      "publishedAt": "2026-11-28T13:53:03+00:00",
-      "updatedAt": "2026-11-28T13:53:03+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "a27855005dfa2fadb2793132e69c41b440833b147626c45af7024cf075dbd1e1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T17:01:35.928121+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-f50ccc9a72baae63f5",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "«C’est un avertissement», réagit Roland Lescure à la perspective négative de S&P sur la dette française",
-      "bullets": [
-        "«Un signal très clair qu’il faut qu’on ait un budget.» Le ministre de l’Économie Roland Lescure a réagi samedi 28 novembre sur franceinfo à la décision de S&P Global quant à la note souveraine de la France, dans laquelle il voit un «avertissement».",
-        "L’agence a maintenu cette note à A+, mais a abaissé sa perspective de stable à négative.",
-        "S&P Global anticipe un déficit public de 5,3% du PIB en 2027."
-      ],
-      "publishedAt": "2026-11-28T10:52:06+00:00",
-      "updatedAt": "2026-11-28T10:52:06+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/c-est-un-avertissement-reagit-roland-lescure-a-la-perspective-negative-de-s-p-sur-la-dette-francaise-20261128",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "b0c35046317d84033fcb80ddc957c1eaa0fc34b8adabb8fed2764f74ef683608",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T17:57:09.470017+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-875b036845881e476d",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "«Est-ce que le pays entre en gérontocratie ?» : en Suisse, le référendum sur le 13e mois de retraite avive les fractures entre générations",
-      "bullets": [
-        "Le gouvernement suisse propose d’augmenter la TVA pour financer un nouvel avantage à destination des retraités.",
-        "La classe politique et les générations sont divisées."
-      ],
-      "publishedAt": "2026-11-28T09:43:40+00:00",
-      "updatedAt": "2026-11-28T09:43:40+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/economie/est-ce-que-le-pays-entre-en-gerontocratie-le-referendum-sur-le-13e-mois-de-retraite-avive-les-fractures-entre-generations-20261128",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4dd73ce5ccd1a7f591e96f51fa20d475fd2a5d306244380b07e0fae435704064",
       "detailLevel": "preview"
     },
     {
@@ -336,7 +335,7 @@
       ],
       "publishedAt": "2026-11-29T06:00:00+00:00",
       "updatedAt": "2026-11-29T06:00:00+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -392,7 +391,7 @@
       ],
       "publishedAt": "2026-11-28T06:00:00+00:00",
       "updatedAt": "2026-11-28T06:00:00+00:00",
-      "importance": 57,
+      "importance": 56,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -458,15 +457,15 @@
     },
     {
       "id": "rss-abae5ee55f0ab6215b",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
       "title": "Philippines : le procès de l’ex-président Rodrigo Duterte s’ouvre devant la CPI",
       "bullets": [
-        "L’ex-président des Philippines est jugé à partir de lundi 30 novembre par la Cour pénale internationale pour trois crimes contre l’humanité liés à des meurtres. Sa guerre contre la drogue a fait des milliers de victimes. Les juges ont rejeté les demandes de libération provisoire de l’ancien dirigeant âge de…"
+        "L’ancien chef d’Etat est jugé à partir de lundi par la Cour pénale internationale pour trois crimes contre l’humanité liés à des meurtres commis entre 2011 et 2019. Sa guerre contre le trafic de drogue a fait des milliers de victimes. Les juges ont rejeté les demandes de libération provisoire…"
       ],
-      "publishedAt": "2026-11-29T14:00:11+00:00",
-      "updatedAt": "2026-11-29T14:00:11+00:00",
+      "publishedAt": "2026-11-29T14:00:08+00:00",
+      "updatedAt": "2026-11-29T14:00:08+00:00",
       "importance": 87,
       "sources": [
         {
@@ -477,7 +476,7 @@
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "f83b31ec6ebd47928673f3c30860e1cc2697c50a152cb4a6ff5f4d926c7551b9",
+      "summaryInput": "096109228bb9ab09698cf9609fe9d76ff4ab3fad3aabee1da6e6cce0b6512a88",
       "detailLevel": "preview"
     },
     {
@@ -491,8 +490,8 @@
         "En 2025, dopée par la consommation intérieure, la croissance du produit intérieur brut (PIB) s'est établie à 2,6%, selon l'Institut national des statistiques espagnol (INE).",
         "En échange de leur soutien à son investiture, Pedro Sanchez a fait adopter en 2024 une loi d'amnistie très controversée pour les personnes poursuivies dans le cadre du processus indépendantiste de 2017."
       ],
-      "publishedAt": "2026-11-29T08:04:10+00:00",
-      "updatedAt": "2026-11-29T08:04:10+00:00",
+      "publishedAt": "2026-11-29T18:59:24+00:00",
+      "updatedAt": "2026-11-29T18:59:24+00:00",
       "importance": 85,
       "sources": [
         {
@@ -503,9 +502,9 @@
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "article-extract",
-      "summaryInput": "37422480dcce62f9e059a94d364e958b7af475cc819b9f4079288a661ae7714a",
+      "summaryInput": "a2bc912fb586c3e539d11bdbcf4a2a59d67c1671ec3054f1ee90eef2a5b4eb09",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
+      "enrichedAt": "2026-11-29T19:09:31.096654+00:00",
       "context": null
     },
     {
@@ -587,6 +586,30 @@
       "context": null
     },
     {
+      "id": "rss-376b6f8ca98e7d4622",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Elections législatives en Espagne : le projet du parti Vox, entre « remigration », priorité nationale et déréglementation",
+      "bullets": [
+        "Déjà membre de quatre gouvernements régionaux aux côtés des conservateurs du Parti populaire, la formation d’extrême droite menée par Santiago Abascal espère sceller une alliance similaire à l’échelle nationale, à la suite du scrutin du dimanche 29 novembre."
+      ],
+      "publishedAt": "2026-11-29T19:00:03+00:00",
+      "updatedAt": "2026-11-29T19:00:03+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-legislatives-en-espagne-le-projet-du-parti-vox-entre-remigration-priorite-nationale-et-dereglementation_6816380_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ad555d42be0d613f6ecd5c0e050bebaaef1c5d4f7ac4aded752f93de39edc1ba",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-1d659c315882f05ffe",
       "revision": 1,
       "category": "world",
@@ -666,7 +689,7 @@
       "id": "rss-76141c3901086e12e5",
       "revision": 4,
       "category": "world",
-      "topic": "International",
+      "topic": "Politique",
       "title": "Jean-Luc Mélenchon et la Chine, un « partenaire magnifique » et un allié potentiel pour LFI",
       "bullets": [
         "Pour le candidat « insoumis » à l’élection présidentielle, Pékin occupe une place de choix dans sa diplomatie « non alignée ».",
@@ -685,30 +708,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "73c271b4937d28496f41c44eda727404622d46f1441839beacbc750913716f3c",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-6ad772ba6927472730",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Armée de l’air, FBI, CIA… Aux États-Unis, les cyberattaques s’accumulent contre les secteurs stratégiques",
-      "bullets": [
-        "L’armée de l’air américaine a été victime d’une attaque informatique ciblant sa plateforme «Cloud One», qui centralise des données sensibles."
-      ],
-      "publishedAt": "2026-11-27T23:30:14+00:00",
-      "updatedAt": "2026-11-27T23:30:14+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/armee-de-l-air-fbi-cia-aux-etats-unis-les-cyberattaques-s-accumulent-contre-les-secteurs-strategiques-20261128",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "6b625881b9383a06e9a8d43e4be196620d54f662fca65b718e2c23ecec0f93ce",
       "detailLevel": "preview"
     },
     {
@@ -736,80 +735,80 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-05fe6c08a1bfe456fa",
+      "id": "rss-d15171574aa6fb09da",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Affaire Robert Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
+      "title": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où se pratique selon elle « une valorisation du nazisme »",
       "bullets": [
-        "Depuis quarante-sept ans, Fabienne Boulin-Burgeat tente de prouver que son père ne s’est pas suicidé mais qu’il a été victime d’un « assassinat politique ».",
-        "Saisi de l’affaire depuis l’été, le pôle national des « cold cases » a fait exhumer le corps de l’ancien ministre, jeudi 26 novembre."
+        "A Biarritz, samedi, environ 2 000 manifestants ont tenté d’empêcher les 1 500 convives de rejoindre un de ces banquets, cofinancé par le milliardaire ultraconservateur Pierre-Edouard Stérin."
       ],
-      "publishedAt": "2026-11-29T12:22:07+00:00",
-      "updatedAt": "2026-11-29T12:22:07+00:00",
+      "publishedAt": "2026-11-29T18:57:19+00:00",
+      "updatedAt": "2026-11-29T18:57:19+00:00",
       "importance": 59,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "ba478083417e1714f7e42be27a7f9edcd6ed135dcbfc4d46aeb57da19491980c",
+      "summaryInput": "c41598a3b1e54af58b4ddd84b4f45f8a8cf45d9d1443251f280c78a2e3f176a5",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-7d131447bc0ee378fe",
+      "id": "rss-bdaadecd0226967657",
       "revision": 1,
       "category": "france",
       "topic": "Éducation",
-      "title": "L’interdiction de la vente des mortiers d’artifice, utilisés dans les manifestations et dans certains lycées, prolongée jusqu’au 12 décembre",
+      "title": "Parcoursup : ce que proposent les candidats à l’élection présidentielle",
       "bullets": [
-        "Le gouvernement avait déjà interdit la vente de certains mortiers d’artifice du 14 au 27 novembre, dénonçant alors quelque 6 000 tirs contre les forces de l’ordre depuis le 17 octobre."
+        "DÉCRYPTAGE - Réforme ou suppression de la plateforme ?",
+        "Avec parfois des propositions diamétralement opposées, les candidats à l’Élysée alimentent le débat."
       ],
-      "publishedAt": "2026-11-28T18:24:44+00:00",
-      "updatedAt": "2026-11-28T18:24:44+00:00",
-      "importance": 72,
+      "publishedAt": "2026-11-29T17:30:00+00:00",
+      "updatedAt": "2026-11-29T17:30:00+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/28/l-interdiction-de-la-vente-des-mortiers-d-artifice-utilises-dans-les-manifestations-et-dans-certains-lycees-prolongee-jusqu-au-12-decembre_6816139_3224.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/programmes/parcoursup-ce-que-proposent-les-candidats-a-l-election-presidentielle-20261129",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "d8229977aee872aa9242558b5b5f50aa73ccf46df80e39a0ccc9ae5b4bc26770",
+      "summaryInput": "650f5ec31c9d99537fda0e8fd47c5a34d99ded6a3927f0394a93ca97bd70ffdd",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ed3bf5916085369a98",
+      "id": "rss-06161ef14794bb635b",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "title": "Cinquante organisations présentent 60 mesures pour refonder la protection sociale dans le cadre de la campagne présidentielle",
       "bullets": [
-        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
-        "Dans nos exploitations, les coûts de production ont flambé.",
-        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+        "De la revalorisation des soignants à la création d'une délégation interministérielle à la prévention, cinquante organisations (Mutualité Française, CFDT, Unsa...) ont présenté, jeudi 26 novembre, 60 mesures pour \"refonder le modèle social\", qu'elles soumettront aux candidats à l'élection présidentielle.",
+        "\"Un point de CSG est égal à 17,9 milliards d'euros en 2025\", souligne leur plaidoyer.",
+        "Sur l'accès aux soins, elles appellent à développer dans certains territoires des cabinets mobiles de type médico-bus, des maisons et centres de santé, et à créer des \"antennes\" rattachées aux Samu-SAS pour prodiguer des soins de premier recours."
       ],
-      "publishedAt": "2026-11-29T14:48:54+00:00",
-      "updatedAt": "2026-11-29T14:48:54+00:00",
-      "importance": 77,
+      "publishedAt": "2026-11-26T23:03:14+00:00",
+      "updatedAt": "2026-11-26T23:03:14+00:00",
+      "importance": 60,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "url": "https://www.franceinfo.fr/societe/cinquante-organisations-presentent-60-mesures-pour-refonder-la-protection-sociale-dans-le-cadre-de-la-campagne-presidentielle_8302125.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "article-extract",
-      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "summaryInput": "e1b699a1f9c0ca7d2bec5cc7dc43d7cd884525da38d927a038332743502d08b1",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "enrichedAt": "2026-11-29T19:09:31.096654+00:00",
       "context": null
     },
     {
@@ -937,30 +936,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-73733c34a123c20a49",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "L’alerte des parquets français, belges, espagnols et marocains sur la montée en puissance du djihadisme au Sahel",
-      "bullets": [
-        "DÉCRYPTAGE - Réunis à Nice dans le cadre d’un groupe d’échanges opérationnels créé en 2007, ils ont souligné l’importance de la coopération internationale dans la prévention et la lutte contre le terrorisme sous toutes ses formes."
-      ],
-      "publishedAt": "2026-11-28T18:58:24+00:00",
-      "updatedAt": "2026-11-28T18:58:24+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/l-alerte-des-parquets-francais-belges-espagnols-et-marocains-sur-la-montee-en-puissance-du-djihadisme-au-sahel-20261128",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4d5253145de6e66eedeb7d22b874749973380c169c38c854b7c6b2321a3818c1",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-a26563e11f249ca521",
       "revision": 1,
       "category": "france",
@@ -969,8 +944,8 @@
       "bullets": [
         "A 194 voix contre 119, les sénateurs ont donné leur accord à cette première partie du budget, qui ambitionne de ramener le déficit à 5 % du produit intérieur brut en 2027, moyennant d’importants efforts."
       ],
-      "publishedAt": "2026-11-29T17:53:33+00:00",
-      "updatedAt": "2026-11-29T17:53:33+00:00",
+      "publishedAt": "2026-11-29T17:53:32+00:00",
+      "updatedAt": "2026-11-29T17:53:32+00:00",
       "importance": 65,
       "sources": [
         {
@@ -985,28 +960,27 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bdaadecd0226967657",
+      "id": "rss-73733c34a123c20a49",
       "revision": 1,
       "category": "france",
-      "topic": "Éducation",
-      "title": "Parcoursup : ce que proposent les candidats à l’élection présidentielle",
+      "topic": "France",
+      "title": "L’alerte des parquets français, belges, espagnols et marocains sur la montée en puissance du djihadisme au Sahel",
       "bullets": [
-        "DÉCRYPTAGE - Réforme ou suppression de la plateforme ?",
-        "Avec parfois des propositions diamétralement opposées, les candidats à l’Élysée alimentent le débat."
+        "DÉCRYPTAGE - Réunis à Nice dans le cadre d’un groupe d’échanges opérationnels créé en 2007, ils ont souligné l’importance de la coopération internationale dans la prévention et la lutte contre le terrorisme sous toutes ses formes."
       ],
-      "publishedAt": "2026-11-29T17:30:00+00:00",
-      "updatedAt": "2026-11-29T17:30:00+00:00",
+      "publishedAt": "2026-11-28T18:58:24+00:00",
+      "updatedAt": "2026-11-28T18:58:24+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/programmes/parcoursup-ce-que-proposent-les-candidats-a-l-election-presidentielle-20261129",
+          "url": "https://www.lefigaro.fr/actualite-france/l-alerte-des-parquets-francais-belges-espagnols-et-marocains-sur-la-montee-en-puissance-du-djihadisme-au-sahel-20261128",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "650f5ec31c9d99537fda0e8fd47c5a34d99ded6a3927f0394a93ca97bd70ffdd",
+      "summaryInput": "4d5253145de6e66eedeb7d22b874749973380c169c38c854b7c6b2321a3818c1",
       "detailLevel": "preview"
     },
     {
@@ -1060,33 +1034,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d89e9211058d7a526c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
-      "bullets": [
-        "L'interdiction de vente et d'utilisation de mortiers d'artifice a été prolongée jusqu'au 12 décembre inclus pour \"prévenir les risques de troubles graves à l'ordre public lors des blocages\" dans le cadre du mouvement de contestation lycéen et étudiant, a annoncé le gouvernement, samedi 28 novembre, dans un communiqué.",
-        "L'interdiction temporaire concerne les artifices de catégories F2 et F3, accessibles dès 18 ans, comme \"les fusées et les chandelles romaines\" et \"les pétards à mèche et à forte détonation\", selon le décret paru le 15 novembre."
-      ],
-      "publishedAt": "2026-11-28T19:09:02+00:00",
-      "updatedAt": "2026-11-28T19:09:02+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "ee2b084f492e71e5e404a29e144efb18dcba63c9c6847dbea1bd12b0f207f6ea",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
-      "context": null
-    },
-    {
       "id": "rss-3666007f8948043f7b",
       "revision": 1,
       "category": "france",
@@ -1109,6 +1056,57 @@
       "provenance": "rss-excerpt",
       "summaryInput": "c6695ab05ddd08dde9253c70102b800f417dca190314007a8a84df0db72bf757",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-67ae1bf76472984e41",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "« La sélection est au cœur de l’éducation. Sans elle, un diplôme ne vaut rien »",
+      "bullets": [
+        "L’école est un processus compétitif et doit continuer à l’être, car une scolarité sans sélection ne permet pas de produire un signal clair pour un employeur de ce qu’un candidat à un poste peut accomplir, avance, dans une tribune au « Monde », l’économiste Charles Wyplosz."
+      ],
+      "publishedAt": "2026-11-24T09:00:04+00:00",
+      "updatedAt": "2026-11-24T09:00:04+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/24/la-selection-est-au-c-ur-de-l-education-sans-elle-un-diplome-ne-vaut-rien_6814728_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "35b3615287bd0692a60123ad27bf0f7b654637c0b657dc09df4ae9641bcf4a19",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d89e9211058d7a526c",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
+      "bullets": [
+        "L'interdiction de vente et d'utilisation de mortiers d'artifice a été prolongée jusqu'au 12 décembre inclus pour \"prévenir les risques de troubles graves à l'ordre public lors des blocages\" dans le cadre du mouvement de contestation lycéen et étudiant, a annoncé le gouvernement, samedi 28 novembre, dans un communiqué.",
+        "L'interdiction temporaire concerne les artifices de catégories F2 et F3, accessibles dès 18 ans, comme \"les fusées et les chandelles romaines\" et \"les pétards à mèche et à forte détonation\", selon le décret paru le 15 novembre."
+      ],
+      "publishedAt": "2026-11-28T19:09:02+00:00",
+      "updatedAt": "2026-11-28T19:09:02+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "ee2b084f492e71e5e404a29e144efb18dcba63c9c6847dbea1bd12b0f207f6ea",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1122,7 +1120,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "publisher": "Franceinfo",
@@ -1146,7 +1144,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Franceinfo",
@@ -1188,13 +1186,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 12
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
