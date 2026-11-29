@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T19:09:31.096654+00:00",
+  "preparedAt": "2026-11-29T20:06:21.668110+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -82,34 +82,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ed3bf5916085369a98",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
-      "bullets": [
-        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
-        "Dans nos exploitations, les coûts de production ont flambé.",
-        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
-      ],
-      "publishedAt": "2026-11-29T14:48:54+00:00",
-      "updatedAt": "2026-11-29T14:48:54+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
-      "context": null
     },
     {
       "id": "rss-830856b63663a72216",
@@ -324,6 +296,34 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-7af744c372bbc3e84f",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
+      "bullets": [
+        "Le Sénat a voté ce samedi 28 novembre pour instaurer une contribution journalière pour les détenus qui travaillent ou en ont les moyens, une initiative de la droite à laquelle le gouvernement ne s'est pas opposé.",
+        "En 2024, le coût moyen d’une journée de détention s’élevait à 129,33 euros, selon le ministère de la Justice.",
+        "À titre d'exemple, une première demande de titre de séjour coûterait 600 euros au lieu de 300 actuellement au demandeur, un montant déjà relevé lors du précédent budget."
+      ],
+      "publishedAt": "2026-11-28T13:53:03+00:00",
+      "updatedAt": "2026-11-28T13:53:03+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "a27855005dfa2fadb2793132e69c41b440833b147626c45af7024cf075dbd1e1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T20:06:21.668110+00:00",
+      "context": null
+    },
+    {
       "id": "rss-5933e3906e3f32a033",
       "revision": 1,
       "category": "markets",
@@ -347,7 +347,7 @@
       "provenance": "article-extract",
       "summaryInput": "13148c2ddf9fbe475cba8bc94761700d7d961e90bb9ba740461e8967c03b9f10",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
+      "enrichedAt": "2026-11-29T20:06:21.668110+00:00",
       "context": null
     },
     {
@@ -375,7 +375,7 @@
       "provenance": "article-extract",
       "summaryInput": "dea14c1d3646a759a269524b21601773089842817bed078b04d99c4ea3f7a540",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
+      "enrichedAt": "2026-11-29T20:06:21.668110+00:00",
       "context": null
     },
     {
@@ -403,7 +403,7 @@
       "provenance": "article-extract",
       "summaryInput": "09b9d9cb7ba8ee3a3c1636ef6a838ca56f2dcfe7f16b7fafed0ac9461fef0315",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
+      "enrichedAt": "2026-11-29T20:06:21.668110+00:00",
       "context": null
     },
     {
@@ -544,7 +544,7 @@
       ],
       "publishedAt": "2026-11-28T07:30:00+00:00",
       "updatedAt": "2026-11-28T07:30:00+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -558,34 +558,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b9acef261de9546d6b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
-      "bullets": [
-        "Au moins 470 000 soldats russes sont morts depuis le début de la guerre en Ukraine, selon les données issues d'un piratage informatique de l'agence nationale des statistiques russes, Rosstat, perpétré par deux groupes de hackers, les Cyber Partisans biélorusses et le groupe pro-ukrainien Silent Crow.",
-        "Le taux de correspondance a atteint 90%, ce qui témoigne de la solidité des données piratées.",
-        "Une analyse des données réalisée par Der Spiegel, démontre que les morts au combat avaient en moyenne 33 ans en 2022, contre près de 41 ans en 2026."
-      ],
-      "publishedAt": "2026-11-29T05:55:11+00:00",
-      "updatedAt": "2026-11-29T05:55:11+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "1508d0e871b13b44e17d5385f440e56e1095c5b54423749c553563e6236c5eb1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
-      "context": null
-    },
-    {
       "id": "rss-376b6f8ca98e7d4622",
       "revision": 1,
       "category": "world",
@@ -594,8 +566,8 @@
       "bullets": [
         "Déjà membre de quatre gouvernements régionaux aux côtés des conservateurs du Parti populaire, la formation d’extrême droite menée par Santiago Abascal espère sceller une alliance similaire à l’échelle nationale, à la suite du scrutin du dimanche 29 novembre."
       ],
-      "publishedAt": "2026-11-29T19:00:03+00:00",
-      "updatedAt": "2026-11-29T19:00:03+00:00",
+      "publishedAt": "2026-11-29T19:00:02+00:00",
+      "updatedAt": "2026-11-29T19:00:02+00:00",
       "importance": 77,
       "sources": [
         {
@@ -711,6 +683,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-6ad772ba6927472730",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Armée de l’air, FBI, CIA… Aux États-Unis, les cyberattaques s’accumulent contre les secteurs stratégiques",
+      "bullets": [
+        "L’armée de l’air américaine a été victime d’une attaque informatique ciblant sa plateforme «Cloud One», qui centralise des données sensibles."
+      ],
+      "publishedAt": "2026-11-27T23:30:14+00:00",
+      "updatedAt": "2026-11-27T23:30:14+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/armee-de-l-air-fbi-cia-aux-etats-unis-les-cyberattaques-s-accumulent-contre-les-secteurs-strategiques-20261128",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "6b625881b9383a06e9a8d43e4be196620d54f662fca65b718e2c23ecec0f93ce",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-d8150df82b9885a56f",
       "revision": 1,
       "category": "france",
@@ -759,56 +755,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bdaadecd0226967657",
+      "id": "rss-ebc05f1b2a194826b1",
       "revision": 1,
       "category": "france",
       "topic": "Éducation",
-      "title": "Parcoursup : ce que proposent les candidats à l’élection présidentielle",
+      "title": "Abandon de Parcoursup : l’impossible sélection après le bac « pour tous »",
       "bullets": [
-        "DÉCRYPTAGE - Réforme ou suppression de la plateforme ?",
-        "Avec parfois des propositions diamétralement opposées, les candidats à l’Élysée alimentent le débat."
+        "DÉCRYPTAGE - Huit ans après la mise en place de la plateforme d’orientation, l’exécutif a décrété son « remplacement » pour calmer la grogne lycéenne."
       ],
-      "publishedAt": "2026-11-29T17:30:00+00:00",
-      "updatedAt": "2026-11-29T17:30:00+00:00",
-      "importance": 65,
+      "publishedAt": "2026-11-29T19:48:24+00:00",
+      "updatedAt": "2026-11-29T19:48:24+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/programmes/parcoursup-ce-que-proposent-les-candidats-a-l-election-presidentielle-20261129",
+          "url": "https://www.lefigaro.fr/abandon-de-parcoursup-l-impossible-selection-apres-le-bac-pour-tous-20261129",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "650f5ec31c9d99537fda0e8fd47c5a34d99ded6a3927f0394a93ca97bd70ffdd",
+      "summaryInput": "141cc696cc26065ec55f6d0320d164850efc43acae8d1c95505b526007e0b62e",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-06161ef14794bb635b",
+      "id": "rss-ed3bf5916085369a98",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Cinquante organisations présentent 60 mesures pour refonder la protection sociale dans le cadre de la campagne présidentielle",
+      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
       "bullets": [
-        "De la revalorisation des soignants à la création d'une délégation interministérielle à la prévention, cinquante organisations (Mutualité Française, CFDT, Unsa...) ont présenté, jeudi 26 novembre, 60 mesures pour \"refonder le modèle social\", qu'elles soumettront aux candidats à l'élection présidentielle.",
-        "\"Un point de CSG est égal à 17,9 milliards d'euros en 2025\", souligne leur plaidoyer.",
-        "Sur l'accès aux soins, elles appellent à développer dans certains territoires des cabinets mobiles de type médico-bus, des maisons et centres de santé, et à créer des \"antennes\" rattachées aux Samu-SAS pour prodiguer des soins de premier recours."
+        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
+        "Dans nos exploitations, les coûts de production ont flambé.",
+        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
       ],
-      "publishedAt": "2026-11-26T23:03:14+00:00",
-      "updatedAt": "2026-11-26T23:03:14+00:00",
-      "importance": 60,
+      "publishedAt": "2026-11-29T14:48:54+00:00",
+      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/cinquante-organisations-presentent-60-mesures-pour-refonder-la-protection-sociale-dans-le-cadre-de-la-campagne-presidentielle_8302125.html",
+          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "article-extract",
-      "summaryInput": "e1b699a1f9c0ca7d2bec5cc7dc43d7cd884525da38d927a038332743502d08b1",
+      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T19:09:31.096654+00:00",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
       "context": null
     },
     {
@@ -860,7 +855,7 @@
       "provenance": "article-extract",
       "summaryInput": "99f1b5ad483ee729f180edd91da4405040c8a9e5ac684be7f2da31efba8129a8",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
+      "enrichedAt": "2026-11-29T20:06:21.668110+00:00",
       "context": null
     },
     {
@@ -960,6 +955,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-bdaadecd0226967657",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Parcoursup : ce que proposent les candidats à l’élection présidentielle",
+      "bullets": [
+        "DÉCRYPTAGE - Réforme ou suppression de la plateforme ?",
+        "Avec parfois des propositions diamétralement opposées, les candidats à l’Élysée alimentent le débat."
+      ],
+      "publishedAt": "2026-11-29T17:30:00+00:00",
+      "updatedAt": "2026-11-29T17:30:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/programmes/parcoursup-ce-que-proposent-les-candidats-a-l-election-presidentielle-20261129",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "650f5ec31c9d99537fda0e8fd47c5a34d99ded6a3927f0394a93ca97bd70ffdd",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-73733c34a123c20a49",
       "revision": 1,
       "category": "france",
@@ -1055,30 +1075,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "c6695ab05ddd08dde9253c70102b800f417dca190314007a8a84df0db72bf757",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-67ae1bf76472984e41",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "« La sélection est au cœur de l’éducation. Sans elle, un diplôme ne vaut rien »",
-      "bullets": [
-        "L’école est un processus compétitif et doit continuer à l’être, car une scolarité sans sélection ne permet pas de produire un signal clair pour un employeur de ce qu’un candidat à un poste peut accomplir, avance, dans une tribune au « Monde », l’économiste Charles Wyplosz."
-      ],
-      "publishedAt": "2026-11-24T09:00:04+00:00",
-      "updatedAt": "2026-11-24T09:00:04+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/24/la-selection-est-au-c-ur-de-l-education-sans-elle-un-diplome-ne-vaut-rien_6814728_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "35b3615287bd0692a60123ad27bf0f7b654637c0b657dc09df4ae9641bcf4a19",
       "detailLevel": "preview"
     },
     {
@@ -1186,7 +1182,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 12
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
