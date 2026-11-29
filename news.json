@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T13:16:03.377750+00:00",
+  "preparedAt": "2026-11-29T14:19:23.385342+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -72,7 +72,7 @@
       ],
       "publishedAt": "2026-11-28T13:53:39+00:00",
       "updatedAt": "2026-11-28T13:53:39+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -84,33 +84,8 @@
       "provenance": "article-extract",
       "summaryInput": "9cc85ad5fac0b283cfaa085243b401dfdb1c62a94ff3a15a1243b07951d74b8b",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T01:28:31.751899+00:00",
+      "enrichedAt": "2026-11-29T14:19:23.385342+00:00",
       "context": null
-    },
-    {
-      "id": "rss-8bb7558e277e3739d9",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-      "bullets": [
-        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
-        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
-      ],
-      "publishedAt": "2026-11-29T04:00:09+00:00",
-      "updatedAt": "2026-11-29T04:00:09+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-0582d7271084006ca0",
@@ -327,6 +302,30 @@
       "context": null
     },
     {
+      "id": "rss-42b38dbd6ff98ce8e8",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+      "bullets": [
+        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
+      ],
+      "publishedAt": "2026-11-29T08:30:24+00:00",
+      "updatedAt": "2026-11-29T08:30:24+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-5933e3906e3f32a033",
       "revision": 1,
       "category": "markets",
@@ -410,6 +409,30 @@
       "context": null
     },
     {
+      "id": "rss-abae5ee55f0ab6215b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Philippines : le procès de l’ex-président Rodrigo Duterte s’ouvre devant la CPI",
+      "bullets": [
+        "L’ex-président des Philippines est jugé à partir de lundi 30 novembre par la Cour pénale internationale pour trois crimes contre l’humanité liés à des meurtres. Sa guerre contre la drogue a fait des milliers de victimes. Les juges ont rejeté les demandes de libération provisoire de l’ancien dirigeant âge de…"
+      ],
+      "publishedAt": "2026-11-29T14:00:11+00:00",
+      "updatedAt": "2026-11-29T14:00:11+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f83b31ec6ebd47928673f3c30860e1cc2697c50a152cb4a6ff5f4d926c7551b9",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-49a7723a3936400dbf",
       "revision": 1,
       "category": "world",
@@ -491,6 +514,31 @@
       "context": null
     },
     {
+      "id": "rss-8bb7558e277e3739d9",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "bullets": [
+        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
+        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
+      ],
+      "publishedAt": "2026-11-29T04:00:09+00:00",
+      "updatedAt": "2026-11-29T04:00:09+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-dc0b8ba6c16a27e34a",
       "revision": 1,
       "category": "world",
@@ -569,13 +617,13 @@
     },
     {
       "id": "rss-76141c3901086e12e5",
-      "revision": 3,
+      "revision": 4,
       "category": "world",
       "topic": "International",
-      "title": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+      "title": "Jean-Luc Mélenchon et la Chine, un « partenaire magnifique » et un allié potentiel pour LFI",
       "bullets": [
-        "Pour le candidat LFI à l’élection présidentielle, la Chine occupe une place de choix dans sa diplomatie « non alignée ».",
-        "Le mouvement a multiplié les signaux à l’égard de ce potentiel allié tandis que Jean-Luc Mélenchon vante une « relation très profitable » entre les deux pays."
+        "Pour le candidat « insoumis » à l’élection présidentielle, Pékin occupe une place de choix dans sa diplomatie « non alignée ».",
+        "A l’approche du scrutin, le mouvement multiplie les signaux à son égard et Jean-Luc Mélenchon vante une « relation très profitable » entre les deux pays."
       ],
       "publishedAt": "2026-11-29T04:30:09+00:00",
       "updatedAt": "2026-11-29T04:30:09+00:00",
@@ -589,7 +637,7 @@
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "5accc7ddfbd89e944356949c5b8819a1d599c4f4973cf9b8ec13b89baeb43dea",
+      "summaryInput": "73c271b4937d28496f41c44eda727404622d46f1441839beacbc750913716f3c",
       "detailLevel": "preview"
     },
     {
@@ -673,62 +721,6 @@
       "context": null
     },
     {
-      "id": "rss-6a13b4bc3acfa36e6f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L'armée israélienne a abattu un civil palestinien en Cisjordanie",
-      "bullets": [
-        "Des soldats israéliens ont tué, samedi 28 novembre, un civil palestinien près de Naplouse, dans le nord de la Cisjordanie occupée, ont annoncé l'armée et les autorités palestiniennes.",
-        "Le maire de Madama, ville où Hikmat Muhammad Faraj, 57 ans, a été tué, a déclaré à l'AFP que les forces israéliennes avaient fait une descente dans la maison de la victime et ouvert le feu.",
-        "Sur la même période, au moins 51 Israéliens, dont des militaires, ont été tués dans des attaques palestiniennes ou lors d'affrontements en Cisjordanie, d'après les chiffres officiels israéliens."
-      ],
-      "publishedAt": "2026-11-29T11:02:50+00:00",
-      "updatedAt": "2026-11-29T11:02:50+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/l-armee-israelienne-a-abattu-un-civil-palestinien-en-cisjordanie_8305467.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "15e746f91a711738f4b3d0c60bd488c0772ea357e796b3eec6a7d6c84d8cddea",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T11:59:17.706811+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-b25eb1a94dcc75d77b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes",
-      "bullets": [
-        "L'Ukraine va restreindre la possibilité pour les médias de publier des détails sur l'impact des frappes russes sur des infrastructures critiques, alors que Moscou accentue ses bombardements à l'approche de l'hiver.",
-        "Un décret publié samedi 28 novembre par le président Volodymyr Zelensky ordonne au gouvernement de \"prendre des mesures urgentes pour interdire aux médias de couvrir des informations sur les conséquences des destructions et sur le calendrier de restauration d'infrastructures critiques\".",
-        "L'Ukraine estime que ces informations sur les dégâts ou l'emplacement des frappes russes peuvent aider l'armée russe à cibler ses futures attaques."
-      ],
-      "publishedAt": "2026-11-29T10:59:59+00:00",
-      "updatedAt": "2026-11-29T10:59:59+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "9e81e1dd69327469eb8b4d421243dc82bea57437ab34f69a87210170fea1f08a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T13:16:03.377750+00:00",
-      "context": null
-    },
-    {
       "id": "rss-7b7ef65cc545e234fe",
       "revision": 1,
       "category": "france",
@@ -754,10 +746,10 @@
     },
     {
       "id": "rss-05fe6c08a1bfe456fa",
-      "revision": 1,
+      "revision": 2,
       "category": "france",
       "topic": "Société",
-      "title": "Affaire Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
+      "title": "Affaire Robert Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
       "bullets": [
         "Depuis quarante-sept ans, Fabienne Boulin-Burgeat tente de prouver que son père ne s’est pas suicidé mais qu’il a été victime d’un « assassinat politique ».",
         "Saisi de l’affaire depuis l’été, le pôle national des « cold cases » a fait exhumer le corps de l’ancien ministre, jeudi 26 novembre."
@@ -774,7 +766,7 @@
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "1667f68deced07bdb2e8d85322be64661d00e49129bb7fbf8d8c7fbf4e9e5c75",
+      "summaryInput": "ba478083417e1714f7e42be27a7f9edcd6ed135dcbfc4d46aeb57da19491980c",
       "detailLevel": "preview"
     },
     {
@@ -878,7 +870,7 @@
       "provenance": "article-extract",
       "summaryInput": "f555a402ee9c0c1bcca82645ee44c65bd36837691d5923cc22c42ae96e154f34",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T01:28:31.751899+00:00",
+      "enrichedAt": "2026-11-29T14:19:23.385342+00:00",
       "context": null
     },
     {
