@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T09:03:38.038636+00:00",
+  "preparedAt": "2026-11-29T10:04:19.125069+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -32,6 +32,34 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-34e4be49b2bf0acfc2",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le coup de pouce au Smic sera d'\"au moins 0,6 %\", confirme le ministre du Travail",
+      "bullets": [
+        "Le coup de pouce au smic s'élèvera à au moins 0,6%, a confirmé le ministre du Travail Jean-Pierre Farandou dans un entretien avec Le Parisien dimanche 29 novembre.",
+        "Le 9 novembre, le gouvernement avait annoncé une hausse de 1,6% du salaire minimum, se décomposant entre environ 1% de hausse automatique liée à l'inflation (qui intervient normalement au 1er janvier) et 0,6% de coup de pouce.",
+        "Déjà augmenté automatiquement le 1er janvier 2026, puis à nouveau le 1er juin car l'inflation dépassait 2%, le smic aura progressé au total de 5,3% en 2026."
+      ],
+      "publishedAt": "2026-11-29T09:53:20+00:00",
+      "updatedAt": "2026-11-29T09:53:20+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "406d91c53c1b4a2fb8a8df217ad36e274fd30b11aa46ef8b0e00be6180b7bb99",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T10:04:19.125069+00:00",
+      "context": null
+    },
+    {
       "id": "rss-0a4961edb1dfa90eee",
       "revision": 2,
       "category": "eco",
@@ -58,31 +86,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-29T01:28:31.751899+00:00",
       "context": null
-    },
-    {
-      "id": "rss-8bb7558e277e3739d9",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-      "bullets": [
-        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
-        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
-      ],
-      "publishedAt": "2026-11-29T04:00:09+00:00",
-      "updatedAt": "2026-11-29T04:00:09+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-0582d7271084006ca0",
@@ -135,6 +138,30 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-29T09:03:38.038636+00:00",
       "context": null
+    },
+    {
+      "id": "rss-af8980ad052225ea45",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Etablir une règle d’or budgétaire n’ôtera pas le besoin de relever l’âge de la retraite ou d’augmenter le temps de travail »",
+      "bullets": [
+        "Le ralliement à la « règle d’or » est une formidable reconnaissance pour l’Union européenne, mais les responsables politiques français qui la défendent ignorent manifestement les engagements économiques qui en découlent, observe l’ancienne députée européenne Sylvie Goulard, dans une tribune au « Monde »."
+      ],
+      "publishedAt": "2026-11-28T11:00:15+00:00",
+      "updatedAt": "2026-11-28T11:00:15+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "86d18199dac33832c942a7789394bb02be56a567902eea834ef1e802640cda05",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-97ed0f3be9c771919c",
@@ -216,6 +243,30 @@
       "context": null
     },
     {
+      "id": "rss-42b38dbd6ff98ce8e8",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+      "bullets": [
+        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
+      ],
+      "publishedAt": "2026-11-29T08:30:24+00:00",
+      "updatedAt": "2026-11-29T08:30:24+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-82a010ceae8098fda4",
       "revision": 1,
       "category": "eco",
@@ -265,63 +316,7 @@
       "provenance": "article-extract",
       "summaryInput": "0eee998f7e2f80a6af801bb0b618e5d4d2be3ce82e6a5b20c07e6371005e0e9a",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-28T21:58:12.343096+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-7af744c372bbc3e84f",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
-      "bullets": [
-        "Le Sénat a voté ce samedi 28 novembre pour instaurer une contribution journalière pour les détenus qui travaillent ou en ont les moyens, une initiative de la droite à laquelle le gouvernement ne s'est pas opposé.",
-        "En 2024, le coût moyen d’une journée de détention s’élevait à 129,33 euros, selon le ministère de la Justice.",
-        "À titre d'exemple, une première demande de titre de séjour coûterait 600 euros au lieu de 300 actuellement au demandeur, un montant déjà relevé lors du précédent budget."
-      ],
-      "publishedAt": "2026-11-28T13:53:03+00:00",
-      "updatedAt": "2026-11-28T13:53:03+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "a27855005dfa2fadb2793132e69c41b440833b147626c45af7024cf075dbd1e1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T04:11:51.579902+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-f50ccc9a72baae63f5",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "«C’est un avertissement», réagit Roland Lescure à la perspective négative de S&P sur la dette française",
-      "bullets": [
-        "«Un signal très clair qu’il faut qu’on ait un budget.» Le ministre de l’Économie Roland Lescure a réagi samedi 28 novembre sur franceinfo à la décision de S&P Global quant à la note souveraine de la France, dans laquelle il voit un «avertissement».",
-        "L’agence a maintenu cette note à A+, mais a abaissé sa perspective de stable à négative.",
-        "S&P Global anticipe un déficit public de 5,3% du PIB en 2027."
-      ],
-      "publishedAt": "2026-11-28T10:52:06+00:00",
-      "updatedAt": "2026-11-28T10:52:06+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/c-est-un-avertissement-reagit-roland-lescure-a-la-perspective-negative-de-s-p-sur-la-dette-francaise-20261128",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "b0c35046317d84033fcb80ddc957c1eaa0fc34b8adabb8fed2764f74ef683608",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-28T22:56:31.460290+00:00",
+      "enrichedAt": "2026-11-29T10:04:19.125069+00:00",
       "context": null
     },
     {
@@ -514,6 +509,31 @@
       "context": null
     },
     {
+      "id": "rss-8bb7558e277e3739d9",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "bullets": [
+        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
+        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
+      ],
+      "publishedAt": "2026-11-29T04:00:09+00:00",
+      "updatedAt": "2026-11-29T04:00:09+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-dc0b8ba6c16a27e34a",
       "revision": 1,
       "category": "world",
@@ -539,41 +559,41 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-056454baa8f76417de",
-      "revision": 2,
+      "id": "rss-a562f5fec34af40229",
+      "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "La rapporteuse de l’ONU pour les Palestiniens, Francesca Albanese, part pour le Mexique, après avoir été refoulée par le Costa Rica",
+      "title": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont commencé les négociations dimanche matin en vue de la formation d’un gouvernement d’union nationale",
       "bullets": [
-        "Francesca Albanese accuse de longue date Israël de génocide et de crimes de guerre dans la bande de Gaza et en Cisjordanie et fait l’objet de sanctions de la part des Etats-Unis."
+        "Ces discussions interviennent après une offre surprise, samedi soir, de M. Nétanyahou, qui a proposé à M. Eisenkot d’être le premier à diriger un gouvernement à la tête duquel les deux hommes se succéderaient."
       ],
-      "publishedAt": "2026-11-28T15:31:37+00:00",
-      "updatedAt": "2026-11-28T15:31:37+00:00",
-      "importance": 78,
+      "publishedAt": "2026-11-29T09:08:51+00:00",
+      "updatedAt": "2026-11-29T09:08:51+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/la-rapporteure-de-l-onu-pour-les-palestiniens-francesca-albanese-part-pour-le-mexique-apres-avoir-ete-refoulee-par-le-costa-rica_6816123_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-benyamin-netanyahou-et-gadi-eisenkot-ont-debute-les-negociations-dimanche-matin-en-vue-d-un-gouvernement-d-union-nationale_6816327_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "78ecf8bc2a9c4813e20f4c774f2c458eed42f3542215675b70836050d1821285",
+      "summaryInput": "0e1ebc7c4c8283567f7888db1432410bdc7c873e1ef376e0356b248f9be699d1",
       "detailLevel": "preview"
     },
     {
       "id": "rss-76141c3901086e12e5",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
-      "topic": "Politique",
+      "topic": "International",
       "title": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
       "bullets": [
-        "Pour le candidat à la présidentielle de La France insoumise, la Chine occupe une place de choix dans sa « diplomatie des non-alignés ».",
-        "Le mouvement a multiplié les signaux à l’égard de ce potentiel allié alors que Jean-Luc Mélenchon vante « une relation très profitable entre les deux pays…"
+        "Pour le candidat à la présidentielle de La France insoumise, la Chine occupe une place de choix dans sa diplomatie « non alignée ».",
+        "Le mouvement a multiplié les signaux à l’égard de ce potentiel allié tandis que Jean-Luc Mélenchon vante une « relation très profitable » entre les deux…"
       ],
-      "publishedAt": "2026-11-29T04:30:16+00:00",
-      "updatedAt": "2026-11-29T04:30:16+00:00",
+      "publishedAt": "2026-11-29T04:30:09+00:00",
+      "updatedAt": "2026-11-29T04:30:09+00:00",
       "importance": 77,
       "sources": [
         {
@@ -584,7 +604,7 @@
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "7234b5b6846571923fac48cb4edf177f2764c2c77d9f7668cb53349f6f92cb05",
+      "summaryInput": "06dea85aedd1e089ffd64ed957dd6d6355017fb4a72ce184be8ec3f98808f679",
       "detailLevel": "preview"
     },
     {
@@ -693,30 +713,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-36d94e7ef513ee9293",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le Costa Rica s’aligne sur les Etats-Unis en refoulant la rapporteuse sur la Palestine Francesca Albanese",
-      "bullets": [
-        "Attendue au Mexique samedi 28 novembre, la rapporteuse spéciale de l’ONU s’est vue interdire jeudi l’entrée dans ce pays d’Amérique centrale. Les Autorités mentionnent une « alerte » pour des liens avec « des actes terroristes ». Le pays est pourtant connu pour sa défense des droits humains et son…"
-      ],
-      "publishedAt": "2026-11-28T22:15:12+00:00",
-      "updatedAt": "2026-11-28T22:15:12+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "51059f3bcdb0b220bb922acea30c94848607c22e8019e660ef6be5f9961f87c3",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-7b7ef65cc545e234fe",
       "revision": 1,
       "category": "france",
@@ -741,28 +737,27 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5ecc5ebc0fd300cc74",
-      "revision": 2,
+      "id": "rss-ae2977da49fb618e55",
+      "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Partir ou rester en cas de victoire du RN à la présidentielle 2027, le dilemme des hauts fonctionnaires",
+      "title": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
       "bullets": [
-        "Jusqu’où rester fidèle à ses valeurs et convictions sans manquer à son devoir de loyauté, ni compromettre sa carrière ?",
-        "A près de cinq mois de l’élection présidentielle, nombreux sont les cadres de l’Etat à s’interroger sur l’attitude qu’ils adopteront dans l’hypothèse où le Rassemblement national accéderait au pouvoir."
+        "Un rassemblement contre cet événement cofinancé par le milliardaire Pierre-Edouard Stérin a tourné à l’affrontement entre les manifestants qui avaient annoncé un « rempart humain » pour empêcher les participants de rejoindre le site et les forces de l’ordre."
       ],
-      "publishedAt": "2026-11-28T04:00:17+00:00",
-      "updatedAt": "2026-11-28T04:00:17+00:00",
-      "importance": 75,
+      "publishedAt": "2026-11-28T16:00:33+00:00",
+      "updatedAt": "2026-11-28T16:00:33+00:00",
+      "importance": 58,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/28/partir-ou-rester-en-cas-de-victoire-du-rn-a-la-presidentielle-2027-le-dilemme-des-hauts-fonctionnaires_6816058_823448.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "ffcf68fbbccd252742549781ec3793871ead6de69813634ecafe4085c0794d73",
+      "summaryInput": "ec68f21cb95dde3546d4c9a0bbef640edc144e63d00b10ae810aed79d2689349",
       "detailLevel": "preview"
     },
     {
@@ -894,30 +889,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-af8980ad052225ea45",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "« Etablir une règle d’or budgétaire n’ôtera pas le besoin de relever l’âge de la retraite ou d’augmenter le temps de travail »",
-      "bullets": [
-        "Le ralliement à la « règle d’or » est une formidable reconnaissance pour l’Union européenne, mais les responsables politiques français qui la défendent ignorent manifestement les engagements économiques qui en découlent, observe l’ancienne députée européenne Sylvie Goulard, dans une tribune au « Monde »."
-      ],
-      "publishedAt": "2026-11-28T11:00:15+00:00",
-      "updatedAt": "2026-11-28T11:00:15+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "86d18199dac33832c942a7789394bb02be56a567902eea834ef1e802640cda05",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-323ec2ec79cc8b58d1",
       "revision": 1,
       "category": "france",
@@ -1019,30 +990,6 @@
       "context": null
     },
     {
-      "id": "rss-42b38dbd6ff98ce8e8",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
-      "bullets": [
-        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
-      ],
-      "publishedAt": "2026-11-29T08:30:24+00:00",
-      "updatedAt": "2026-11-29T08:30:24+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-0dfba0f212325ac166",
       "revision": 1,
       "category": "france",
@@ -1114,6 +1061,57 @@
       "provenance": "rss-excerpt",
       "summaryInput": "c6695ab05ddd08dde9253c70102b800f417dca190314007a8a84df0db72bf757",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4648addaa9f73300fa",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
+      "bullets": [
+        "En marge d’un déplacement à Verdun, le candidat Renaissance a fustigé les « petites négociations d’arrière-boutique et les désistements qui sont négociés en catimini, dans les couloirs, à l’abri du regard des Français », appelant de nouveau à la primaire."
+      ],
+      "publishedAt": "2026-11-28T21:22:33+00:00",
+      "updatedAt": "2026-11-28T21:22:33+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "b85985664e0a08f90072cca48cc3ffc0a087e974bde43804eebf4cab1347af83",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d89e9211058d7a526c",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
+      "bullets": [
+        "L'interdiction de vente et d'utilisation de mortiers d'artifice a été prolongée jusqu'au 12 décembre inclus pour \"prévenir les risques de troubles graves à l'ordre public lors des blocages\" dans le cadre du mouvement de contestation lycéen et étudiant, a annoncé le gouvernement, samedi 28 novembre, dans un communiqué.",
+        "L'interdiction temporaire concerne les artifices de catégories F2 et F3, accessibles dès 18 ans, comme \"les fusées et les chandelles romaines\" et \"les pétards à mèche et à forte détonation\", selon le décret paru le 15 novembre."
+      ],
+      "publishedAt": "2026-11-28T19:09:02+00:00",
+      "updatedAt": "2026-11-28T19:09:02+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "ee2b084f492e71e5e404a29e144efb18dcba63c9c6847dbea1bd12b0f207f6ea",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T10:04:19.125069+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1127,7 +1125,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 3
+      "candidates": 4
     },
     {
       "publisher": "Franceinfo",
@@ -1193,7 +1191,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
