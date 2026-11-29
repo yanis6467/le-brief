@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T11:59:17.706811+00:00",
+  "preparedAt": "2026-11-29T13:16:03.377750+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -86,6 +86,31 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-29T01:28:31.751899+00:00",
       "context": null
+    },
+    {
+      "id": "rss-8bb7558e277e3739d9",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "bullets": [
+        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
+        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
+      ],
+      "publishedAt": "2026-11-29T04:00:09+00:00",
+      "updatedAt": "2026-11-29T04:00:09+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-0582d7271084006ca0",
@@ -258,7 +283,7 @@
       ],
       "publishedAt": "2026-11-28T12:27:54+00:00",
       "updatedAt": "2026-11-28T12:27:54+00:00",
-      "importance": 68,
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -284,8 +309,8 @@
         "Cette mesure prévoit de limiter les exonérations de cotisations patronales sur les bas salaires, en incluant dans leur calcul les mesures d'intéressement.",
         "Ces chefs d'entreprises estiment le surcoût entre 500 et 800 euros annuels par collaborateur."
       ],
-      "publishedAt": "2026-11-29T11:16:56+00:00",
-      "updatedAt": "2026-11-29T11:16:56+00:00",
+      "publishedAt": "2026-11-29T13:01:47+00:00",
+      "updatedAt": "2026-11-29T13:01:47+00:00",
       "importance": 65,
       "sources": [
         {
@@ -300,30 +325,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-29T11:59:17.706811+00:00",
       "context": null
-    },
-    {
-      "id": "rss-42b38dbd6ff98ce8e8",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
-      "bullets": [
-        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
-      ],
-      "publishedAt": "2026-11-29T08:30:24+00:00",
-      "updatedAt": "2026-11-29T08:30:24+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-5933e3906e3f32a033",
@@ -490,31 +491,6 @@
       "context": null
     },
     {
-      "id": "rss-8bb7558e277e3739d9",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-      "bullets": [
-        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
-        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
-      ],
-      "publishedAt": "2026-11-29T04:00:09+00:00",
-      "updatedAt": "2026-11-29T04:00:09+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-dc0b8ba6c16a27e34a",
       "revision": 1,
       "category": "world",
@@ -592,38 +568,14 @@
       "context": null
     },
     {
-      "id": "rss-a562f5fec34af40229",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont commencé les négociations dimanche matin en vue de la formation d’un gouvernement d’union nationale",
-      "bullets": [
-        "Ces discussions interviennent après une offre surprise, samedi soir, de M. Nétanyahou, qui a proposé à M. Eisenkot d’être le premier à diriger un gouvernement à la tête duquel les deux hommes se succéderaient."
-      ],
-      "publishedAt": "2026-11-29T09:08:51+00:00",
-      "updatedAt": "2026-11-29T09:08:51+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-benyamin-netanyahou-et-gadi-eisenkot-ont-debute-les-negociations-dimanche-matin-en-vue-d-un-gouvernement-d-union-nationale_6816327_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0e1ebc7c4c8283567f7888db1432410bdc7c873e1ef376e0356b248f9be699d1",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-76141c3901086e12e5",
-      "revision": 2,
+      "revision": 3,
       "category": "world",
       "topic": "International",
       "title": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
       "bullets": [
-        "Pour le candidat à la présidentielle de La France insoumise, la Chine occupe une place de choix dans sa diplomatie « non alignée ».",
-        "Le mouvement a multiplié les signaux à l’égard de ce potentiel allié tandis que Jean-Luc Mélenchon vante une « relation très profitable » entre les deux…"
+        "Pour le candidat LFI à l’élection présidentielle, la Chine occupe une place de choix dans sa diplomatie « non alignée ».",
+        "Le mouvement a multiplié les signaux à l’égard de ce potentiel allié tandis que Jean-Luc Mélenchon vante une « relation très profitable » entre les deux pays."
       ],
       "publishedAt": "2026-11-29T04:30:09+00:00",
       "updatedAt": "2026-11-29T04:30:09+00:00",
@@ -637,7 +589,7 @@
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "06dea85aedd1e089ffd64ed957dd6d6355017fb4a72ce184be8ec3f98808f679",
+      "summaryInput": "5accc7ddfbd89e944356949c5b8819a1d599c4f4973cf9b8ec13b89baeb43dea",
       "detailLevel": "preview"
     },
     {
@@ -663,6 +615,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "6b625881b9383a06e9a8d43e4be196620d54f662fca65b718e2c23ecec0f93ce",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-6035046efc544a590c",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "«Nous sommes prêts à une telle mesure» : Zelensky propose un cessez-le-feu sur la ligne de contact",
+      "bullets": [
+        "Nous sommes prêts à prendre de telles mesures, à rester et à nous arrêter là où nous en sommes.",
+        "«J’espère qu’il continuera à chercher un moyen de mettre fin à cette guerre» Le président ukrainien a également espéré que Donald Trump le soutiendrait toujours dans sa lutte contre la guerre d’agression conduite par Vladimir Poutine.",
+        "Donald Trump a affirmé jeudi qu’il avait demandé à Vladimir Poutine de mettre «fin à toute agression militaire» en Europe à l’occasion de leur rencontre en Chine la semaine passée."
+      ],
+      "publishedAt": "2026-11-29T12:08:57+00:00",
+      "updatedAt": "2026-11-29T12:08:57+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/nous-sommes-prets-a-une-telle-mesure-zelensky-propose-un-cessez-le-feu-sur-la-ligne-de-contact-20261129",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "f8ed1592e377697014338cdfcf2d8106145f834a3d105df16592fc58619964cc",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T13:16:03.377750+00:00",
+      "context": null
     },
     {
       "id": "rss-52ea8d3d7418d4647e",
@@ -721,6 +701,34 @@
       "context": null
     },
     {
+      "id": "rss-b25eb1a94dcc75d77b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes",
+      "bullets": [
+        "L'Ukraine va restreindre la possibilité pour les médias de publier des détails sur l'impact des frappes russes sur des infrastructures critiques, alors que Moscou accentue ses bombardements à l'approche de l'hiver.",
+        "Un décret publié samedi 28 novembre par le président Volodymyr Zelensky ordonne au gouvernement de \"prendre des mesures urgentes pour interdire aux médias de couvrir des informations sur les conséquences des destructions et sur le calendrier de restauration d'infrastructures critiques\".",
+        "L'Ukraine estime que ces informations sur les dégâts ou l'emplacement des frappes russes peuvent aider l'armée russe à cibler ses futures attaques."
+      ],
+      "publishedAt": "2026-11-29T10:59:59+00:00",
+      "updatedAt": "2026-11-29T10:59:59+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "9e81e1dd69327469eb8b4d421243dc82bea57437ab34f69a87210170fea1f08a",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T13:16:03.377750+00:00",
+      "context": null
+    },
+    {
       "id": "rss-7b7ef65cc545e234fe",
       "revision": 1,
       "category": "france",
@@ -731,7 +739,7 @@
       ],
       "publishedAt": "2026-11-28T23:59:57+00:00",
       "updatedAt": "2026-11-28T23:59:57+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -745,27 +753,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ae2977da49fb618e55",
+      "id": "rss-05fe6c08a1bfe456fa",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
+      "title": "Affaire Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
       "bullets": [
-        "Un rassemblement contre cet événement cofinancé par le milliardaire Pierre-Edouard Stérin a tourné à l’affrontement entre les manifestants qui avaient annoncé un « rempart humain » pour empêcher les participants de rejoindre le site et les forces de l’ordre."
+        "Depuis quarante-sept ans, Fabienne Boulin-Burgeat tente de prouver que son père ne s’est pas suicidé mais qu’il a été victime d’un « assassinat politique ».",
+        "Saisi de l’affaire depuis l’été, le pôle national des « cold cases » a fait exhumer le corps de l’ancien ministre, jeudi 26 novembre."
       ],
-      "publishedAt": "2026-11-28T16:00:33+00:00",
-      "updatedAt": "2026-11-28T16:00:33+00:00",
-      "importance": 58,
+      "publishedAt": "2026-11-29T12:22:07+00:00",
+      "updatedAt": "2026-11-29T12:22:07+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "ec68f21cb95dde3546d4c9a0bbef640edc144e63d00b10ae810aed79d2689349",
+      "summaryInput": "1667f68deced07bdb2e8d85322be64661d00e49129bb7fbf8d8c7fbf4e9e5c75",
       "detailLevel": "preview"
     },
     {
@@ -857,7 +866,7 @@
       ],
       "publishedAt": "2026-11-28T12:47:08+00:00",
       "updatedAt": "2026-11-28T12:47:08+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1047,6 +1056,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-8560e5448e03989128",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
+      "bullets": [
+        "La candidate du RN à l’élection présidentielle 2027 n’a pas fondamentalement bouleversé le parti hérité de son père, que ce soit sur l’antisémitisme, ou l’inventivité financière, n’opérant ni introspection sur les fondamentaux culturels du parti, ni contrition, ni virage symbolique."
+      ],
+      "publishedAt": "2026-11-29T04:30:09+00:00",
+      "updatedAt": "2026-11-29T04:30:09+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "3409c5781c1339ef021d74d0d1f4e57e61272b1014a1ee330ea6c683a59a9572",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-3666007f8948043f7b",
       "revision": 1,
       "category": "france",
@@ -1093,33 +1126,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "b85985664e0a08f90072cca48cc3ffc0a087e974bde43804eebf4cab1347af83",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-d89e9211058d7a526c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
-      "bullets": [
-        "L'interdiction de vente et d'utilisation de mortiers d'artifice a été prolongée jusqu'au 12 décembre inclus pour \"prévenir les risques de troubles graves à l'ordre public lors des blocages\" dans le cadre du mouvement de contestation lycéen et étudiant, a annoncé le gouvernement, samedi 28 novembre, dans un communiqué.",
-        "L'interdiction temporaire concerne les artifices de catégories F2 et F3, accessibles dès 18 ans, comme \"les fusées et les chandelles romaines\" et \"les pétards à mèche et à forte détonation\", selon le décret paru le 15 novembre."
-      ],
-      "publishedAt": "2026-11-28T19:09:02+00:00",
-      "updatedAt": "2026-11-28T19:09:02+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "ee2b084f492e71e5e404a29e144efb18dcba63c9c6847dbea1bd12b0f207f6ea",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T11:59:17.706811+00:00",
-      "context": null
     }
   ],
   "feedHealth": [
@@ -1157,7 +1163,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
