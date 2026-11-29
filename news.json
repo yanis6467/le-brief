@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T07:28:56.422006+00:00",
+  "preparedAt": "2026-11-29T09:03:38.038636+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -60,6 +60,31 @@
       "context": null
     },
     {
+      "id": "rss-8bb7558e277e3739d9",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "bullets": [
+        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
+        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
+      ],
+      "publishedAt": "2026-11-29T04:00:09+00:00",
+      "updatedAt": "2026-11-29T04:00:09+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-0582d7271084006ca0",
       "revision": 1,
       "category": "eco",
@@ -70,7 +95,7 @@
       ],
       "publishedAt": "2026-11-28T08:49:45+00:00",
       "updatedAt": "2026-11-28T08:49:45+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -84,28 +109,32 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-af8980ad052225ea45",
+      "id": "rss-830856b63663a72216",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "« Etablir une règle d’or budgétaire n’ôtera pas le besoin de relever l’âge de la retraite ou d’augmenter le temps de travail »",
+      "title": "\"On n'a pas vraiment encore payé la note dans les rayons\", avertit l'association de consommateurs Que Choisir Ensemble à propos de l'inflation sur les produits alimentaires",
       "bullets": [
-        "Le ralliement à la « règle d’or » est une formidable reconnaissance pour l’Union européenne, mais les responsables politiques français qui la défendent ignorent manifestement les engagements économiques qui en découlent, observe l’ancienne députée européenne Sylvie Goulard, dans une tribune au « Monde »."
+        "\"On n'a pas vraiment encore payé la note dans les rayons\", avertit dimanche 29 novembre sur franceinfo Grégory Caret, directeur de l'Observatoire de la consommation de Que Choisir Ensemble (anciennement UFC-Que Choisir).",
+        "Le ministre a évoqué une possible hausse des prix des produits alimentaires de l'ordre de 4% début 2027.",
+        "Dorénavant, ils sont au bout du stock.\" Les négociations commerciales pour l'année 2026 avaient par ailleurs déjà abouti au moment du déclenchement de la guerre au Moyen-Orient, limitant la répercussion des hausses de coûts sur les prix en rayon."
       ],
-      "publishedAt": "2026-11-28T11:00:15+00:00",
-      "updatedAt": "2026-11-28T11:00:15+00:00",
-      "importance": 76,
+      "publishedAt": "2026-11-29T08:14:10+00:00",
+      "updatedAt": "2026-11-29T08:14:10+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/inflation/on-n-a-pas-vraiment-encore-paye-la-note-dans-les-rayons-avertit-l-association-de-consommateurs-que-choisir-ensemble-a-propos-de-l-inflation-sur-les-produits-alimentaires_8305500.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "86d18199dac33832c942a7789394bb02be56a567902eea834ef1e802640cda05",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "b535cbd4a7b8f2c095dea51b9bd3ee4fc68dce7721688f03978dcfea994260f8",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T09:03:38.038636+00:00",
+      "context": null
     },
     {
       "id": "rss-97ed0f3be9c771919c",
@@ -187,6 +216,31 @@
       "context": null
     },
     {
+      "id": "rss-82a010ceae8098fda4",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur",
+      "bullets": [
+        "REPORTAGE - À l’heure du réarmement proclamé par Emmanuel Macron, l’avenir de cet acteur stratégique est menacé.",
+        "Que fait le gouvernement, toujours si prompt à défendre par la parole la souveraineté de la France ?"
+      ],
+      "publishedAt": "2026-11-29T07:00:00+00:00",
+      "updatedAt": "2026-11-29T07:00:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/a-tarbes-la-derniere-forge-francaise-des-obus-du-canon-caesar-en-quete-d-un-sauveur-20261129",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "fac3c6af52007f10caa336e92f6a4a291bdca6a44d5c0701aadf2bd428bea145",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-7b36aaf1513120b7d1",
       "revision": 1,
       "category": "eco",
@@ -199,7 +253,7 @@
       ],
       "publishedAt": "2026-11-28T07:37:30+00:00",
       "updatedAt": "2026-11-28T07:37:30+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -269,55 +323,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-28T22:56:31.460290+00:00",
       "context": null
-    },
-    {
-      "id": "rss-875b036845881e476d",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "«Est-ce que le pays entre en gérontocratie ?» : en Suisse, le référendum sur le 13e mois de retraite avive les fractures entre générations",
-      "bullets": [
-        "Le gouvernement suisse propose d’augmenter la TVA pour financer un nouvel avantage à destination des retraités.",
-        "La classe politique et les générations sont divisées."
-      ],
-      "publishedAt": "2026-11-28T09:43:40+00:00",
-      "updatedAt": "2026-11-28T09:43:40+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/economie/est-ce-que-le-pays-entre-en-gerontocratie-le-referendum-sur-le-13e-mois-de-retraite-avive-les-fractures-entre-generations-20261128",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4dd73ce5ccd1a7f591e96f51fa20d475fd2a5d306244380b07e0fae435704064",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-9808f35e8bab700442",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Règle d’or budgétaire : « Ce qui discipline la dépense, ce ne sont pas les règles, mais la croissance économique »",
-      "bullets": [
-        "Adopter une règle d’or est une fausse bonne idée, car cela conduit à idéologiser le droit et à affaiblir la démocratie, alors que la hausse de l’endettement public traduit de mauvais choix économiques, rappelle le juriste Matthieu Caron, dans une tribune au « Monde »."
-      ],
-      "publishedAt": "2026-11-28T06:30:11+00:00",
-      "updatedAt": "2026-11-28T06:30:11+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/28/regle-d-or-budgetaire-ce-qui-discipline-la-depense-ce-ne-sont-pas-les-regles-mais-la-croissance-economique_6816079_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "253f2be6fe6454cbee5435c19b055a6706795fbdd794b96235abdbc19810930d",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-5933e3906e3f32a033",
@@ -413,8 +418,8 @@
         "En 2025, dopée par la consommation intérieure, la croissance du produit intérieur brut (PIB) s'est établie à 2,6%, selon l'Institut national des statistiques espagnol (INE).",
         "En échange de leur soutien à son investiture, Pedro Sanchez a fait adopter en 2024 une loi d'amnistie très controversée pour les personnes poursuivies dans le cadre du processus indépendantiste de 2017."
       ],
-      "publishedAt": "2026-11-29T05:55:55+00:00",
-      "updatedAt": "2026-11-29T05:55:55+00:00",
+      "publishedAt": "2026-11-29T08:04:10+00:00",
+      "updatedAt": "2026-11-29T08:04:10+00:00",
       "importance": 85,
       "sources": [
         {
@@ -467,7 +472,7 @@
       ],
       "publishedAt": "2026-11-28T08:45:00+00:00",
       "updatedAt": "2026-11-28T08:45:00+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -478,31 +483,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "6f0fac082ebbeb160942b2ce27f65fccdf639704501c5e99abfac19b91800eb6",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-dc0b8ba6c16a27e34a",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Pressenti à la tête de la BCE, Pablo Hernández de Cos va-t-il faire basculer définitivement la zone euro dans une «union de la dette» ?",
-      "bullets": [
-        "ANALYSE - Alors que la dette française ne cesse de s’alourdir, Pablo Hernández de Cos est partisan d’une politique monétaire accommodante.",
-        "Une telle orientation pourrait coûter cher aux épargnants allemands."
-      ],
-      "publishedAt": "2026-11-28T07:30:00+00:00",
-      "updatedAt": "2026-11-28T07:30:00+00:00",
-      "importance": 80,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/pressenti-a-la-tete-de-la-bce-pablo-hernandez-de-cos-va-t-il-faire-basculer-definitivement-la-zone-euro-dans-une-union-de-la-dette-20261128",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "950236f5c1cf000788a7ab309929f2a53e8cd0048e94b846c44ae69145797365",
       "detailLevel": "preview"
     },
     {
@@ -534,28 +514,28 @@
       "context": null
     },
     {
-      "id": "rss-8bb7558e277e3739d9",
+      "id": "rss-dc0b8ba6c16a27e34a",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "title": "Pressenti à la tête de la BCE, Pablo Hernández de Cos va-t-il faire basculer définitivement la zone euro dans une «union de la dette» ?",
       "bullets": [
-        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
-        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
+        "ANALYSE - Alors que la dette française ne cesse de s’alourdir, Pablo Hernández de Cos est partisan d’une politique monétaire accommodante.",
+        "Une telle orientation pourrait coûter cher aux épargnants allemands."
       ],
-      "publishedAt": "2026-11-29T04:00:09+00:00",
-      "updatedAt": "2026-11-29T04:00:09+00:00",
+      "publishedAt": "2026-11-28T07:30:00+00:00",
+      "updatedAt": "2026-11-28T07:30:00+00:00",
       "importance": 79,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/pressenti-a-la-tete-de-la-bce-pablo-hernandez-de-cos-va-t-il-faire-basculer-definitivement-la-zone-euro-dans-une-union-de-la-dette-20261128",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
+      "summaryInput": "950236f5c1cf000788a7ab309929f2a53e8cd0048e94b846c44ae69145797365",
       "detailLevel": "preview"
     },
     {
@@ -586,7 +566,7 @@
       "id": "rss-76141c3901086e12e5",
       "revision": 1,
       "category": "world",
-      "topic": "International",
+      "topic": "Politique",
       "title": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
       "bullets": [
         "Pour le candidat à la présidentielle de La France insoumise, la Chine occupe une place de choix dans sa « diplomatie des non-alignés ».",
@@ -630,6 +610,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "6b625881b9383a06e9a8d43e4be196620d54f662fca65b718e2c23ecec0f93ce",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-52ea8d3d7418d4647e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Refoulée par le Costa Rica, la rapporteure de l'ONU pour les Palestiniens dénonce des \"pressions\"",
+      "bullets": [
+        "La rapporteure spéciale de l'ONU pour les droits de l'homme dans les Territoires palestiniens, Francesca Albanese, a dénoncé des \"pressions\", samedi 28 novembre, à son arrivée au Mexique.",
+        "Une proche de Donald Trump au pouvoirLa présidente du Costa Rica est une proche de Donald Trump.",
+        "\"Le Costa Rica a décidé de sceller ses relations avec l'Israël de l'apartheid\", avait déjà dénoncé la rapporteure spéciale de l'ONU."
+      ],
+      "publishedAt": "2026-11-29T07:37:13+00:00",
+      "updatedAt": "2026-11-29T07:37:13+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/palestine/refoulee-par-le-costa-rica-la-rapporteure-de-l-onu-pour-les-palestiniens-denonce-des-pressions_8305473.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "f0a403f1cc59bc7c7866afbf481a9d91af945b9e688443c8630a37af264e4151",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T09:03:38.038636+00:00",
+      "context": null
     },
     {
       "id": "rss-6a13b4bc3acfa36e6f",
@@ -806,7 +814,7 @@
       "provenance": "article-extract",
       "summaryInput": "e1b699a1f9c0ca7d2bec5cc7dc43d7cd884525da38d927a038332743502d08b1",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-28T20:04:54.599351+00:00",
+      "enrichedAt": "2026-11-29T09:03:38.038636+00:00",
       "context": null
     },
     {
@@ -883,6 +891,30 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "1e0e5e20dccfa628347cb65499abd2b6e59b30053813eb17e202f9b590c52f87",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-af8980ad052225ea45",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "« Etablir une règle d’or budgétaire n’ôtera pas le besoin de relever l’âge de la retraite ou d’augmenter le temps de travail »",
+      "bullets": [
+        "Le ralliement à la « règle d’or » est une formidable reconnaissance pour l’Union européenne, mais les responsables politiques français qui la défendent ignorent manifestement les engagements économiques qui en découlent, observe l’ancienne députée européenne Sylvie Goulard, dans une tribune au « Monde »."
+      ],
+      "publishedAt": "2026-11-28T11:00:15+00:00",
+      "updatedAt": "2026-11-28T11:00:15+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "86d18199dac33832c942a7789394bb02be56a567902eea834ef1e802640cda05",
       "detailLevel": "preview"
     },
     {
@@ -987,6 +1019,30 @@
       "context": null
     },
     {
+      "id": "rss-42b38dbd6ff98ce8e8",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+      "bullets": [
+        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
+      ],
+      "publishedAt": "2026-11-29T08:30:24+00:00",
+      "updatedAt": "2026-11-29T08:30:24+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-0dfba0f212325ac166",
       "revision": 1,
       "category": "france",
@@ -1036,30 +1092,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-4648addaa9f73300fa",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
-      "bullets": [
-        "En marge d’un déplacement à Verdun, le candidat Renaissance a fustigé les « petites négociations d’arrière-boutique et les désistements qui sont négociés en catimini, dans les couloirs, à l’abri du regard des Français », appelant de nouveau à la primaire."
-      ],
-      "publishedAt": "2026-11-28T21:22:33+00:00",
-      "updatedAt": "2026-11-28T21:22:33+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b85985664e0a08f90072cca48cc3ffc0a087e974bde43804eebf4cab1347af83",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-3666007f8948043f7b",
       "revision": 1,
       "category": "france",
@@ -1082,34 +1114,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "c6695ab05ddd08dde9253c70102b800f417dca190314007a8a84df0db72bf757",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-564f1768c908659018",
-      "revision": 1,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "Le père de Pengo Bossio Wangi, tué dans l'attentat raciste de Trappes, annonce qu'il ne participera pas à l'hommage national",
-      "bullets": [
-        "Alors qu'un hommage national aux victimes de l'attentat raciste de Trappes dans les Yvelines aura lieu le 4 décembre, Bolema Bossio Wangi, le père de Pengo Bossio Wangi, tué dans l'attaque, a annoncé, vendredi 24 novembre, sur RTL, qu'il n'y participera pas.",
-        "Je ne peux pas accepter un hommage national sur la mort tragique et épouvantable de mon fils par un monstre terroriste, raciste, négrophobe et islamophobe radicalisé, haineux quand, depuis le 23 octobre\", a-t-il dénoncé.\"Je suis une victime de ce terroriste.",
-        "Voilà pourquoi je ne viendrai pas\", a encore expliqué Bolema Bossio Wangi."
-      ],
-      "publishedAt": "2026-11-27T20:32:08+00:00",
-      "updatedAt": "2026-11-27T20:32:08+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/le-pere-de-pengo-bossio-wangi-tue-dans-l-attentat-raciste-de-trappes-annonce-qu-il-ne-participera-pas-a-l-hommage-national_8303784.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "23c9b827fb2a442ad3d7b66d2fe346f56d0b87d1c93e320dc84bab6fd9695476",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
-      "context": null
     }
   ],
   "feedHealth": [
@@ -1213,7 +1217,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
