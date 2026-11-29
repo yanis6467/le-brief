@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T11:02:06.880077+00:00",
+  "preparedAt": "2026-11-29T11:59:17.706811+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -140,6 +140,30 @@
       "context": null
     },
     {
+      "id": "rss-af8980ad052225ea45",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Etablir une règle d’or budgétaire n’ôtera pas le besoin de relever l’âge de la retraite ou d’augmenter le temps de travail »",
+      "bullets": [
+        "Le ralliement à la « règle d’or » est une formidable reconnaissance pour l’Union européenne, mais les responsables politiques français qui la défendent ignorent manifestement les engagements économiques qui en découlent, observe l’ancienne députée européenne Sylvie Goulard, dans une tribune au « Monde »."
+      ],
+      "publishedAt": "2026-11-28T11:00:15+00:00",
+      "updatedAt": "2026-11-28T11:00:15+00:00",
+      "importance": 75,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "86d18199dac33832c942a7789394bb02be56a567902eea834ef1e802640cda05",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-97ed0f3be9c771919c",
       "revision": 1,
       "category": "eco",
@@ -164,7 +188,7 @@
       "provenance": "article-extract",
       "summaryInput": "541f875f5e90286143221a2bfca94e1a21d4d240a45befcbf23585b9410c11b1",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-28T23:55:28.921400+00:00",
+      "enrichedAt": "2026-11-29T11:59:17.706811+00:00",
       "context": null
     },
     {
@@ -250,85 +274,56 @@
       "context": null
     },
     {
-      "id": "rss-82a010ceae8098fda4",
+      "id": "rss-b7f2438fe4c78bb4e6",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur",
+      "title": "Près de 300 patrons demandent la suppression d'un article du budget de la Sécurité sociale sur le partage de la valeur",
       "bullets": [
-        "REPORTAGE - À l’heure du réarmement proclamé par Emmanuel Macron, l’avenir de cet acteur stratégique est menacé.",
-        "Que fait le gouvernement, toujours si prompt à défendre par la parole la souveraineté de la France ?"
+        "Quelque 290 dirigeants d'entreprises françaises demandent, dans une lettre ouverte à Emmanuel Macron, \"d'agir\" pour que le gouvernement renonce à une mesure du projet de budget de la Sécurité sociale pénalisant, selon eux, le partage de la valeur, dans une lettre publiée par la Tribune Dimanche.",
+        "Cette mesure prévoit de limiter les exonérations de cotisations patronales sur les bas salaires, en incluant dans leur calcul les mesures d'intéressement.",
+        "Ces chefs d'entreprises estiment le surcoût entre 500 et 800 euros annuels par collaborateur."
       ],
-      "publishedAt": "2026-11-29T07:00:00+00:00",
-      "updatedAt": "2026-11-29T07:00:00+00:00",
+      "publishedAt": "2026-11-29T11:16:56+00:00",
+      "updatedAt": "2026-11-29T11:16:56+00:00",
       "importance": 65,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/a-tarbes-la-derniere-forge-francaise-des-obus-du-canon-caesar-en-quete-d-un-sauveur-20261129",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/pres-de-300-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-securite-sociale-sur-le-partage-de-la-valeur_8305665.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "5ba12e9a9ac0c3e61242a3e2ae40c7ed0ce6b0751e3738b2d653c9a3f28c8478",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T11:59:17.706811+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-42b38dbd6ff98ce8e8",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+      "bullets": [
+        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
+      ],
+      "publishedAt": "2026-11-29T08:30:24+00:00",
+      "updatedAt": "2026-11-29T08:30:24+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "fac3c6af52007f10caa336e92f6a4a291bdca6a44d5c0701aadf2bd428bea145",
+      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7b36aaf1513120b7d1",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "L'armée américaine visée par une cyberattaque ? Le Pentagone assure que ses systèmes informatiques sont sécurisés",
-      "bullets": [
-        "L'armée américaine a assuré vendredi 27 novembre que ses systèmes informatiques étaient «sûrs et sécurisés», en réponse à des informations de presse autour d'une cyberattaque, possiblement une de plus à viser des infrastructures numériques aux États-Unis.",
-        "Interrogé sur un éventuel piratage du service cloud de l'armée de l'air, le Pentagone n'a pas directement démenti.",
-        "Incidents en série Il pourrait ainsi s'agir d'une nouvelle cyberattaque contre des cibles américaines, après les institutions financières JPMorgan Chase, Visa et Mastercard, mais aussi, selon des informations de presse, des agences gouvernementales telles que la CIA et le FBI."
-      ],
-      "publishedAt": "2026-11-28T07:37:30+00:00",
-      "updatedAt": "2026-11-28T07:37:30+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/l-armee-americaine-assure-que-ses-systemes-informatiques-sont-securises-apres-une-possible-cyberattaque-20261128",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "0eee998f7e2f80a6af801bb0b618e5d4d2be3ce82e6a5b20c07e6371005e0e9a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T10:04:19.125069+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-7af744c372bbc3e84f",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
-      "bullets": [
-        "Le Sénat a voté ce samedi 28 novembre pour instaurer une contribution journalière pour les détenus qui travaillent ou en ont les moyens, une initiative de la droite à laquelle le gouvernement ne s'est pas opposé.",
-        "En 2024, le coût moyen d’une journée de détention s’élevait à 129,33 euros, selon le ministère de la Justice.",
-        "À titre d'exemple, une première demande de titre de séjour coûterait 600 euros au lieu de 300 actuellement au demandeur, un montant déjà relevé lors du précédent budget."
-      ],
-      "publishedAt": "2026-11-28T13:53:03+00:00",
-      "updatedAt": "2026-11-28T13:53:03+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "a27855005dfa2fadb2793132e69c41b440833b147626c45af7024cf075dbd1e1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T11:02:06.880077+00:00",
-      "context": null
     },
     {
       "id": "rss-5933e3906e3f32a033",
@@ -442,31 +437,6 @@
       "context": null
     },
     {
-      "id": "rss-a379d3c141f7439ab7",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : le gouvernement ukrainien veut restreindre les informations sur l’impact des frappes russes. Retrouvez les informations du 22 au 28 novembre.",
-      "bullets": [
-        "Un décret publié par Volodymyr Zelensky va restreindre la possibilité pour les médias de publier des détails sur l’impact des bombardements russes sur des infrastructures critiques.",
-        "Le gouvernement estime que ces rapports peuvent aider l’armée russe à cibler ses futures attaques."
-      ],
-      "publishedAt": "2026-11-28T17:04:44+00:00",
-      "updatedAt": "2026-11-28T17:04:44+00:00",
-      "importance": 84,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/11/28/en-direct-guerre-en-ukraine-les-dernieres-informations_6814183_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "54ba03ea5121c188ad45229c45d36abf8e4b1910a882b570e16108ae10d62f47",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-679f0a4e2c49b6d616",
       "revision": 1,
       "category": "world",
@@ -570,6 +540,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-d8c67ff97ed9844a0f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
+      "bullets": [
+        "Les positions des candidats Marine Le Pen et Jean-Luc Mélenchon ne sont guère rassurantes pour Kiev, relève la chercheuse ukrainienne, dans une tribune au « Monde ». qui rappelle au futur chef de l’Etat que le dossier ukrainien représente un défi existentiel pour la sécurité européenne."
+      ],
+      "publishedAt": "2026-11-29T11:00:14+00:00",
+      "updatedAt": "2026-11-29T11:00:14+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f66a01b091858646024f99e95c17c79a20417f76cbcd28917efc6ab16772fa5d",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-a349d718b03e6f91c7",
       "revision": 1,
       "category": "world",
@@ -657,7 +651,7 @@
       ],
       "publishedAt": "2026-11-27T23:30:14+00:00",
       "updatedAt": "2026-11-27T23:30:14+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -671,34 +665,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b25eb1a94dcc75d77b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes",
-      "bullets": [
-        "L'Ukraine va restreindre la possibilité pour les médias de publier des détails sur l'impact des frappes russes sur des infrastructures critiques, alors que Moscou accentue ses bombardements à l'approche de l'hiver.",
-        "Un décret publié samedi 28 novembre par le président Volodymyr Zelensky ordonne au gouvernement de \"prendre des mesures urgentes pour interdire aux médias de couvrir des informations sur les conséquences des destructions et sur le calendrier de restauration d'infrastructures critiques\".",
-        "L'Ukraine estime que ces informations sur les dégâts ou l'emplacement des frappes russes peuvent aider l'armée russe à cibler ses futures attaques."
-      ],
-      "publishedAt": "2026-11-29T10:30:14+00:00",
-      "updatedAt": "2026-11-29T10:30:14+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "9e81e1dd69327469eb8b4d421243dc82bea57437ab34f69a87210170fea1f08a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T11:02:06.880077+00:00",
-      "context": null
-    },
-    {
       "id": "rss-52ea8d3d7418d4647e",
       "revision": 1,
       "category": "world",
@@ -709,8 +675,8 @@
         "Une proche de Donald Trump au pouvoirLa présidente du Costa Rica est une proche de Donald Trump.",
         "\"Le Costa Rica a décidé de sceller ses relations avec l'Israël de l'apartheid\", avait déjà dénoncé la rapporteure spéciale de l'ONU."
       ],
-      "publishedAt": "2026-11-29T07:37:13+00:00",
-      "updatedAt": "2026-11-29T07:37:13+00:00",
+      "publishedAt": "2026-11-29T11:07:47+00:00",
+      "updatedAt": "2026-11-29T11:07:47+00:00",
       "importance": 67,
       "sources": [
         {
@@ -727,51 +693,79 @@
       "context": null
     },
     {
-      "id": "rss-d8c67ff97ed9844a0f",
+      "id": "rss-6a13b4bc3acfa36e6f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L'armée israélienne a abattu un civil palestinien en Cisjordanie",
+      "bullets": [
+        "Des soldats israéliens ont tué, samedi 28 novembre, un civil palestinien près de Naplouse, dans le nord de la Cisjordanie occupée, ont annoncé l'armée et les autorités palestiniennes.",
+        "Le maire de Madama, ville où Hikmat Muhammad Faraj, 57 ans, a été tué, a déclaré à l'AFP que les forces israéliennes avaient fait une descente dans la maison de la victime et ouvert le feu.",
+        "Sur la même période, au moins 51 Israéliens, dont des militaires, ont été tués dans des attaques palestiniennes ou lors d'affrontements en Cisjordanie, d'après les chiffres officiels israéliens."
+      ],
+      "publishedAt": "2026-11-29T11:02:50+00:00",
+      "updatedAt": "2026-11-29T11:02:50+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/palestine/l-armee-israelienne-a-abattu-un-civil-palestinien-en-cisjordanie_8305467.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "15e746f91a711738f4b3d0c60bd488c0772ea357e796b3eec6a7d6c84d8cddea",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T11:59:17.706811+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-7b7ef65cc545e234fe",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
+      "title": "Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
       "bullets": [
-        "Les positions des candidats Marine Le Pen et Jean-Luc Mélenchon ne sont guère rassurantes pour Kiev, relève la chercheuse ukrainienne, dans une tribune au « Monde ». qui rappelle au futur chef de l’Etat que le dossier ukrainien représente un défi existentiel pour la sécurité européenne."
+        "Remaniant la copie du gouvernement, les sénateurs se sont notamment opposés à l’une des mesures les plus décriées par les élus locaux : la réduction de près de 2,1 milliards d’euros du fonds de compensation pour la TVA, principal soutien de l’Etat à l’investissement des collectivités."
       ],
-      "publishedAt": "2026-11-29T11:00:14+00:00",
-      "updatedAt": "2026-11-29T11:00:14+00:00",
+      "publishedAt": "2026-11-28T23:59:57+00:00",
+      "updatedAt": "2026-11-28T23:59:57+00:00",
       "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "f66a01b091858646024f99e95c17c79a20417f76cbcd28917efc6ab16772fa5d",
+      "summaryInput": "3200d5b0a9654dfce72fa3abc3f637adbb16194aaa8098e4d3e25291f6d641e2",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-6532763071ab8b16aa",
+      "id": "rss-ae2977da49fb618e55",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Manifestations contre les violences faites aux femmes : à Paris, plusieurs milliers de personnes défilent dans deux cortèges distincts",
+      "title": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
       "bullets": [
-        "Des personnes se sont rassemblées place de la République pour une manifestation « contre les violences de genre social et d’Etat », tandis que le cortège parti du Panthéon vers place d’Italie plaçait au cœur de son défilé le vote définitif de la proposition de loi intégrale contre les violences…"
+        "Un rassemblement contre cet événement cofinancé par le milliardaire Pierre-Edouard Stérin a tourné à l’affrontement entre les manifestants qui avaient annoncé un « rempart humain » pour empêcher les participants de rejoindre le site et les forces de l’ordre."
       ],
-      "publishedAt": "2026-11-28T15:22:41+00:00",
-      "updatedAt": "2026-11-28T15:22:41+00:00",
-      "importance": 64,
+      "publishedAt": "2026-11-28T16:00:33+00:00",
+      "updatedAt": "2026-11-28T16:00:33+00:00",
+      "importance": 58,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "884dc88256bb7106a9bd20f340b68bf8a4b419962ed84b8d239a3251ef76087a",
+      "summaryInput": "ec68f21cb95dde3546d4c9a0bbef640edc144e63d00b10ae810aed79d2689349",
       "detailLevel": "preview"
     },
     {
@@ -811,7 +805,7 @@
       ],
       "publishedAt": "2026-11-26T23:03:14+00:00",
       "updatedAt": "2026-11-26T23:03:14+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -900,54 +894,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "1e0e5e20dccfa628347cb65499abd2b6e59b30053813eb17e202f9b590c52f87",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7b7ef65cc545e234fe",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
-      "bullets": [
-        "Remaniant la copie du gouvernement, les sénateurs se sont notamment opposés à l’une des mesures les plus décriées par les élus locaux : la réduction de près de 2,1 milliards d’euros du fonds de compensation pour la TVA, principal soutien de l’Etat à l’investissement des collectivités."
-      ],
-      "publishedAt": "2026-11-28T23:59:57+00:00",
-      "updatedAt": "2026-11-28T23:59:57+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3200d5b0a9654dfce72fa3abc3f637adbb16194aaa8098e4d3e25291f6d641e2",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-af8980ad052225ea45",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "« Etablir une règle d’or budgétaire n’ôtera pas le besoin de relever l’âge de la retraite ou d’augmenter le temps de travail »",
-      "bullets": [
-        "Le ralliement à la « règle d’or » est une formidable reconnaissance pour l’Union européenne, mais les responsables politiques français qui la défendent ignorent manifestement les engagements économiques qui en découlent, observe l’ancienne députée européenne Sylvie Goulard, dans une tribune au « Monde »."
-      ],
-      "publishedAt": "2026-11-28T11:00:15+00:00",
-      "updatedAt": "2026-11-28T11:00:15+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "86d18199dac33832c942a7789394bb02be56a567902eea834ef1e802640cda05",
       "detailLevel": "preview"
     },
     {
@@ -1123,6 +1069,57 @@
       "provenance": "rss-excerpt",
       "summaryInput": "c6695ab05ddd08dde9253c70102b800f417dca190314007a8a84df0db72bf757",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4648addaa9f73300fa",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
+      "bullets": [
+        "En marge d’un déplacement à Verdun, le candidat Renaissance a fustigé les « petites négociations d’arrière-boutique et les désistements qui sont négociés en catimini, dans les couloirs, à l’abri du regard des Français », appelant de nouveau à la primaire."
+      ],
+      "publishedAt": "2026-11-28T21:22:33+00:00",
+      "updatedAt": "2026-11-28T21:22:33+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "b85985664e0a08f90072cca48cc3ffc0a087e974bde43804eebf4cab1347af83",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d89e9211058d7a526c",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
+      "bullets": [
+        "L'interdiction de vente et d'utilisation de mortiers d'artifice a été prolongée jusqu'au 12 décembre inclus pour \"prévenir les risques de troubles graves à l'ordre public lors des blocages\" dans le cadre du mouvement de contestation lycéen et étudiant, a annoncé le gouvernement, samedi 28 novembre, dans un communiqué.",
+        "L'interdiction temporaire concerne les artifices de catégories F2 et F3, accessibles dès 18 ans, comme \"les fusées et les chandelles romaines\" et \"les pétards à mèche et à forte détonation\", selon le décret paru le 15 novembre."
+      ],
+      "publishedAt": "2026-11-28T19:09:02+00:00",
+      "updatedAt": "2026-11-28T19:09:02+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "ee2b084f492e71e5e404a29e144efb18dcba63c9c6847dbea1bd12b0f207f6ea",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T11:59:17.706811+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1136,7 +1133,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "publisher": "Franceinfo",
@@ -1232,7 +1229,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "BFM Bourse",
