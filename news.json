@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T20:06:21.668110+00:00",
+  "preparedAt": "2026-11-29T21:01:33.308420+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -35,30 +35,6 @@
       "context": null
     },
     {
-      "id": "rss-0582d7271084006ca0",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Tombée en « récession technique », la France continue de payer le prix de la dissolution et de son imprévoyance",
-      "bullets": [
-        "DÉCRYPTAGE - Les chiffres actualisés de l’Insee publiés vendredi montrent que la croissance a été négative sur les trois derniers trimestres."
-      ],
-      "publishedAt": "2026-11-28T08:49:45+00:00",
-      "updatedAt": "2026-11-28T08:49:45+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/tombee-en-recession-technique-la-france-continue-de-payer-le-prix-de-la-dissolution-et-de-son-imprevoyance-20261127",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e73ac91c43e201d7d22af50108a5740847fa109d8f99f9d5e7abc4f853620c8e",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-8bb7558e277e3739d9",
       "revision": 1,
       "category": "eco",
@@ -84,6 +60,58 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-0582d7271084006ca0",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Tombée en « récession technique », la France continue de payer le prix de la dissolution et de son imprévoyance",
+      "bullets": [
+        "DÉCRYPTAGE - Les chiffres actualisés de l’Insee publiés vendredi montrent que la croissance a été négative sur les trois derniers trimestres."
+      ],
+      "publishedAt": "2026-11-28T08:49:45+00:00",
+      "updatedAt": "2026-11-28T08:49:45+00:00",
+      "importance": 78,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/tombee-en-recession-technique-la-france-continue-de-payer-le-prix-de-la-dissolution-et-de-son-imprevoyance-20261127",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e73ac91c43e201d7d22af50108a5740847fa109d8f99f9d5e7abc4f853620c8e",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ed3bf5916085369a98",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "bullets": [
+        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
+        "Dans nos exploitations, les coûts de production ont flambé.",
+        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+      ],
+      "publishedAt": "2026-11-29T14:48:54+00:00",
+      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "context": null
+    },
+    {
       "id": "rss-830856b63663a72216",
       "revision": 1,
       "category": "eco",
@@ -96,7 +124,7 @@
       ],
       "publishedAt": "2026-11-29T08:14:10+00:00",
       "updatedAt": "2026-11-29T08:14:10+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -257,7 +285,7 @@
       ],
       "publishedAt": "2026-11-29T08:30:24+00:00",
       "updatedAt": "2026-11-29T08:30:24+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -294,34 +322,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "fac3c6af52007f10caa336e92f6a4a291bdca6a44d5c0701aadf2bd428bea145",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7af744c372bbc3e84f",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
-      "bullets": [
-        "Le Sénat a voté ce samedi 28 novembre pour instaurer une contribution journalière pour les détenus qui travaillent ou en ont les moyens, une initiative de la droite à laquelle le gouvernement ne s'est pas opposé.",
-        "En 2024, le coût moyen d’une journée de détention s’élevait à 129,33 euros, selon le ministère de la Justice.",
-        "À titre d'exemple, une première demande de titre de séjour coûterait 600 euros au lieu de 300 actuellement au demandeur, un montant déjà relevé lors du précédent budget."
-      ],
-      "publishedAt": "2026-11-28T13:53:03+00:00",
-      "updatedAt": "2026-11-28T13:53:03+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "a27855005dfa2fadb2793132e69c41b440833b147626c45af7024cf075dbd1e1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T20:06:21.668110+00:00",
-      "context": null
     },
     {
       "id": "rss-5933e3906e3f32a033",
@@ -519,7 +519,7 @@
       ],
       "publishedAt": "2026-11-28T08:45:00+00:00",
       "updatedAt": "2026-11-28T08:45:00+00:00",
-      "importance": 83,
+      "importance": 82,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -606,30 +606,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d8c67ff97ed9844a0f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
-      "bullets": [
-        "Les positions des candidats Marine Le Pen et Jean-Luc Mélenchon ne sont guère rassurantes pour Kiev, relève la chercheuse ukrainienne, dans une tribune au « Monde ». qui rappelle au futur chef de l’Etat que le dossier ukrainien représente un défi existentiel pour la sécurité européenne."
-      ],
-      "publishedAt": "2026-11-29T11:00:14+00:00",
-      "updatedAt": "2026-11-29T11:00:14+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f66a01b091858646024f99e95c17c79a20417f76cbcd28917efc6ab16772fa5d",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-a349d718b03e6f91c7",
       "revision": 1,
       "category": "world",
@@ -707,6 +683,34 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-60789194de9b08032b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Spoutnik-S\" : ce projet russe d'arme nucléaire spatiale qui inquiète l'Occident",
+      "bullets": [
+        "L'envoi dans l'espace d'un satellite russe, \"Spoutnik-S\", porteur d'une ogive nucléaire, pas pour viser la Terre mais l'espace.",
+        "Ce qui est nouveau, c'est qu'il pourrait être mis en œuvre par la Russie en 60 jours.",
+        "\"Les États-Unis ont désormais des armes de contrôle spatial, en orbite, capables de défendre les forces interarmées contre toute action hostile d'un adversaire\", a avoué le secrétaire à la Force aérienne Troy Meink."
+      ],
+      "publishedAt": "2026-11-29T19:55:03+00:00",
+      "updatedAt": "2026-11-29T19:55:03+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/spoutnik-s-ce-projet-russe-d-arme-nucleaire-spatiale-qui-inquiete-l-occident_8306130.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "1e262439f86335f4dda741b15b18f3131e4ad70b518b74f74f8bb3e9bce7a89a",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T21:01:33.308420+00:00",
+      "context": null
+    },
+    {
       "id": "rss-d8150df82b9885a56f",
       "revision": 1,
       "category": "france",
@@ -763,8 +767,8 @@
       "bullets": [
         "DÉCRYPTAGE - Huit ans après la mise en place de la plateforme d’orientation, l’exécutif a décrété son « remplacement » pour calmer la grogne lycéenne."
       ],
-      "publishedAt": "2026-11-29T19:48:24+00:00",
-      "updatedAt": "2026-11-29T19:48:24+00:00",
+      "publishedAt": "2026-11-29T20:01:47+00:00",
+      "updatedAt": "2026-11-29T20:01:47+00:00",
       "importance": 73,
       "sources": [
         {
@@ -779,31 +783,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ed3bf5916085369a98",
+      "id": "rss-06161ef14794bb635b",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "title": "Cinquante organisations présentent 60 mesures pour refonder la protection sociale dans le cadre de la campagne présidentielle",
       "bullets": [
-        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
-        "Dans nos exploitations, les coûts de production ont flambé.",
-        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+        "De la revalorisation des soignants à la création d'une délégation interministérielle à la prévention, cinquante organisations (Mutualité Française, CFDT, Unsa...) ont présenté, jeudi 26 novembre, 60 mesures pour \"refonder le modèle social\", qu'elles soumettront aux candidats à l'élection présidentielle.",
+        "\"Un point de CSG est égal à 17,9 milliards d'euros en 2025\", souligne leur plaidoyer.",
+        "Sur l'accès aux soins, elles appellent à développer dans certains territoires des cabinets mobiles de type médico-bus, des maisons et centres de santé, et à créer des \"antennes\" rattachées aux Samu-SAS pour prodiguer des soins de premier recours."
       ],
-      "publishedAt": "2026-11-29T14:48:54+00:00",
-      "updatedAt": "2026-11-29T14:48:54+00:00",
-      "importance": 77,
+      "publishedAt": "2026-11-26T23:03:14+00:00",
+      "updatedAt": "2026-11-26T23:03:14+00:00",
+      "importance": 60,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "url": "https://www.franceinfo.fr/societe/cinquante-organisations-presentent-60-mesures-pour-refonder-la-protection-sociale-dans-le-cadre-de-la-campagne-presidentielle_8302125.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "article-extract",
-      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "summaryInput": "e1b699a1f9c0ca7d2bec5cc7dc43d7cd884525da38d927a038332743502d08b1",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "enrichedAt": "2026-11-29T21:01:33.308420+00:00",
       "context": null
     },
     {
@@ -883,6 +887,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-d8c67ff97ed9844a0f",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
+      "bullets": [
+        "Les positions des candidats Marine Le Pen et Jean-Luc Mélenchon ne sont guère rassurantes pour Kiev, relève la chercheuse ukrainienne, dans une tribune au « Monde ». qui rappelle au futur chef de l’Etat que le dossier ukrainien représente un défi existentiel pour la sécurité européenne."
+      ],
+      "publishedAt": "2026-11-29T11:00:14+00:00",
+      "updatedAt": "2026-11-29T11:00:14+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f66a01b091858646024f99e95c17c79a20417f76cbcd28917efc6ab16772fa5d",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-7b7ef65cc545e234fe",
       "revision": 1,
       "category": "france",
@@ -931,27 +959,27 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a26563e11f249ca521",
+      "id": "rss-73733c34a123c20a49",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante à l’aube d’une semaine de négociations cruciales",
+      "topic": "France",
+      "title": "L’alerte des parquets français, belges, espagnols et marocains sur la montée en puissance du djihadisme au Sahel",
       "bullets": [
-        "A 194 voix contre 119, les sénateurs ont donné leur accord à cette première partie du budget, qui ambitionne de ramener le déficit à 5 % du produit intérieur brut en 2027, moyennant d’importants efforts."
+        "DÉCRYPTAGE - Réunis à Nice dans le cadre d’un groupe d’échanges opérationnels créé en 2007, ils ont souligné l’importance de la coopération internationale dans la prévention et la lutte contre le terrorisme sous toutes ses formes."
       ],
-      "publishedAt": "2026-11-29T17:53:32+00:00",
-      "updatedAt": "2026-11-29T17:53:32+00:00",
-      "importance": 65,
+      "publishedAt": "2026-11-29T20:23:33+00:00",
+      "updatedAt": "2026-11-29T20:23:33+00:00",
+      "importance": 67,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/l-alerte-des-parquets-francais-belges-espagnols-et-marocains-sur-la-montee-en-puissance-du-djihadisme-au-sahel-20261128",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "94aa6afc98296cc1335d7b566845368c24fa5a8d0e07cd7382b984c6394101d1",
+      "summaryInput": "4d5253145de6e66eedeb7d22b874749973380c169c38c854b7c6b2321a3818c1",
       "detailLevel": "preview"
     },
     {
@@ -964,8 +992,8 @@
         "DÉCRYPTAGE - Réforme ou suppression de la plateforme ?",
         "Avec parfois des propositions diamétralement opposées, les candidats à l’Élysée alimentent le débat."
       ],
-      "publishedAt": "2026-11-29T17:30:00+00:00",
-      "updatedAt": "2026-11-29T17:30:00+00:00",
+      "publishedAt": "2026-11-29T20:23:09+00:00",
+      "updatedAt": "2026-11-29T20:23:09+00:00",
       "importance": 65,
       "sources": [
         {
@@ -977,30 +1005,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "650f5ec31c9d99537fda0e8fd47c5a34d99ded6a3927f0394a93ca97bd70ffdd",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-73733c34a123c20a49",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "L’alerte des parquets français, belges, espagnols et marocains sur la montée en puissance du djihadisme au Sahel",
-      "bullets": [
-        "DÉCRYPTAGE - Réunis à Nice dans le cadre d’un groupe d’échanges opérationnels créé en 2007, ils ont souligné l’importance de la coopération internationale dans la prévention et la lutte contre le terrorisme sous toutes ses formes."
-      ],
-      "publishedAt": "2026-11-28T18:58:24+00:00",
-      "updatedAt": "2026-11-28T18:58:24+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/l-alerte-des-parquets-francais-belges-espagnols-et-marocains-sur-la-montee-en-puissance-du-djihadisme-au-sahel-20261128",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4d5253145de6e66eedeb7d22b874749973380c169c38c854b7c6b2321a3818c1",
       "detailLevel": "preview"
     },
     {
