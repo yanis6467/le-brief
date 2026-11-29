@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T17:01:35.928121+00:00",
+  "preparedAt": "2026-11-29T17:57:09.470017+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -82,34 +82,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ed3bf5916085369a98",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
-      "bullets": [
-        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
-        "Dans nos exploitations, les coûts de production ont flambé.",
-        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
-      ],
-      "publishedAt": "2026-11-29T14:48:54+00:00",
-      "updatedAt": "2026-11-29T14:48:54+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
-      "context": null
     },
     {
       "id": "rss-830856b63663a72216",
@@ -247,30 +219,6 @@
       "context": null
     },
     {
-      "id": "rss-42b38dbd6ff98ce8e8",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
-      "bullets": [
-        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
-      ],
-      "publishedAt": "2026-11-29T08:30:24+00:00",
-      "updatedAt": "2026-11-29T08:30:24+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-82a010ceae8098fda4",
       "revision": 1,
       "category": "eco",
@@ -324,6 +272,59 @@
       "context": null
     },
     {
+      "id": "rss-f50ccc9a72baae63f5",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«C’est un avertissement», réagit Roland Lescure à la perspective négative de S&P sur la dette française",
+      "bullets": [
+        "«Un signal très clair qu’il faut qu’on ait un budget.» Le ministre de l’Économie Roland Lescure a réagi samedi 28 novembre sur franceinfo à la décision de S&P Global quant à la note souveraine de la France, dans laquelle il voit un «avertissement».",
+        "L’agence a maintenu cette note à A+, mais a abaissé sa perspective de stable à négative.",
+        "S&P Global anticipe un déficit public de 5,3% du PIB en 2027."
+      ],
+      "publishedAt": "2026-11-28T10:52:06+00:00",
+      "updatedAt": "2026-11-28T10:52:06+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/c-est-un-avertissement-reagit-roland-lescure-a-la-perspective-negative-de-s-p-sur-la-dette-francaise-20261128",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "b0c35046317d84033fcb80ddc957c1eaa0fc34b8adabb8fed2764f74ef683608",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T17:57:09.470017+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-875b036845881e476d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«Est-ce que le pays entre en gérontocratie ?» : en Suisse, le référendum sur le 13e mois de retraite avive les fractures entre générations",
+      "bullets": [
+        "Le gouvernement suisse propose d’augmenter la TVA pour financer un nouvel avantage à destination des retraités.",
+        "La classe politique et les générations sont divisées."
+      ],
+      "publishedAt": "2026-11-28T09:43:40+00:00",
+      "updatedAt": "2026-11-28T09:43:40+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/economie/est-ce-que-le-pays-entre-en-gerontocratie-le-referendum-sur-le-13e-mois-de-retraite-avive-les-fractures-entre-generations-20261128",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "4dd73ce5ccd1a7f591e96f51fa20d475fd2a5d306244380b07e0fae435704064",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-5933e3906e3f32a033",
       "revision": 1,
       "category": "markets",
@@ -363,7 +364,7 @@
       ],
       "publishedAt": "2026-11-27T17:03:15+00:00",
       "updatedAt": "2026-11-27T17:03:15+00:00",
-      "importance": 60,
+      "importance": 59,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -405,6 +406,30 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
       "context": null
+    },
+    {
+      "id": "rss-415e1834f3effb4a13",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
+      "bullets": [
+        "Alors que débute devant la Cour pénale internationale, lundi 30 novembre, le procès historique de l’ancien président Rodrigo Duterte, les familles des victimes de son impitoyable lutte contre la drogue, vulnérables et marginalisées, espèrent enfin un début de justice."
+      ],
+      "publishedAt": "2026-11-29T17:00:13+00:00",
+      "updatedAt": "2026-11-29T17:00:13+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "fc67d55f23a3544ad0c9c4b0fd973a97120390929cad09104420c7bd71345604",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-96304d99c27744253f",
@@ -509,34 +534,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b9acef261de9546d6b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
-      "bullets": [
-        "Au moins 470 000 soldats russes sont morts depuis le début de la guerre en Ukraine, selon les données issues d'un piratage informatique de l'agence nationale des statistiques russes, Rosstat, perpétré par deux groupes de hackers, les Cyber Partisans biélorusses et le groupe pro-ukrainien Silent Crow.",
-        "Le taux de correspondance a atteint 90%, ce qui témoigne de la solidité des données piratées.",
-        "Une analyse des données réalisée par Der Spiegel, démontre que les morts au combat avaient en moyenne 33 ans en 2022, contre près de 41 ans en 2026."
-      ],
-      "publishedAt": "2026-11-29T05:55:11+00:00",
-      "updatedAt": "2026-11-29T05:55:11+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "1508d0e871b13b44e17d5385f440e56e1095c5b54423749c553563e6236c5eb1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
-      "context": null
-    },
-    {
       "id": "rss-dc0b8ba6c16a27e34a",
       "revision": 1,
       "category": "world",
@@ -560,6 +557,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "950236f5c1cf000788a7ab309929f2a53e8cd0048e94b846c44ae69145797365",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-b9acef261de9546d6b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
+      "bullets": [
+        "Au moins 470 000 soldats russes sont morts depuis le début de la guerre en Ukraine, selon les données issues d'un piratage informatique de l'agence nationale des statistiques russes, Rosstat, perpétré par deux groupes de hackers, les Cyber Partisans biélorusses et le groupe pro-ukrainien Silent Crow.",
+        "Le taux de correspondance a atteint 90%, ce qui témoigne de la solidité des données piratées.",
+        "Une analyse des données réalisée par Der Spiegel, démontre que les morts au combat avaient en moyenne 33 ans en 2022, contre près de 41 ans en 2026."
+      ],
+      "publishedAt": "2026-11-29T05:55:11+00:00",
+      "updatedAt": "2026-11-29T05:55:11+00:00",
+      "importance": 78,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "1508d0e871b13b44e17d5385f440e56e1095c5b54423749c553563e6236c5eb1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
+      "context": null
     },
     {
       "id": "rss-1d659c315882f05ffe",
@@ -687,34 +712,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-6035046efc544a590c",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "«Nous sommes prêts à une telle mesure» : Zelensky propose un cessez-le-feu sur la ligne de contact",
-      "bullets": [
-        "Nous sommes prêts à prendre de telles mesures, à rester et à nous arrêter là où nous en sommes.",
-        "«J’espère qu’il continuera à chercher un moyen de mettre fin à cette guerre» Le président ukrainien a également espéré que Donald Trump le soutiendrait toujours dans sa lutte contre la guerre d’agression conduite par Vladimir Poutine.",
-        "Donald Trump a affirmé jeudi qu’il avait demandé à Vladimir Poutine de mettre «fin à toute agression militaire» en Europe à l’occasion de leur rencontre en Chine la semaine passée."
-      ],
-      "publishedAt": "2026-11-29T12:08:57+00:00",
-      "updatedAt": "2026-11-29T12:08:57+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/nous-sommes-prets-a-une-telle-mesure-zelensky-propose-un-cessez-le-feu-sur-la-ligne-de-contact-20261129",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "f8ed1592e377697014338cdfcf2d8106145f834a3d105df16592fc58619964cc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T13:16:03.377750+00:00",
-      "context": null
-    },
-    {
       "id": "rss-d8150df82b9885a56f",
       "revision": 1,
       "category": "france",
@@ -788,31 +785,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-06161ef14794bb635b",
+      "id": "rss-ed3bf5916085369a98",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Cinquante organisations présentent 60 mesures pour refonder la protection sociale dans le cadre de la campagne présidentielle",
+      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
       "bullets": [
-        "De la revalorisation des soignants à la création d'une délégation interministérielle à la prévention, cinquante organisations (Mutualité Française, CFDT, Unsa...) ont présenté, jeudi 26 novembre, 60 mesures pour \"refonder le modèle social\", qu'elles soumettront aux candidats à l'élection présidentielle.",
-        "\"Un point de CSG est égal à 17,9 milliards d'euros en 2025\", souligne leur plaidoyer.",
-        "Sur l'accès aux soins, elles appellent à développer dans certains territoires des cabinets mobiles de type médico-bus, des maisons et centres de santé, et à créer des \"antennes\" rattachées aux Samu-SAS pour prodiguer des soins de premier recours."
+        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
+        "Dans nos exploitations, les coûts de production ont flambé.",
+        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
       ],
-      "publishedAt": "2026-11-26T23:03:14+00:00",
-      "updatedAt": "2026-11-26T23:03:14+00:00",
-      "importance": 60,
+      "publishedAt": "2026-11-29T14:48:54+00:00",
+      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/cinquante-organisations-presentent-60-mesures-pour-refonder-la-protection-sociale-dans-le-cadre-de-la-campagne-presidentielle_8302125.html",
+          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "article-extract",
-      "summaryInput": "e1b699a1f9c0ca7d2bec5cc7dc43d7cd884525da38d927a038332743502d08b1",
+      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T09:03:38.038636+00:00",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
       "context": null
     },
     {
@@ -852,7 +849,7 @@
       ],
       "publishedAt": "2026-11-28T17:04:32+00:00",
       "updatedAt": "2026-11-28T17:04:32+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -964,6 +961,55 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-a26563e11f249ca521",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante à l’aube d’une semaine de négociations cruciales",
+      "bullets": [
+        "A 194 voix contre 119, les sénateurs ont donné leur accord à cette première partie du budget, qui ambitionne de ramener le déficit à 5 % du produit intérieur brut en 2027, moyennant d’importants efforts."
+      ],
+      "publishedAt": "2026-11-29T17:53:33+00:00",
+      "updatedAt": "2026-11-29T17:53:33+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "94aa6afc98296cc1335d7b566845368c24fa5a8d0e07cd7382b984c6394101d1",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-bdaadecd0226967657",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Parcoursup : ce que proposent les candidats à l’élection présidentielle",
+      "bullets": [
+        "DÉCRYPTAGE - Réforme ou suppression de la plateforme ?",
+        "Avec parfois des propositions diamétralement opposées, les candidats à l’Élysée alimentent le débat."
+      ],
+      "publishedAt": "2026-11-29T17:30:00+00:00",
+      "updatedAt": "2026-11-29T17:30:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/programmes/parcoursup-ce-que-proposent-les-candidats-a-l-election-presidentielle-20261129",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "650f5ec31c9d99537fda0e8fd47c5a34d99ded6a3927f0394a93ca97bd70ffdd",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-54afd60ef3bc001ebb",
       "revision": 1,
       "category": "france",
@@ -975,7 +1021,7 @@
       ],
       "publishedAt": "2026-11-28T17:47:12+00:00",
       "updatedAt": "2026-11-28T17:47:12+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -986,30 +1032,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "3b029023220fc4b8fb25939952436ed3377f1aa132d360e20394afab6c170368",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-d0e05e95c612a2a1dc",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "En Occitanie, la contestation des opposants s’organise dans les villes dirigées par l’extrême droite",
-      "bullets": [
-        "A Carcassonne, Agde, Perpignan, Castres ou encore Moissac, des militants, citoyens, élus et syndicats se regroupent au sein de réseaux informels pour dénoncer les mesures appliquées par les maires RN et organiser l’opposition, à cinq mois de l’élection présidentielle."
-      ],
-      "publishedAt": "2026-11-29T15:00:03+00:00",
-      "updatedAt": "2026-11-29T15:00:03+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/29/en-occitanie-la-contestation-des-opposants-s-organise-dans-les-villes-dirigees-par-l-extreme-droite_6816352_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "bdc0a14bf41ac484460cb5ecc17f209b6fde3040ea440b743738f71a56f03160",
       "detailLevel": "preview"
     },
     {
@@ -1086,30 +1108,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "c6695ab05ddd08dde9253c70102b800f417dca190314007a8a84df0db72bf757",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-67ae1bf76472984e41",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "« La sélection est au cœur de l’éducation. Sans elle, un diplôme ne vaut rien »",
-      "bullets": [
-        "L’école est un processus compétitif et doit continuer à l’être, car une scolarité sans sélection ne permet pas de produire un signal clair pour un employeur de ce qu’un candidat à un poste peut accomplir, avance, dans une tribune au « Monde », l’économiste Charles Wyplosz."
-      ],
-      "publishedAt": "2026-11-24T09:00:04+00:00",
-      "updatedAt": "2026-11-24T09:00:04+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/24/la-selection-est-au-c-ur-de-l-education-sans-elle-un-diplome-ne-vaut-rien_6814728_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "35b3615287bd0692a60123ad27bf0f7b654637c0b657dc09df4ae9641bcf4a19",
       "detailLevel": "preview"
     }
   ],
