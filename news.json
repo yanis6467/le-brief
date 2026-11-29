@@ -1,36 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T14:19:23.385342+00:00",
+  "preparedAt": "2026-11-29T15:58:21.638454+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
-    {
-      "id": "rss-9107df89a40597b931",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Au Venezuela, la dette abyssale complique la tâche de Matthieu Pigasse",
-      "bullets": [
-        "ANALYSE - Le gouffre financier, révélé par le gouvernement, atteint 237,5 milliards de dollars, soit 242 % du PIB fin 2025.",
-        "La multiplicité des créanciers rend la mission du banquier d’affaires d’autant plus difficile."
-      ],
-      "publishedAt": "2026-11-28T10:15:00+00:00",
-      "updatedAt": "2026-11-28T10:15:00+00:00",
-      "importance": 97,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/au-venezuela-la-dette-abyssale-complique-la-tache-de-matthieu-pigasse-20261128",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b769a77c5295cc4f956fb23f95bc23f360708fe20dbe7c793e6b09679cd23b95",
-      "detailLevel": "preview"
-    },
     {
       "id": "rss-34e4be49b2bf0acfc2",
       "revision": 2,
@@ -60,32 +35,29 @@
       "context": null
     },
     {
-      "id": "rss-0a4961edb1dfa90eee",
-      "revision": 2,
+      "id": "rss-8bb7558e277e3739d9",
+      "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le numéro 2 de la Banque centrale européenne écarte un scénario à la grecque pour la dette française",
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
       "bullets": [
-        "Le vice-président de la Banque centrale européenne (BCE) écarte un scénario similaire à celui de la Grèce pour la France.",
-        "Boris Vujcic souligne néanmoins la nécessité de \"mesures budgétaires\" pour réduire le déficit et la dette, dans un entretien au quotidien autrichien Kurier, publié samedi 28 novembre, après l'avertissement de l'agence de notation S&P.",
-        "Boris Vujcic estime que la dette française est \"plus faible qu'elle ne l'était en Grèce à l'époque\" et que l'économie est \"plus forte et plus diversifiée\" dans \"un pays plus riche\"."
+        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
+        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
       ],
-      "publishedAt": "2026-11-28T13:53:39+00:00",
-      "updatedAt": "2026-11-28T13:53:39+00:00",
+      "publishedAt": "2026-11-29T04:00:09+00:00",
+      "updatedAt": "2026-11-29T04:00:09+00:00",
       "importance": 79,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/crise/le-numero-2-de-la-banque-centrale-europeenne-ecarte-un-scenario-a-la-grecque-pour-la-dette-francaise_8304585.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "9cc85ad5fac0b283cfaa085243b401dfdb1c62a94ff3a15a1243b07951d74b8b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T14:19:23.385342+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-0582d7271084006ca0",
@@ -110,6 +82,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "e73ac91c43e201d7d22af50108a5740847fa109d8f99f9d5e7abc4f853620c8e",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ed3bf5916085369a98",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "bullets": [
+        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
+        "Dans nos exploitations, les coûts de production ont flambé.",
+        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+      ],
+      "publishedAt": "2026-11-29T14:48:54+00:00",
+      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "context": null
     },
     {
       "id": "rss-830856b63663a72216",
@@ -162,34 +162,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "86d18199dac33832c942a7789394bb02be56a567902eea834ef1e802640cda05",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-97ed0f3be9c771919c",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "S&P maintient la note de la France mais menace de la dégrader, \"la faute à une politique économique qui soigne le mal par le mal\" selon Éric Coquerel",
-      "bullets": [
-        "L'agence de notation S&P Global a décidé de maintenir vendredi 27 novembre la note souveraine de la France à A+, mais d'abaisser sa perspective de stable à négative.",
-        "\"La faute à une politique économique qui soigne le mal par le mal\", réagit samedi sur franceinfo Éric Coquerel, président de la commission des finances de l'Assemblée nationale.",
-        "Pour le président de la commission des finances de l'Assemblée, la politique du gouvernement \"mène le pays dans le mur\".\"Le patrimoine des ultra-riches a doublé en France depuis 2017."
-      ],
-      "publishedAt": "2026-11-28T10:23:44+00:00",
-      "updatedAt": "2026-11-28T10:23:44+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/s-p-maintient-la-note-de-la-france-mais-menace-de-la-degrader-la-faute-a-une-politique-economique-qui-soigne-le-mal-par-le-mal-selon-eric-coquerel_8304498.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "541f875f5e90286143221a2bfca94e1a21d4d240a45befcbf23585b9410c11b1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T11:59:17.706811+00:00",
-      "context": null
     },
     {
       "id": "rss-49e04972ba8697fec2",
@@ -323,6 +295,31 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-82a010ceae8098fda4",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur",
+      "bullets": [
+        "REPORTAGE - À l’heure du réarmement proclamé par Emmanuel Macron, l’avenir de cet acteur stratégique est menacé.",
+        "Que fait le gouvernement, toujours si prompt à défendre par la parole la souveraineté de la France ?"
+      ],
+      "publishedAt": "2026-11-29T07:00:00+00:00",
+      "updatedAt": "2026-11-29T07:00:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/a-tarbes-la-derniere-forge-francaise-des-obus-du-canon-caesar-en-quete-d-un-sauveur-20261129",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "fac3c6af52007f10caa336e92f6a4a291bdca6a44d5c0701aadf2bd428bea145",
       "detailLevel": "preview"
     },
     {
@@ -514,31 +511,6 @@
       "context": null
     },
     {
-      "id": "rss-8bb7558e277e3739d9",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-      "bullets": [
-        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
-        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
-      ],
-      "publishedAt": "2026-11-29T04:00:09+00:00",
-      "updatedAt": "2026-11-29T04:00:09+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-dc0b8ba6c16a27e34a",
       "revision": 1,
       "category": "world",
@@ -721,6 +693,34 @@
       "context": null
     },
     {
+      "id": "rss-6a13b4bc3acfa36e6f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L'armée israélienne a abattu un civil palestinien en Cisjordanie",
+      "bullets": [
+        "Des soldats israéliens ont tué, samedi 28 novembre, un civil palestinien près de Naplouse, dans le nord de la Cisjordanie occupée, ont annoncé l'armée et les autorités palestiniennes.",
+        "Le maire de Madama, ville où Hikmat Muhammad Faraj, 57 ans, a été tué, a déclaré à l'AFP que les forces israéliennes avaient fait une descente dans la maison de la victime et ouvert le feu.",
+        "Sur la même période, au moins 51 Israéliens, dont des militaires, ont été tués dans des attaques palestiniennes ou lors d'affrontements en Cisjordanie, d'après les chiffres officiels israéliens."
+      ],
+      "publishedAt": "2026-11-29T11:02:50+00:00",
+      "updatedAt": "2026-11-29T11:02:50+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/palestine/l-armee-israelienne-a-abattu-un-civil-palestinien-en-cisjordanie_8305467.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "article-extract",
+      "summaryInput": "15e746f91a711738f4b3d0c60bd488c0772ea357e796b3eec6a7d6c84d8cddea",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "context": null
+    },
+    {
       "id": "rss-7b7ef65cc545e234fe",
       "revision": 1,
       "category": "france",
@@ -745,28 +745,27 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-05fe6c08a1bfe456fa",
-      "revision": 2,
+      "id": "rss-6532763071ab8b16aa",
+      "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Affaire Robert Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
+      "title": "Manifestations contre les violences faites aux femmes : à Paris, plusieurs milliers de personnes défilent dans deux cortèges distincts",
       "bullets": [
-        "Depuis quarante-sept ans, Fabienne Boulin-Burgeat tente de prouver que son père ne s’est pas suicidé mais qu’il a été victime d’un « assassinat politique ».",
-        "Saisi de l’affaire depuis l’été, le pôle national des « cold cases » a fait exhumer le corps de l’ancien ministre, jeudi 26 novembre."
+        "Des personnes se sont rassemblées place de la République pour une manifestation « contre les violences de genre social et d’Etat », tandis que le cortège parti du Panthéon vers place d’Italie plaçait au cœur de son défilé le vote définitif de la proposition de loi intégrale contre les violences…"
       ],
-      "publishedAt": "2026-11-29T12:22:07+00:00",
-      "updatedAt": "2026-11-29T12:22:07+00:00",
-      "importance": 59,
+      "publishedAt": "2026-11-28T15:22:41+00:00",
+      "updatedAt": "2026-11-28T15:22:41+00:00",
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "ba478083417e1714f7e42be27a7f9edcd6ed135dcbfc4d46aeb57da19491980c",
+      "summaryInput": "884dc88256bb7106a9bd20f340b68bf8a4b419962ed84b8d239a3251ef76087a",
       "detailLevel": "preview"
     },
     {
@@ -846,31 +845,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-fc18c1994cf8421e23",
-      "revision": 1,
+      "id": "rss-72cc3747c36a982d44",
+      "revision": 2,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Attentat raciste dans les Yvelines : un hommage national sera rendu aux Invalides, à Paris",
+      "title": "Cinq personnes mises en examen pour \"meurtre en bande organisée\" après la mort d'un jeune homme non loin des Champs-Elysées lors du sacre européen du PSG",
       "bullets": [
-        "L’hommage national aura lieu aux Invalides, vendredi 4 décembre à 10 heures, une date arrêtée avec les familles des victimes pour une cérémonie présidée par Sébastien Lecornu.",
-        "Après des rassemblements à Trappes (Yvelines) en octobre dernier, cette décision est saluée par le maire de La Verrière (Yvelines), autre commune touchée par les tirs.",
-        "Le père de Pengo Bossio Wangi, décédé dans l’attentat, a déjà annoncé son absence."
+        "Le jeune homme avait été retrouvé par les policiers vers 4 heures du matin dans la nuit du 30 au 31 mai, \"saignant abondamment du visage\", a rappelé le parquet, confirmant une information du Parisien.",
+        "Le jeune homme était mort \"des suites de ses blessures quelques jours plus tard\".",
+        "Outre le jeune homme tué aux abords des Champs-Elysées, un pilote de moto-cross était mort lors d'un accident sur le périphérique parisien."
       ],
-      "publishedAt": "2026-11-28T12:47:08+00:00",
-      "updatedAt": "2026-11-28T12:47:08+00:00",
-      "importance": 83,
+      "publishedAt": "2026-11-28T17:04:32+00:00",
+      "updatedAt": "2026-11-28T17:04:32+00:00",
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/attentat-raciste-dans-les-yvelines-un-hommage-national-sera-rendu-aux-invalides-a-paris_8304657.html",
+          "url": "https://www.franceinfo.fr/societe/justice/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-jeune-homme-aux-abords-des-champs-elysees_8304834.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-29",
       "provenance": "article-extract",
-      "summaryInput": "f555a402ee9c0c1bcca82645ee44c65bd36837691d5923cc22c42ae96e154f34",
+      "summaryInput": "99f1b5ad483ee729f180edd91da4405040c8a9e5ac684be7f2da31efba8129a8",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T14:19:23.385342+00:00",
+      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
       "context": null
     },
     {
@@ -971,32 +970,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-72cc3747c36a982d44",
-      "revision": 2,
+      "id": "rss-d0e05e95c612a2a1dc",
+      "revision": 1,
       "category": "france",
-      "topic": "Faits divers",
-      "title": "Cinq personnes mises en examen pour \"meurtre en bande organisée\" après la mort d'un jeune homme non loin des Champs-Elysées lors du sacre européen du PSG",
+      "topic": "Politique",
+      "title": "En Occitanie, la contestation des opposants s’organise dans les villes dirigées par l’extrême droite",
       "bullets": [
-        "Le jeune homme avait été retrouvé par les policiers vers 4 heures du matin dans la nuit du 30 au 31 mai, \"saignant abondamment du visage\", a rappelé le parquet, confirmant une information du Parisien.",
-        "Le jeune homme était mort \"des suites de ses blessures quelques jours plus tard\".",
-        "Outre le jeune homme tué aux abords des Champs-Elysées, un pilote de moto-cross était mort lors d'un accident sur le périphérique parisien."
+        "A Carcassonne, Agde, Perpignan, Castres ou encore Moissac, des militants, citoyens, élus et syndicats se regroupent au sein de réseaux informels pour dénoncer les mesures appliquées par les maires RN et organiser l’opposition, à cinq mois de l’élection présidentielle."
       ],
-      "publishedAt": "2026-11-28T17:04:32+00:00",
-      "updatedAt": "2026-11-28T17:04:32+00:00",
-      "importance": 66,
+      "publishedAt": "2026-11-29T15:00:03+00:00",
+      "updatedAt": "2026-11-29T15:00:03+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/justice/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-jeune-homme-aux-abords-des-champs-elysees_8304834.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/29/en-occitanie-la-contestation-des-opposants-s-organise-dans-les-villes-dirigees-par-l-extreme-droite_6816352_823448.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "99f1b5ad483ee729f180edd91da4405040c8a9e5ac684be7f2da31efba8129a8",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T07:28:56.422006+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "bdc0a14bf41ac484460cb5ecc17f209b6fde3040ea440b743738f71a56f03160",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-0dfba0f212325ac166",
@@ -1096,28 +1091,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-4648addaa9f73300fa",
+      "id": "rss-d89e9211058d7a526c",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
+      "topic": "Faits divers",
+      "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
       "bullets": [
-        "En marge d’un déplacement à Verdun, le candidat Renaissance a fustigé les « petites négociations d’arrière-boutique et les désistements qui sont négociés en catimini, dans les couloirs, à l’abri du regard des Français », appelant de nouveau à la primaire."
+        "L'interdiction de vente et d'utilisation de mortiers d'artifice a été prolongée jusqu'au 12 décembre inclus pour \"prévenir les risques de troubles graves à l'ordre public lors des blocages\" dans le cadre du mouvement de contestation lycéen et étudiant, a annoncé le gouvernement, samedi 28 novembre, dans un communiqué.",
+        "L'interdiction temporaire concerne les artifices de catégories F2 et F3, accessibles dès 18 ans, comme \"les fusées et les chandelles romaines\" et \"les pétards à mèche et à forte détonation\", selon le décret paru le 15 novembre."
       ],
-      "publishedAt": "2026-11-28T21:22:33+00:00",
-      "updatedAt": "2026-11-28T21:22:33+00:00",
+      "publishedAt": "2026-11-28T19:09:02+00:00",
+      "updatedAt": "2026-11-28T19:09:02+00:00",
       "importance": 64,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b85985664e0a08f90072cca48cc3ffc0a087e974bde43804eebf4cab1347af83",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "ee2b084f492e71e5e404a29e144efb18dcba63c9c6847dbea1bd12b0f207f6ea",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1131,7 +1129,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "publisher": "Franceinfo",
@@ -1179,7 +1177,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 7
     },
     {
       "publisher": "Le Figaro",
@@ -1197,7 +1195,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
