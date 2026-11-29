@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T03:02:13.816683+00:00",
+  "preparedAt": "2026-11-29T04:11:51.579902+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -160,30 +160,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-be093ad4a748345bb7",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Les distributeurs indépendants de SFR, qui craignent de ne pas survivre au rachat de l’opérateur, l’attaquent en justice",
-      "bullets": [
-        "Les revendeurs indépendants du numéro deux français des télécoms, qui représentent environ 250 boutiques et 1 500 employés, déplorent l’« absence de toute perspective » et la « dégradation de leurs activités »."
-      ],
-      "publishedAt": "2026-11-27T17:39:21+00:00",
-      "updatedAt": "2026-11-27T17:39:21+00:00",
-      "importance": 73,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/27/les-distributeurs-independants-de-sfr-qui-craignent-de-ne-pas-survivre-au-rachat-de-l-operateur-l-attaquent-en-justice_6815915_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "bfc3006bbc92988cb794cb51bad9fbc755feff194b3cae280c611135c08f9ec5",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-3a2c21f5595160692c",
       "revision": 1,
       "category": "eco",
@@ -207,7 +183,7 @@
       "provenance": "article-extract",
       "summaryInput": "0673bba71544129ca987385c86799796781ff6bfc87616c5b1c9909b5e133752",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-28T15:07:14.176814+00:00",
+      "enrichedAt": "2026-11-29T04:11:51.579902+00:00",
       "context": null
     },
     {
@@ -263,7 +239,7 @@
       "provenance": "article-extract",
       "summaryInput": "a27855005dfa2fadb2793132e69c41b440833b147626c45af7024cf075dbd1e1",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-28T15:07:14.176814+00:00",
+      "enrichedAt": "2026-11-29T04:11:51.579902+00:00",
       "context": null
     },
     {
@@ -320,6 +296,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-9808f35e8bab700442",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Règle d’or budgétaire : « Ce qui discipline la dépense, ce ne sont pas les règles, mais la croissance économique »",
+      "bullets": [
+        "Adopter une règle d’or est une fausse bonne idée, car cela conduit à idéologiser le droit et à affaiblir la démocratie, alors que la hausse de l’endettement public traduit de mauvais choix économiques, rappelle le juriste Matthieu Caron, dans une tribune au « Monde »."
+      ],
+      "publishedAt": "2026-11-28T06:30:11+00:00",
+      "updatedAt": "2026-11-28T06:30:11+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/28/regle-d-or-budgetaire-ce-qui-discipline-la-depense-ce-ne-sont-pas-les-regles-mais-la-croissance-economique_6816079_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "253f2be6fe6454cbee5435c19b055a6706795fbdd794b96235abdbc19810930d",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-d0ddb76a76e8005947",
       "revision": 1,
       "category": "markets",
@@ -330,9 +330,9 @@
         "A Wall Street, vers 17h50, le Dow Jones reculait de 1,13%, l'indice Nasdaq de 1,72% et le S&P 500 perdait 1,29%.",
         "Les surtaxes imposées sur les produits en provenance de dizaines de partenaires commerciaux des Etats-Unis commenceront à être collectées le jeudi 7 août, soit sept jours après la date initialement annoncée."
       ],
-      "publishedAt": "2026-11-29T03:00:06+00:00",
-      "updatedAt": "2026-11-29T03:00:06+00:00",
-      "importance": 69,
+      "publishedAt": "2026-11-29T04:11:53+00:00",
+      "updatedAt": "2026-11-29T04:11:53+00:00",
+      "importance": 70,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -454,6 +454,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-8bb7558e277e3739d9",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "bullets": [
+        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
+        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
+      ],
+      "publishedAt": "2026-11-29T04:00:09+00:00",
+      "updatedAt": "2026-11-29T04:00:09+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-056454baa8f76417de",
       "revision": 2,
       "category": "world",
@@ -464,7 +489,7 @@
       ],
       "publishedAt": "2026-11-28T15:31:37+00:00",
       "updatedAt": "2026-11-28T15:31:37+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -585,9 +610,9 @@
         "Au printemps 2023, un petit groupe d’adolescents s’est constitué sur TikTok pour s’exercer à combattre.",
         "Trop jeunes pour être mobilisés, ils sont aujourd’hui une trentaine, âgés de 14 à 17 ans, à creuser des tranchées et monter à l’assaut, près de la capitale ukrainienne."
       ],
-      "publishedAt": "2026-11-28T16:00:07+00:00",
-      "updatedAt": "2026-11-28T16:00:07+00:00",
-      "importance": 67,
+      "publishedAt": "2026-11-28T16:00:02+00:00",
+      "updatedAt": "2026-11-28T16:00:02+00:00",
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -598,30 +623,6 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "82d0cb7b8ca29685f2f68efb2c6c3cef5698ed4f13661261616d50ce0f226b0e",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-86d25ae1d243a71d4d",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Vidéo. La rapporteuse spéciale de l’ONU pour les territoires palestiniens refoulée à son arrivée au Costa Rica",
-      "bullets": [
-        "Selon les services de l’immigration costaricains, Francesca Albanese est sous le coup d’une « alerte internationale pour liens avec des actes terroristes »."
-      ],
-      "publishedAt": "2026-11-28T13:07:43+00:00",
-      "updatedAt": "2026-11-28T13:07:43+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/video/2026/11/28/video-la-rapporteuse-speciale-de-l-onu-pour-les-territoires-palestiniens-refoulee-a-son-arrivee-au-costa-rica_6816109_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "rss-excerpt",
-      "summaryInput": "2b584e0e989d9bf49acd64429607344b171a15e521dfcf92bce76c022c3dc613",
       "detailLevel": "preview"
     },
     {
@@ -653,6 +654,31 @@
       "context": null
     },
     {
+      "id": "rss-a1c0a40b5f360d193a",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement",
+      "bullets": [
+        "Les Espagnols sont appelés à voter dimanche 29 novembre pour renouveler les deux chambres du Parlement, au terme d’une campagne particulièrement tendue.",
+        "Un scrutin aux allures de référendum sur l’avenir du socialiste Pedro Sanchez comme premier ministre."
+      ],
+      "publishedAt": "2026-11-29T04:00:20+00:00",
+      "updatedAt": "2026-11-29T04:00:20+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "6e9452c1efa0a215003f207470d23a4c6d879c8e16ea2c3cad64bcbd6c00131a",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-b6c3db9c2ec0dde2ef",
       "revision": 1,
       "category": "world",
@@ -675,33 +701,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "abbc1923a5439c3a95276e4ed159369a1ce3e1f12312fbc4a9e75844acb6135d",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-fb8985b3a78b014a71",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Benyamin Nétanyahou propose à Gadi Eisenkot d’être le premier à occuper le poste de Premier ministre en cas d’accord sur un cabinet dirigé par alternance",
-      "bullets": [
-        "Le chef du gouvernement israélien sortant, Benyamin Nétanyahou, a proposé, samedi 28 novembre, à son rival, Gadi Eisenkot, d'être le premier à exercer le poste de Premier ministre en cas d'accord sur un cabinet dirigé par alternance.",
-        "Chargé de former un gouvernement à l'issue des législatives du 27 octobre qui n'ont gratifié aucun camp d'une majorité absolue au Parlement, Gadi Eisenkot s'est engagé vendredi à annoncer sa formation avant la date limite du 6 décembre."
-      ],
-      "publishedAt": "2026-11-28T19:24:49+00:00",
-      "updatedAt": "2026-11-28T19:24:49+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "8bcf91db0c9ea6ac370f1a25631f75329ee7486d86ff8fed522c8526a9e6a209",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-28T19:07:43.946063+00:00",
-      "context": null
     },
     {
       "id": "rss-7b7ef65cc545e234fe",
@@ -739,7 +738,7 @@
       ],
       "publishedAt": "2026-11-28T04:00:17+00:00",
       "updatedAt": "2026-11-28T04:00:17+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -815,7 +814,7 @@
       ],
       "publishedAt": "2026-11-28T16:00:04+00:00",
       "updatedAt": "2026-11-28T16:00:04+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
