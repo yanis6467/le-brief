@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-29",
-  "preparedAt": "2026-11-29T21:01:33.308420+00:00",
+  "preparedAt": "2026-11-29T21:59:46.562810+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -136,7 +136,7 @@
       "provenance": "article-extract",
       "summaryInput": "b535cbd4a7b8f2c095dea51b9bd3ee4fc68dce7721688f03978dcfea994260f8",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T09:03:38.038636+00:00",
+      "enrichedAt": "2026-11-29T21:59:46.562810+00:00",
       "context": null
     },
     {
@@ -480,34 +480,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-49a7723a3936400dbf",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
-      "bullets": [
-        "Le salaire minimum a été augmenté huit fois depuis 2018, passant de 736 à 1 221 euros (+66%), selon le gouvernement.",
-        "En 2025, dopée par la consommation intérieure, la croissance du produit intérieur brut (PIB) s'est établie à 2,6%, selon l'Institut national des statistiques espagnol (INE).",
-        "En échange de leur soutien à son investiture, Pedro Sanchez a fait adopter en 2024 une loi d'amnistie très controversée pour les personnes poursuivies dans le cadre du processus indépendantiste de 2017."
-      ],
-      "publishedAt": "2026-11-29T18:59:24+00:00",
-      "updatedAt": "2026-11-29T18:59:24+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-29",
-      "provenance": "article-extract",
-      "summaryInput": "a2bc912fb586c3e539d11bdbcf4a2a59d67c1671ec3054f1ee90eef2a5b4eb09",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T19:09:31.096654+00:00",
-      "context": null
-    },
-    {
       "id": "rss-679f0a4e2c49b6d616",
       "revision": 1,
       "category": "world",
@@ -530,6 +502,31 @@
       "verifiedAt": "2026-11-29",
       "provenance": "rss-excerpt",
       "summaryInput": "6f0fac082ebbeb160942b2ce27f65fccdf639704501c5e99abfac19b91800eb6",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-945a41dc3397485477",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien",
+      "bullets": [
+        "Prévue par le plan du président américain, cette force doit notamment contribuer à la démilitarisation du territoire palestinien, ravagé par la guerre destructrice menée par Israël depuis le 7 octobre 2023.",
+        "Il n’était pas clair dans l’immédiat quand ce déploiement pilote aurait lieu."
+      ],
+      "publishedAt": "2026-11-29T21:23:06+00:00",
+      "updatedAt": "2026-11-29T21:23:06+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "78f3fdc952b61e99036adb4e9b48c4ff02e9ab66192efba2d6ac7a6e7365c8d4",
       "detailLevel": "preview"
     },
     {
@@ -767,8 +764,8 @@
       "bullets": [
         "DÉCRYPTAGE - Huit ans après la mise en place de la plateforme d’orientation, l’exécutif a décrété son « remplacement » pour calmer la grogne lycéenne."
       ],
-      "publishedAt": "2026-11-29T20:01:47+00:00",
-      "updatedAt": "2026-11-29T20:01:47+00:00",
+      "publishedAt": "2026-11-29T21:54:08+00:00",
+      "updatedAt": "2026-11-29T21:54:08+00:00",
       "importance": 73,
       "sources": [
         {
