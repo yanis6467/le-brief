@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-30",
-  "preparedAt": "2026-11-30T11:22:10.196533+00:00",
+  "preparedAt": "2026-11-30T13:37:11.709733+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -205,8 +205,8 @@
       "bullets": [
         "Le gouvernement suisse propose d’augmenter la TVA pour financer un nouvel avantage à destination des retraités. Une mesure rejetée par référendum dimanche 29 novembre. La classe politique et les générations sont divisées."
       ],
-      "publishedAt": "2026-11-30T10:11:46+00:00",
-      "updatedAt": "2026-11-30T10:11:46+00:00",
+      "publishedAt": "2026-11-30T13:15:37+00:00",
+      "updatedAt": "2026-11-30T13:15:37+00:00",
       "importance": 65,
       "sources": [
         {
@@ -243,9 +243,9 @@
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "646bd08b023bf57ea9146421a1763a8573b27cfa1ba73651f3f006d6f21ec067",
+      "summaryInput": "1b2316225bb35f50ba771c18d30daffeb83158d9fc908fb746ade3943163faa3",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T09:40:30.725305+00:00",
+      "enrichedAt": "2026-11-30T13:37:11.709733+00:00",
       "context": null
     },
     {
@@ -332,28 +332,32 @@
       "context": null
     },
     {
-      "id": "rss-3e90f7096a99d0669f",
+      "id": "rss-2f28ce33acdaa45cef",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.41%",
+      "title": "CAC 40 : Alors que la Bourse de Madrid accueille sans s'emballer la victoire de la droite aux élections espagnoles, le CAC 40 grappille du terrain",
       "bullets": [
-        "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-041-1174584.html"
+        "L'indice phare de la Bourse de Paris prend 0,22% à 8.176,21 points en début d'après-midi.",
+        "L'indice phare de la Bourse de Madrid prenait 0,16% en fin de matinée.",
+        "Valneva s'adjuge 6,4% après avoir annoncé un nouveau contrat pour Ixiaro, son vaccin contre l'encéphalite japonaise, auprès de l'armée américaine."
       ],
-      "publishedAt": "2026-11-30T08:00:00+00:00",
-      "updatedAt": "2026-11-30T08:00:00+00:00",
-      "importance": 63,
+      "publishedAt": "2026-11-30T12:19:21+00:00",
+      "updatedAt": "2026-11-30T12:19:21+00:00",
+      "importance": 81,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-041-1174584.html",
-          "access": "extrait"
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-la-bourse-de-madrid-accueille-sans-s-emballer-la-victoire-de-la-droite-aux-elections-espagnoles-le-cac-40-grappille-du-terrain-1174624.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "1979863120d9dbe8abd1d7677fced1d93e4b5b3adbdabe2fd7e72d0c6005ea55",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "64940516ebf58c09f96fd0ed325bb345b4a4665440ce729d307f34203497a021",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T13:37:11.709733+00:00",
+      "context": null
     },
     {
       "id": "rss-5933e3906e3f32a033",
@@ -461,62 +465,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bdaef0e9ecd9739bc7",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Israël approuve un \"déploiement pilote\" de la Force internationale de stabilisation chargée de préparer l'après-guerre dans la bande de Gaza",
-      "bullets": [
-        "Un nouveau pas pour le plan de Donald Trump.",
-        "Le ministère des Affaires étrangères israélien a annoncé, dimanche 29 novembre, qu'Israël avait décidé d'autoriser un \"premier déploiement pilote\" de la Force internationale de stabilisation (ISF) chargée de préparer l'après-guerre dans la bande de Gaza.",
-        "Cette annonce intervient alors que des tractations sont toujours en cours en Israël pour former un gouvernement, une tâche confiée à Gadi Eisenkot, le rival centriste du Premier ministre sortant, plus d'un mois après les législatives."
-      ],
-      "publishedAt": "2026-11-30T06:23:04+00:00",
-      "updatedAt": "2026-11-30T06:23:04+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/israel-approuve-un-deploiement-pilote-de-la-force-internationale-de-stabilisation-chargee-de-preparer-l-apres-guerre-dans-la-bande-de-gaza_8306481.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "c89d30683f1ff05faa1c5410d30429989960ffe56163ef526610b6b9d8186b83",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T09:40:30.725305+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-2e7bae6298ce433d36",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Soudan : Khartoum, une capitale dévastée",
-      "bullets": [
-        "À l'échelle du pays, le conflit a déjà fait 150 000 morts et forcé environ 14 millions de personnes à fuir leur foyer.",
-        "La plateforme Tidal va supprimer plus de 27 millions de morceaux générés par IA",
-        "Mike Love, cofondateur des Beach Boys, est mort à 85 ans"
-      ],
-      "publishedAt": "2026-11-30T05:00:04+00:00",
-      "updatedAt": "2026-11-30T05:00:04+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/soudan-khartoum-une-capitale-devastee_8302848.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "b6e005e75692ecfc8f5c9f3261993455d90979a5a214eced1bb6a512990ecc69",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
-      "context": null
-    },
-    {
       "id": "rss-945a41dc3397485477",
       "revision": 2,
       "category": "world",
@@ -539,6 +487,55 @@
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
       "summaryInput": "789a5f25c02413ba2cd5d30e5f9e5b3c01917ecf82f837ad134ddd349cd365f5",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-42b1063a75948b8c5c",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "«Onde de choc dans toute l’Europe» : la presse internationale analyse la défaite de Sánchez, après la victoire de la droite aux législatives",
+      "bullets": [
+        "REVUE DE PRESSE - Le premier ministre socialiste a subi un camouflet cinglant lors des législatives espagnoles ce dimanche, qui pourraient porter pour la première fois depuis les années 1970 un parti «d’extrême droite» au gouvernement."
+      ],
+      "publishedAt": "2026-11-30T12:04:31+00:00",
+      "updatedAt": "2026-11-30T12:04:31+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/onde-de-choc-dans-toute-l-europe-la-presse-internationale-analyse-la-defaite-de-sanchez-apres-la-victoire-de-la-droite-aux-legislatives-20261130",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "72ef943c17fd0b08d245548554f4842a744158dc63766667af75d5881dcf09bc",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-905b72cfee1cb8abc6",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "En Turquie, les lendemains amers de la COP31 sur le climat, l’opposition dénonce « un fiasco complet »",
+      "bullets": [
+        "Une semaine après la fin de la conférence internationale sur le climat d’Antalya, qui s’est conclue sans accord, les critiques d’ONG turques et de partis d’opposition se multiplient contre le gouvernement.",
+        "Le coût de l’événement est aussi pointé du doigt."
+      ],
+      "publishedAt": "2026-11-30T11:45:08+00:00",
+      "updatedAt": "2026-11-30T11:45:08+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/11/30/en-turquie-les-lendemains-amers-de-la-cop31-sur-le-climat-l-opposition-denonce-un-fiasco-complet_6816629_3244.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "109158716fa25312d312d735f1c8b4755a775cbe342b3b89e6e2b5e06b8e8b00",
       "detailLevel": "preview"
     },
     {
@@ -626,7 +623,7 @@
       ],
       "publishedAt": "2026-11-27T23:30:14+00:00",
       "updatedAt": "2026-11-27T23:30:14+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -847,31 +844,31 @@
       "context": null
     },
     {
-      "id": "rss-d479e8c72363a7e8c4",
+      "id": "rss-26fe1e7bb5afa61297",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "La Marine nationale a intercepté plus d'une tonne d'amphétamines au large de Mayotte",
+      "title": "Nicolas Sarkozy fixé sur son sort en appel ce lundi dans l'affaire des soupçons du financement libyen de sa campagne de 2007",
       "bullets": [
-        "La Marine nationale a arraisonné le 20 novembre dans les eaux françaises au large de Mayotte une embarcation transportant plus d'une tonne d'amphétamines, a annoncé la police nationale dimanche 29 novembre sur X.",
-        "Mercredi, la procureure anticriminalité organisée annonçait qu'un navire de la Marine avait intercepté le 17 novembre dans l'océan Atlantique un semi-submersible \"suspecté de se livrer au trafic de stupéfiants\".",
-        "Cette saisie portait alors à plus de 15 tonnes le poids des drogues saisies depuis le début de l'année par les forces armées françaises dans le Pacifique."
+        "Des Sarkozy unis\", c'est avec cette phrase accompagnée de deux clichés publiés sur les réseaux sociaux qu'il avait déjà témoigné son soutien à son père, Nicolas Sarkozy.",
+        "Au terme d'un réquisitoire cinglant, les avocats généraux ont demandé sept ans de prison à l'encontre de Nicolas Sarkozy.",
+        "En octobre 2025, à l'issue de son procès en première instance, Nicolas Sarkozy avait été incarcéré 20 jours à la prison de la Santé."
       ],
-      "publishedAt": "2026-11-29T13:03:35+00:00",
-      "updatedAt": "2026-11-29T13:03:35+00:00",
-      "importance": 58,
+      "publishedAt": "2026-11-30T13:05:28+00:00",
+      "updatedAt": "2026-11-30T13:05:28+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/drogue/la-marine-nationale-a-intercepte-plus-d-une-tonne-d-amphetamines-au-large-de-mayotte_8305764.html",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-fixe-sur-son-sort-en-appel-ce-lundi-dans-l-affaire-des-soupcons-du-financement-libyen-de-sa-campagne-de-2007_8306958.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "68b56413a0ec8b5d16ceaa6e6edd8b7a057c9b0c9d9ab0d1eee15c43c8db81e5",
+      "summaryInput": "b244ebf3fd6fcb510cadf07014d3695aa1f7c17d26e954fd6fd3ac3b5c0bea3f",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
+      "enrichedAt": "2026-11-30T13:37:11.709733+00:00",
       "context": null
     },
     {
@@ -1145,7 +1142,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Franceinfo",
@@ -1157,7 +1154,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 14
+      "candidates": 13
     },
     {
       "publisher": "Franceinfo",
