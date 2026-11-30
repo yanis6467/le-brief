@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-30",
-  "preparedAt": "2026-11-30T01:36:06.644974+00:00",
+  "preparedAt": "2026-11-30T03:18:03.541795+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -82,6 +82,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "e73ac91c43e201d7d22af50108a5740847fa109d8f99f9d5e7abc4f853620c8e",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ed3bf5916085369a98",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "bullets": [
+        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
+        "Dans nos exploitations, les coûts de production ont flambé.",
+        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+      ],
+      "publishedAt": "2026-11-29T14:48:54+00:00",
+      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "context": null
     },
     {
       "id": "rss-830856b63663a72216",
@@ -296,34 +324,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-7af744c372bbc3e84f",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
-      "bullets": [
-        "Le Sénat a voté ce samedi 28 novembre pour instaurer une contribution journalière pour les détenus qui travaillent ou en ont les moyens, une initiative de la droite à laquelle le gouvernement ne s'est pas opposé.",
-        "En 2024, le coût moyen d’une journée de détention s’élevait à 129,33 euros, selon le ministère de la Justice.",
-        "À titre d'exemple, une première demande de titre de séjour coûterait 600 euros au lieu de 300 actuellement au demandeur, un montant déjà relevé lors du précédent budget."
-      ],
-      "publishedAt": "2026-11-28T13:53:03+00:00",
-      "updatedAt": "2026-11-28T13:53:03+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "a27855005dfa2fadb2793132e69c41b440833b147626c45af7024cf075dbd1e1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T01:36:06.644974+00:00",
-      "context": null
-    },
-    {
       "id": "rss-5933e3906e3f32a033",
       "revision": 1,
       "category": "markets",
@@ -466,7 +466,7 @@
       ],
       "publishedAt": "2026-11-29T14:00:08+00:00",
       "updatedAt": "2026-11-29T14:00:08+00:00",
-      "importance": 87,
+      "importance": 86,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -582,7 +582,7 @@
       "id": "rss-1d659c315882f05ffe",
       "revision": 1,
       "category": "world",
-      "topic": "Société",
+      "topic": "Politique",
       "title": "Budget 2027 : le Sénat fait machine arrière sur la fiscalisation des affections longue durée",
       "bullets": [
         "Le texte initial du gouvernement prévoit déjà d’assujettir à l’impôt sur le revenu la moitié des indemnités perçues au titre des affections de longue durée, des maladies chroniques parmi lesquelles certaines pathologies graves comme le diabète ou le cancer."
@@ -680,62 +680,35 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-60789194de9b08032b",
+      "id": "rss-187b17771a2dd944ba",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "\"Spoutnik-S\" : ce projet russe d'arme nucléaire spatiale qui inquiète l'Occident",
+      "title": "En Chine, le meurtre du blogueur qui dénonçait les exactions mafieuses",
       "bullets": [
-        "L'envoi dans l'espace d'un satellite russe, \"Spoutnik-S\", porteur d'une ogive nucléaire, pas pour viser la Terre mais l'espace.",
-        "Ce qui est nouveau, c'est qu'il pourrait être mis en œuvre par la Russie en 60 jours.",
-        "\"Les États-Unis ont désormais des armes de contrôle spatial, en orbite, capables de défendre les forces interarmées contre toute action hostile d'un adversaire\", a avoué le secrétaire à la Force aérienne Troy Meink."
+        "Ses amis avaient perdu tout contact avec Wu Kai, connu pour ses investigations sur des centres d’arnaque en ligne de groupes mafieux.",
+        "C’est par un article de presse qu’ils ont appris les conditions de son exécution, ainsi que la condamnation de ses ravisseurs."
       ],
-      "publishedAt": "2026-11-29T19:55:03+00:00",
-      "updatedAt": "2026-11-29T19:55:03+00:00",
+      "publishedAt": "2026-11-30T02:30:07+00:00",
+      "updatedAt": "2026-11-30T02:30:07+00:00",
       "importance": 67,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/spoutnik-s-ce-projet-russe-d-arme-nucleaire-spatiale-qui-inquiete-l-occident_8306130.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "1e262439f86335f4dda741b15b18f3131e4ad70b518b74f74f8bb3e9bce7a89a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T21:01:33.308420+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-d8c67ff97ed9844a0f",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
-      "bullets": [
-        "Les positions des candidats Marine Le Pen et Jean-Luc Mélenchon ne sont guère rassurantes pour Kiev, relève la chercheuse ukrainienne, dans une tribune au « Monde ». qui rappelle au futur chef de l’Etat que le dossier ukrainien représente un défi existentiel pour la sécurité européenne."
-      ],
-      "publishedAt": "2026-11-29T11:00:14+00:00",
-      "updatedAt": "2026-11-29T11:00:14+00:00",
-      "importance": 76,
-      "sources": [
-        {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
+          "url": "https://www.lemonde.fr/international/article/2026/11/30/en-chine-le-meurtre-du-blogueur-qui-denoncait-les-exactions-mafieuses_6816485_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
-      "summaryInput": "f66a01b091858646024f99e95c17c79a20417f76cbcd28917efc6ab16772fa5d",
+      "summaryInput": "f71f9c3e97de86a392e9c1fea6720dbbed7c4abd527db5f020dd092d07ed2e2f",
       "detailLevel": "preview"
     },
     {
       "id": "rss-d8150df82b9885a56f",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
+      "topic": "Politique",
       "title": "Le 119, numéro d’écoute national consacré à l’enfance en danger, dans la tourmente",
       "bullets": [
         "Un amendement surprise, déposé par le gouvernement et voté par les sénateurs, prévoit le transfert du numéro d’urgence, jusqu’ici géré par un groupement d’intérêt public, à l’Etat, suscitant l’inquiétude des associations."
@@ -753,6 +726,30 @@
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
       "summaryInput": "9f5e8bcfaebb613143a63e3f2a8a2c3e4879ae45f95cde096f6d7bb7cdccfa86",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d15171574aa6fb09da",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où se pratique selon elle « une valorisation du nazisme »",
+      "bullets": [
+        "A Biarritz, samedi, environ 2 000 manifestants ont tenté d’empêcher les 1 500 convives de rejoindre un de ces banquets, cofinancé par le milliardaire ultraconservateur Pierre-Edouard Stérin."
+      ],
+      "publishedAt": "2026-11-29T18:57:19+00:00",
+      "updatedAt": "2026-11-29T18:57:19+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c41598a3b1e54af58b4ddd84b4f45f8a8cf45d9d1443251f280c78a2e3f176a5",
       "detailLevel": "preview"
     },
     {
@@ -780,31 +777,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ed3bf5916085369a98",
+      "id": "rss-06161ef14794bb635b",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "title": "Cinquante organisations présentent 60 mesures pour refonder la protection sociale dans le cadre de la campagne présidentielle",
       "bullets": [
-        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
-        "Dans nos exploitations, les coûts de production ont flambé.",
-        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+        "De la revalorisation des soignants à la création d'une délégation interministérielle à la prévention, cinquante organisations (Mutualité Française, CFDT, Unsa...) ont présenté, jeudi 26 novembre, 60 mesures pour \"refonder le modèle social\", qu'elles soumettront aux candidats à l'élection présidentielle.",
+        "\"Un point de CSG est égal à 17,9 milliards d'euros en 2025\", souligne leur plaidoyer.",
+        "Sur l'accès aux soins, elles appellent à développer dans certains territoires des cabinets mobiles de type médico-bus, des maisons et centres de santé, et à créer des \"antennes\" rattachées aux Samu-SAS pour prodiguer des soins de premier recours."
       ],
-      "publishedAt": "2026-11-29T14:48:54+00:00",
-      "updatedAt": "2026-11-29T14:48:54+00:00",
-      "importance": 77,
+      "publishedAt": "2026-11-26T23:03:14+00:00",
+      "updatedAt": "2026-11-26T23:03:14+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "url": "https://www.franceinfo.fr/societe/cinquante-organisations-presentent-60-mesures-pour-refonder-la-protection-sociale-dans-le-cadre-de-la-campagne-presidentielle_8302125.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "summaryInput": "e1b699a1f9c0ca7d2bec5cc7dc43d7cd884525da38d927a038332743502d08b1",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "enrichedAt": "2026-11-30T03:18:03.541795+00:00",
       "context": null
     },
     {
@@ -884,6 +881,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-d8c67ff97ed9844a0f",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
+      "bullets": [
+        "Les positions des candidats Marine Le Pen et Jean-Luc Mélenchon ne sont guère rassurantes pour Kiev, relève la chercheuse ukrainienne, dans une tribune au « Monde ». qui rappelle au futur chef de l’Etat que le dossier ukrainien représente un défi existentiel pour la sécurité européenne."
+      ],
+      "publishedAt": "2026-11-29T11:00:14+00:00",
+      "updatedAt": "2026-11-29T11:00:14+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f66a01b091858646024f99e95c17c79a20417f76cbcd28917efc6ab16772fa5d",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-7b7ef65cc545e234fe",
       "revision": 1,
       "category": "france",
@@ -953,30 +974,6 @@
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
       "summaryInput": "4d5253145de6e66eedeb7d22b874749973380c169c38c854b7c6b2321a3818c1",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-552d6790266509a763",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »",
-      "bullets": [
-        "Le judoka a traversé sa première polémique majeure d’homme politique la semaine dernière, quand il a suggéré de couper l’aide financière à l’Ukraine."
-      ],
-      "publishedAt": "2026-11-29T20:47:17+00:00",
-      "updatedAt": "2026-11-29T20:47:17+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "412b1b87dcc17d7190af0d46f9d02aa533b02f62c414c09662253b38d2c6d227",
       "detailLevel": "preview"
     },
     {
