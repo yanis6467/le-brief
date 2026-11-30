@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-11-30",
-  "preparedAt": "2026-11-30T22:15:55.488330+00:00",
+  "edition": "2026-12-01",
+  "preparedAt": "2026-11-30T23:27:03.623793+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -61,6 +61,30 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-30T21:00:15.859623+00:00",
       "context": null
+    },
+    {
+      "id": "rss-3b938735ac8aab2dff",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Au Royaume-Uni, les abonnés aux plateformes de streaming pourraient devoir payer la redevance pour financer la BBC",
+      "bullets": [
+        "Selon la presse britannique, le gouvernement travailliste envisage de faire payer la redevance audiovisuelle publique aux utilisateurs de services de streaming, comme Netflix et Amazon Prime, en plus de leurs abonnements."
+      ],
+      "publishedAt": "2026-11-30T19:46:36+00:00",
+      "updatedAt": "2026-11-30T19:46:36+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/30/au-royaume-uni-les-abonnes-aux-plateformes-de-streaming-pourraient-devoir-payer-la-redevance-pour-financer-la-bbc_6816684_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "03908ab560794d845538ce5c3d516f051c5e72da51d5bd0350533fdf74946cd9",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-a065e91f107eabe430",
@@ -196,6 +220,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-8122665a52ddbaf871",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Un rapport remis à la Commission prône une accélération de l’usage de l’IA dans l’industrie ou l’agriculture",
+      "bullets": [
+        "Jim Hagemann Snabe, président du conseil de surveillance de Siemens et rapporteur spécial de la Commission européenne pour le développement de l’intelligence artificielle dans l’industrie, a rendu son rapport lundi 30 novembre.",
+        "Pour lui, il faut aller vite et accepter des révolutions, y compris la fin de l’industrie automobile."
+      ],
+      "publishedAt": "2026-11-30T18:45:03+00:00",
+      "updatedAt": "2026-11-30T18:45:03+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/30/un-rapport-remis-a-la-commission-prone-une-acceleration-de-l-usage-de-l-ia-dans-l-industrie-ou-l-agriculture_6816678_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f6ee0c428bd01fbd2245844985272db147b0ddf6e44117232e4330ecae6093f1",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-2c30f7902c8786b1a5",
       "revision": 1,
       "category": "eco",
@@ -270,30 +319,6 @@
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
       "summaryInput": "7f34daeb7b8bcebd22fb06b70de0b4b65ce2cfa384c804fd6b1453a5bcd2c807",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-aa162c66019e7ed39c",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
-      "bullets": [
-        "Le groupe français inaugure un nouveau site de production en Saône-et-Loire pour répondre à la demande croissante de pompes à chaleur air-eau."
-      ],
-      "publishedAt": "2026-11-30T10:33:39+00:00",
-      "updatedAt": "2026-11-30T10:33:39+00:00",
-      "importance": 55,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/30/avec-une-nouvelle-usine-de-pompes-a-chaleur-en-france-atlantic-mise-sur-la-tendance-de-fond-de-l-electrification_6816620_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "db21ab7bf78c8c0b489cebf077c38081fd7a9e3709c1442d977cde6f0f704a06",
       "detailLevel": "preview"
     },
     {
@@ -702,7 +727,7 @@
       ],
       "publishedAt": "2026-11-30T10:46:24+00:00",
       "updatedAt": "2026-11-30T10:46:24+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -933,7 +958,7 @@
       "id": "rss-2b72d528a83080f4fb",
       "revision": 2,
       "category": "france",
-      "topic": "Politique",
+      "topic": "Société",
       "title": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
       "bullets": [
         "Une note de 14 pages, que « Le Monde » a pu consulter, a été produite par l’entourage de Jean-Pierre Farandou pour cerner les conséquences des propositions de Marine Le Pen, la candidate du Rassemblement national.",
@@ -952,6 +977,31 @@
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
       "summaryInput": "d9600ef35851ca5240b213e27593abbce4cee55bf1a6d8a4ae36ea22960f46db",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-05f028f69bfe8b248f",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti",
+      "bullets": [
+        "Le président du Rassemblement national commence une visite de cinq jours, du 30 novembre au 4 décembre, à la Martinique puis à la Guadeloupe, afin d’y faire campagne pour Marine Le Pen.",
+        "Si localement le tabou du vote RN est levé, les sympathies pour le parti d’extrême droite sont encore…"
+      ],
+      "publishedAt": "2026-11-30T04:30:02+00:00",
+      "updatedAt": "2026-11-30T04:30:02+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c711d63ec22d6ff15c3c56a0ff59951434fee936ab3c0454d30c0eb9a2371e40",
       "detailLevel": "preview"
     },
     {
@@ -1089,34 +1139,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "246a24ea92cbc3c2bc33857ad1baeb2f8bc93fc989c32c27b61c6e0a88ca847a",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-d5913ab333d8f69dd9",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Compromis sur le budget 2027 : \"Il n'y a aucun tabou, si ce n'est l'atteinte d'un déficit à 5% et le principe de stabilité fiscale\", souligne le ministre Mathieu Lefèvre",
-      "bullets": [
-        "Francis Letellier : En Espagne, la droite a remporté les élections, et l'extrême droite va revenir au pouvoir 50 ans après la fin du franquisme.",
-        "L'extrême droite est contre le soutien à l'Ukraine.",
-        "Les sénateurs ont voté pour l'abaissement du plafond de l'abattement fiscal des retraités à 1 000 euros contre un peu plus de 4 000 aujourd'hui."
-      ],
-      "publishedAt": "2026-11-30T08:27:41+00:00",
-      "updatedAt": "2026-11-30T08:27:41+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-atteinte-d-un-deficit-a-5-et-le-principe-de-stabilite-fiscale-souligne-le-ministre-mathieu-lefevre_8306595.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "ab6a7fec51ea6dfad5fe61c12acfc0eef163a3fddc3aefba0bef3df8e6e8a92b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T22:15:55.488330+00:00",
-      "context": null
     }
   ],
   "feedHealth": [
