@@ -1,39 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-30",
-  "preparedAt": "2026-11-30T15:22:03.873294+00:00",
+  "preparedAt": "2026-11-30T17:17:39.779115+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
-    {
-      "id": "rss-2b925456fd157b92dd",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "La facture de gaz s'alourdit encore en décembre, nouvelle conséquence de la guerre au Moyen-Orient et d'une bataille pour s'approvisionner avant l'hiver",
-      "bullets": [
-        "Comme annoncé début novembre, le prix de référence du gaz augmente de 5,8% mardi 1er décembre pour les six millions de foyers dont les offres sont indexées sur ce tarif.",
-        "Les pays asiatiques, très dépendants du gaz qatarien, ont sécurisé leur approvisionnement en se fournissant notamment aux Etats-Unis, où les Européens achètent 25% de leur gaz.",
-        "Le cours du contrat à terme du TTF néerlandais, considéré comme le prix de référence du gaz en Europe, tourne autour de 80 à 90 euros le MWh, contre 32 euros avant le début du conflit au Moyen-Orient."
-      ],
-      "publishedAt": "2026-11-30T04:58:31+00:00",
-      "updatedAt": "2026-11-30T04:58:31+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/energie/la-facture-de-gaz-s-alourdit-encore-en-decembre-nouvelle-consequence-de-la-guerre-au-moyen-orient-et-d-une-bataille-pour-s-approvisionner-avant-l-hiver_8301480.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "7e2d3a40cfb089fc1faef3c20e5194ad0e597588d0bec8efe1822d7d7178f845",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
-      "context": null
-    },
     {
       "id": "rss-f2e964e0cc99ffff33",
       "revision": 1,
@@ -58,6 +30,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "bee68ac45723234c73580500d021712806a6addadf164d617634e1c9062741b2",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ff84ee219465473efb",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Tickets de métro, abonnements Navigo : les tarifs des transports publics franciliens vont encore augmenter en 2027",
+      "bullets": [
+        "Ainsi, le prix de l’abonnement Navigo Mensuel atteindra 93,4 euros contre 90,8 euros aujourd’hui.",
+        "Le forfait annuel augmente lui aussi naturellement et franchira la barre symbolique des 1000 euros, pour s’élever à 1027,40 euros, soit environ 28,6 euros de plus que le tarif actuel.",
+        "Le rehaussement des tarifs concerne également le ticket unique pour les trajets en métro, train et RER, dont le prix devrait passer à 2,60 euros, contre 2,55 euros actuellement."
+      ],
+      "publishedAt": "2026-11-30T15:12:21+00:00",
+      "updatedAt": "2026-11-30T15:12:21+00:00",
+      "importance": 69,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/tickets-de-metro-abonnements-navigo-les-tarifs-des-transports-publics-franciliens-vont-encore-augmenter-en-2027-20261130",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "f0451bec15e87c37e2a1b22b545a35349664217eddbd8afea005ed18c07441b6",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
+      "context": null
     },
     {
       "id": "rss-7bbc13340c555fc247",
@@ -196,33 +196,6 @@
       "context": null
     },
     {
-      "id": "rss-1bfbacac4606603928",
-      "revision": 2,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Des centaines de scientifiques et d'associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\"",
-      "bullets": [
-        "Des centaines de scientifiques et de professionnels de l'alimentation ainsi que 141 associations appellent à faire de l'alimentation \"une priorité politique\" de l'élection présidentielle et dévoilent, lundi 30 novembre, 12 propositions pour faire face à \"une urgence sanitaire, écologique et sociale\".",
-        "Plusieurs associations de protection de l'environnement (France Nature Environnement, Bloom, Les Amis de la Terre, Réseau action climat...) et de lutte contre la pauvreté (Le Secours catholique, Oxfam, Familles rurales...), ainsi que quelque 300 scientifiques, médecins et diététiciens, regrettent \"l'inaction des pouvoirs publics ces dernières années\", alors que \"l'heure est grave\"."
-      ],
-      "publishedAt": "2026-11-30T07:21:52+00:00",
-      "updatedAt": "2026-11-30T07:21:52+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "09c59dac02c0e0dee13da7defc370d3a0c800435d070c34877e31f2fbdb6848f",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
-      "context": null
-    },
-    {
       "id": "rss-b7a190f4dc6257e8d3",
       "revision": 1,
       "category": "eco",
@@ -246,34 +219,6 @@
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
       "summaryInput": "1e09a34a0898e2ff9efeaf815d90975e72fd555b2cd85c5419bf4595c7d75452",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T15:22:03.873294+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-892f8547b8c1bcfb76",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Le chômage concerne presque tous les Français à un moment de leur vie, révèle une étude de l'Unedic fondée sur une classe d'âge",
-      "bullets": [
-        "Pour obtenir ce chiffre, l'Unedic, qui pilote et gère l'Assurance chômage pour le compte des salariés et des employeurs, a collecté les données des Français nés en 1978, qui ont 48 ans aujourd'hui, dans le fichier national des allocataires.",
-        "On constate donc que la proportion de Français concernés augmente très fortement avant 30 ans, puis se tasse progressivement, selon cette étude.",
-        "Quant à la durée de cette période de chômage, six personnes sur dix ont été inscrites plus d'un an en cumulé, en continu ou non, parmi la classe d’âge 1978, selon l'Unedic."
-      ],
-      "publishedAt": "2026-11-30T05:23:59+00:00",
-      "updatedAt": "2026-11-30T05:23:59+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/chomage/le-chomage-concerne-presque-tous-les-francais-a-un-moment-de-leur-vie-revele-une-etude-de-l-unedic-fondee-sur-une-classe-d-age_8306406.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "599f239e9c857f3fbc464318fecbc13f5e765c3a83d28a675fb616c903d192cd",
       "detailLevel": "article",
       "enrichedAt": "2026-11-30T15:22:03.873294+00:00",
       "context": null
@@ -331,31 +276,80 @@
       "context": null
     },
     {
-      "id": "rss-2f28ce33acdaa45cef",
+      "id": "rss-661650258d64033f76",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "La pépite française du spatial Wheere se tourne vers les États-Unis pour lever des fonds",
+      "bullets": [
+        "DÉCRYPTAGE - Le PDG de l’inventeur d’une solution de géolocalisation inédite s’installe à San Francisco, au plus proche de l’écosystème spatial et technologique américain."
+      ],
+      "publishedAt": "2026-11-30T13:51:22+00:00",
+      "updatedAt": "2026-11-30T13:51:22+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/la-pepite-francaise-du-spatial-wheere-se-tourne-vers-les-etats-unis-pour-lever-des-fonds-20261130",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1acac609ee8c5601e22bd42ea0badfdbb997cb0ceb9cda6de97fb201366f80bd",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ea8ebcd2e282aa8104",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
+      "bullets": [
+        "Le Français Julien Sprecher cède 75 % de sa holding Artessence au géant de la beauté haut de gamme espagnol.",
+        "Un secteur en pleine croissance alors qu’aux Etats-Unis, principal débouché mondial, les parfums de niche représentent désormais 20 % des ventes de parfumerie, relève Isabelle Chaperon, chroniqueuse au service Economie…"
+      ],
+      "publishedAt": "2026-11-30T10:15:25+00:00",
+      "updatedAt": "2026-11-30T10:15:25+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e20db62e4dfd11377d4cd22658364b26700e29d8b6a7a133caadfab02c9c6b83",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-fa67c77d1755c9021b",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : Alors que la Bourse de Madrid accueille sans s'emballer la victoire de la droite aux élections espagnoles, le CAC 40 grappille du terrain",
+      "title": "CAC 40 : Lundi sans relief pour le CAC 40, qui gagne cependant près de 2,3% en novembre",
       "bullets": [
-        "L'indice phare de la Bourse de Paris prend 0,22% à 8.176,21 points en début d'après-midi.",
-        "L'indice phare de la Bourse de Madrid prenait 0,16% en fin de matinée.",
-        "Valneva s'adjuge 6,4% après avoir annoncé un nouveau contrat pour Ixiaro, son vaccin contre l'encéphalite japonaise, auprès de l'armée américaine."
+        "Après avoir légèrement évolué dans le vert pendant presque toute la séance, le CAC 40 a basculé dans le rouge en fin de journée, cédant 0,07%, à 8.150,11 points.",
+        "Valneva a progressé de 4,65% après avoir annoncé un nouveau contrat pour Ixiaro, son vaccin contre l'encéphalite japonaise, auprès de l'armée américaine.",
+        "Guerbet a flambé de 23,3% après avoir annoncé la signature d’un accord portant sur le réaménagement de 400 millions d’euros de dettes et a présenté de nouveaux objectifs financiers pour 2027 et 2030."
       ],
-      "publishedAt": "2026-11-30T12:19:21+00:00",
-      "updatedAt": "2026-11-30T12:19:21+00:00",
-      "importance": 81,
+      "publishedAt": "2026-11-30T16:55:23+00:00",
+      "updatedAt": "2026-11-30T16:55:23+00:00",
+      "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-la-bourse-de-madrid-accueille-sans-s-emballer-la-victoire-de-la-droite-aux-elections-espagnoles-le-cac-40-grappille-du-terrain-1174624.html",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lundi-sans-relief-pour-le-cac-40-qui-gagne-cependant-pres-de-23-en-novembre-1174652.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "64940516ebf58c09f96fd0ed325bb345b4a4665440ce729d307f34203497a021",
+      "summaryInput": "27859df794d495b53eaacdb1647a4cf78e0419ee621a8a6a0b18898db5fb7ebc",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T13:37:11.709733+00:00",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
       "context": null
     },
     {
@@ -414,31 +408,6 @@
       "context": null
     },
     {
-      "id": "rss-d6f90710c93ae9056d",
-      "revision": 3,
-      "category": "world",
-      "topic": "International",
-      "title": "Les Etats membres de la CPI tentent de s’unir pour contrer les sanctions américaines",
-      "bullets": [
-        "Les Etats-Unis pourraient activer, en avril 2027, les sanctions prises contre la Cour pénale internationale en octobre.",
-        "Réunis à partir de lundi à La Haye pour leur assemblée annuelle, les 125 Etats membres de l’institution internationale doivent décider de la réponse à l’administration Trump, qui veut « démanteler » l’institution."
-      ],
-      "publishedAt": "2026-11-30T04:15:06+00:00",
-      "updatedAt": "2026-11-30T04:15:06+00:00",
-      "importance": 97,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/30/cour-penale-internationale-les-125-pays-signataires-se-reunissent-pour-tenter-de-sauver-l-institution_6816586_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4b5291451b00fa9d92508ded3f5c81ba856befc7734fed90c71015f5d9b5a079",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-679f0a4e2c49b6d616",
       "revision": 1,
       "category": "world",
@@ -464,6 +433,58 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-d859d19d91d27d317c",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "A Djibouti, l’accueil des réfugiés yéménites mis à mal par la baisse drastique de l’aide internationale",
+      "bullets": [
+        "A la suite de la forte diminution des contributions des bailleurs internationaux et de l’afflux de réfugiés fuyant la guerre au Yémen, les agences onusiennes peinent à faire face à une crise humanitaire d’ampleur à Djibouti."
+      ],
+      "publishedAt": "2026-11-30T17:00:08+00:00",
+      "updatedAt": "2026-11-30T17:00:08+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/11/30/a-djibouti-l-accueil-des-refugies-yemenites-mis-a-mal-par-la-baisse-drastique-de-l-aide-internationale_6816662_3212.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "610bd24a1b3591e21fb0bd01f9ffa08b0afa81aca8fdc23afb8332f231fbb698",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3116f65fa1594e96f6",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "INTERVIEW. \"C'est une tendance de fond\" : après sa victoire aux législatives espagnoles, l'extrême droite de plus en plus présente en Europe",
+      "bullets": [
+        "Les élections espagnoles de dimanche 29 novembre ont été remportées par la droite et l'extrême droite.",
+        "À eux deux, le Parti populaire (PP), mené par Alberto Nuñez Feijoo, et Vox, dirigé par Santiago Abascal, ont obtenu 184 députés, soit plus la majorité absolue fixée à 176 sièges, et ont chassé du pouvoir leur rival honni, Pedro Sanchez qui a démissionné dans la foulée.",
+        "Les élections européennes de juin 2024 ont ainsi vu le succès des formations d'extrême droite sur l’ensemble du continent, qui totalisent environ un quart des 720 sièges au Parlement européen."
+      ],
+      "publishedAt": "2026-11-30T17:12:35+00:00",
+      "updatedAt": "2026-11-30T17:12:35+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/interview-c-est-une-tendance-de-fond-apres-sa-victoire-aux-legislatives-espagnoles-l-extreme-droite-de-plus-en-plus-presente-en-europe_8306715.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "1294044ff54566d689f89fa78fa2fd5e8af58460e4b1b6e98de95767e17722b3",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
+      "context": null
+    },
+    {
       "id": "rss-df35827633303eacbb",
       "revision": 1,
       "category": "world",
@@ -474,8 +495,8 @@
         "Mais il devra composer avec le parti d'extrême droite.",
         "Fondé en 2013, le parti nationaliste anti-immigration de Santiago Abascal est devenu incontournable dans le paysage politique espagnol et pourrait rentrer au gouvernement."
       ],
-      "publishedAt": "2026-11-30T13:37:18+00:00",
-      "updatedAt": "2026-11-30T13:37:18+00:00",
+      "publishedAt": "2026-11-30T15:53:13+00:00",
+      "updatedAt": "2026-11-30T15:53:13+00:00",
       "importance": 77,
       "sources": [
         {
@@ -591,28 +612,32 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-1d659c315882f05ffe",
+      "id": "rss-562b89786f7adecbed",
       "revision": 1,
       "category": "world",
-      "topic": "Politique",
-      "title": "Budget 2027 : le Sénat fait machine arrière sur la fiscalisation des affections longue durée",
+      "topic": "International",
+      "title": "L'entreprise Nvidia annonce renforcer le contrôle de l'utilisation de ses puces à l'étranger, après le scandale autour de son patron",
       "bullets": [
-        "Le texte initial du gouvernement prévoit déjà d’assujettir à l’impôt sur le revenu la moitié des indemnités perçues au titre des affections de longue durée, des maladies chroniques parmi lesquelles certaines pathologies graves comme le diabète ou le cancer."
+        "L'entreprise Nvidia a annoncé, lundi 30 novembre, plusieurs mesures destinées à mieux contrôler l'utilisation de ses puces à l'étranger et éviter leur détournement au profit d'acteurs chinois, objets d'un embargo des Etats-Unis.",
+        "L'entreprise entend ainsi \"lutter contre le problème complexe de possibles détournements et contrebande\".",
+        "Selon le Wall Street Journal, la société singapourienne Megaspeed, dont l'ex-patronne Alice Huang a eu une liaison avec Jensen Huang, a fait parvenir pour près de 12 milliards de dollars de processeurs Nvidia en Chine entre mars 2024 et juin 2025."
       ],
-      "publishedAt": "2026-11-29T16:28:37+00:00",
-      "updatedAt": "2026-11-29T16:28:37+00:00",
-      "importance": 76,
+      "publishedAt": "2026-11-30T15:50:46+00:00",
+      "updatedAt": "2026-11-30T15:50:46+00:00",
+      "importance": 75,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-fait-machine-arriere-sur-la-fiscalisation-des-affections-longue-duree_6816363_823448.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/internet/nvidia/l-entreprise-nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-apres-le-scandale-autour-de-son-patron_8307141.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f23e431b33c20a33362d9af66db0e6aec8538cf39c8dacab97b3a86fa235b165",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "bdf01e0dab022ef28c4b8dd465a132a254fd6953e6dc2fc4764c23bba56a3a81",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
+      "context": null
     },
     {
       "id": "rss-6ad772ba6927472730",
@@ -639,87 +664,56 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5a6563ff82712dc9b2",
+      "id": "rss-9133ae3df7f24f13b3",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "En Crimée, un vétéran russe entraîne des enfants pour l'armée de Moscou",
+      "title": "En Pologne, le président de la République, Karol Nawrocki, met son veto à un assouplissement de la législation sur l’avortement",
       "bullets": [
-        "Installé dans la région de Yevpatoria à l'automne 2017, le centre a été fondé à l'initiative de l'otaman [un chef remplissant des fonctions politiques et militaires chez les Cosaques] de la Société cosaque de Khutir, Anatoliy Kozak.",
-        "Selon les données de 2024, quelque 60 enfants âgés de 10 à 17 ans ont participé aux activités du centre.",
-        "Les élèves y pratiquent des techniques tactiques et assurent une garde armée 24 heures sur 24, protégeant le territoire et les drapeaux de la Russie, de la Crimée et du centre."
+        "Les lois défendues par la majorité de centre droit et votées le 20 octobre ont été écartées par Karol Nawrocki, proche du parti nationaliste Droit et justice.",
+        "Elles entérinaient une dépénalisation partielle de l’aide à l’avortement et le rétablissement de l’autorisation de l’IVG en cas d’anomalie fœtale."
       ],
-      "publishedAt": "2026-11-30T14:21:09+00:00",
-      "updatedAt": "2026-11-30T14:21:09+00:00",
+      "publishedAt": "2026-11-30T15:58:55+00:00",
+      "updatedAt": "2026-11-30T15:58:55+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/30/en-pologne-le-president-de-la-republique-karol-nawrocki-met-son-veto-a-un-assouplissement-de-la-legislation-sur-l-avortement_6816650_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ffea7b0fff3fe8b32bfd9d20f39f270766eadb6a3e4dabf1132478a3ad6717d8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4d21898b91766721d1",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Quinze salariés français d'un groupe minier international arrêtés en République démocratique du Congo",
+      "bullets": [
+        "Quinze Français travaillant pour une société minière internationale à Kolwezi, en République démocratique du Congo, ont été arrêtés le 9 novembre dernier, confirme lundi 30 novembre une source diplomatique.",
+        "Cette même source indique le ministère des affaires étrangères suit très attentivement la situation de ces ressortissants français.",
+        "L'ambassade de France leur a rendu une visite consulaire le 20 novembre, puis 5 jours plus tard leur a fourni des biens de première nécessité, ajoute cette source, soulignant que le Quai d'Orsay est en contact avec leurs familles."
+      ],
+      "publishedAt": "2026-11-30T15:55:39+00:00",
+      "updatedAt": "2026-11-30T15:55:39+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-crimee-un-veteran-russe-entraine-des-enfants-pour-l-armee-de-moscou_8306997.html",
+          "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/quinze-salaries-francais-d-un-groupe-minier-international-arretes-en-republique-democratique-du-congo_8307147.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "7f954e1b5a837a64ccaee02bbccf1929e6a032cd7840c27c404e82dafe362fe5",
+      "summaryInput": "4f63e2018fb91db14fdfd4516f7666979432fd4f5dfa113ebb2d3bac81943e8b",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T15:22:03.873294+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-159a38a04a3a817ccd",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L'ancien président philippin Rodrigo Duterte plaide non coupable à l'ouverture de son procès pour crimes contre l'humanité devant la Cour pénale internationale",
-      "bullets": [
-        "D'après la cour, des centaines de personnes ont été tuées durant le mandat de Rodrigo Duterte en tant que maire de Davao, une des principales villes des Philippines, et des milliers d'autres ont perdu la vie après son accession à la présidence.",
-        "Son état de santé en questionSon procès, qui se concentre sur 84 meurtres et deux tentatives de meurtres, durera des mois, voire des années.",
-        "L'accusation mène une course contre la montre pour obtenir la condamnation de l'octogénaire à la santé fragile."
-      ],
-      "publishedAt": "2026-11-30T10:16:13+00:00",
-      "updatedAt": "2026-11-30T10:16:13+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/asie/l-ancien-president-philippin-rodrigo-duterte-plaide-non-coupable-a-l-ouverture-de-son-proces-pour-crimes-contre-l-humanite-devant-la-cour-penale-internationale_8306697.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "39a7ab94ac54aa686c382cf895cd69de7126241975343ecb95cd62dcb1db602f",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-6035046efc544a590c",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "«Nous sommes prêts à une telle mesure» : Zelensky propose un cessez-le-feu sur la ligne de contact",
-      "bullets": [
-        "Nous sommes prêts à prendre de telles mesures, à rester et à nous arrêter là où nous en sommes.",
-        "«J’espère qu’il continuera à chercher un moyen de mettre fin à cette guerre» Le président ukrainien a également espéré que Donald Trump le soutiendrait toujours dans sa lutte contre la guerre d’agression conduite par Vladimir Poutine.",
-        "Donald Trump a affirmé jeudi qu’il avait demandé à Vladimir Poutine de mettre «fin à toute agression militaire» en Europe à l’occasion de leur rencontre en Chine la semaine passée."
-      ],
-      "publishedAt": "2026-11-29T17:04:11+00:00",
-      "updatedAt": "2026-11-29T17:04:11+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/nous-sommes-prets-a-une-telle-mesure-zelensky-propose-un-cessez-le-feu-sur-la-ligne-de-contact-20261129",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "f8ed1592e377697014338cdfcf2d8106145f834a3d105df16592fc58619964cc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T15:22:03.873294+00:00",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
       "context": null
     },
     {
@@ -799,74 +793,74 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ed3bf5916085369a98",
+      "id": "rss-5ebfa8e7c24ddd42c2",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "title": "Vers une autorisation du DPIA-A en France ?",
       "bullets": [
-        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
-        "Dans nos exploitations, les coûts de production ont flambé.",
-        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+        "La lettre sur la fertilité bientôt envoyée aux Français·es de 29 ans",
+        "Au moins 80 produits sains à prix coûtant dans les supermarchés, une mesure \"concrète et à portée de main\", selon l'ONG Foodwatch France",
+        "La plateforme Tidal va supprimer plus de 27 millions de morceaux générés par IA"
       ],
-      "publishedAt": "2026-11-29T14:48:54+00:00",
-      "updatedAt": "2026-11-29T14:48:54+00:00",
-      "importance": 75,
+      "publishedAt": "2026-11-30T15:56:07+00:00",
+      "updatedAt": "2026-11-30T15:56:07+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vers-une-autorisation-du-dpia-a-en-france_8307183.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "summaryInput": "c1f62e5a527c8dcc4dc34fc550ce4c4b76abf45d0fd35315dd71af637dc381df",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
       "context": null
     },
     {
-      "id": "rss-30cac07301181ac824",
+      "id": "rss-2a27416ab968438995",
       "revision": 1,
       "category": "france",
       "topic": "Justice",
-      "title": "Procès en appel de Nicolas Sarkozy dans l'affaire libyenne : \"S'il y a une confirmation de culpabilité, on n'imagine pas une autre peine qu'une décision d'emprisonnement ferme\", estime l'avocat Vincent Brengarth",
+      "title": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
       "bullets": [
-        "Va-t-il être de nouveau condamné dans l'affaire des soupçons de financement libyen de sa campagne de 2007 ?",
-        "On voit mal quelle peine intermédiaire pourrait s'appliquer, sachant qu'il faut aussi rappeler que, notamment cette association de malfaiteurs, pour laquelle il avait été condamné en première instance, prévoit une peine de 10 ans de prison.",
-        "Rappelons également qu'il n'a pas été condamné pour le restant des qualifications, et notamment pour la qualification de corruption, ce qui veut dire qu'en faisant appel, il a pris la responsabilité aussi de remettre toutes ces qualifications dans le débat."
+        "Condamné en appel à cinq ans de prison ferme dans l'affaire du financement libyen de sa campagne présidentielle de 2007, Nicolas Sarkozy a également écopé d'une peine d'interdiction de droit de vote de cinq ans, avec exécution provisoire.",
+        "Concrètement, cela signifie que l'ancien chef de l'Etat ne pourra pas participer aux prochaines échéances électorales françaises, à commencer par l'élection présidentielle de 2027, et ce malgré le dépôt d'un pourvoi en cassation.",
+        "Nicolas Sarkozy a également été condamné à une amende de 100 000 euros et à une interdiction d'exercer toute fonction publique pendant cinq ans."
       ],
-      "publishedAt": "2026-11-30T10:37:31+00:00",
-      "updatedAt": "2026-11-30T10:37:31+00:00",
+      "publishedAt": "2026-11-30T16:43:07+00:00",
+      "updatedAt": "2026-11-30T16:43:07+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-libyenne-s-il-y-a-une-confirmation-de-culpabilite-on-n-imagine-pas-une-autre-peine-qu-une-decision-d-emprisonnement-ferme-estime-l-avocat-vincent-brengarth_8306754.html",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "8c4d3a2247665e4578af05375857fc2c6a1e4b7f5e9bd0446596ab5fdd2d39df",
+      "summaryInput": "b5873e74bde9e7f5a13e4af260449a43911ede93991a63f631b22855145a214c",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
       "context": null
     },
     {
       "id": "rss-26fe1e7bb5afa61297",
-      "revision": 1,
+      "revision": 2,
       "category": "france",
       "topic": "Faits divers",
       "title": "Nicolas Sarkozy fixé sur son sort en appel ce lundi dans l'affaire des soupçons du financement libyen de sa campagne de 2007",
       "bullets": [
-        "Des Sarkozy unis\", c'est avec cette phrase accompagnée de deux clichés publiés sur les réseaux sociaux qu'il avait déjà témoigné son soutien à son père, Nicolas Sarkozy.",
+        "Des Sarkozy unis\" : c'est avec cette phrase, accompagnée de deux clichés publiés sur les réseaux sociaux, qu'il avait déjà témoigné son soutien à son père, Nicolas Sarkozy.",
         "Au terme d'un réquisitoire cinglant, les avocats généraux ont demandé sept ans de prison à l'encontre de Nicolas Sarkozy.",
         "En octobre 2025, à l'issue de son procès en première instance, Nicolas Sarkozy avait été incarcéré 20 jours à la prison de la Santé."
       ],
-      "publishedAt": "2026-11-30T13:05:28+00:00",
-      "updatedAt": "2026-11-30T13:05:28+00:00",
+      "publishedAt": "2026-11-30T15:41:19+00:00",
+      "updatedAt": "2026-11-30T15:41:19+00:00",
       "importance": 65,
       "sources": [
         {
@@ -877,33 +871,33 @@
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "b244ebf3fd6fcb510cadf07014d3695aa1f7c17d26e954fd6fd3ac3b5c0bea3f",
+      "summaryInput": "dd7f401c4db36a4774d5e0cfc1eb572aeb722a14dcc0d9e699b1f77fbffe0e9a",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T13:37:11.709733+00:00",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
       "context": null
     },
     {
-      "id": "rss-0dfba0f212325ac166",
+      "id": "rss-f56169fed281d8f3f4",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Cinq podcasts sur la sexualité à glisser dans la playlist de votre adolescent",
+      "title": "« The New Yorker », catalyseur de l’humour visuel chic et sophistiqué",
       "bullets": [
-        "Si vous avez du mal à parler à votre enfant du corps, du désir et du plaisir mais que vous souhaitez qu’il dispose d’informations fiables et précises, voici une sélection de podcasts adaptés au jeune public."
+        "La galerie Martel, dans le 10ᵉ arrondissement de Paris, met en exergue une sélection de couvertures du célèbre magazine américain, que la directrice artistique, Françoise Mouly, a ouvert aux artistes internationaux comme Jacques Tardi, Lorenzo Mattotti ou Richard McGuire."
       ],
-      "publishedAt": "2026-11-29T05:00:51+00:00",
-      "updatedAt": "2026-11-29T05:00:51+00:00",
-      "importance": 63,
+      "publishedAt": "2026-11-30T17:00:05+00:00",
+      "updatedAt": "2026-11-30T17:00:05+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/intimites/article/2026/11/29/cinq-podcasts-sur-la-sexualite-a-glisser-dans-la-playlist-de-votre-adolescent_6816240_6190330.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/11/30/the-new-yorker-catalyseur-de-l-humour-visuel-chic-et-sophistique_6816664_3246.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
-      "summaryInput": "36cb555b775e96b47c6bf30bacc89aa8984d1933e958bd5a59108c77a03b43f1",
+      "summaryInput": "0643ba7c8d6c5d3dfd8dbc83dcc388abc64abd5fea62a609b77bdec08aecb1b9",
       "detailLevel": "preview"
     },
     {
@@ -968,7 +962,7 @@
       ],
       "publishedAt": "2026-11-30T04:30:02+00:00",
       "updatedAt": "2026-11-30T04:30:02+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -982,28 +976,60 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-323ec2ec79cc8b58d1",
+      "id": "rss-ed3bf5916085369a98",
       "revision": 1,
       "category": "france",
-      "topic": "France",
-      "title": "« Nous ne demandons pas l’indépendance mais l’impartialité des parquets » : les procureurs à l’assaut de la réforme de leur statut",
+      "topic": "Santé",
+      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
       "bullets": [
-        "DÉCRYPTAGE - À l’occasion de ses vingt ans, la Conférence nationale des procureurs veut remettre la réforme de leur statut sur le métier."
+        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
+        "Dans nos exploitations, les coûts de production ont flambé.",
+        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
       ],
-      "publishedAt": "2026-11-27T16:21:58+00:00",
-      "updatedAt": "2026-11-27T16:21:58+00:00",
-      "importance": 72,
+      "publishedAt": "2026-11-29T14:48:54+00:00",
+      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "importance": 75,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/procureurs-de-la-republique-cherchent-independance-desesperement-20261126",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c5283b85970582a9718132236c62ab39db0748967c05e5df6ff4855b6ba9a747",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-5cd8405135b515c576",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
+      "bullets": [
+        "Le Figaro fait le point sur les sanctions infligées aux principaux prévenus.",
+        "Une interdiction de voter lors de l’élection présidentielle Nicolas Sarkozy a été reconnu coupable d’association de malfaiteurs dont il est «le seul bénéficiaire», selon le jugement, dans le cadre de tentatives de collecte de fonds auprès du régime libyen pour financer sa campagne présidentielle de 2007.",
+        "Éric Woerth, ancien trésorier de la campagne présidentielle de 2007, a de son côté été condamné à six mois de prison pour complicité de financement illégal de campagne."
+      ],
+      "publishedAt": "2026-11-30T16:08:37+00:00",
+      "updatedAt": "2026-11-30T16:08:37+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "c4f02848822e6afad289dc5453f27057473ed606aeb76592471f074203add945",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
+      "context": null
     },
     {
       "id": "rss-94178ca7f9a0b04af4",
@@ -1058,80 +1084,56 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b47688cc15d09c9a41",
+      "id": "rss-b9177f2d9719fcdb41",
       "revision": 1,
       "category": "france",
-      "topic": "France",
-      "title": "Orientation postbac : en Grande-Bretagne, les notes finales et la lettre de motivation font la différence",
+      "topic": "Société",
+      "title": "Robert Hirsch, historien : « Le projet d’une coalition autour de Jean-Luc Mélenchon confirme une perte de vigilance à gauche sur l’antisémitisme »",
       "bullets": [
-        "Outre-Manche, le dispositif offre une possibilité de choix plus restreinte et accorde une importance plus grande aux résultats à l’équivalent du bac, ainsi qu’une sélection pilotée établissement par établissement."
+        "Les responsables politiques de gauche tentés par un ralliement à la candidature du chef de file de La France insoumise à l’élection présidentielle ferment les yeux sur le fait que ses propos répétés produisent de l’antisémitisme, dénonce l’historien dans une tribune au « Monde »."
       ],
-      "publishedAt": "2026-11-30T08:30:00+00:00",
-      "updatedAt": "2026-11-30T08:30:00+00:00",
+      "publishedAt": "2026-11-30T11:00:06+00:00",
+      "updatedAt": "2026-11-30T11:00:06+00:00",
       "importance": 65,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/orientation-postbac-en-grande-bretagne-les-notes-finales-et-la-lettre-de-motivation-font-la-difference-20261130",
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/11/30/robert-hirsch-historien-le-projet-d-une-coalition-autour-de-jean-luc-melenchon-confirme-une-perte-de-vigilance-a-gauche-sur-l-antisemitisme_6816627_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
-      "summaryInput": "246a24ea92cbc3c2bc33857ad1baeb2f8bc93fc989c32c27b61c6e0a88ca847a",
+      "summaryInput": "9205bfc6714a28e3c4dab71ea6741756c90a5154997d7431b7869eb99a9fe678",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d5913ab333d8f69dd9",
+      "id": "rss-30cac07301181ac824",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
-      "title": "Compromis sur le budget 2027 : \"Il n'y a aucun tabou, si ce n'est l'atteinte d'un déficit à 5% et le principe de stabilité fiscale\", souligne le ministre Mathieu Lefèvre",
+      "topic": "Justice",
+      "title": "Procès en appel de Nicolas Sarkozy dans l'affaire libyenne : \"S'il y a une confirmation de culpabilité, on n'imagine pas une autre peine qu'une décision d'emprisonnement ferme\", estime l'avocat Vincent Brengarth",
       "bullets": [
-        "Francis Letellier : En Espagne, la droite a remporté les élections, et l'extrême droite va revenir au pouvoir 50 ans après la fin du franquisme.",
-        "L'extrême droite est contre le soutien à l'Ukraine.",
-        "Les sénateurs ont voté pour l'abaissement du plafond de l'abattement fiscal des retraités à 1 000 euros contre un peu plus de 4 000 aujourd'hui."
+        "Va-t-il être de nouveau condamné dans l'affaire des soupçons de financement libyen de sa campagne de 2007 ?",
+        "On voit mal quelle peine intermédiaire pourrait s'appliquer, sachant qu'il faut aussi rappeler que, notamment cette association de malfaiteurs, pour laquelle il avait été condamné en première instance, prévoit une peine de 10 ans de prison.",
+        "Rappelons également qu'il n'a pas été condamné pour le restant des qualifications, et notamment pour la qualification de corruption, ce qui veut dire qu'en faisant appel, il a pris la responsabilité aussi de remettre toutes ces qualifications dans le débat."
       ],
-      "publishedAt": "2026-11-30T08:27:41+00:00",
-      "updatedAt": "2026-11-30T08:27:41+00:00",
+      "publishedAt": "2026-11-30T10:37:31+00:00",
+      "updatedAt": "2026-11-30T10:37:31+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-atteinte-d-un-deficit-a-5-et-le-principe-de-stabilite-fiscale-souligne-le-ministre-mathieu-lefevre_8306595.html",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-libyenne-s-il-y-a-une-confirmation-de-culpabilite-on-n-imagine-pas-une-autre-peine-qu-une-decision-d-emprisonnement-ferme-estime-l-avocat-vincent-brengarth_8306754.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "ab6a7fec51ea6dfad5fe61c12acfc0eef163a3fddc3aefba0bef3df8e6e8a92b",
+      "summaryInput": "8c4d3a2247665e4578af05375857fc2c6a1e4b7f5e9bd0446596ab5fdd2d39df",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T09:40:30.725305+00:00",
+      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
       "context": null
-    },
-    {
-      "id": "rss-ad5aad3b79c87c0a95",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes",
-      "bullets": [
-        "La décision de la cour d’appel est attendue pour le 30 novembre au procès en appel de Nicolas Sarkozy sur les soupçons de financement libyen de sa campagne présidentielle de 2007."
-      ],
-      "publishedAt": "2026-11-30T04:51:49+00:00",
-      "updatedAt": "2026-11-30T04:51:49+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0be8dc59a2af0dfb1edfa1588aaf4fba8472c483ff76aa41741f803bf9971272",
-      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1145,7 +1147,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 10
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1169,7 +1171,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 17
     },
     {
       "publisher": "Franceinfo",
@@ -1193,7 +1195,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "publisher": "Le Figaro",
@@ -1211,7 +1213,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
@@ -1241,7 +1243,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "BFM Bourse",
