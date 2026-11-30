@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-30",
-  "preparedAt": "2026-11-30T19:21:07.809647+00:00",
+  "preparedAt": "2026-11-30T21:00:15.859623+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -100,7 +100,7 @@
       ],
       "publishedAt": "2026-11-30T07:30:02+00:00",
       "updatedAt": "2026-11-30T07:30:02+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -112,8 +112,32 @@
       "provenance": "article-extract",
       "summaryInput": "a8ab7a6ec0c356cabbd622333fc456fec65a643d83610c75c8748bd380b38511",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T07:51:29.657636+00:00",
+      "enrichedAt": "2026-11-30T21:00:15.859623+00:00",
       "context": null
+    },
+    {
+      "id": "rss-3b938735ac8aab2dff",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Au Royaume-Uni, les abonnés aux plateformes de streaming pourraient devoir payer la redevance pour financer la BBC",
+      "bullets": [
+        "Selon la presse britannique, le gouvernement travailliste envisage de faire payer la redevance audiovisuelle publique aux utilisateurs de services de streaming, comme Netflix et Amazon Prime, en plus de leurs abonnements."
+      ],
+      "publishedAt": "2026-11-30T19:46:36+00:00",
+      "updatedAt": "2026-11-30T19:46:36+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/30/au-royaume-uni-les-abonnes-aux-plateformes-de-streaming-pourraient-devoir-payer-la-redevance-pour-financer-la-bbc_6816684_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "03908ab560794d845538ce5c3d516f051c5e72da51d5bd0350533fdf74946cd9",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-875b036845881e476d",
@@ -180,7 +204,7 @@
       ],
       "publishedAt": "2026-11-30T08:23:37+00:00",
       "updatedAt": "2026-11-30T08:23:37+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -193,6 +217,33 @@
       "summaryInput": "7933dffd3bb3d8751faf100be1f88339756f586fd2dc1049e3f8e7a57a03806f",
       "detailLevel": "article",
       "enrichedAt": "2026-11-30T09:40:30.725305+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-1bfbacac4606603928",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Des centaines de scientifiques et d'associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\"",
+      "bullets": [
+        "Des centaines de scientifiques et de professionnels de l'alimentation ainsi que 141 associations appellent à faire de l'alimentation \"une priorité politique\" de l'élection présidentielle et dévoilent, lundi 30 novembre, 12 propositions pour faire face à \"une urgence sanitaire, écologique et sociale\".",
+        "Plusieurs associations de protection de l'environnement (France Nature Environnement, Bloom, Les Amis de la Terre, Réseau action climat...) et de lutte contre la pauvreté (Le Secours catholique, Oxfam, Familles rurales...), ainsi que quelque 300 scientifiques, médecins et diététiciens, regrettent \"l'inaction des pouvoirs publics ces dernières années\", alors que \"l'heure est grave\"."
+      ],
+      "publishedAt": "2026-11-30T07:21:52+00:00",
+      "updatedAt": "2026-11-30T07:21:52+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "09c59dac02c0e0dee13da7defc370d3a0c800435d070c34877e31f2fbdb6848f",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T21:00:15.859623+00:00",
       "context": null
     },
     {
@@ -224,27 +275,28 @@
       "context": null
     },
     {
-      "id": "rss-42b38dbd6ff98ce8e8",
+      "id": "rss-8122665a52ddbaf871",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+      "title": "Un rapport remis à la Commission prône une accélération de l’usage de l’IA dans l’industrie ou l’agriculture",
       "bullets": [
-        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
+        "Jim Hagemann Snabe, président du conseil de surveillance de Siemens et rapporteur spécial de la Commission européenne pour le développement de l’intelligence artificielle dans l’industrie, a rendu son rapport lundi 30 novembre.",
+        "Pour lui, il faut aller vite et accepter des révolutions, y compris la fin de l’industrie automobile."
       ],
-      "publishedAt": "2026-11-29T08:30:24+00:00",
-      "updatedAt": "2026-11-29T08:30:24+00:00",
-      "importance": 63,
+      "publishedAt": "2026-11-30T18:45:03+00:00",
+      "updatedAt": "2026-11-30T18:45:03+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/30/un-rapport-remis-a-la-commission-prone-une-acceleration-de-l-usage-de-l-ia-dans-l-industrie-ou-l-agriculture_6816678_3234.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
-      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
+      "summaryInput": "f6ee0c428bd01fbd2245844985272db147b0ddf6e44117232e4330ecae6093f1",
       "detailLevel": "preview"
     },
     {
@@ -274,55 +326,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-30T15:22:03.873294+00:00",
       "context": null
-    },
-    {
-      "id": "rss-661650258d64033f76",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "La pépite française du spatial Wheere se tourne vers les États-Unis pour lever des fonds",
-      "bullets": [
-        "DÉCRYPTAGE - Le PDG de l’inventeur d’une solution de géolocalisation inédite s’installe à San Francisco, au plus proche de l’écosystème spatial et technologique américain."
-      ],
-      "publishedAt": "2026-11-30T13:51:22+00:00",
-      "updatedAt": "2026-11-30T13:51:22+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/la-pepite-francaise-du-spatial-wheere-se-tourne-vers-les-etats-unis-pour-lever-des-fonds-20261130",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "1acac609ee8c5601e22bd42ea0badfdbb997cb0ceb9cda6de97fb201366f80bd",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ea8ebcd2e282aa8104",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
-      "bullets": [
-        "Le Français Julien Sprecher cède 75 % de sa holding Artessence au géant de la beauté haut de gamme espagnol.",
-        "Un secteur en pleine croissance alors qu’aux Etats-Unis, principal débouché mondial, les parfums de niche représentent désormais 20 % des ventes de parfumerie, relève Isabelle Chaperon, chroniqueuse au service Economie…"
-      ],
-      "publishedAt": "2026-11-30T10:15:25+00:00",
-      "updatedAt": "2026-11-30T10:15:25+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e20db62e4dfd11377d4cd22658364b26700e29d8b6a7a133caadfab02c9c6b83",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-fa67c77d1755c9021b",
@@ -419,7 +422,7 @@
       ],
       "publishedAt": "2026-11-28T08:45:00+00:00",
       "updatedAt": "2026-11-28T08:45:00+00:00",
-      "importance": 81,
+      "importance": 80,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -639,31 +642,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-dc0b8ba6c16a27e34a",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Pressenti à la tête de la BCE, Pablo Hernández de Cos va-t-il faire basculer définitivement la zone euro dans une «union de la dette» ?",
-      "bullets": [
-        "ANALYSE - Alors que la dette française ne cesse de s’alourdir, Pablo Hernández de Cos est partisan d’une politique monétaire accommodante.",
-        "Une telle orientation pourrait coûter cher aux épargnants allemands."
-      ],
-      "publishedAt": "2026-11-28T07:30:00+00:00",
-      "updatedAt": "2026-11-28T07:30:00+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/pressenti-a-la-tete-de-la-bce-pablo-hernandez-de-cos-va-t-il-faire-basculer-definitivement-la-zone-euro-dans-une-union-de-la-dette-20261128",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "950236f5c1cf000788a7ab309929f2a53e8cd0048e94b846c44ae69145797365",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-562b89786f7adecbed",
       "revision": 1,
       "category": "world",
@@ -692,28 +670,57 @@
       "context": null
     },
     {
-      "id": "rss-6ad772ba6927472730",
+      "id": "rss-9133ae3df7f24f13b3",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Armée de l’air, FBI, CIA… Aux États-Unis, les cyberattaques s’accumulent contre les secteurs stratégiques",
+      "title": "En Pologne, le président de la République, Karol Nawrocki, met son veto à un assouplissement de la législation sur l’avortement",
       "bullets": [
-        "L’armée de l’air américaine a été victime d’une attaque informatique ciblant sa plateforme «Cloud One», qui centralise des données sensibles."
+        "Les lois défendues par la majorité de centre droit et votées le 20 octobre ont été écartées par Karol Nawrocki, proche du parti nationaliste Droit et justice.",
+        "Elles entérinaient une dépénalisation partielle de l’aide à l’avortement et le rétablissement de l’autorisation de l’IVG en cas d’anomalie fœtale."
       ],
-      "publishedAt": "2026-11-27T23:30:14+00:00",
-      "updatedAt": "2026-11-27T23:30:14+00:00",
-      "importance": 74,
+      "publishedAt": "2026-11-30T15:58:55+00:00",
+      "updatedAt": "2026-11-30T15:58:55+00:00",
+      "importance": 67,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/armee-de-l-air-fbi-cia-aux-etats-unis-les-cyberattaques-s-accumulent-contre-les-secteurs-strategiques-20261128",
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/30/en-pologne-le-president-de-la-republique-karol-nawrocki-met-son-veto-a-un-assouplissement-de-la-legislation-sur-l-avortement_6816650_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
-      "summaryInput": "6b625881b9383a06e9a8d43e4be196620d54f662fca65b718e2c23ecec0f93ce",
+      "summaryInput": "ffea7b0fff3fe8b32bfd9d20f39f270766eadb6a3e4dabf1132478a3ad6717d8",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4d21898b91766721d1",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Quinze salariés français d'un groupe minier international arrêtés en République démocratique du Congo",
+      "bullets": [
+        "Quinze Français travaillant pour une société minière internationale à Kolwezi, en République démocratique du Congo, ont été arrêtés le 9 novembre dernier, confirme lundi 30 novembre une source diplomatique.",
+        "Cette même source indique le ministère des affaires étrangères suit très attentivement la situation de ces ressortissants français.",
+        "L'ambassade de France leur a rendu une visite consulaire le 20 novembre, puis 5 jours plus tard leur a fourni des biens de première nécessité, ajoute cette source, soulignant que le Quai d'Orsay est en contact avec leurs familles."
+      ],
+      "publishedAt": "2026-11-30T15:55:39+00:00",
+      "updatedAt": "2026-11-30T15:55:39+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/quinze-salaries-francais-d-un-groupe-minier-international-arretes-en-republique-democratique-du-congo_8307147.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "4f63e2018fb91db14fdfd4516f7666979432fd4f5dfa113ebb2d3bac81943e8b",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T21:00:15.859623+00:00",
+      "context": null
     },
     {
       "id": "rss-71ee2cd673ab04c76f",
@@ -820,31 +827,36 @@
       "context": null
     },
     {
-      "id": "rss-2a27416ab968438995",
+      "id": "rss-88788ed3ea8b6b41bb",
       "revision": 1,
       "category": "france",
       "topic": "Justice",
-      "title": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
+      "title": "Nicolas Sarkozy condamné en appel à 5 ans de prison ferme",
       "bullets": [
-        "Condamné en appel à cinq ans de prison ferme dans l'affaire du financement libyen de sa campagne présidentielle de 2007, Nicolas Sarkozy a également écopé d'une peine d'interdiction de droit de vote de cinq ans, avec exécution provisoire.",
-        "Concrètement, cela signifie que l'ancien chef de l'Etat ne pourra pas participer aux prochaines échéances électorales françaises, à commencer par l'élection présidentielle de 2027, et ce malgré le dépôt d'un pourvoi en cassation.",
-        "Nicolas Sarkozy a également été condamné à une amende de 100 000 euros et à une interdiction d'exercer toute fonction publique pendant cinq ans."
+        "Nicolas Sarkozy a été condamné ce lundi par la cour d’appel de Paris à une peine de cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne présidentielle 2007, la même peine qu’en première instance.",
+        "Les organisations lycéennes demandent au gouvernement le droit de vote à 16 ans pour l'élection présidentielle",
+        "La plateforme Tidal va supprimer plus de 27 millions de morceaux générés par IA"
       ],
-      "publishedAt": "2026-11-30T16:43:07+00:00",
-      "updatedAt": "2026-11-30T16:43:07+00:00",
+      "publishedAt": "2026-11-30T20:07:00+00:00",
+      "updatedAt": "2026-11-30T20:07:00+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html",
+          "url": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme_8307543.html",
           "access": "public"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme-ira-t-il-en-prison_8307534.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "b5873e74bde9e7f5a13e4af260449a43911ede93991a63f631b22855145a214c",
+      "summaryInput": "a3076a099305a5b123c79191c28eb5b9a4d1791d764698e9ac6afece53b37c88",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
+      "enrichedAt": "2026-11-30T21:00:15.859623+00:00",
       "context": null
     },
     {
@@ -960,7 +972,7 @@
       ],
       "publishedAt": "2026-11-30T07:47:41+00:00",
       "updatedAt": "2026-11-30T07:47:41+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1067,7 +1079,7 @@
       ],
       "publishedAt": "2026-11-30T08:28:21+00:00",
       "updatedAt": "2026-11-30T08:28:21+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1083,31 +1095,31 @@
       "context": null
     },
     {
-      "id": "rss-30cac07301181ac824",
+      "id": "rss-2a27416ab968438995",
       "revision": 1,
       "category": "france",
       "topic": "Justice",
-      "title": "Procès en appel de Nicolas Sarkozy dans l'affaire libyenne : \"S'il y a une confirmation de culpabilité, on n'imagine pas une autre peine qu'une décision d'emprisonnement ferme\", estime l'avocat Vincent Brengarth",
+      "title": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
       "bullets": [
-        "Va-t-il être de nouveau condamné dans l'affaire des soupçons de financement libyen de sa campagne de 2007 ?",
-        "On voit mal quelle peine intermédiaire pourrait s'appliquer, sachant qu'il faut aussi rappeler que, notamment cette association de malfaiteurs, pour laquelle il avait été condamné en première instance, prévoit une peine de 10 ans de prison.",
-        "Rappelons également qu'il n'a pas été condamné pour le restant des qualifications, et notamment pour la qualification de corruption, ce qui veut dire qu'en faisant appel, il a pris la responsabilité aussi de remettre toutes ces qualifications dans le débat."
+        "Condamné en appel à cinq ans de prison ferme dans l'affaire du financement libyen de sa campagne présidentielle de 2007, Nicolas Sarkozy a également écopé d'une peine d'interdiction de droit de vote de cinq ans, avec exécution provisoire.",
+        "Concrètement, cela signifie que l'ancien chef de l'Etat ne pourra pas participer aux prochaines échéances électorales françaises, à commencer par l'élection présidentielle de 2027, et ce malgré le dépôt d'un pourvoi en cassation.",
+        "Nicolas Sarkozy a également été condamné à une amende de 100 000 euros et à une interdiction d'exercer toute fonction publique pendant cinq ans."
       ],
-      "publishedAt": "2026-11-30T10:37:31+00:00",
-      "updatedAt": "2026-11-30T10:37:31+00:00",
+      "publishedAt": "2026-11-30T16:43:07+00:00",
+      "updatedAt": "2026-11-30T16:43:07+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-libyenne-s-il-y-a-une-confirmation-de-culpabilite-on-n-imagine-pas-une-autre-peine-qu-une-decision-d-emprisonnement-ferme-estime-l-avocat-vincent-brengarth_8306754.html",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "8c4d3a2247665e4578af05375857fc2c6a1e4b7f5e9bd0446596ab5fdd2d39df",
+      "summaryInput": "b5873e74bde9e7f5a13e4af260449a43911ede93991a63f631b22855145a214c",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
+      "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
       "context": null
     },
     {
@@ -1121,7 +1133,7 @@
       ],
       "publishedAt": "2026-11-30T08:30:00+00:00",
       "updatedAt": "2026-11-30T08:30:00+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1224,7 +1236,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
