@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-30",
-  "preparedAt": "2026-11-30T09:40:30.725305+00:00",
+  "preparedAt": "2026-11-30T11:22:10.196533+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -35,6 +35,31 @@
       "context": null
     },
     {
+      "id": "rss-f2e964e0cc99ffff33",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«On est obligé de ne pas chauffer tous les jours» : les Français à la peine face à la hausse des prix de l’énergie et l’arrivée du froid",
+      "bullets": [
+        "Avec des prix du gaz et du fioul qui n’ont cessé de grimper ces derniers mois, les factures s’annoncent douloureuses cet hiver.",
+        "Près de neuf Français sur dix (86%) estiment que leurs dépenses énergétiques pèsent lourdement dans leur budget, selon une étude du Médiateur national de l’énergie."
+      ],
+      "publishedAt": "2026-11-30T11:08:36+00:00",
+      "updatedAt": "2026-11-30T11:08:36+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conso/on-sera-oblige-de-ne-pas-chauffer-tous-les-jours-face-a-la-hausse-des-prix-de-l-energie-les-francais-inquiets-a-l-approche-de-l-hiver-20261103",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "bee68ac45723234c73580500d021712806a6addadf164d617634e1c9062741b2",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-8bb7558e277e3739d9",
       "revision": 1,
       "category": "eco",
@@ -58,6 +83,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f203efc5e4e56551ce",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget 2027 : la partie «recettes» adoptée au Sénat",
+      "bullets": [
+        "À 194 voix contre 119, les sénateurs ont donné leur feu vert à cette première partie du budget, qui ambitionne de ramener le déficit à 5% du Produit intérieur brut (PIB) en 2027, moyennant d'importants efforts.",
+        "La partie relative aux dépenses sera examinée à partir de lundi jusqu'à un vote final prévu le 9 décembre.",
+        "Ces discussions à Matignon lui permettront de mesurer le risque inhérent à l’utilisation du 49.3 pour faire passer son budget dans les prochaines semaines."
+      ],
+      "publishedAt": "2026-11-29T17:56:09+00:00",
+      "updatedAt": "2026-11-29T17:56:09+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/budget-2027-la-partie-recettes-adoptee-au-senat-20261129",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "35a7d0887147b2b1b92c8c09bfaf67515a937cdc385cb6afcdd49f97ae51bac5",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
+      "context": null
     },
     {
       "id": "rss-ed3bf5916085369a98",
@@ -85,34 +138,6 @@
       "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
       "detailLevel": "article",
       "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-49e04972ba8697fec2",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Un surcoût de 500 à 800 euros par salarié : 300 grands patrons demandent la suppression d'un article du budget de la Sécu",
-      "bullets": [
-        "Quelque 280 dirigeants d'entreprises françaises demandent, dans une lettre ouverte à Emmanuel Macron, «d'agir» pour que le gouvernement renonce à une mesure du projet de budget de la Sécurité sociale pénalisant, selon eux, le partage de la valeur.",
-        "Ces chefs d'entreprise, représentant plus de 1,1 million de salariés, demandent l'abandon de l'article 7 du projet de loi (PLFSS), dans cette lettre publiée par La Tribune Dimanche ce 29 novembre.",
-        "L'article 7 prévoit de limiter les exonérations de cotisations patronales sur les bas salaires, en incluant dans leur calcul les mesures d'intéressement."
-      ],
-      "publishedAt": "2026-11-29T10:23:25+00:00",
-      "updatedAt": "2026-11-29T10:23:25+00:00",
-      "importance": 72,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/un-surcout-de-500-a-800-euros-par-salarie-300-grands-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-secu-20261129",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "f50ecb8f2487e32138b598024c7bf42389682ebe21df1410a64fc6b51196639c",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T23:58:19.539519+00:00",
       "context": null
     },
     {
@@ -172,6 +197,30 @@
       "context": null
     },
     {
+      "id": "rss-875b036845881e476d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«Est-ce que le pays entre en gérontocratie ?» : en Suisse, le référendum sur le 13e mois de retraite avive les fractures entre générations",
+      "bullets": [
+        "Le gouvernement suisse propose d’augmenter la TVA pour financer un nouvel avantage à destination des retraités. Une mesure rejetée par référendum dimanche 29 novembre. La classe politique et les générations sont divisées."
+      ],
+      "publishedAt": "2026-11-30T10:11:46+00:00",
+      "updatedAt": "2026-11-30T10:11:46+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/economie/est-ce-que-le-pays-entre-en-gerontocratie-le-referendum-sur-le-13e-mois-de-retraite-avive-les-fractures-entre-generations-20261128",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "23d11dd1a19793fc66e24f1de37cc9a48ed1586bab902c4b56b33d8c511a2757",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-5a0cd90693d40991d3",
       "revision": 1,
       "category": "eco",
@@ -228,6 +277,33 @@
       "context": null
     },
     {
+      "id": "rss-1bfbacac4606603928",
+      "revision": 2,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Des centaines de scientifiques et d'associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\"",
+      "bullets": [
+        "Des centaines de scientifiques et de professionnels de l'alimentation ainsi que 141 associations appellent à faire de l'alimentation \"une priorité politique\" de l'élection présidentielle et dévoilent, lundi 30 novembre, 12 propositions pour faire face à \"une urgence sanitaire, écologique et sociale\".",
+        "Plusieurs associations de protection de l'environnement (France Nature Environnement, Bloom, Les Amis de la Terre, Réseau action climat...) et de lutte contre la pauvreté (Le Secours catholique, Oxfam, Familles rurales...), ainsi que quelque 300 scientifiques, médecins et diététiciens, regrettent \"l'inaction des pouvoirs publics ces dernières années\", alors que \"l'heure est grave\"."
+      ],
+      "publishedAt": "2026-11-30T07:21:52+00:00",
+      "updatedAt": "2026-11-30T07:21:52+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "09c59dac02c0e0dee13da7defc370d3a0c800435d070c34877e31f2fbdb6848f",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
+      "context": null
+    },
+    {
       "id": "rss-698d329898d44a14f9",
       "revision": 1,
       "category": "eco",
@@ -254,83 +330,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-30T07:51:29.657636+00:00",
       "context": null
-    },
-    {
-      "id": "rss-892f8547b8c1bcfb76",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Le chômage concerne presque tous les Français à un moment de leur vie, révèle une étude de l'Unedic fondée sur une classe d'âge",
-      "bullets": [
-        "Pour obtenir ce chiffre, l'Unedic, qui pilote et gère l'Assurance chômage pour le compte des salariés et des employeurs, a collecté les données des Français nés en 1978, qui ont 48 ans aujourd'hui, dans le fichier national des allocataires.",
-        "On constate donc que la proportion de Français concernés augmente très fortement avant 30 ans, puis se tasse progressivement, selon cette étude.",
-        "Quant à la durée de cette période de chômage, six personnes sur dix ont été inscrites plus d'un an en cumulé, en continu ou non, parmi la classe d’âge 1978, selon l'Unedic."
-      ],
-      "publishedAt": "2026-11-30T05:23:59+00:00",
-      "updatedAt": "2026-11-30T05:23:59+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/chomage/le-chomage-concerne-presque-tous-les-francais-a-un-moment-de-leur-vie-revele-une-etude-de-l-unedic-fondee-sur-une-classe-d-age_8306406.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "599f239e9c857f3fbc464318fecbc13f5e765c3a83d28a675fb616c903d192cd",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T09:40:30.725305+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-42b38dbd6ff98ce8e8",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
-      "bullets": [
-        "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires."
-      ],
-      "publishedAt": "2026-11-29T08:30:24+00:00",
-      "updatedAt": "2026-11-29T08:30:24+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "50d0d576485c62ea98796a2720d53a130d2d91247407d4af9004071030aa6014",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-82a010ceae8098fda4",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur",
-      "bullets": [
-        "REPORTAGE - À l’heure du réarmement proclamé par Emmanuel Macron, l’avenir de cet acteur stratégique est menacé.",
-        "Que fait le gouvernement, toujours si prompt à défendre par la parole la souveraineté de la France ?"
-      ],
-      "publishedAt": "2026-11-29T07:00:00+00:00",
-      "updatedAt": "2026-11-29T07:00:00+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/a-tarbes-la-derniere-forge-francaise-des-obus-du-canon-caesar-en-quete-d-un-sauveur-20261129",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "fac3c6af52007f10caa336e92f6a4a291bdca6a44d5c0701aadf2bd428bea145",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-3e90f7096a99d0669f",
@@ -593,30 +592,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-376b6f8ca98e7d4622",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Elections législatives en Espagne : le projet du parti Vox, entre « remigration », priorité nationale et déréglementation",
-      "bullets": [
-        "Déjà membre de quatre gouvernements régionaux aux côtés des conservateurs du Parti populaire, la formation d’extrême droite menée par Santiago Abascal espère sceller une alliance similaire à l’échelle nationale, à la suite du scrutin du dimanche 29 novembre."
-      ],
-      "publishedAt": "2026-11-29T19:00:02+00:00",
-      "updatedAt": "2026-11-29T19:00:02+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-legislatives-en-espagne-le-projet-du-parti-vox-entre-remigration-priorite-nationale-et-dereglementation_6816380_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ad555d42be0d613f6ecd5c0e050bebaaef1c5d4f7ac4aded752f93de39edc1ba",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-1d659c315882f05ffe",
       "revision": 1,
       "category": "world",
@@ -663,6 +638,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "6b625881b9383a06e9a8d43e4be196620d54f662fca65b718e2c23ecec0f93ce",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-159a38a04a3a817ccd",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L'ancien président philippin Rodrigo Duterte plaide non coupable à l'ouverture de son procès pour crimes contre l'humanité devant la Cour pénale internationale",
+      "bullets": [
+        "D'après la cour, des centaines de personnes ont été tuées durant le mandat de Rodrigo Duterte en tant que maire de Davao, une des principales villes des Philippines, et des milliers d'autres ont perdu la vie après son accession à la présidence.",
+        "Son état de santé en questionSon procès, qui se concentre sur 84 meurtres et deux tentatives de meurtres, durera des mois, voire des années.",
+        "L'accusation mène une course contre la montre pour obtenir la condamnation de l'octogénaire à la santé fragile."
+      ],
+      "publishedAt": "2026-11-30T10:16:13+00:00",
+      "updatedAt": "2026-11-30T10:16:13+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/asie/l-ancien-president-philippin-rodrigo-duterte-plaide-non-coupable-a-l-ouverture-de-son-proces-pour-crimes-contre-l-humanite-devant-la-cour-penale-internationale_8306697.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "39a7ab94ac54aa686c382cf895cd69de7126241975343ecb95cd62dcb1db602f",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
+      "context": null
     },
     {
       "id": "rss-187b17771a2dd944ba",
@@ -715,28 +718,27 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-05f028f69bfe8b248f",
+      "id": "rss-71ee2cd673ab04c76f",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti",
+      "title": "Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »",
       "bullets": [
-        "Le président du Rassemblement national commence une visite de cinq jours, du 30 novembre au 4 décembre, à la Martinique puis à la Guadeloupe, afin d’y faire campagne pour Marine Le Pen.",
-        "Si localement le tabou du vote RN est levé, les sympathies pour le parti d’extrême droite sont encore…"
+        "Le premier secrétaire du PS doit être reçu lundi soir, avec les présidents des groupes socialistes à l’Assemblée nationale et au Sénat, par le premier ministre. « Je lui demanderais de la justice fiscale », a dit Olivier Faure, questionnant toutefois la volonté réelle du gouvernement à négocier."
       ],
-      "publishedAt": "2026-11-30T04:30:02+00:00",
-      "updatedAt": "2026-11-30T04:30:02+00:00",
-      "importance": 77,
+      "publishedAt": "2026-11-30T10:46:24+00:00",
+      "updatedAt": "2026-11-30T10:46:24+00:00",
+      "importance": 85,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
-      "summaryInput": "c711d63ec22d6ff15c3c56a0ff59951434fee936ab3c0454d30c0eb9a2371e40",
+      "summaryInput": "33bc98051b75905e937a2b0ce20e21e3a8f61c86e7edaf7bdefa92245d668c74",
       "detailLevel": "preview"
     },
     {
@@ -775,7 +777,7 @@
       ],
       "publishedAt": "2026-11-29T21:54:08+00:00",
       "updatedAt": "2026-11-29T21:54:08+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -817,54 +819,59 @@
       "context": null
     },
     {
-      "id": "rss-ad5aad3b79c87c0a95",
+      "id": "rss-30cac07301181ac824",
       "revision": 1,
       "category": "france",
       "topic": "Justice",
-      "title": "Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes",
+      "title": "Procès en appel de Nicolas Sarkozy dans l'affaire libyenne : \"S'il y a une confirmation de culpabilité, on n'imagine pas une autre peine qu'une décision d'emprisonnement ferme\", estime l'avocat Vincent Brengarth",
       "bullets": [
-        "La décision de la cour d’appel est attendue pour le 30 novembre au procès en appel de Nicolas Sarkozy sur les soupçons de financement libyen de sa campagne présidentielle de 2007."
+        "Va-t-il être de nouveau condamné dans l'affaire des soupçons de financement libyen de sa campagne de 2007 ?",
+        "On voit mal quelle peine intermédiaire pourrait s'appliquer, sachant qu'il faut aussi rappeler que, notamment cette association de malfaiteurs, pour laquelle il avait été condamné en première instance, prévoit une peine de 10 ans de prison.",
+        "Rappelons également qu'il n'a pas été condamné pour le restant des qualifications, et notamment pour la qualification de corruption, ce qui veut dire qu'en faisant appel, il a pris la responsabilité aussi de remettre toutes ces qualifications dans le débat."
       ],
-      "publishedAt": "2026-11-30T04:51:49+00:00",
-      "updatedAt": "2026-11-30T04:51:49+00:00",
+      "publishedAt": "2026-11-30T10:37:31+00:00",
+      "updatedAt": "2026-11-30T10:37:31+00:00",
       "importance": 65,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0be8dc59a2af0dfb1edfa1588aaf4fba8472c483ff76aa41741f803bf9971272",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-d89e9211058d7a526c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
-      "bullets": [
-        "L'interdiction de vente et d'utilisation de mortiers d'artifice a été prolongée jusqu'au 12 décembre inclus pour \"prévenir les risques de troubles graves à l'ordre public lors des blocages\" dans le cadre du mouvement de contestation lycéen et étudiant, a annoncé le gouvernement, samedi 28 novembre, dans un communiqué.",
-        "L'interdiction temporaire concerne les artifices de catégories F2 et F3, accessibles dès 18 ans, comme \"les fusées et les chandelles romaines\" et \"les pétards à mèche et à forte détonation\", selon le décret paru le 15 novembre."
-      ],
-      "publishedAt": "2026-11-28T19:09:02+00:00",
-      "updatedAt": "2026-11-28T19:09:02+00:00",
-      "importance": 62,
-      "sources": [
-        {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-libyenne-s-il-y-a-une-confirmation-de-culpabilite-on-n-imagine-pas-une-autre-peine-qu-une-decision-d-emprisonnement-ferme-estime-l-avocat-vincent-brengarth_8306754.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "ee2b084f492e71e5e404a29e144efb18dcba63c9c6847dbea1bd12b0f207f6ea",
+      "summaryInput": "8c4d3a2247665e4578af05375857fc2c6a1e4b7f5e9bd0446596ab5fdd2d39df",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
+      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-d479e8c72363a7e8c4",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "La Marine nationale a intercepté plus d'une tonne d'amphétamines au large de Mayotte",
+      "bullets": [
+        "La Marine nationale a arraisonné le 20 novembre dans les eaux françaises au large de Mayotte une embarcation transportant plus d'une tonne d'amphétamines, a annoncé la police nationale dimanche 29 novembre sur X.",
+        "Mercredi, la procureure anticriminalité organisée annonçait qu'un navire de la Marine avait intercepté le 17 novembre dans l'océan Atlantique un semi-submersible \"suspecté de se livrer au trafic de stupéfiants\".",
+        "Cette saisie portait alors à plus de 15 tonnes le poids des drogues saisies depuis le début de l'année par les forces armées françaises dans le Pacifique."
+      ],
+      "publishedAt": "2026-11-29T13:03:35+00:00",
+      "updatedAt": "2026-11-29T13:03:35+00:00",
+      "importance": 58,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/drogue/la-marine-nationale-a-intercepte-plus-d-une-tonne-d-amphetamines-au-large-de-mayotte_8305764.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "68b56413a0ec8b5d16ceaa6e6edd8b7a057c9b0c9d9ab0d1eee15c43c8db81e5",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T11:22:10.196533+00:00",
       "context": null
     },
     {
@@ -892,6 +899,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-05f028f69bfe8b248f",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti",
+      "bullets": [
+        "Le président du Rassemblement national commence une visite de cinq jours, du 30 novembre au 4 décembre, à la Martinique puis à la Guadeloupe, afin d’y faire campagne pour Marine Le Pen.",
+        "Si localement le tabou du vote RN est levé, les sympathies pour le parti d’extrême droite sont encore…"
+      ],
+      "publishedAt": "2026-11-30T04:30:02+00:00",
+      "updatedAt": "2026-11-30T04:30:02+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c711d63ec22d6ff15c3c56a0ff59951434fee936ab3c0454d30c0eb9a2371e40",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-d8150df82b9885a56f",
       "revision": 1,
       "category": "france",
@@ -913,30 +945,6 @@
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
       "summaryInput": "9f5e8bcfaebb613143a63e3f2a8a2c3e4879ae45f95cde096f6d7bb7cdccfa86",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-d8c67ff97ed9844a0f",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
-      "bullets": [
-        "Les positions des candidats Marine Le Pen et Jean-Luc Mélenchon ne sont guère rassurantes pour Kiev, relève la chercheuse ukrainienne, dans une tribune au « Monde ». qui rappelle au futur chef de l’Etat que le dossier ukrainien représente un défi existentiel pour la sécurité européenne."
-      ],
-      "publishedAt": "2026-11-29T11:00:14+00:00",
-      "updatedAt": "2026-11-29T11:00:14+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f66a01b091858646024f99e95c17c79a20417f76cbcd28917efc6ab16772fa5d",
       "detailLevel": "preview"
     },
     {
@@ -1040,32 +1048,28 @@
       "context": null
     },
     {
-      "id": "rss-1bfbacac4606603928",
+      "id": "rss-ad5aad3b79c87c0a95",
       "revision": 1,
       "category": "france",
-      "topic": "Santé",
-      "title": "Des centaines de scientifiques et d'associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\"",
+      "topic": "Justice",
+      "title": "Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes",
       "bullets": [
-        "Et si le contenu de notre assiette pesait sur notre bulletin de vote ?",
-        "\"Progression des maladies chroniques et des cancers, contamination croissante de l'eau, des sols et de notre alimentation par les pesticides, les PFAS ou encore le cadmium, insécurité alimentaire pour près de 8 millions de personnes\", égrènent-ils dans un communiqué.",
-        "Nutriscore obligatoireParmi ces 12 propositions figurent \"l'encadrement des marges des distributeurs et des industriels sur les produits sains et durables\" et l'obligation de proposer \"100 produits sains à prix coûtant dans l'ensemble des supermarchés en France\"."
+        "La décision de la cour d’appel est attendue pour le 30 novembre au procès en appel de Nicolas Sarkozy sur les soupçons de financement libyen de sa campagne présidentielle de 2007."
       ],
-      "publishedAt": "2026-11-30T07:21:52+00:00",
-      "updatedAt": "2026-11-30T07:21:52+00:00",
+      "publishedAt": "2026-11-30T04:51:49+00:00",
+      "updatedAt": "2026-11-30T04:51:49+00:00",
       "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "e2e1ebea9ad15b7ee8708b5e501ce4de3b6dc99e67e0c11e2db6c3c0ec779d2c",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-30T07:51:29.657636+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "0be8dc59a2af0dfb1edfa1588aaf4fba8472c483ff76aa41741f803bf9971272",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-bdaadecd0226967657",
@@ -1129,7 +1133,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 9
+      "candidates": 10
     },
     {
       "publisher": "Franceinfo",
@@ -1141,7 +1145,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1153,7 +1157,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 14
     },
     {
       "publisher": "Franceinfo",
@@ -1177,7 +1181,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 7
+      "candidates": 11
     },
     {
       "publisher": "Le Figaro",
@@ -1195,7 +1199,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
@@ -1207,7 +1211,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Le Monde",
@@ -1219,7 +1223,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 20
     },
     {
       "publisher": "Le Monde",
@@ -1231,7 +1235,7 @@
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 29
+      "candidates": 28
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
