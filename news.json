@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-11-30",
-  "preparedAt": "2026-11-30T03:18:03.541795+00:00",
+  "preparedAt": "2026-11-30T05:27:58.541088+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -35,31 +35,6 @@
       "context": null
     },
     {
-      "id": "rss-8bb7558e277e3739d9",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-      "bullets": [
-        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
-        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
-      ],
-      "publishedAt": "2026-11-29T04:00:09+00:00",
-      "updatedAt": "2026-11-29T04:00:09+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-0582d7271084006ca0",
       "revision": 1,
       "category": "eco",
@@ -84,32 +59,29 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ed3bf5916085369a98",
+      "id": "rss-8bb7558e277e3739d9",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
       "bullets": [
-        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
-        "Dans nos exploitations, les coûts de production ont flambé.",
-        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+        "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est.",
+        "Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington."
       ],
-      "publishedAt": "2026-11-29T14:48:54+00:00",
-      "updatedAt": "2026-11-29T14:48:54+00:00",
-      "importance": 76,
+      "publishedAt": "2026-11-29T04:00:09+00:00",
+      "updatedAt": "2026-11-29T04:00:09+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
-      "provenance": "article-extract",
-      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
-      "detailLevel": "article",
-      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "0316f122814a69848b9b2ea2aa91b4b62903de43fc1e192f4d8fd47dc731a233",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-830856b63663a72216",
@@ -324,6 +296,34 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-892f8547b8c1bcfb76",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le chômage concerne presque tous les Français à un moment de leur vie, révèle une étude de l'Unedic fondée sur une classe d'âge",
+      "bullets": [
+        "Pour obtenir ce chiffre, l'Unedic, qui pilote et gère l'Assurance chômage pour le compte des salariés et des employeurs, a collecté les données des Français nés en 1978, qui ont 48 ans aujourd'hui, dans le fichier national des allocataires.",
+        "On constate donc que la proportion de Français concernés augmente très fortement avant 30 ans, puis se tasse progressivement, selon cette étude.",
+        "Quant à la durée de cette période de chômage, six personnes sur dix ont été inscrites plus d'un an en cumulé, en continu ou non, parmi la classe d’âge 1978, selon l'Unedic."
+      ],
+      "publishedAt": "2026-11-30T05:23:59+00:00",
+      "updatedAt": "2026-11-30T05:23:59+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/emploi/chomage/le-chomage-concerne-presque-tous-les-francais-a-un-moment-de-leur-vie-revele-une-etude-de-l-unedic-fondee-sur-une-classe-d-age_8306406.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "599f239e9c857f3fbc464318fecbc13f5e765c3a83d28a675fb616c903d192cd",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
+      "context": null
+    },
+    {
       "id": "rss-5933e3906e3f32a033",
       "revision": 1,
       "category": "markets",
@@ -363,7 +363,7 @@
       ],
       "publishedAt": "2026-11-27T17:03:15+00:00",
       "updatedAt": "2026-11-27T17:03:15+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -407,6 +407,30 @@
       "context": null
     },
     {
+      "id": "rss-d6f90710c93ae9056d",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Cour pénale internationale : les Etats membres tentent de s’unir pour contrer les sanctions américaines",
+      "bullets": [
+        "Dans quatre mois, les Etats-Unis pourraient activer les sanctions prises contre la CPI en octobre. Réunis cette semaine à La Haye pour leur assemblée annuelle, les 125 Etats membres de l’institution internationale doivent décider de la réponse face à Washington. Donald Trump veut la « démanteler »."
+      ],
+      "publishedAt": "2026-11-30T04:15:06+00:00",
+      "updatedAt": "2026-11-30T04:15:06+00:00",
+      "importance": 97,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/30/cour-penale-internationale-les-125-pays-signataires-se-reunissent-pour-tenter-de-sauver-l-institution_6816586_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "19a882bc2768090f1ce262b4f190ce1aba325ce3d20a9286eb750f3c15c8738f",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-415e1834f3effb4a13",
       "revision": 1,
       "category": "world",
@@ -417,7 +441,7 @@
       ],
       "publishedAt": "2026-11-29T17:00:13+00:00",
       "updatedAt": "2026-11-29T17:00:13+00:00",
-      "importance": 87,
+      "importance": 86,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -428,55 +452,6 @@
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
       "summaryInput": "fc67d55f23a3544ad0c9c4b0fd973a97120390929cad09104420c7bd71345604",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-96304d99c27744253f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Turquie, des milliers de personnes manifestent à Istanbul pour dénoncer la pauvreté et la corruption",
-      "bullets": [
-        "Le gouvernement et le parti islamo-conservateur au pouvoir (AKP) sont fragilisés par un vaste scandale boursier qui a relancé le débat sur l’impunité des élites.",
-        "Le pouvoir se voit aussi reprocher une inflation autour des 30 %."
-      ],
-      "publishedAt": "2026-11-29T16:02:34+00:00",
-      "updatedAt": "2026-11-29T16:02:34+00:00",
-      "importance": 87,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/29/en-turquie-des-milliers-de-personnes-manifestent-a-istanbul-pour-denoncer-la-pauvrete-et-la-corruption_6816362_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "6482e1aeca07a9faeed97d03ecbcfdb450cd077e96377097c83e46590e09ed38",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-abae5ee55f0ab6215b",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Philippines : le procès de l’ex-président Rodrigo Duterte s’ouvre devant la CPI",
-      "bullets": [
-        "L’ancien chef d’Etat est jugé à partir de lundi par la Cour pénale internationale pour trois crimes contre l’humanité liés à des meurtres commis entre 2011 et 2019. Sa guerre contre le trafic de drogue a fait des milliers de victimes. Les juges ont rejeté les demandes de libération provisoire…"
-      ],
-      "publishedAt": "2026-11-29T14:00:08+00:00",
-      "updatedAt": "2026-11-29T14:00:08+00:00",
-      "importance": 86,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "096109228bb9ab09698cf9609fe9d76ff4ab3fad3aabee1da6e6cce0b6512a88",
       "detailLevel": "preview"
     },
     {
@@ -503,6 +478,62 @@
       "provenance": "rss-excerpt",
       "summaryInput": "6f0fac082ebbeb160942b2ce27f65fccdf639704501c5e99abfac19b91800eb6",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-2e7bae6298ce433d36",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Soudan : Khartoum, une capitale dévastée",
+      "bullets": [
+        "À l'échelle du pays, le conflit a déjà fait 150 000 morts et forcé environ 14 millions de personnes à fuir leur foyer.",
+        "La plateforme Tidal va supprimer plus de 27 millions de morceaux générés par IA",
+        "Mike Love, cofondateur des Beach Boys, est mort à 85 ans"
+      ],
+      "publishedAt": "2026-11-30T05:00:04+00:00",
+      "updatedAt": "2026-11-30T05:00:04+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/soudan-khartoum-une-capitale-devastee_8302848.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "b6e005e75692ecfc8f5c9f3261993455d90979a5a214eced1bb6a512990ecc69",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-2b925456fd157b92dd",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "La facture de gaz s'alourdit encore en décembre, nouvelle conséquence de la guerre au Moyen-Orient et d'une bataille pour s'approvisionner avant l'hiver",
+      "bullets": [
+        "Comme annoncé début novembre, le prix de référence du gaz augmente de 5,8% mardi 1er décembre pour les six millions de foyers dont les offres sont indexées sur ce tarif.",
+        "Les pays asiatiques, très dépendants du gaz qatarien, ont sécurisé leur approvisionnement en se fournissant notamment aux Etats-Unis, où les Européens achètent 25% de leur gaz.",
+        "Le cours du contrat à terme du TTF néerlandais, considéré comme le prix de référence du gaz en Europe, tourne autour de 80 à 90 euros le MWh, contre 32 euros avant le début du conflit au Moyen-Orient."
+      ],
+      "publishedAt": "2026-11-30T04:58:31+00:00",
+      "updatedAt": "2026-11-30T04:58:31+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/energie/la-facture-de-gaz-s-alourdit-encore-en-decembre-nouvelle-consequence-de-la-guerre-au-moyen-orient-et-d-une-bataille-pour-s-approvisionner-avant-l-hiver_8301480.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "article-extract",
+      "summaryInput": "7e2d3a40cfb089fc1faef3c20e5194ad0e597588d0bec8efe1822d7d7178f845",
+      "detailLevel": "article",
+      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
+      "context": null
     },
     {
       "id": "rss-945a41dc3397485477",
@@ -589,7 +620,7 @@
       ],
       "publishedAt": "2026-11-29T16:28:37+00:00",
       "updatedAt": "2026-11-29T16:28:37+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -629,31 +660,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-29T23:58:19.539519+00:00",
       "context": null
-    },
-    {
-      "id": "rss-76141c3901086e12e5",
-      "revision": 4,
-      "category": "world",
-      "topic": "Politique",
-      "title": "Jean-Luc Mélenchon et la Chine, un « partenaire magnifique » et un allié potentiel pour LFI",
-      "bullets": [
-        "Pour le candidat « insoumis » à l’élection présidentielle, Pékin occupe une place de choix dans sa diplomatie « non alignée ».",
-        "A l’approche du scrutin, le mouvement multiplie les signaux à son égard et Jean-Luc Mélenchon vante une « relation très profitable » entre les deux pays."
-      ],
-      "publishedAt": "2026-11-29T04:30:09+00:00",
-      "updatedAt": "2026-11-29T04:30:09+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "73c271b4937d28496f41c44eda727404622d46f1441839beacbc750913716f3c",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-6ad772ba6927472730",
@@ -715,7 +721,7 @@
       ],
       "publishedAt": "2026-11-29T16:30:06+00:00",
       "updatedAt": "2026-11-29T16:30:06+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -777,55 +783,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-06161ef14794bb635b",
+      "id": "rss-ed3bf5916085369a98",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Cinquante organisations présentent 60 mesures pour refonder la protection sociale dans le cadre de la campagne présidentielle",
+      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
       "bullets": [
-        "De la revalorisation des soignants à la création d'une délégation interministérielle à la prévention, cinquante organisations (Mutualité Française, CFDT, Unsa...) ont présenté, jeudi 26 novembre, 60 mesures pour \"refonder le modèle social\", qu'elles soumettront aux candidats à l'élection présidentielle.",
-        "\"Un point de CSG est égal à 17,9 milliards d'euros en 2025\", souligne leur plaidoyer.",
-        "Sur l'accès aux soins, elles appellent à développer dans certains territoires des cabinets mobiles de type médico-bus, des maisons et centres de santé, et à créer des \"antennes\" rattachées aux Samu-SAS pour prodiguer des soins de premier recours."
+        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
+        "Dans nos exploitations, les coûts de production ont flambé.",
+        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
       ],
-      "publishedAt": "2026-11-26T23:03:14+00:00",
-      "updatedAt": "2026-11-26T23:03:14+00:00",
-      "importance": 59,
+      "publishedAt": "2026-11-29T14:48:54+00:00",
+      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/cinquante-organisations-presentent-60-mesures-pour-refonder-la-protection-sociale-dans-le-cadre-de-la-campagne-presidentielle_8302125.html",
+          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "article-extract",
-      "summaryInput": "e1b699a1f9c0ca7d2bec5cc7dc43d7cd884525da38d927a038332743502d08b1",
+      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T03:18:03.541795+00:00",
+      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
       "context": null
     },
     {
-      "id": "rss-63defd82e3b7de0527",
+      "id": "rss-ad5aad3b79c87c0a95",
       "revision": 1,
       "category": "france",
       "topic": "Justice",
-      "title": "Affaires Al-Khelaïfi : la fuite judiciaire au sommet de l’Etat qui intrigue la justice",
+      "title": "Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes",
       "bullets": [
-        "Plusieurs ministères, dont celui de Gérald Darmanin, ont été mis au courant, par un haut fonctionnaire du Quai d’Orsay, en octobre 2017, d’une réquisition judiciaire du Parquet national financier et de l’existence d’une enquête judiciaire, jusqu’ici tenue secrète, au sujet du président du PSG."
+        "La décision de la cour d’appel est attendue pour le 30 novembre au procès en appel de Nicolas Sarkozy sur les soupçons de financement libyen de sa campagne présidentielle de 2007."
       ],
-      "publishedAt": "2026-11-28T16:00:04+00:00",
-      "updatedAt": "2026-11-28T16:00:04+00:00",
+      "publishedAt": "2026-11-30T04:51:49+00:00",
+      "updatedAt": "2026-11-30T04:51:49+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/28/affaires-al-khelaifi-la-fuite-judiciaire-au-sommet-de-l-etat-qui-intrigue-la-justice_6816125_3224.html",
+          "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
-      "summaryInput": "56dbc5dfc6f311d500692961acc89478f92c6ee01c2ce74831f6428105cdfec1",
+      "summaryInput": "0be8dc59a2af0dfb1edfa1588aaf4fba8472c483ff76aa41741f803bf9971272",
       "detailLevel": "preview"
     },
     {
@@ -841,7 +847,7 @@
       ],
       "publishedAt": "2026-11-28T17:04:32+00:00",
       "updatedAt": "2026-11-28T17:04:32+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -867,7 +873,7 @@
       ],
       "publishedAt": "2026-11-29T05:00:51+00:00",
       "updatedAt": "2026-11-29T05:00:51+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -905,27 +911,27 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-7b7ef65cc545e234fe",
+      "id": "rss-46115abc02f5201a5b",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
+      "title": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
       "bullets": [
-        "Remaniant la copie du gouvernement, les sénateurs se sont notamment opposés à l’une des mesures les plus décriées par les élus locaux : la réduction de près de 2,1 milliards d’euros du fonds de compensation pour la TVA, principal soutien de l’Etat à l’investissement des collectivités."
+        "Cent quarante associations de solidarité, de santé, de défense des consommateurs, de l’environnement et de l’agriculture, épaulées par 300 chercheurs et experts, publient, lundi 30 novembre, un manifeste portant des propositions axées autour de la santé, de la justice sociale et de la protection de l’environnement."
       ],
-      "publishedAt": "2026-11-28T23:59:57+00:00",
-      "updatedAt": "2026-11-28T23:59:57+00:00",
-      "importance": 75,
+      "publishedAt": "2026-11-30T04:00:12+00:00",
+      "updatedAt": "2026-11-30T04:00:12+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
+          "url": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
-      "summaryInput": "3200d5b0a9654dfce72fa3abc3f637adbb16194aaa8098e4d3e25291f6d641e2",
+      "summaryInput": "03cf4bc401a28688851b4ced834698ded243bbe831d90f8511f9df154961f4a6",
       "detailLevel": "preview"
     },
     {
@@ -939,7 +945,7 @@
       ],
       "publishedAt": "2026-11-27T16:21:58+00:00",
       "updatedAt": "2026-11-27T16:21:58+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1027,6 +1033,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-63defd82e3b7de0527",
+      "revision": 1,
+      "category": "france",
+      "topic": "Justice",
+      "title": "Affaires Al-Khelaïfi : la fuite judiciaire au sommet de l’Etat qui intrigue la justice",
+      "bullets": [
+        "Plusieurs ministères, dont celui de Gérald Darmanin, ont été mis au courant, par un haut fonctionnaire du Quai d’Orsay, en octobre 2017, d’une réquisition judiciaire du Parquet national financier et de l’existence d’une enquête judiciaire, jusqu’ici tenue secrète, au sujet du président du PSG."
+      ],
+      "publishedAt": "2026-11-28T16:00:04+00:00",
+      "updatedAt": "2026-11-28T16:00:04+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/28/affaires-al-khelaifi-la-fuite-judiciaire-au-sommet-de-l-etat-qui-intrigue-la-justice_6816125_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-11-30",
+      "provenance": "rss-excerpt",
+      "summaryInput": "56dbc5dfc6f311d500692961acc89478f92c6ee01c2ce74831f6428105cdfec1",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-c843af16e01f9fa4c1",
       "revision": 1,
       "category": "france",
@@ -1038,7 +1068,7 @@
       ],
       "publishedAt": "2026-11-29T05:00:26+00:00",
       "updatedAt": "2026-11-29T05:00:26+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1049,30 +1079,6 @@
       "verifiedAt": "2026-11-30",
       "provenance": "rss-excerpt",
       "summaryInput": "8e02496dae7bfeb575ef96c3110f55c684ccbff3dc0b1776725bafa301093ce1",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-3666007f8948043f7b",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "La vie brisée des victimes de balles perdues, drame collatéral des fusillades du narcotrafic",
-      "bullets": [
-        "La multiplication de fusillades et l’emploi d’armes de guerre, souvent liés au narcotrafic, ont conduit à une hausse des victimes indirectes de tirs d’armes à feu. Celles qui survivent voient leur existence bouleversée par des séquelles physiques et psychologiques. Avec, parfois, une certaine défiance à leur égard liée aux circonstances…"
-      ],
-      "publishedAt": "2026-11-28T05:00:20+00:00",
-      "updatedAt": "2026-11-28T05:00:20+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/28/derriere-les-morts-en-cascade-et-les-blesses-graves-la-balle-perdue-repand-son-parfum-de-suspicion_6816068_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-11-30",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c6695ab05ddd08dde9253c70102b800f417dca190314007a8a84df0db72bf757",
       "detailLevel": "preview"
     },
     {
@@ -1099,7 +1105,7 @@
       "provenance": "article-extract",
       "summaryInput": "ee2b084f492e71e5e404a29e144efb18dcba63c9c6847dbea1bd12b0f207f6ea",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-29T15:58:21.638454+00:00",
+      "enrichedAt": "2026-11-30T05:27:58.541088+00:00",
       "context": null
     }
   ],
@@ -1114,7 +1120,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1138,7 +1144,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1174,7 +1180,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/culture/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
@@ -1204,13 +1210,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "BFM Bourse",
