@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-01",
-  "preparedAt": "2026-12-01T16:16:19.283555+00:00",
+  "preparedAt": "2026-12-01T18:16:50.497594+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -91,46 +91,94 @@
       "context": null
     },
     {
-      "id": "rss-1ce2c141fc85e47758",
+      "id": "rss-136c55b739bc8a4ac9",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "A Montréal, une polémique à base de pâtes au fromage enflamme les débats sur les finances de la ville",
+      "title": "Victime d’une cyberattaque, l’AFP ne rouvrira pas l’une de ses principales plateformes avant le 7 décembre",
       "bullets": [
-        "A Montréal (Canada), des centaines de personnes ont manifesté jeudi 26 novembre aux abords de l'hôtel de ville en brandissant des paquets de cette préparation de pâtes au fromage très répandue en Amérique du Nord.",
-        "La maire comparée à Marie-AntoinettePour y remédier, elle annonce une augmentation des taxes municipales, de 9,8% en moyenne l’an prochain.",
-        "Soraya Martinez Ferrada a aussi annoncé, le lendemain, que la hausse des taxes foncières serait finalement revue à la baisse, à 6,5 %."
+        "L’Agence France-Presse travaille à la sécurisation de la plateforme de diffusion de dépêches et d’images AFP Forum, qui a subi une intrusion hostile dans la nuit du 26 au 27 novembre.",
+        "Le flux des dépêches est par ailleurs ralenti depuis lundi par un mouvement de grève."
       ],
-      "publishedAt": "2026-12-01T16:10:04+00:00",
-      "updatedAt": "2026-12-01T16:10:04+00:00",
+      "publishedAt": "2026-12-01T16:15:03+00:00",
+      "updatedAt": "2026-12-01T16:15:03+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/victime-d-une-cyberattaque-l-afp-ne-rouvrira-pas-l-une-de-ses-principales-plateformes-avant-le-7-decembre_6817246_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "8c7231600fdded321e61c39b28a5a88557d0ebd013c9290f8593307363ab51e4",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-38282152351858c268",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Lutte contre les drones : la France veut protéger ses sites sensibles d’ici à 2030",
+      "bullets": [
+        "Face à la sophistication croissante des drones, la France mise sur l’innovation et la formation pour bâtir un écosystème antidrones national à la hauteur des nouveaux défis sécuritaires."
+      ],
+      "publishedAt": "2026-12-01T09:54:06+00:00",
+      "updatedAt": "2026-12-01T09:54:06+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/lutte-contre-les-drones-la-france-veut-proteger-ses-sites-sensibles-d-ici-a-2030_6817172_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "50c7c4677b9d8f3ee7a88338afdae6364c9dfd463c73935708638f9e280766d5",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-6b9eb6caddf246c033",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
+      "bullets": [
+        "Les principaux candidats à la présidentielle consacrent, en moyenne, la plus grande \"part de leur parole\" (18,8 %) au thème du \"travail et de l'emploi\", selon les dernières données publiées lundi 30 novembre par la plateforme d'analyse Datapolitics en partenariat avec Visibrain, outil d'analyse des réseaux sociaux.",
+        "Concernant le thème du \"travail et de l'emploi\" [qui est différent de celui des \"salaires et des revenus du travail\"], la candidate qui y accorde la plus grande part de sa parole, c'est Nathalie Arthaud pour Lutte ouvrière (69,7 %)."
+      ],
+      "publishedAt": "2026-12-01T17:07:57+00:00",
+      "updatedAt": "2026-12-01T17:07:57+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/canada/quebec/a-montreal-une-polemique-a-base-de-pates-au-fromage-enflamme-les-debats-sur-les-finances-de-la-ville_8309331.html",
+          "url": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "article-extract",
-      "summaryInput": "406af55baf59b6e4b1badb85f50e6eda02b9436a40291a0fbfc7f6832ac48a1d",
+      "summaryInput": "2aad93fc6419f020f771d50d742a75a95ba6e29e1e6bfc4bdfe106018d8ef122",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T16:16:19.283555+00:00",
+      "enrichedAt": "2026-12-01T18:16:50.497594+00:00",
       "context": null
     },
     {
       "id": "rss-087a7182c008c53526",
-      "revision": 1,
+      "revision": 2,
       "category": "eco",
       "topic": "Économie",
-      "title": "Grève du 1er décembre : à Nice, une mobilisation en baisse en raison des salaires, mais des revendications intactes",
+      "title": "Grève du 1er décembre : à Nice, une mobilisation en baisse, mais des revendications intactes",
       "bullets": [
         "Annie Poupon, ancienne cadre de santé à l'hôpital, 46 ans de travail, est descendue dans la rue pour dénoncer la vie chère.",
         "\"Les gens ne peuvent pas se permettre de venir manifester, de perdre leur salaire, puisqu'ils sont impactés au niveau de la paye, ainsi qu'au niveau de la prime de fin d'année, ce qui est important quand même\", explique Sandrine Buhler, aide-soignante au CHU de Nice.",
         "Huit syndicats sont toujours unis pour augmenter le pouvoir d'achat, avec un même constat."
       ],
-      "publishedAt": "2026-12-01T14:00:43+00:00",
-      "updatedAt": "2026-12-01T14:00:43+00:00",
+      "publishedAt": "2026-12-01T16:26:26+00:00",
+      "updatedAt": "2026-12-01T16:26:26+00:00",
       "importance": 65,
       "sources": [
         {
@@ -141,9 +189,9 @@
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "article-extract",
-      "summaryInput": "7a77d49170548760282aa65cc9766bf2cce04fb10435945527082d2d931c3da1",
+      "summaryInput": "9ecb7b935d7cfee3ef7390cfb7621746c2a7f1863181ae9ff6e906212271585b",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T16:16:19.283555+00:00",
+      "enrichedAt": "2026-12-01T18:16:50.497594+00:00",
       "context": null
     },
     {
@@ -175,27 +223,27 @@
       "context": null
     },
     {
-      "id": "rss-b02ed90bdc68c6bc60",
+      "id": "rss-8f6b2ff5ee080e4843",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le français Quandela lève 130 millions d’euros pour s’armer dans la bataille de l’ordinateur quantique",
+      "title": "L’Argentine essuie un revers dans son bras de fer avec Londres sur le pétrole des îles Malouines",
       "bullets": [
-        "DÉCRYPTAGE - Engagée dans la course mondiale à l’informatique quantique, la société accélère dans l’industrialisation de ses processeurs et son expansion internationale."
+        "DÉCRYPTAGE - Le Tribunal international du droit de la mer a rejeté la demande de Buenos Aires de bloquer un projet pétrolier anglo-israélien au large de l’archipel."
       ],
-      "publishedAt": "2026-12-01T13:23:27+00:00",
-      "updatedAt": "2026-12-01T13:23:27+00:00",
+      "publishedAt": "2026-12-01T15:47:23+00:00",
+      "updatedAt": "2026-12-01T15:47:23+00:00",
       "importance": 59,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/le-francais-quandela-leve-130-millions-d-euros-pour-s-armer-dans-la-bataille-de-l-ordinateur-quantique-20261201",
+          "url": "https://www.lefigaro.fr/economie/l-argentine-essuie-un-revers-dans-son-bras-de-fer-avec-londres-sur-le-petrole-des-iles-malouines-20261201",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "713587b21281bd9d331401a7c1f3530e574586c085d96c7bdd97552ce821718a",
+      "summaryInput": "35492426ccd948f46400fa1244ab89488c9542ba8843ddfc9fe05f7bf0437592",
       "detailLevel": "preview"
     },
     {
@@ -227,6 +275,31 @@
       "context": null
     },
     {
+      "id": "rss-e0399e8c7d72dc66cc",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Dubaï Papers » : le Parquet national financier requiert six ans de prison ferme avec mandat de dépôt différé contre Henri de Croÿ",
+      "bullets": [
+        "Le PNF a estimé que le prince belge était le responsable d’une entreprise de fraude fiscale dont les agissements ont débuté dans les années 1990, jusqu’à son effondrement en 2018.",
+        "Il a demandé des peines de prison contre onze prévenus."
+      ],
+      "publishedAt": "2026-12-01T11:50:37+00:00",
+      "updatedAt": "2026-12-01T11:50:37+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/dubai-papers-le-parquet-national-financier-requiert-six-ans-de-prison-ferme-avec-mandat-de-depot-differe-contre-henri-de-croy_6817191_4355770.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "98a1f3bb16da02742074ecfa1b89d23d2fc1df446566fd373b56e6582ab64765",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-19bb3bef8760c5ce6a",
       "revision": 1,
       "category": "eco",
@@ -250,58 +323,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "839ca2430f0ebed4acb09b138842061f9d6012bf5e765d9cc347f2da964ab778",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-48c12e9d00d15003a0",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Quandela, l’une des start-up françaises du quantique, tente de courir aussi vite que les Américains",
-      "bullets": [
-        "La société annonce, mardi, une levée de fonds de 130 millions d’euros, un montant qui doit l’aider à accélérer l’industrialisation de son ordinateur quantique, mais qui semble éloigné de ce qu’elle pourrait espérer aux Etats-Unis."
-      ],
-      "publishedAt": "2026-12-01T07:00:10+00:00",
-      "updatedAt": "2026-12-01T07:00:10+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/quandela-l-une-des-start-up-francaises-du-quantique-tente-de-courir-aussi-vite-que-les-americains_6817150_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e7d982b0eaeaebcdd1cdcf5aea823f4a88d46c2ff8cc615054273fd3d3ae839a",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7fab1ce434af1d6f54",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "CAC 40 : Porté par le reflux de l'inflation en zone euro, le CAC 40 entame décembre en hausse",
-      "bullets": [
-        "La veille, il avait terminé en légère baisse, tout en enregistrant une progression de près de 2,3 % sur l’ensemble du mois de novembre.",
-        "L'ex-filiale de PSA a annoncé lundi soir avoir finalisé la vente de son activité de panneaux de porte, de tableaux de bord et de consoles centrales au fonds Apollo pour 1,82 milliards d'euros en valeur d'entreprise, ce qui réduira sa dette nette à hauteur d'1,1 milliard d'euros.",
-        "Compagnie des Alpes grimpe de 1,6% après avoir annoncé ses résultats annuels 2025-2026."
-      ],
-      "publishedAt": "2026-12-01T11:52:12+00:00",
-      "updatedAt": "2026-12-01T11:52:12+00:00",
-      "importance": 97,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-porte-par-le-reflux-de-l-inflation-en-zone-euro-le-cac-40-entame-decembre-en-hausse-1174717.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "8261d055055144df8fd7395db0d8680d226d811eb15cbf5050f72be049d7e2b8",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
-      "context": null
     },
     {
       "id": "rss-ac63ec75209547ae47",
@@ -332,6 +353,62 @@
       "context": null
     },
     {
+      "id": "rss-b717b52aa79efd57b3",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "Trump songerait à faire entrer le gouvernement américain au capital de Nvidia, le titre grimpe",
+      "bullets": [
+        "À Wall Street, l'action Nvidia grimpe de 3% vers 18h40, heure française, dans la foulée de ces informations de presse.",
+        "Washington, via le département du Commerce, a pris une participation de 9,9% pour un total de 8,9 milliards de dollars.",
+        "Autre prise de participations notable, celle d'1 milliard de dollars prise par le département de la Défense américaine dans l'activité missile du groupe de défense L3Harris, dont la capitalisation boursière s'élève autour de 50 milliards de dollars."
+      ],
+      "publishedAt": "2026-12-01T17:54:57+00:00",
+      "updatedAt": "2026-12-01T17:54:57+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/actualites/informations-societes/trump-songerait-a-faire-entrer-le-gouvernement-americain-au-capital-de-nvidia-le-titre-grimpe-1174767.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "c416f4d6c34bad89e5eb86391beb621680e7cb53042e7d98f77384a51611a2da",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T18:16:50.497594+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-d4ce86efe1b4b49541",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "CAC 40 : Alors que Jensen Huang passe sous les fourches caudines du Congrès américain, le CAC 40 termine en hausse",
+      "bullets": [
+        "L'indice phare de la Bourse de Paris s'est adjugé 0,83% à 8.217,69 points.",
+        "L'ex-filiale de PSA a annoncé lundi soir avoir finalisé la vente de son activité de panneaux de porte, de tableaux de bord et de consoles centrales au fonds Apollo pour 1,82 milliard d'euros en valeur d'entreprise, ce qui réduira sa dette nette à hauteur d'1,1 milliard d'euros.",
+        "Compagnie des Alpes a grimpé de 0,6% après avoir annoncé ses résultats annuels 2025-2026."
+      ],
+      "publishedAt": "2026-12-01T16:59:54+00:00",
+      "updatedAt": "2026-12-01T16:59:54+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-jensen-huang-passe-sous-les-fourches-caudines-du-congres-americain-le-cac-40-termine-en-hausse-1174757.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "b871ae4023640aa2113fa57b3dc871c5b4d8ab00e0aba5abb30daeafa82804a3",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T18:16:50.497594+00:00",
+      "context": null
+    },
+    {
       "id": "rss-5933e3906e3f32a033",
       "revision": 1,
       "category": "markets",
@@ -343,7 +420,7 @@
       ],
       "publishedAt": "2026-11-29T06:00:00+00:00",
       "updatedAt": "2026-11-29T06:00:00+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -357,31 +434,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
       "context": null
-    },
-    {
-      "id": "rss-332715e798b647fa21",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L’ONU dénonce de probables « crimes contre l’humanité » commis par Israël au Liban",
-      "bullets": [
-        "Les Nations unies affirment qu’« il existe des motifs raisonnables de croire qu’Israël a commis des crimes de guerre » au Liban.",
-        "L’ONU appelle le potentiel nouveau gouvernement israélien à tenir compte de ce rapport."
-      ],
-      "publishedAt": "2026-12-01T11:13:40+00:00",
-      "updatedAt": "2026-12-01T11:13:40+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/01/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban_6817189_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "064b9f359920e4094b905be9477c946f311670a9955da670715b893741c925c1",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-bc2edcb9086e40789c",
@@ -406,6 +458,30 @@
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
       "summaryInput": "402b19c5b89cec049735d9295857c14e00e0f688a14383ae3d128ea0edecaa7f",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-02b98bdd7cad0930c8",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+      "bullets": [
+        "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine."
+      ],
+      "publishedAt": "2026-12-01T17:02:28+00:00",
+      "updatedAt": "2026-12-01T17:02:28+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c29364f784002df462ea4d200eaafb962defb18abd0f80aae0d07bd7169fdb04",
       "detailLevel": "preview"
     },
     {
@@ -488,32 +564,28 @@
       "context": null
     },
     {
-      "id": "rss-71a0cdbfacbc0f3955",
+      "id": "rss-cbe9409d99bda603f8",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "L'ONU dénonce de probables crimes contre l'humanité commis par Israël au Liban et appelle à une action internationale pour mettre fin à l'\"impunité\"",
+      "title": "Présidentielle 2027 : dans leur accord avec LFI, les Verts décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
       "bullets": [
-        "L'ONU a accusé, mardi 1er décembre, Israël d'avoir probablement commis des crimes de guerre et des crimes contre l'humanité au Liban, appelant à des enquêtes et à une action internationale pour mettre fin à l'\"impunité\".",
-        "Plus d'un millions de personnes déplacéesLe Hezbollah avait entraîné le Liban dans la guerre régionale en mars en lançant une attaque contre Israël pour venger la mort du guide iranien Ali Khamenei dans une frappe américano-israélienne.",
-        "Au 16 avril, ces opérations avaient déplacé plus de 1,2 million de personnes, soit un cinquième de la population, rappelle le rapport."
+        "L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance militaire."
       ],
-      "publishedAt": "2026-12-01T11:14:42+00:00",
-      "updatedAt": "2026-12-01T11:14:42+00:00",
-      "importance": 79,
+      "publishedAt": "2026-12-01T17:45:38+00:00",
+      "updatedAt": "2026-12-01T17:45:38+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "9de1c759a2c53aa43a384bd3a3bf04bb0a374f7e08744fcb2f37fc0485a08104",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "15de94049d5c155e195755699a1f506b6d11513a20b968ca4181fba08898bf4b",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-42b1063a75948b8c5c",
@@ -550,7 +622,7 @@
       ],
       "publishedAt": "2026-11-30T17:14:58+00:00",
       "updatedAt": "2026-11-30T17:14:58+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -588,6 +660,59 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-5f2a3e66a7dee56f8a",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "La ville de Grenoble veut mettre fin à son jumelage avec la ville israélienne de Rehovot en raison de la guerre à Gaza",
+      "bullets": [
+        "La ville de Grenoble annonce qu'elle s'apprête à cesser son jumelage avec la ville israélienne de Rehovot, rapporte mardi 1er décembre ICI Isère.",
+        "\"Les conditions de cette relation d'amitié ne sont plus réunies\", indique un communiqué publié mardi et relayé par ICI Isère.",
+        "Les deux villes sont liées depuis plus de 40 ans (1984) mais en raison de la guerre à Gaza et de la poursuite de la colonisation en Cisjordanie, la ville de Grenoble annonce la fin prochaine du jumelage."
+      ],
+      "publishedAt": "2026-12-01T17:03:47+00:00",
+      "updatedAt": "2026-12-01T17:03:47+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/la-ville-de-grenoble-veut-mettre-fin-a-son-jumelage-avec-la-ville-israelienne-de-rehovot-en-raison-de-la-guerre-a-gaza_8309844.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "00ebef42a9116fe6201acb6e91d4dfbb612dcad92aabd2173ce528fdfe72a8fc",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T18:16:50.497594+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-61497751204cc7ca41",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+      "bullets": [
+        "Face à ces puissantes intempéries, divers grands sites touristiques de Los Angeles ont décidé de garder portes closes.",
+        "De nombreuses écoles du sud de la Californie sont aussi fermées."
+      ],
+      "publishedAt": "2026-12-01T16:58:45+00:00",
+      "updatedAt": "2026-12-01T16:58:45+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0af8356283e84a8b5e4ff75a9bd78ed7e5ec81150420fd46293a008b807ffcad",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-8b0e969dd2779e1984",
       "revision": 1,
       "category": "world",
@@ -610,59 +735,6 @@
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
       "summaryInput": "ff4bacf2e7b6bdcbccdeea3861d718cfa141097462567710ce8f998a67206d11",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7d3c89e74a64cca084",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "\"Des actes de terrorisme\" : trois lieux de culte chrétiens de Cisjordanie occupée ont été attaqués par des colons israéliens",
-      "bullets": [
-        "La tension est toujours forte en Cisjordanie occupée.",
-        "Dans la nuit de lundi 30 novembre à mardi 1er décembre, des colons israéliens ont mené des attaques contre trois lieux de culte chrétiens de ce territoire, suscitant des condamnations en Israël et au-delà.",
-        "Ces attaques surviennent à l'approche de Noël, dont les célébrations ont déjà débuté au sein de la communauté chrétienne palestinienne, qui compte quelque 45 000 fidèles en Cisjordanie ainsi qu'à Jérusalem-Est, occupée puis annexée par Israël."
-      ],
-      "publishedAt": "2026-12-01T11:28:04+00:00",
-      "updatedAt": "2026-12-01T11:28:04+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/des-actes-de-terreur-trois-lieux-de-culte-chretiens-de-cisjordanie-occupee-ont-ete-attaques-par-de-colons-israeliens_8309349.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "b16248bb1123bb505d36541f6fd70bfb91f79bba79a8149b0c8af505d296a0bf",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-3823179ecdfcf49f13",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Adrian Mannarino et Corentin Moutet, qui ont participé à un tournoi de tennis en Russie, accusés de faire le « jeu » du Kremlin",
-      "bullets": [
-        "En disputant un tournoi d’exhibition à Saint-Pétersbourg, du 27 au 29 novembre, les deux joueurs ont contribué à la normalisation sportive souhaitée par Moscou, alors que la guerre en Ukraine se poursuit.",
-        "La compétition n’étant pas officielle, ils ne risquent aucune sanction."
-      ],
-      "publishedAt": "2026-12-01T10:20:01+00:00",
-      "updatedAt": "2026-12-01T10:20:01+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/01/la-presence-des-tennismen-francais-adrian-mannarino-et-corentin-moutet-a-un-tournoi-en-russie-fait-le-jeu-du-kremlin_6817178_3242.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "570f49a2797d784653aa1c7504f1d49a0e91d1507b30c43bfd540529a19ff77c",
       "detailLevel": "preview"
     },
     {
@@ -690,51 +762,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a65730f3d6b85774cb",
+      "id": "rss-b1c4ad621fe453545a",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Repenser la place et le rôle du baccalauréat, un enjeu pour l’élection présidentielle de 2027",
+      "title": "\"Cette note est illégale\" : le député RN Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
       "bullets": [
-        "L’ambition de faire du lycée une introduction à l’enseignement supérieur s’est heurtée à un investissement insuffisant sur l’orientation des élèves et à d’incessants ajustements de la réforme du bac."
+        "Le député Rassemblement national (RN) de la Somme, Jean-Philippe Tanguy, a annoncé lors des questions au gouvernement, mardi 1er décembre, saisir la justice.",
+        "La candidate du RN pour la prochaine présidentielle propose un retour de l'âge légal à 62 ans avec quarante-deux années de cotisation, voire 60 ans avec quarante annuités pour ceux qui ont commencé leur carrière avant 20 ans.",
+        "Ce retour à 60 ou 62 ans ne pourrait se faire qu'au détriment des futurs retraités, est-il estimé dans le document de 14 pages du ministère du Travail."
       ],
-      "publishedAt": "2026-12-01T09:00:08+00:00",
-      "updatedAt": "2026-12-01T09:00:08+00:00",
+      "publishedAt": "2026-12-01T17:38:57+00:00",
+      "updatedAt": "2026-12-01T17:38:57+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "8b4139d279651018a417c398d9cb1370bdfee1fcdc2d59c5fcefa563daaa6e58",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T18:16:50.497594+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-eab34a4d82137c49f7",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "« Le gouvernement disposait depuis un an d’un diagnostic et de propositions concrètes sur les difficultés des lycéens »",
+      "bullets": [
+        "Le rapport de la convention citoyenne sur les temps de l’enfant n’a jamais reçu de suites de la part de l’Elysée ou de Matignon, alimentant le scepticisme quant à la portée des démarches participatives, déplorent les sociologues Barbara Fouquet-Chauprade et Sandrine Rui, dans une tribune au « Monde »."
+      ],
+      "publishedAt": "2026-12-01T18:00:11+00:00",
+      "updatedAt": "2026-12-01T18:00:11+00:00",
       "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/01/repenser-la-place-et-le-role-du-baccalaureat-un-enjeu-pour-l-election-presidentielle-de-2027_6817165_3232.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/01/le-gouvernement-disposait-depuis-un-an-d-un-diagnostic-et-de-propositions-concretes-sur-les-difficultes-des-lyceens_6817270_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "24dd727a7555ef51b7023e38544b65a4c3e6b351ee53707dfd9ee3371604134b",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ebc05f1b2a194826b1",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Abandon de Parcoursup : l’impossible sélection après le bac « pour tous »",
-      "bullets": [
-        "DÉCRYPTAGE - Huit ans après la mise en place de la plateforme d’orientation, l’exécutif a décrété son « remplacement » pour calmer la grogne lycéenne."
-      ],
-      "publishedAt": "2026-11-29T21:54:08+00:00",
-      "updatedAt": "2026-11-29T21:54:08+00:00",
-      "importance": 70,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/abandon-de-parcoursup-l-impossible-selection-apres-le-bac-pour-tous-20261129",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "141cc696cc26065ec55f6d0320d164850efc43acae8d1c95505b526007e0b62e",
+      "summaryInput": "416057f29897e2816024054db265c2d5b97015dda0b998c4f593b0f8b4967654",
       "detailLevel": "preview"
     },
     {
@@ -867,32 +943,52 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ed3bf5916085369a98",
+      "id": "rss-a65730f3d6b85774cb",
       "revision": 1,
       "category": "france",
-      "topic": "Santé",
-      "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "topic": "Société",
+      "title": "Repenser la place et le rôle du baccalauréat, un enjeu pour l’élection présidentielle de 2027",
       "bullets": [
-        "Le ministre du Commerce Serge Papin juge \"inévitable\" l'inflation alimentaire début 2027 dans un entretien à La Tribune Dimanche.",
-        "Dans nos exploitations, les coûts de production ont flambé.",
-        "On est au-delà de 10% en l'espace de moins de 18 mois\", détaille-t-il."
+        "L’ambition de faire du lycée une introduction à l’enseignement supérieur s’est heurtée à un investissement insuffisant sur l’orientation des élèves et à d’incessants ajustements de la réforme du bac."
       ],
-      "publishedAt": "2026-11-29T14:48:54+00:00",
-      "updatedAt": "2026-11-29T14:48:54+00:00",
+      "publishedAt": "2026-12-01T09:00:08+00:00",
+      "updatedAt": "2026-12-01T09:00:08+00:00",
       "importance": 73,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/01/repenser-la-place-et-le-role-du-baccalaureat-un-enjeu-pour-l-election-presidentielle-de-2027_6817165_3232.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "e9404136c99037198196649b06e3248a28878c776478167ed28689161b114693",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T07:30:39.763127+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "24dd727a7555ef51b7023e38544b65a4c3e6b351ee53707dfd9ee3371604134b",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ebc05f1b2a194826b1",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Abandon de Parcoursup : l’impossible sélection après le bac « pour tous »",
+      "bullets": [
+        "DÉCRYPTAGE - Huit ans après la mise en place de la plateforme d’orientation, l’exécutif a décrété son « remplacement » pour calmer la grogne lycéenne."
+      ],
+      "publishedAt": "2026-11-29T21:54:08+00:00",
+      "updatedAt": "2026-11-29T21:54:08+00:00",
+      "importance": 70,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/abandon-de-parcoursup-l-impossible-selection-apres-le-bac-pour-tous-20261129",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "141cc696cc26065ec55f6d0320d164850efc43acae8d1c95505b526007e0b62e",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-bcb0613b2b8ae6a9c3",
@@ -921,6 +1017,58 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-01T07:30:39.763127+00:00",
       "context": null
+    },
+    {
+      "id": "rss-1c6bdb53aa80fd1c63",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "\"C'est trop bon, il me faut du stock\" : star des réseaux sociaux, la sardine est victime de son succès",
+      "bullets": [
+        "Avec le \"#sardine\", le poisson gras est devenu depuis plusieurs mois la star sur les réseaux sociaux.",
+        "Je t'assure que même si tu n'aimes pas les sardines, tu vas adorer ça.\" \"C'est trop bon.",
+        "Car le Conseil international pour l’exploration de la mer est en train d’évaluer l’état des stocks de ce poisson au niveau européen.\"Des œufs de moins bonne qualité\"Les ventes de conserves de sardines affichent une croissance de 6% depuis le début de l'année 2025."
+      ],
+      "publishedAt": "2026-12-01T06:59:08+00:00",
+      "updatedAt": "2026-12-01T06:59:08+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/alimentation/c-est-trop-bon-il-me-faut-du-stock-star-des-reseaux-sociaux-la-sardine-est-victime-de-son-succes_8305758.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "cd8b9525033c2e60059ece744ac0e51a0aca5f180148cc0b277052c36add9f85",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T18:16:50.497594+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-4ddcc5cddf29f8d1e2",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Maux de tête, nausées et nuisances olfactives persistantes : la culture du chanvre, pomme de la discorde entre riverains et agriculteurs",
+      "bullets": [
+        "Une sénatrice des Alpes-Maritimes interpelle le gouvernement pour qu’il encadre mieux l’exploitation de cette plante pendant sa floraison."
+      ],
+      "publishedAt": "2026-12-01T17:20:20+00:00",
+      "updatedAt": "2026-12-01T17:20:20+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/maux-de-tete-nausees-et-nuisances-olfactives-persistantes-la-culture-du-chanvre-pomme-de-la-discorde-entre-riverains-et-agriculteurs-20261201",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f4ff74e28695da05d1ea1d473f30682681fe13145da5b33d1c4ba154443aeab3",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-a68815152837f873ca",
@@ -993,95 +1141,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "c3cbd2fed9e7776e4814fd5affdfa958a73c2c03264d62a6db9fc21154346ade",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bb84313b57468db7b9",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Présidentielle 2027 : \"Les Insoumis n'ont pas demandé aux Ecologistes de se renier\", assure Manuel Bompard",
-      "bullets": [
-        "Francis Letellier : Ce mardi 1er décembre, le smic augmente de 1,6 %, mais ce n'est pas assez pour les syndicats qui appellent à manifester et à des grèves.",
-        "Vous dites que le gouvernement vient de décider une augmentation du smic de 1,6 %.",
-        "Au moment où on se parle, le prix du gaz augmente de quasiment 6 %."
-      ],
-      "publishedAt": "2026-12-01T08:17:50+00:00",
-      "updatedAt": "2026-12-01T08:17:50+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/presidentielle-2027-les-insoumis-n-ont-pas-demande-aux-ecologistes-de-se-renier-assure-manuel-bompard_8308206.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "05bba6931560c9fb518dbffbf52e85e1237a4781d6897f5afd15c57f19e574ac",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-5cd8405135b515c576",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
-      "bullets": [
-        "Le Figaro fait le point sur les sanctions infligées aux principaux prévenus.",
-        "Une interdiction de voter lors de l’élection présidentielle Nicolas Sarkozy a été reconnu coupable d’association de malfaiteurs dont il est «le seul bénéficiaire», selon le jugement, dans le cadre de tentatives de collecte de fonds auprès du régime libyen pour financer sa campagne présidentielle de 2007.",
-        "Éric Woerth, ancien trésorier de la campagne présidentielle de 2007, a de son côté été condamné à six mois de prison pour complicité de financement illégal de campagne."
-      ],
-      "publishedAt": "2026-11-30T16:08:37+00:00",
-      "updatedAt": "2026-11-30T16:08:37+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "c4f02848822e6afad289dc5453f27057473ed606aeb76592471f074203add945",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T07:30:39.763127+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-88788ed3ea8b6b41bb",
-      "revision": 2,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Nicolas Sarkozy condamné en appel à 5 ans de prison ferme",
-      "bullets": [
-        "Nicolas Sarkozy a été condamné ce lundi par la cour d’appel de Paris à une peine de cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne présidentielle 2007, la même peine qu’en première instance.",
-        "18 mois de prison ferme pour un jeune homme de 21 ans jugé pour l'incendie d'un lycée à Salon-de-Provence",
-        "Les organisations lycéennes demandent au gouvernement le droit de vote à 16 ans pour l'élection présidentielle"
-      ],
-      "publishedAt": "2026-11-30T20:07:00+00:00",
-      "updatedAt": "2026-11-30T20:07:00+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme_8307543.html",
-          "access": "public"
-        },
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme-ira-t-il-en-prison_8307534.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "a3076a099305a5b123c79191c28eb5b9a4d1791d764698e9ac6afece53b37c88",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
-      "context": null
     }
   ],
   "feedHealth": [
@@ -1095,7 +1154,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "publisher": "Franceinfo",
@@ -1125,7 +1184,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 16
     },
     {
       "publisher": "Le Figaro",
@@ -1161,13 +1220,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
@@ -1197,7 +1256,7 @@
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 24
+      "candidates": 25
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
