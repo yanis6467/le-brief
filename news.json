@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-01",
-  "preparedAt": "2026-12-01T02:05:39.848130+00:00",
+  "preparedAt": "2026-12-01T04:18:25.983889+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -19,7 +19,7 @@
       ],
       "publishedAt": "2026-11-30T15:12:21+00:00",
       "updatedAt": "2026-11-30T15:12:21+00:00",
-      "importance": 69,
+      "importance": 68,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -61,6 +61,30 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-30T21:00:15.859623+00:00",
       "context": null
+    },
+    {
+      "id": "rss-3b938735ac8aab2dff",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Au Royaume-Uni, les abonnés aux plateformes de streaming pourraient devoir payer la redevance pour financer la BBC",
+      "bullets": [
+        "Selon la presse britannique, le gouvernement travailliste envisage de faire payer la redevance audiovisuelle publique aux utilisateurs de services de streaming, comme Netflix et Amazon Prime, en plus de leurs abonnements."
+      ],
+      "publishedAt": "2026-11-30T19:46:36+00:00",
+      "updatedAt": "2026-11-30T19:46:36+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/30/au-royaume-uni-les-abonnes-aux-plateformes-de-streaming-pourraient-devoir-payer-la-redevance-pour-financer-la-bbc_6816684_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "03908ab560794d845538ce5c3d516f051c5e72da51d5bd0350533fdf74946cd9",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-a065e91f107eabe430",
@@ -144,6 +168,30 @@
       "context": null
     },
     {
+      "id": "rss-44077beab4ec6d3c40",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Nvidia : les tribulations d’une entreprise au cœur de l’IA",
+      "bullets": [
+        "La société multinationale, qui conçoit du matériel informatique de pointe, vit depuis quelques semaines au rythme d’un feuilleton mêlant espionnage et adultère. Son cours en Bourse s’est effondré après la démission de son PDG, avant de remonter à l’annonce de son retour. Dans ce podcast, Nicolas Chapuis, correspondant du «…"
+      ],
+      "publishedAt": "2026-12-01T04:00:10+00:00",
+      "updatedAt": "2026-12-01T04:00:10+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/podcasts/article/2026/12/01/nvidia-les-tribulations-d-une-entreprise-au-c-ur-de-l-ia_6816913_5463015.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "11a73002a80c8b3b931910be8c2fc7a462d52df9b01479f6a10426076e7b95e9",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-11461f10abd5c2dbc8",
       "revision": 1,
       "category": "eco",
@@ -196,6 +244,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-8122665a52ddbaf871",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Un rapport remis à la Commission européenne prône une accélération de l’usage de l’IA dans l’industrie ou l’agriculture",
+      "bullets": [
+        "Jim Hagemann Snabe, président du conseil de surveillance de Siemens et rapporteur spécial de la Commission pour le développement de l’intelligence artificielle dans l’industrie, a rendu son rapport lundi 30 novembre.",
+        "Pour lui, il faut aller vite et accepter des révolutions, y compris la fin de l’industrie automobile."
+      ],
+      "publishedAt": "2026-11-30T18:45:02+00:00",
+      "updatedAt": "2026-11-30T18:45:02+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/30/un-rapport-remis-a-la-commission-prone-une-acceleration-de-l-usage-de-l-ia-dans-l-industrie-ou-l-agriculture_6816678_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "48feb017e8e72d46b151042c00457e53b851ae920c29e92dc9c01da3df4e58f1",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-2c30f7902c8786b1a5",
       "revision": 1,
       "category": "eco",
@@ -208,7 +281,7 @@
       ],
       "publishedAt": "2026-11-30T15:14:51+00:00",
       "updatedAt": "2026-11-30T15:14:51+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -220,7 +293,7 @@
       "provenance": "article-extract",
       "summaryInput": "4cc80f40618a70ede9c81cc4dc1685c5354c0b7ffa0c81a7de96f0db126199bc",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T15:22:03.873294+00:00",
+      "enrichedAt": "2026-12-01T04:18:25.983889+00:00",
       "context": null
     },
     {
@@ -246,78 +319,6 @@
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
       "summaryInput": "e20db62e4dfd11377d4cd22658364b26700e29d8b6a7a133caadfab02c9c6b83",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-e169def2ed7acf73e2",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Essor de l’obésité ou des maladies mentales : et si les dépenses de santé progressaient encore plus vite que prévu?",
-      "bullets": [
-        "DÉCRYPTAGE - Selon une étude de l’institut Rexecode, ces dépenses progresseraient de 40% d’ici 2050."
-      ],
-      "publishedAt": "2026-11-30T19:15:00+00:00",
-      "updatedAt": "2026-11-30T19:15:00+00:00",
-      "importance": 55,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/essor-de-l-obesite-ou-des-maladies-mentales-et-si-les-depenses-de-sante-progressaient-encore-plus-vite-que-prevu-20261130",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7f34daeb7b8bcebd22fb06b70de0b4b65ce2cfa384c804fd6b1453a5bcd2c807",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-aa162c66019e7ed39c",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
-      "bullets": [
-        "Le groupe français inaugure un nouveau site de production en Saône-et-Loire pour répondre à la demande croissante de pompes à chaleur air-eau."
-      ],
-      "publishedAt": "2026-11-30T10:33:39+00:00",
-      "updatedAt": "2026-11-30T10:33:39+00:00",
-      "importance": 54,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/30/avec-une-nouvelle-usine-de-pompes-a-chaleur-en-france-atlantic-mise-sur-la-tendance-de-fond-de-l-electrification_6816620_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "db21ab7bf78c8c0b489cebf077c38081fd7a9e3709c1442d977cde6f0f704a06",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-da75bc193c173d3500",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
-      "bullets": [
-        "L’Institut Paris Région, l’agence d’urbanisme financée par le conseil régional, alerte sur les multiples défis liés aux centres de données pour l’intelligence artificielle, dont la puissance électrique pourrait être presque multipliée par six d’ici à 2035 sur le territoire francilien."
-      ],
-      "publishedAt": "2026-11-30T05:00:17+00:00",
-      "updatedAt": "2026-11-30T05:00:17+00:00",
-      "importance": 54,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "426b1346cc4ff07f42ad17b25728e9214b394f69e1a82adacc0fb22e34b23dd9",
       "detailLevel": "preview"
     },
     {
@@ -582,18 +583,18 @@
     },
     {
       "id": "rss-df35827633303eacbb",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
       "title": "\"Incertitude\", \"peur\", \"joie\"… Les Espagnols réagissent à la victoire de la droite et de l'extrême droite aux législatives nationales",
       "bullets": [
-        "L'homme de 65 ans, originaire de Galice et conservateur mais réputé modéré.",
-        "Mais il devra composer avec le parti d'extrême droite.",
-        "Fondé en 2013, le parti nationaliste anti-immigration de Santiago Abascal est devenu incontournable dans le paysage politique espagnol et pourrait rentrer au gouvernement."
+        "Alberto Núñez Feijóo devrait être le prochain Premier ministre.",
+        "L'homme de 65 ans, originaire de Galice, est conservateur mais réputé modéré.",
+        "Fondé en 2013, le parti nationaliste anti-immigration de Santiago Abascal est devenu incontournable dans le paysage politique espagnol, et pourrait rentrer au gouvernement."
       ],
       "publishedAt": "2026-11-30T15:53:13+00:00",
       "updatedAt": "2026-11-30T15:53:13+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -605,7 +606,7 @@
       "provenance": "article-extract",
       "summaryInput": "2dee91de825af0b9fdc65a44f0e9a8512191feb2db6c0d4fd646d202a879b88c",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T15:22:03.873294+00:00",
+      "enrichedAt": "2026-12-01T04:18:25.983889+00:00",
       "context": null
     },
     {
@@ -621,7 +622,7 @@
       ],
       "publishedAt": "2026-11-30T15:50:46+00:00",
       "updatedAt": "2026-11-30T15:50:46+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -648,7 +649,7 @@
       ],
       "publishedAt": "2026-11-30T15:58:55+00:00",
       "updatedAt": "2026-11-30T15:58:55+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -674,7 +675,7 @@
       ],
       "publishedAt": "2026-11-30T15:55:39+00:00",
       "updatedAt": "2026-11-30T15:55:39+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -702,7 +703,7 @@
       ],
       "publishedAt": "2026-11-30T14:21:09+00:00",
       "updatedAt": "2026-11-30T14:21:09+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -766,7 +767,7 @@
       "provenance": "article-extract",
       "summaryInput": "3d430e4a7d32595cc92c91b6f36b3effb5b705929b8c2f4c6e96e655cdc63d1d",
       "detailLevel": "article",
-      "enrichedAt": "2026-11-30T15:22:03.873294+00:00",
+      "enrichedAt": "2026-12-01T04:18:25.983889+00:00",
       "context": null
     },
     {
@@ -806,7 +807,7 @@
       ],
       "publishedAt": "2026-11-30T15:56:07+00:00",
       "updatedAt": "2026-11-30T15:56:07+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -867,7 +868,7 @@
       ],
       "publishedAt": "2026-11-30T15:41:19+00:00",
       "updatedAt": "2026-11-30T15:41:19+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -883,27 +884,28 @@
       "context": null
     },
     {
-      "id": "rss-f56169fed281d8f3f4",
+      "id": "rss-3cfb0143fe397205be",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "« The New Yorker », catalyseur de l’humour visuel chic et sophistiqué",
+      "title": "Les séries de la semaine : « The Body », « Mix Tape », « Bad Monkey » et « Alice »",
       "bullets": [
-        "La galerie Martel, dans le 10ᵉ arrondissement de Paris, met en exergue une sélection de couvertures du célèbre magazine américain, que la directrice artistique, Françoise Mouly, a ouvert aux artistes internationaux comme Jacques Tardi, Lorenzo Mattotti ou Richard McGuire."
+        "Chaque mardi, La Matinale du Monde propose une sélection de séries à découvrir sur petit écran.",
+        "Aujourd’hui, notamment, une farce mélodramatique dans un lycée catholique jugée blasphématoire par certains."
       ],
-      "publishedAt": "2026-11-30T17:00:05+00:00",
-      "updatedAt": "2026-11-30T17:00:05+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-01T04:15:09+00:00",
+      "updatedAt": "2026-12-01T04:15:09+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/11/30/the-new-yorker-catalyseur-de-l-humour-visuel-chic-et-sophistique_6816664_3246.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/01/les-series-de-la-semaine-the-body-mix-tape-bad-monkey-et-alice_6816947_3246.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "0643ba7c8d6c5d3dfd8dbc83dcc388abc64abd5fea62a609b77bdec08aecb1b9",
+      "summaryInput": "523896ae5741f0212924ea9b3d631f0669cf705791bf79957f11243cf03d5c28",
       "detailLevel": "preview"
     },
     {
@@ -942,7 +944,7 @@
       ],
       "publishedAt": "2026-11-30T15:00:04+00:00",
       "updatedAt": "2026-11-30T15:00:04+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -981,31 +983,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-05f028f69bfe8b248f",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti",
-      "bullets": [
-        "Le président du Rassemblement national commence une visite de cinq jours, du 30 novembre au 4 décembre, à la Martinique puis à la Guadeloupe, afin d’y faire campagne pour Marine Le Pen.",
-        "Si localement le tabou du vote RN est levé, les sympathies pour le parti d’extrême droite sont encore…"
-      ],
-      "publishedAt": "2026-11-30T04:30:02+00:00",
-      "updatedAt": "2026-11-30T04:30:02+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c711d63ec22d6ff15c3c56a0ff59951434fee936ab3c0454d30c0eb9a2371e40",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-ed3bf5916085369a98",
       "revision": 1,
       "category": "france",
@@ -1018,7 +995,7 @@
       ],
       "publishedAt": "2026-11-29T14:48:54+00:00",
       "updatedAt": "2026-11-29T14:48:54+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1046,7 +1023,7 @@
       ],
       "publishedAt": "2026-11-30T16:08:37+00:00",
       "updatedAt": "2026-11-30T16:08:37+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1090,6 +1067,54 @@
       "context": null
     },
     {
+      "id": "rss-a25afb08ed3b8de414",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
+      "bullets": [
+        "Age, trimestres, pénibilité, capitalisation… Tous les principaux prétendants à l’Elysée entendent réformer le système des retraites, avec des orientations radicalement différentes."
+      ],
+      "publishedAt": "2026-12-01T04:15:03+00:00",
+      "updatedAt": "2026-12-01T04:15:03+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "035668b051e4a2591462a0469106ce8db8dd616d66d7812a6a265049201587b8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f56169fed281d8f3f4",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "« The New Yorker », catalyseur de l’humour visuel chic et sophistiqué",
+      "bullets": [
+        "La galerie Martel, dans le 10ᵉ arrondissement de Paris, met en exergue une sélection de couvertures du célèbre magazine américain, que la directrice artistique, Françoise Mouly, a ouvert aux artistes internationaux comme Jacques Tardi, Lorenzo Mattotti ou Richard McGuire."
+      ],
+      "publishedAt": "2026-11-30T17:00:05+00:00",
+      "updatedAt": "2026-11-30T17:00:05+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/11/30/the-new-yorker-catalyseur-de-l-humour-visuel-chic-et-sophistique_6816664_3246.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0643ba7c8d6c5d3dfd8dbc83dcc388abc64abd5fea62a609b77bdec08aecb1b9",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-2a27416ab968438995",
       "revision": 1,
       "category": "france",
@@ -1116,30 +1141,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-11-30T17:17:39.779115+00:00",
       "context": null
-    },
-    {
-      "id": "rss-b47688cc15d09c9a41",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Orientation postbac : en Grande-Bretagne, les notes finales et la lettre de motivation font la différence",
-      "bullets": [
-        "Outre-Manche, le dispositif offre une possibilité de choix plus restreinte et accorde une importance plus grande aux résultats à l’équivalent du bac, ainsi qu’une sélection pilotée établissement par établissement."
-      ],
-      "publishedAt": "2026-11-30T08:30:00+00:00",
-      "updatedAt": "2026-11-30T08:30:00+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/orientation-postbac-en-grande-bretagne-les-notes-finales-et-la-lettre-de-motivation-font-la-difference-20261130",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "246a24ea92cbc3c2bc33857ad1baeb2f8bc93fc989c32c27b61c6e0a88ca847a",
-      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1243,13 +1244,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 16
     },
     {
       "publisher": "BFM Bourse",
