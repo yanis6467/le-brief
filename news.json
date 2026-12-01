@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-01",
-  "preparedAt": "2026-12-01T20:27:36.258684+00:00",
+  "preparedAt": "2026-12-01T22:53:53.027343+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -19,7 +19,7 @@
       ],
       "publishedAt": "2026-12-01T10:42:58+00:00",
       "updatedAt": "2026-12-01T10:42:58+00:00",
-      "importance": 81,
+      "importance": 80,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -59,59 +59,84 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ae3df4839e628ae842",
+      "id": "rss-5446e0e501c5f657fd",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "La Cour des comptes s'inquiète d'une «surchauffe» des dépenses de défense dans une note",
+      "title": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
       "bullets": [
-        "«Le report de charges a atteint fin 2025 le montant considérable de 8,1 milliards d'euros», soit 22% des crédits de la défense hors masse salariale, rapporte la Cour.",
-        "Autre facteur de rigidité induit par les programmes militaires s'étalant sur plusieurs années, les restes à payer: «plus de 70% des crédits ouverts pour la défense début 2026 seront consacrés à des paiements issus d'engagements pris les années antérieures», selon la Cour.",
-        "Ces restes à payer représentaient fin 2025 un total de 117,4 milliards d'euros, «soit 2,7 années de ressources de la mission Défense», calcule la Cour."
+        "Dès mardi 1er décembre, ils vont gagner davantage, car le salaire minimum franchit une barre symbolique : 1 501,94 euros net par mois, une augmentation de 1,6%.",
+        "Concrètement, les travailleurs au Smic vont gagner 24 euros net de plus chaque mois, 15 euros sont liés à l'inflation.",
+        "Au total, 2,1 millions de salariés du privé bénéficient de cette hausse."
       ],
-      "publishedAt": "2026-12-01T09:07:18+00:00",
-      "updatedAt": "2026-12-01T09:07:18+00:00",
-      "importance": 73,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/la-cour-des-comptes-s-inquiete-d-une-surchauffe-des-depenses-de-defense-dans-une-note-20261201",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "0ec46b8034917509c30e15ef32c205f60443571cf951e7d2c1f88ec1e239c94a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-014bbf375d6a0f44df",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Couper le chauffage est la solution de la majorité des Français face à cette inflation sans égal\" du prix du gaz, déplore Que Choisir Ensemble",
-      "bullets": [
-        "Que Choisir Ensemble incite les usagers du gaz à \"privilégier des offres fixes, parce que le prix a augmenté au mois de décembre et qu'il y a des craintes pour qu'il augmente encore un peu au début de l'année prochaine\".",
-        "Habituellement, cette commande groupée de contrats de gaz permettait une réduction d'environ \"15 % par rapport au prix repère et c'était l'offre la moins chère du marché\".",
-        "Pour le directeur de l’observatoire de la consommation de Que Choisir Ensemble, \"c'est directement la conséquence de la fermeture du détroit d'Ormuz\"."
-      ],
-      "publishedAt": "2026-12-01T09:40:42+00:00",
-      "updatedAt": "2026-12-01T09:40:42+00:00",
-      "importance": 69,
+      "publishedAt": "2026-12-01T21:22:29+00:00",
+      "updatedAt": "2026-12-01T21:22:29+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/couper-le-chauffage-est-la-solution-de-la-majorite-des-francais-face-a-cette-inflation-sans-egal-du-prix-du-gaz-deplore-que-choisir-ensemble_8308284.html",
+          "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "article-extract",
-      "summaryInput": "293b3af17e2b52ad2ccd940759c42b3d127ef49872049dcb49acd30c506b88e0",
+      "summaryInput": "be59a2925191d4aac3bad8415a70ca56d6f85e3a876ef7b53b8d8b48379445ef",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6c52ec5ef32ae225a0",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«Vous avez utilisé votre ministère pour réaliser une étude hostile» : le RN et le ministre du Travail s’étrillent sur la réforme des retraites",
+      "bullets": [
+        "L’entourage de Jean-Pierre Farandou a décortiqué la réforme des retraites du Rassemblement national pour en souligner les failles.",
+        "De quoi faire bondir le conseiller économique de Marine Le Pen, Jean-Philippe Tanguy."
+      ],
+      "publishedAt": "2026-12-01T20:15:00+00:00",
+      "updatedAt": "2026-12-01T20:15:00+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/vous-avez-utilise-votre-ministere-pour-realiser-une-etude-hostile-le-rn-et-le-ministre-du-travail-s-etrillent-sur-la-reforme-des-retraites-20261201",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f7aa1417982166e47fd0d71c703c6fb90243c4d069695c19c9cabc5eb28e2871",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-b86a386526b305a561",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Guerre mondiale, superintelligence : pour assurer la survie de l’humanité, Elon Musk propose de stocker «tout le savoir de la Terre» dans l’espace",
+      "bullets": [
+        "Elon Musk est en tout cas l’un des partisans de cette thèse audacieuse.",
+        "Nous avons passé 500 ans à patauger dans la boue, c’est très long», avance Elon Musk.",
+        "Dès 2015, il défendait l’idée d’envoyer jusqu’à un million d’humains sur Mars pour assurer la survie de l’espèce en cas de catastrophe majeure sur Terre."
+      ],
+      "publishedAt": "2026-12-01T20:43:59+00:00",
+      "updatedAt": "2026-12-01T20:43:59+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/guerre-mondiale-superintelligence-pour-assurer-la-survie-de-l-humanite-elon-musk-propose-de-stocker-tout-le-savoir-de-la-terre-dans-l-espace-20261201",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "90588cf319b08bb07f4326baa7ea4912b28fae3e5ac036633e83b3ec5a396838",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
       "context": null
     },
     {
@@ -251,6 +276,34 @@
       "context": null
     },
     {
+      "id": "rss-4ebb2d3df526380280",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les retraités suisses touchent pour la première fois un 13e mois",
+      "bullets": [
+        "Une Norvégienne, qui dispose d’une retraite suisse, s’en satisfait : elle touche 2 300 francs suisses par mois.",
+        "\"Ici, on a une assurance maladie très onéreuse, qui est de l’ordre, pour des rentiers, de 900 francs suisses par mois\", affirme-t-elle.",
+        "Car pour financer ce coup de pouce équivalent à plus de 4 milliards d’euros, la Confédération helvétique a proposé aux Suisses d’augmenter la TVA de 0,4 point, ce qu’ils ont refusé dimanche 29 novembre par référendum."
+      ],
+      "publishedAt": "2026-12-01T20:23:40+00:00",
+      "updatedAt": "2026-12-01T20:23:40+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/les-retraites-suisses-touchent-pour-la-premiere-fois-un-13e-mois_8310012.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "24a52219cfae36373b1c1869ccb28dfe80c203856b24009748642e97e1d620ec",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "context": null
+    },
+    {
       "id": "rss-c251419c0bc5e478e0",
       "revision": 1,
       "category": "eco",
@@ -276,58 +329,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d1336124d568b2c0b6",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Nvidia : Jensen Huang se défend devant le Congrès sur sa liaison avec Alice Huang et sur les ventes de puces",
-      "bullets": [
-        "Le patron de Nvidia est auditionné par les chefs de file de deux commissions de la Chambre des représentants, principalement au sujet du scandale d’adultère, d’espionnage et de contrebande qui l’a poussé à la démission avant que le conseil d’administration de la multinationale ne le rappelle."
-      ],
-      "publishedAt": "2026-12-01T14:57:39+00:00",
-      "updatedAt": "2026-12-01T14:57:39+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/nvidia-jensen-huang-se-defend-sur-sa-liaison-avec-alice-huang-et-sur-les-ventes-de-puces_6817230_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e5c0004c7d1574793bb6482f3061f1c4879e128234f22f28bff466c4334cc8ea",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-48ddc93c0b9cea889a",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "« L’IA est en train de changer l’économie de cette industrie » : la désinformation a coûté 688 milliards de dollars au monde en 2025",
-      "bullets": [
-        "Aux États-Unis, la propagation d’une épidémie de rougeole, qui fait suite à des années de discours discréditant la vaccination, a déjà coûté 244 millions de dollars, sans parler du coût humain… Derrière ces exemples très différents, une même menace : la désinformation, qui coûte chaque année très cher à l’économie mondiale.",
-        "Les contrefaçons vendues comme authentiques représentent 260 milliards de dollars.",
-        "Les pertes de capitalisation boursière consécutives à de fausses informations se chiffrent, elles, autour de 70,6 milliards de dollars."
-      ],
-      "publishedAt": "2026-12-01T13:19:10+00:00",
-      "updatedAt": "2026-12-01T13:19:10+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/medias/l-ia-est-en-train-de-changer-l-economie-de-cette-industrie-la-desinformation-a-coute-688-milliards-de-dollars-au-monde-en-2025-20261201",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "0bcada09d21c0e78260171d0b18adf30c8ceb7416753e92d2b513ff9dc227692",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T16:16:19.283555+00:00",
-      "context": null
-    },
-    {
       "id": "rss-ac63ec75209547ae47",
       "revision": 1,
       "category": "markets",
@@ -340,7 +341,7 @@
       ],
       "publishedAt": "2026-12-01T08:31:22+00:00",
       "updatedAt": "2026-12-01T08:31:22+00:00",
-      "importance": 69,
+      "importance": 68,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -352,7 +353,7 @@
       "provenance": "article-extract",
       "summaryInput": "f4cb7b0620fbe36541aef4f5439df43c584197a455eb9b791d2d2102b66a1355",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
       "context": null
     },
     {
@@ -435,7 +436,7 @@
       "provenance": "article-extract",
       "summaryInput": "13148c2ddf9fbe475cba8bc94761700d7d961e90bb9ba740461e8967c03b9f10",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
       "context": null
     },
     {
@@ -461,6 +462,62 @@
       "provenance": "rss-excerpt",
       "summaryInput": "f99a639cfea6cff4b48e2f9e940a49715549428dc067ac9af8ac21f0003bb128",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d2ee0f906078267252",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Des églises attaquées par des colons israéliens en Cisjordanie",
+      "bullets": [
+        "Des églises incendiées et un monastère vandalisé : des attaques contre plusieurs sites chrétiens palestiniens - imputées à des colons israéliens- ont été perpétrées en Cisjordanie occupée, dans la nuit de lundi 30 novembre.",
+        "L'acteur Michael Caine s'est éteint à l'âge de 93 ans",
+        "Le restaurant d’altitude La Folie Douce écope de 10 000 euros d’amende pour avoir refusé de servir de l'eau gratuitement"
+      ],
+      "publishedAt": "2026-12-01T21:00:02+00:00",
+      "updatedAt": "2026-12-01T21:00:02+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/palestine/des-eglises-attaquees-par-des-colons-israeliens-en-cisjordanie_8310057.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "3ef7930c1506921fbb13651a36c5003b68eec29211bb449ecff7a8a840daa6c1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-2e3ba2160dd4f7201b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Incendies, tags, vandalisme… Des sites chrétiens attaqués par des colons israéliens en Cisjordanie occupée",
+      "bullets": [
+        "À Taybeth, le seul village chrétien de Cisjordanie, c’est la consternation.",
+        "Des condamnations unanimesCe n’est pas la première attaque ou agression sur place.",
+        "Les condamnations sont unanimes dans le monde et en Israël."
+      ],
+      "publishedAt": "2026-12-01T20:40:43+00:00",
+      "updatedAt": "2026-12-01T20:40:43+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-tags-vandalisme-des-sites-chretiens-attaques-par-des-colons-israeliens-en-cisjordanie-occupee_8310003.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "ba85a6ab30238d396437b6b93c17d04e4ac20c82bb55dd876058c032c3399092",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "context": null
     },
     {
       "id": "rss-478f859a609a0d60a1",
@@ -511,38 +568,11 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-8d270ec0fc376990eb",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La Russie veut une trêve localisée avec l'Ukraine pour effectuer une réparation à la centrale nucléaire de Zaporijjia",
-      "bullets": [
-        "La Russie veut obtenir une trêve localisée avec Kiev pour réparer la seule ligne électrique externe qui alimente la centrale nucléaire de Zaporijjia, dans le sud de l'Ukraine, a rapporté mardi 1er décembre l'agence de presse Interfax, citant le chef de l'agence de l'énergie nucléaire russe.",
-        "Les forces russes se sont emparées de la centrale nucléaire de Zaporijjia, la plus grande installation nucléaire d'Europe, peu après le lancement de l'offensive de Moscou en Ukraine en février 2022."
-      ],
-      "publishedAt": "2026-12-01T14:22:06+00:00",
-      "updatedAt": "2026-12-01T14:22:06+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-veut-une-treve-localisee-avec-l-ukraine-pour-effectuer-une-reparation-a-la-centrale-nucleaire-de-zaporijjia_8309493.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "0424e35b94d315edb370f969326c31f841373d67b98431b0e34f1b39155547ab",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T16:16:19.283555+00:00",
-      "context": null
-    },
-    {
       "id": "rss-cbe9409d99bda603f8",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
-      "title": "Présidentielle 2027 : dans leur accord avec LFI, les Verts décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
+      "title": "Présidentielle 2027 : dans leur accord avec LFI, Les Ecologistes décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
       "bullets": [
         "L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance militaire."
       ],
@@ -558,7 +588,7 @@
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "15de94049d5c155e195755699a1f506b6d11513a20b968ca4181fba08898bf4b",
+      "summaryInput": "7819ad9d1eb7003d0471e849c948506eee1ec1c0ef40be19f793696a86f9f3d9",
       "detailLevel": "preview"
     },
     {
@@ -662,6 +692,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-e249c93110fab62a4e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Au Nigeria, plus de 50 morts dans des attaques de gangs armés dans le centre du pays",
+      "bullets": [
+        "Les attaques, menées lundi et mardi dans l’Etat du Niger, ont visé des localités habitées par des membres de la communauté kambari, selon un rapport de renseignement consulté par l’Agence France-Presse.",
+        "La police a déclaré qu’elle vérifiait ces informations."
+      ],
+      "publishedAt": "2026-12-01T21:34:55+00:00",
+      "updatedAt": "2026-12-01T21:34:55+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/01/au-nigeria-plus-de-50-morts-dans-des-attaques-de-gangs-armes-dans-le-centre-du-pays_6817289_3212.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "88c1eed01560c35b1983db5db0d1687bcfda7f5d14f62961bd016af48a9a777d",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-dbe4351ab8e0494dae",
       "revision": 1,
       "category": "world",
@@ -687,80 +742,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-7f9bde83b0222ce7de",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le Liban va livrer à la France l’ancien général syrien Bassam Al-Hassan, accusé d’être impliqué dans des attaques chimiques",
-      "bullets": [
-        "Poursuivi depuis novembre 2023 comme d’autres mis en cause, notamment Bachar Al-Assad, pour complicité de crimes contre l’humanité et de guerre, il a été arrêté la semaine dernière à Beyrouth."
-      ],
-      "publishedAt": "2026-12-01T18:29:37+00:00",
-      "updatedAt": "2026-12-01T18:29:37+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/01/le-liban-va-livrer-a-la-france-l-ancien-general-syrien-bassam-al-hassan-accuse-d-etre-implique-dans-des-attaques-chimiques_6817274_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "cf84e14be8ec1d558139edf9300a5109e4a1ab0b36ed4971d880189abe76973d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-5f2a3e66a7dee56f8a",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La ville de Grenoble veut mettre fin à son jumelage avec la ville israélienne de Rehovot en raison de la guerre à Gaza",
-      "bullets": [
-        "La ville de Grenoble annonce qu'elle s'apprête à cesser son jumelage avec la ville israélienne de Rehovot, rapporte mardi 1er décembre ICI Isère.",
-        "\"Les conditions de cette relation d'amitié ne sont plus réunies\", indique un communiqué publié mardi et relayé par ICI Isère.",
-        "Les deux villes sont liées depuis plus de 40 ans (1984) mais en raison de la guerre à Gaza et de la poursuite de la colonisation en Cisjordanie, la ville de Grenoble annonce la fin prochaine du jumelage."
-      ],
-      "publishedAt": "2026-12-01T17:03:47+00:00",
-      "updatedAt": "2026-12-01T17:03:47+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/la-ville-de-grenoble-veut-mettre-fin-a-son-jumelage-avec-la-ville-israelienne-de-rehovot-en-raison-de-la-guerre-a-gaza_8309844.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "00ebef42a9116fe6201acb6e91d4dfbb612dcad92aabd2173ce528fdfe72a8fc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T18:16:50.497594+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-4d7bac97b738a35309",
+      "id": "rss-bb7fbb0e4fa9ba1bfd",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Grève du 1ᵉʳ décembre : le mouvement s’essouffle",
+      "title": "Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation des victimes des essais nucléaires",
       "bullets": [
-        "Fonctionnaires et salariés devraient de nouveau faire front commun à travers toute la France pour défendre leur pouvoir d’achat et tenter de maintenir la pression sur le gouvernement et le patronat, au moment où des négociations dans les branches professionnelles démarrent.",
-        "Mais de moins en moins de manifestants se mobilisent."
+        "Les députés ont voté à l’unanimité, mardi, en faveur de la proposition de loi visant à reconnaître les personnes exposées aux retombées radioactives et à améliorer leur dédommagement.",
+        "La ministre des armées, Catherine Vautrin, a pointé le coût de l’application du texte, estimé à 2,3 milliards d’euros sur dix ans."
       ],
-      "publishedAt": "2026-12-01T19:00:48+00:00",
-      "updatedAt": "2026-12-01T19:00:48+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-01T21:52:21+00:00",
+      "updatedAt": "2026-12-01T21:52:21+00:00",
+      "importance": 97,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/video/2026/12/01/greve-du-1-decembre-le-mouvement-s-essouffle_6817278_823448.html",
+          "url": "https://www.lemonde.fr/outre-mer/article/2026/12/01/polynesie-francaise-malgre-l-opposition-du-gouvernement-l-assemblee-nationale-adopte-definitivement-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires_6817290_1840826.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "d78bf6181510df9d78f4f15f92a3d518912edaa2c3d000430614ee5e26918922",
+      "summaryInput": "856a0629fff144a10d42445c32896225582e16fbbe6cc88a34f68af9997aaf6e",
       "detailLevel": "preview"
     },
     {
@@ -854,7 +857,7 @@
       ],
       "publishedAt": "2026-12-01T09:26:05+00:00",
       "updatedAt": "2026-12-01T09:26:05+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -868,31 +871,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-3aad1948be0a8f01fb",
+      "id": "rss-7c7ee8566392a95e4d",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Nicolas Sarkozy ira-t-il en prison ?",
+      "title": "Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort",
       "bullets": [
-        "Condamné en appel à 5 ans de prison ferme, Nicolas Sarkozy est ressorti libre du palais de justice.",
-        "L’an dernier, après sa première condamnation, il avait passé 20 jours à la prison de la Santé.",
-        "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles"
+        "Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort, a appris France Inter auprès de la police du Nebraska mardi 1er décembre.",
+        "Terry, originaire de Haute-Savoie, est soupçonné d'avoir poignardé à mort Lauren, 22 ans, à Omaha (Nebraska) le 24 novembre après que cette dernière a mis fin à leur courte relation.",
+        "Le suspect et la victime avaient entretenu une brève relation débutée à distance sur internet en 2023."
       ],
-      "publishedAt": "2026-12-01T07:00:01+00:00",
-      "updatedAt": "2026-12-01T07:00:01+00:00",
-      "importance": 54,
+      "publishedAt": "2026-12-01T13:04:08+00:00",
+      "updatedAt": "2026-12-01T13:04:08+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-ira-t-il-en-prison_8307579.html",
+          "url": "https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-accuse-d-avoir-tue-son-ex-compagne-est-emprisonne-aux-etats-unis-et-risque-la-peine-de-mort_8309541.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "article-extract",
-      "summaryInput": "0296d77ffada36e3dc8049fde6d4ce512b2058cc470500d76b05c49ba18eb2c4",
+      "summaryInput": "075b49c20f50930ad1546d873711526f09f7daaff80570f6f398067be2138f98",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T20:27:36.258684+00:00",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
       "context": null
     },
     {
@@ -931,7 +934,7 @@
       ],
       "publishedAt": "2026-12-01T09:14:19+00:00",
       "updatedAt": "2026-12-01T09:14:19+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -955,7 +958,7 @@
       ],
       "publishedAt": "2026-12-01T09:00:08+00:00",
       "updatedAt": "2026-12-01T09:00:08+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1025,28 +1028,56 @@
       "context": null
     },
     {
-      "id": "rss-f1a4c81d32d6a61205",
+      "id": "rss-09645bae3c389cc396",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Dans la fonction publique, l’unité syndicale tient bon malgré l’échéance des élections professionnelles",
+      "title": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
       "bullets": [
-        "Face aux difficultés salariales des agents publics, la logique de rassemblement semble avoir pris le pas sur les rivalités électorales.",
-        "Le scrutin du 10 décembre n’en demeure pas moins déterminant et lourd d’enjeux."
+        "Le Premier ministre Sébastien Lecornu a insisté dans un entretien au Figaro, publié mardi 1er décembre, sur la nécessité d'adopter le budget 2027 \"avant Noël\" pour éviter une crise financière et pour garantir une campagne présidentielle \"loyale\".",
+        "\"L’absence de budget provoquerait un désordre absolu, une dinguerie\", a-t-il affirmé.",
+        "Le Premier ministre a précisé avoir saisi le Conseil d'Etat pour préparer une loi spéciale \"en cas d’absence de budget\"."
       ],
-      "publishedAt": "2026-12-01T20:13:27+00:00",
-      "updatedAt": "2026-12-01T20:13:27+00:00",
+      "publishedAt": "2026-12-01T22:46:36+00:00",
+      "updatedAt": "2026-12-01T22:46:36+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "c095db8c6898b3b85f9d93da9284093c7f05c19f6c87af48d74d1f552d3dc203",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-4d7bac97b738a35309",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Grève du 1ᵉʳ décembre : le mouvement s’essouffle",
+      "bullets": [
+        "Fonctionnaires et salariés devraient de nouveau faire front commun à travers toute la France pour défendre leur pouvoir d’achat et tenter de maintenir la pression sur le gouvernement et le patronat, au moment où des négociations dans les branches professionnelles démarrent.",
+        "Mais de moins en moins de manifestants se mobilisent."
+      ],
+      "publishedAt": "2026-12-01T19:00:48+00:00",
+      "updatedAt": "2026-12-01T19:00:48+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/01/dans-la-fonction-publique-l-unite-syndicale-tient-bon-malgre-l-echeance-des-elections-professionnelles_6817286_823448.html",
+          "url": "https://www.lemonde.fr/politique/video/2026/12/01/greve-du-1-decembre-le-mouvement-s-essouffle_6817278_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "032d428bfa679cf14538c07d85c521bd9d28f6a7bf8d51746a481a6fceb50493",
+      "summaryInput": "d78bf6181510df9d78f4f15f92a3d518912edaa2c3d000430614ee5e26918922",
       "detailLevel": "preview"
     },
     {
@@ -1098,30 +1129,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a68815152837f873ca",
-      "revision": 2,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : l’intégralité du protocole d’accord entre La France insoumise et Les Ecologistes",
-      "bullets": [
-        "Cet accord doit encore être validé par les adhérents du parti vert entre les 10 et 13 décembre."
-      ],
-      "publishedAt": "2026-12-01T12:44:25+00:00",
-      "updatedAt": "2026-12-01T12:44:25+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-l-integralite-du-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes_6817200_6205049.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "94d68bcfc5f3d9aec0f82ab968cd5fb08e9b61efa256e443f870f91650a9b8fa",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-5cd8405135b515c576",
       "revision": 1,
       "category": "france",
@@ -1161,7 +1168,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 7
+      "candidates": 9
     },
     {
       "publisher": "Franceinfo",
@@ -1185,7 +1192,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "publisher": "Franceinfo",
@@ -1209,7 +1216,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 4
+      "candidates": 6
     },
     {
       "publisher": "Le Figaro",
@@ -1233,7 +1240,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
