@@ -1,66 +1,62 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-01",
-  "preparedAt": "2026-12-01T10:47:14.565084+00:00",
+  "preparedAt": "2026-12-01T13:19:30.931663+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
     {
-      "id": "rss-e9381ae5618bdda18c",
+      "id": "rss-6635feb9a015cc4e31",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le gouvernement canadien affirme avoir été victime d’une cyberattaque menée avec l’aide de l’IA",
+      "title": "Moins d’avion, moins d’hôtel : les Européens revoient leurs vacances face à la hausse des prix",
       "bullets": [
-        "Le gouvernement canadien a annoncé lundi avoir détecté une cyberattaque visant ses réseaux menée par des «entités malveillantes» utilisant l’intelligence artificielle, une menace grandissante à l’échelle mondiale.",
-        "Dans ce cadre, une «faille de cybersécurité portant atteinte» à un site fédéral de gestion des licences d’exportations militaires a été découverte, a précisé le gouvernement.",
-        "«Moins de temps pour réagir» Cette annonce du gouvernement fédéral canadien intervient dans un contexte de menaces informatiques croissantes à l’échelle mondiale."
+        "Le plein d’essence coûtait 17 % plus cher en juillet 2026 qu’un an auparavant, les billets d’avion environ 3 % de plus.",
+        "Selon une enquête menée en juillet par la Banque centrale européenne (BCE) auprès des ménages de la zone euro, seuls 5 % des vacanciers annuleraient ou reporteraient leur séjour si son coût augmentait de 20 %.",
+        "Au Sud, un quart des vacanciers séjournent dans un logement leur appartenant ou mis à disposition par leur famille ou leurs amis, contre 11 % au Nord."
       ],
-      "publishedAt": "2026-12-01T06:32:27+00:00",
-      "updatedAt": "2026-12-01T06:32:27+00:00",
-      "importance": 85,
+      "publishedAt": "2026-12-01T10:42:58+00:00",
+      "updatedAt": "2026-12-01T10:42:58+00:00",
+      "importance": 81,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
+          "url": "https://www.lefigaro.fr/voyages/moins-d-avion-moins-d-hotel-les-europeens-revoient-leurs-vacances-face-a-la-hausse-des-prix-20261201",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "article-extract",
-      "summaryInput": "ef236c39d19960ba209e2b18e08193691525528ae9f2b5840e98786e50379400",
+      "summaryInput": "1804ed87107c2e29d27314ec9eb284c5e56204085f163ee5804ef210f887474d",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
+      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
       "context": null
     },
     {
-      "id": "rss-1301a3718550f241be",
+      "id": "rss-cbf542599162aa4112",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Fidèle de Macron, le député Éric Bothorel proposé pour prendre la tête de l’Arcep",
+      "title": "France : Meta, Telegram et X sommés de bloquer les comptes de médias russes sous sanctions européennes",
       "bullets": [
-        "Le président de la République a proposé, ce lundi 30 novembre, la nomination d’Éric Bothorel, député macroniste des Côtes-d’Armor, à la présidence de l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep), a indiqué l’Élysée dans un communiqué.",
-        "D’abord socialiste, Éric Bothorel a rejoint le chef de l’État en 2017.",
-        "Parmi les dossiers les plus sensibles que l’Arcep a à suivre figure le rachat des activités de SFR en France métropolitaine, cédées par Altice France à Bouygues Telecom, Free et Orange pour 20,35 milliards d’euros."
+        "Depuis le début de la guerre en Ukraine, l’Arcom dit avoir mis fin à la diffusion de six chaînes russes et demandé le déréférencement et le blocage de 54 sites officiels de médias russes sanctionnés par l’Union européenne."
       ],
-      "publishedAt": "2026-12-01T06:30:53+00:00",
-      "updatedAt": "2026-12-01T06:30:53+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-01T12:27:00+00:00",
+      "updatedAt": "2026-12-01T12:27:00+00:00",
+      "importance": 79,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/medias/fidele-de-macron-le-depute-eric-bothorel-propose-pour-prendre-la-tete-de-l-arcep-20261130",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/france-meta-telegram-et-x-sommes-de-bloquer-les-comptes-de-medias-russes-sous-sanctions-europeennes_6817198_3234.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "9d2a504f94465c25679fc2d36805e8ec91116cb1dd17a982ab2044e0cea85564",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "a9264eecceedca5550f4f85a3b7920b0139273b4df585a593f439d917ceb4e9a",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-ae3df4839e628ae842",
@@ -147,32 +143,28 @@
       "context": null
     },
     {
-      "id": "rss-8f989cdd838a80627a",
+      "id": "rss-38282152351858c268",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Plus d’un parent sur deux va se priver d'autres achats pour préserver la fête de Noël, selon un baromètre de Dons solidaires",
+      "title": "Lutte contre les drones : la France veut protéger ses sites sensibles d’ici à 2030",
       "bullets": [
-        "Ainsi certains parents vont revoir leur budget à la baisse sur les postes les plus essentiels : 13% dépenseront moins pour se nourrir contre 9 % en 2025 et 9% des personnes interrogées vont réduire leur budget carburant, contre 3% l'an dernier.",
-        "37% privilégient ce type d'achat contre 27% en 2025.",
-        "Ce pourcentage atteint même 30% parmi les parents les plus pauvres et 24% au sein des familles monoparentales."
+        "Face à la sophistication croissante des drones, la France mise sur l’innovation et la formation pour bâtir un écosystème antidrones national à la hauteur des nouveaux défis sécuritaires."
       ],
-      "publishedAt": "2026-12-01T05:00:05+00:00",
-      "updatedAt": "2026-12-01T05:00:05+00:00",
-      "importance": 69,
+      "publishedAt": "2026-12-01T09:54:06+00:00",
+      "updatedAt": "2026-12-01T09:54:06+00:00",
+      "importance": 67,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/53-des-parents-vont-se-priver-d-autres-achats-pour-preserver-la-fete-de-noel-selon-un-barometre-de-dons-solidaires_8307606.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/lutte-contre-les-drones-la-france-veut-proteger-ses-sites-sensibles-d-ici-a-2030_6817172_3234.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "6daec4f501d30745e3aa22884b945519685ae42eee3a050bf9c76ac859c39a1b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T07:30:39.763127+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "50c7c4677b9d8f3ee7a88338afdae6364c9dfd463c73935708638f9e280766d5",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-1c6bdb53aa80fd1c63",
@@ -200,6 +192,34 @@
       "summaryInput": "cd8b9525033c2e60059ece744ac0e51a0aca5f180148cc0b277052c36add9f85",
       "detailLevel": "article",
       "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-ebc7dbaed02d30b5e2",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Mobilisation du 1er décembre : \"Une journée de protestation pour permettre aux salariés du privé et aux agents publics de s'exprimer\", selon Marylise Léon",
+      "bullets": [
+        "Marylise Léon milite pour des négociations \"par secteurs d'activités\" et dénonce les bas salaires, notamment concernant les \"1,1 million d'agents qui sont payés sous le Smic, soit un agent sur cinq\", affirme-t-elle, dénonçant \"une situation honteuse\" dans un contexte de \"fonctionnaire bashing\".",
+        "Sur les retraites, \"il y a un enjeu d'équilibre financier\"\"On souffre aujourd'hui d'absence de perspective avec des personnalités politiques focalisées sur avril 2027\", estime la CFDT.",
+        "LFI propose de revenir à un âge légal de départ à 60 ans avec 40 annuités de cotisations."
+      ],
+      "publishedAt": "2026-12-01T12:49:34+00:00",
+      "updatedAt": "2026-12-01T12:49:34+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/syndicats/mobilisation-du-1er-decembre-une-journee-de-protestation-pour-permettre-aux-salaries-du-prive-et-aux-agents-publics-de-s-exprimer-selon-marylise-leon_8309526.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "7baa1a5665528be33a8d65577ed8f7489be3eeee34e6389055e9ff410eea0dd0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
       "context": null
     },
     {
@@ -231,34 +251,6 @@
       "context": null
     },
     {
-      "id": "rss-c358917f2f2727963d",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Tous les mois, on se prive de plus en plus\" : que change l'augmentation du smic ?",
-      "bullets": [
-        "Le smic augmente et passe la barre symbolique des 1500€ net par mois, à partir du mardi 1er décembre.",
-        "Nicolas Sarkozy condamné en appel à 5 ans de prison ferme",
-        "La plateforme Tidal va supprimer plus de 27 millions de morceaux générés par IA"
-      ],
-      "publishedAt": "2026-12-01T06:15:06+00:00",
-      "updatedAt": "2026-12-01T06:15:06+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/tous-les-mois-on-se-prive-de-plus-en-plus-que-change-l-augmentation-du-smic_8308086.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "a9296519ad22dc8984ae7ff2758a794cc3ef38827ab51cd2fb5cc6f172aaef20",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T07:30:39.763127+00:00",
-      "context": null
-    },
-    {
       "id": "rss-91c41c90b1afe0e6fc",
       "revision": 1,
       "category": "eco",
@@ -280,6 +272,31 @@
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
       "summaryInput": "0e843627a913dac359feb8fcf97906c5a58b7d85f3838afb2cbdf6ab3cf429a2",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-e0399e8c7d72dc66cc",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Dubaï Papers » : le Parquet national financier requiert six ans de prison ferme avec mandat de dépôt différé contre Henri de Croÿ",
+      "bullets": [
+        "Le PNF a estimé que le prince belge était le responsable d’une entreprise de fraude fiscale dont les agissements ont débuté dans les années 1990, jusqu’à son effondrement en 2018.",
+        "Il a demandé des peines de prison contre onze prévenus."
+      ],
+      "publishedAt": "2026-12-01T11:50:37+00:00",
+      "updatedAt": "2026-12-01T11:50:37+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/dubai-papers-le-parquet-national-financier-requiert-six-ans-de-prison-ferme-avec-mandat-de-depot-differe-contre-henri-de-croy_6817191_4355770.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "98a1f3bb16da02742074ecfa1b89d23d2fc1df446566fd373b56e6582ab64765",
       "detailLevel": "preview"
     },
     {
@@ -308,28 +325,32 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-48c12e9d00d15003a0",
+      "id": "rss-7fab1ce434af1d6f54",
       "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Quandela, l’une des start-up françaises du quantique, tente de courir aussi vite que les Américains",
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "CAC 40 : Porté par le reflux de l'inflation en zone euro, le CAC 40 entame décembre en hausse",
       "bullets": [
-        "La société annonce mardi une levée de fonds de 130 millions d’euros, un montant qui doit l’aider à accélérer l’industrialisation de son ordinateur quantique mais qui semble éloigné de ce qu’elle pourrait espérer aux Etats-Unis."
+        "La veille, il avait terminé en légère baisse, tout en enregistrant une progression de près de 2,3 % sur l’ensemble du mois de novembre.",
+        "L'ex-filiale de PSA a annoncé lundi soir avoir finalisé la vente de son activité de panneaux de porte, de tableaux de bord et de consoles centrales au fonds Apollo pour 1,82 milliards d'euros en valeur d'entreprise, ce qui réduira sa dette nette à hauteur d'1,1 milliard d'euros.",
+        "Compagnie des Alpes grimpe de 1,6% après avoir annoncé ses résultats annuels 2025-2026."
       ],
-      "publishedAt": "2026-12-01T07:00:12+00:00",
-      "updatedAt": "2026-12-01T07:00:12+00:00",
-      "importance": 59,
+      "publishedAt": "2026-12-01T11:52:12+00:00",
+      "updatedAt": "2026-12-01T11:52:12+00:00",
+      "importance": 97,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/quandela-l-une-des-start-up-francaises-du-quantique-tente-de-courir-aussi-vite-que-les-americains_6817150_3234.html",
-          "access": "extrait"
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-porte-par-le-reflux-de-l-inflation-en-zone-euro-le-cac-40-entame-decembre-en-hausse-1174717.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3d44d56ecf570485273aab2069b12cd739aabeda70c62f93b88309bd59290db4",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "8261d055055144df8fd7395db0d8680d226d811eb15cbf5050f72be049d7e2b8",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
+      "context": null
     },
     {
       "id": "rss-ac63ec75209547ae47",
@@ -360,30 +381,6 @@
       "context": null
     },
     {
-      "id": "rss-f631deca82ac636aa6",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.68%",
-      "bullets": [
-        "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-068-1174684.html"
-      ],
-      "publishedAt": "2026-12-01T08:00:00+00:00",
-      "updatedAt": "2026-12-01T08:00:00+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-068-1174684.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b1cf25e639e6c7baf2d75b4af91715301c40537045e2c56a1c935d206d4bb760",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-5933e3906e3f32a033",
       "revision": 1,
       "category": "markets",
@@ -409,6 +406,31 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
       "context": null
+    },
+    {
+      "id": "rss-332715e798b647fa21",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L’ONU dénonce de probables « crimes contre l’humanité » commis par Israël au Liban",
+      "bullets": [
+        "Les Nations unies affirment qu’« il existe des motifs raisonnables de croire qu’Israël a commis des crimes de guerre » au Liban.",
+        "L’ONU appelle le potentiel nouveau gouvernement israélien à tenir compte de ce rapport."
+      ],
+      "publishedAt": "2026-12-01T11:13:40+00:00",
+      "updatedAt": "2026-12-01T11:13:40+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban_6817189_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "064b9f359920e4094b905be9477c946f311670a9955da670715b893741c925c1",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-bc2edcb9086e40789c",
@@ -460,34 +482,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-71a0cdbfacbc0f3955",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L'ONU dénonce de probables crimes contre l'humanité commis par Israël au Liban et appelle à une action internationale pour mettre fin à l'\"impunité\"",
-      "bullets": [
-        "L'ONU a accusé, mardi 1er décembre, Israël d'avoir probablement commis des crimes de guerre et des crimes contre l'humanité au Liban, appelant à des enquêtes et à une action internationale pour mettre fin à l'\"impunité\".",
-        "Plus d'un millions de personnes déplacéesLe Hezbollah avait entraîné le Liban dans la guerre régionale en mars en lançant une attaque contre Israël pour venger la mort du guide iranien Ali Khamenei dans une frappe américano-israélienne.",
-        "Au 16 avril, ces opérations avaient déplacé plus de 1,2 million de personnes, soit un cinquième de la population, rappelle le rapport."
-      ],
-      "publishedAt": "2026-12-01T10:32:19+00:00",
-      "updatedAt": "2026-12-01T10:32:19+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "9de1c759a2c53aa43a384bd3a3bf04bb0a374f7e08744fcb2f37fc0485a08104",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
-      "context": null
-    },
-    {
       "id": "rss-e0a6cfd49a32eb1dad",
       "revision": 1,
       "category": "world",
@@ -498,8 +492,8 @@
         "Dans une décision prononcée en audience publique, la Cour a condamné la Russie pour violation de plusieurs articles de la convention européenne des droits de l'homme, soulignant la \"privation de liberté\" et \"l'effacement de l'identité ukrainienne\" de ces enfants dont on est sans nouvelles depuis 2014.",
         "La Russie n'avait d'ailleurs pas envoyé de représentant à l'audience en septembre."
       ],
-      "publishedAt": "2026-12-01T10:24:57+00:00",
-      "updatedAt": "2026-12-01T10:24:57+00:00",
+      "publishedAt": "2026-12-01T11:38:07+00:00",
+      "updatedAt": "2026-12-01T11:38:07+00:00",
       "importance": 79,
       "sources": [
         {
@@ -511,6 +505,34 @@
       "verifiedAt": "2026-12-01",
       "provenance": "article-extract",
       "summaryInput": "fb45d3981fd7d99137be7ddf4cd600aa1cd3ce2b691254f2bd9597fb63609464",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-71a0cdbfacbc0f3955",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L'ONU dénonce de probables crimes contre l'humanité commis par Israël au Liban et appelle à une action internationale pour mettre fin à l'\"impunité\"",
+      "bullets": [
+        "L'ONU a accusé, mardi 1er décembre, Israël d'avoir probablement commis des crimes de guerre et des crimes contre l'humanité au Liban, appelant à des enquêtes et à une action internationale pour mettre fin à l'\"impunité\".",
+        "Plus d'un millions de personnes déplacéesLe Hezbollah avait entraîné le Liban dans la guerre régionale en mars en lançant une attaque contre Israël pour venger la mort du guide iranien Ali Khamenei dans une frappe américano-israélienne.",
+        "Au 16 avril, ces opérations avaient déplacé plus de 1,2 million de personnes, soit un cinquième de la population, rappelle le rapport."
+      ],
+      "publishedAt": "2026-12-01T11:14:42+00:00",
+      "updatedAt": "2026-12-01T11:14:42+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "9de1c759a2c53aa43a384bd3a3bf04bb0a374f7e08744fcb2f37fc0485a08104",
       "detailLevel": "article",
       "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
       "context": null
@@ -538,34 +560,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "887f4d5a22a2f081046b7ca2f7cff72636294e2e2ebd5e9eca38a8b56700a6dd",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-b6968f021a284e0a7a",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le Premier ministre canadien Mark Carney dénonce l'annulation de compétitions sportives dans son pays, mais maintient sa décision de bannir les athlètes russes",
-      "bullets": [
-        "Le Premier ministre canadien a vivement dénoncé, lundi 30 novembre, l'annulation d'étapes des Coupes du monde de plongeon et de natation artistique prévues au Canada, en raison du choix du pays de bannir les athlètes russes.",
-        "\"Je prendrai acte de la décision\" de la Fédération internationale de natation, mais elle \"devrait avoir honte de l'avoir prise\", a déclaré Mark Carney à la presse dans les couloirs du Parlement fédéral à Ottawa.",
-        "\"Nous devons défendre nos principes\", a insisté lundi Mark Carney."
-      ],
-      "publishedAt": "2026-12-01T07:23:58+00:00",
-      "updatedAt": "2026-12-01T07:23:58+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/canada/le-premier-ministre-canadien-mark-carney-denonce-l-annulation-de-competitions-sportives-en-raison-de-la-decision-du-canada-de-bannir-les-athletes-russes_8307630.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "5d4b074d127eea288d8c92f413121d86492bff662bb85c5b2f9a41cad7e921da",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T07:30:39.763127+00:00",
-      "context": null
     },
     {
       "id": "rss-b6343e399f4adcf43c",
@@ -669,17 +663,17 @@
     },
     {
       "id": "rss-6db3504e6e83385e50",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
-      "title": "\"Veuillez rester en sécurité\" : Volodymyr Zelensky prévient d'une possible attaque russe de missiles sur Kiev et d'autres villes d'Ukraine",
+      "title": "Guerre en Ukraine : au moins cinq morts à Kiev après une attaque russe en pleine journée",
       "bullets": [
-        "Volodymyr Zelensky a prévenu, mardi 1er décembre, d'une possible attaque russe de missiles sur Kiev et d'autres villes d'Ukraine.",
-        "La veille, Volodymyr Zelensky avait annoncé avoir discuté d'\"options concrètes\" de garanties de sécurité avec le commandant des forces armées américaines en Europe en vue d'une éventuelle issue diplomatique à la guerre avec la Russie.",
-        "Avant l'hiver, la Russie a déjà lancé de multiples attaques de missiles et des drones contre les réseaux d'énergie en Ukraine et d'autres sites d'infrastructures critiques, comme des ponts à Kiev."
+        "Au moins cinq personnes sont mortes et \"des dizaines\" d'autres ont été blessées, mardi 1er décembre, dans une attaque russe sur Kiev, selon un nouveau bilan communiqué par le président ukrainien Volodymyr Zelensky sur X.",
+        "Avant l'hiver, la Russie a déjà lancé de multiples attaques de missiles et des drones contre les réseaux d'énergie en Ukraine et d'autres sites d'infrastructures critiques, comme des ponts à Kiev.",
+        "Les Ukrainiens redoutent que cet hiver soit le plus difficile des presque cinq ans de guerre."
       ],
-      "publishedAt": "2026-12-01T10:36:30+00:00",
-      "updatedAt": "2026-12-01T10:36:30+00:00",
+      "publishedAt": "2026-12-01T11:53:29+00:00",
+      "updatedAt": "2026-12-01T11:53:29+00:00",
       "importance": 67,
       "sources": [
         {
@@ -690,35 +684,38 @@
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "article-extract",
-      "summaryInput": "6958f89ac40aac9baff509ce68b953083d0f6740ff73e33dfaaac6ac88f74b71",
+      "summaryInput": "db3056870c0f124f90a6206c0b9eebf04fe638408fbdfa62f770d98fe69737fa",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T10:47:14.565084+00:00",
+      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
       "context": null
     },
     {
-      "id": "rss-3823179ecdfcf49f13",
+      "id": "rss-7d3c89e74a64cca084",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Adrian Mannarino et Corentin Moutet, qui ont participé à un tournoi de tennis en Russie, accusés de faire le « jeu » du Kremlin",
+      "title": "\"Des actes de terrorisme\" : trois lieux de culte chrétiens de Cisjordanie occupée ont été attaqués par des colons israéliens",
       "bullets": [
-        "En disputant un tournoi d’exhibition à Saint-Petersbourg, du 27 au 29 novembre, les deux joueurs ont contribué à la normalisation sportive souhaitée par Moscou, alors que la guerre en Ukraine se poursuit.",
-        "La compétition n’étant pas officielle, ils ne risquent aucune sanction."
+        "La tension est toujours forte en Cisjordanie occupée.",
+        "Dans la nuit de lundi 30 novembre à mardi 1er décembre, des colons israéliens ont mené des attaques contre trois lieux de culte chrétiens de ce territoire, suscitant des condamnations en Israël et au-delà.",
+        "Ces attaques surviennent à l'approche de Noël, dont les célébrations ont déjà débuté au sein de la communauté chrétienne palestinienne, qui compte quelque 45 000 fidèles en Cisjordanie ainsi qu'à Jérusalem-Est, occupée puis annexée par Israël."
       ],
-      "publishedAt": "2026-12-01T10:20:01+00:00",
-      "updatedAt": "2026-12-01T10:20:01+00:00",
+      "publishedAt": "2026-12-01T11:28:04+00:00",
+      "updatedAt": "2026-12-01T11:28:04+00:00",
       "importance": 67,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/01/la-presence-des-tennismen-francais-adrian-mannarino-et-corentin-moutet-a-un-tournoi-en-russie-fait-le-jeu-du-kremlin_6817178_3242.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/israel/des-actes-de-terreur-trois-lieux-de-culte-chretiens-de-cisjordanie-occupee-ont-ete-attaques-par-de-colons-israeliens_8309349.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "628875485b881fc4e0f2575c5902286edafd6c7af4d38792ecc661f8efab4ce0",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "b16248bb1123bb505d36541f6fd70bfb91f79bba79a8149b0c8af505d296a0bf",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
+      "context": null
     },
     {
       "id": "rss-163416ec1aea14fce9",
@@ -746,10 +743,34 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a65730f3d6b85774cb",
+      "id": "rss-0c0c6218e11c612b2e",
       "revision": 1,
       "category": "france",
       "topic": "Société",
+      "title": "Jean-Pierre Farandou, un ministre du travail qui revendique son rôle de facilitateur au sein d’un gouvernement percuté par les mobilisations sociales",
+      "bullets": [
+        "Reconnu par Matignon et par les partenaires sociaux comme un interlocuteur fiable, l’ancien PDG de la SNCF est en première ligne de la contestation sociale tout en disposant de peu de marges de manœuvre politiques et budgétaires."
+      ],
+      "publishedAt": "2026-12-01T10:11:07+00:00",
+      "updatedAt": "2026-12-01T10:11:07+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/01/jean-pierre-farandou-un-ministre-du-travail-qui-revendique-son-role-de-facilitateur-au-sein-d-un-gouvernement-percute-par-les-mobilisations-sociales_6817175_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c3cbd2fed9e7776e4814fd5affdfa958a73c2c03264d62a6db9fc21154346ade",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-a65730f3d6b85774cb",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
       "title": "Repenser la place et le rôle du baccalauréat, un enjeu pour l’élection présidentielle de 2027",
       "bullets": [
         "L’ambition de faire du lycée une introduction à l’enseignement supérieur s’est heurtée à un investissement insuffisant sur l’orientation des élèves et à d’incessants ajustements de la réforme du bac."
@@ -767,30 +788,6 @@
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
       "summaryInput": "24dd727a7555ef51b7023e38544b65a4c3e6b351ee53707dfd9ee3371604134b",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ebc05f1b2a194826b1",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Abandon de Parcoursup : l’impossible sélection après le bac « pour tous »",
-      "bullets": [
-        "DÉCRYPTAGE - Huit ans après la mise en place de la plateforme d’orientation, l’exécutif a décrété son « remplacement » pour calmer la grogne lycéenne."
-      ],
-      "publishedAt": "2026-11-29T21:54:08+00:00",
-      "updatedAt": "2026-11-29T21:54:08+00:00",
-      "importance": 70,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/abandon-de-parcoursup-l-impossible-selection-apres-le-bac-pour-tous-20261129",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "141cc696cc26065ec55f6d0320d164850efc43acae8d1c95505b526007e0b62e",
       "detailLevel": "preview"
     },
     {
@@ -846,31 +843,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-3aad1948be0a8f01fb",
+      "id": "rss-7c7ee8566392a95e4d",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Nicolas Sarkozy ira-t-il en prison ?",
+      "title": "Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort",
       "bullets": [
-        "Condamné en appel à 5 ans de prison ferme, Nicolas Sarkozy est ressorti libre du palais de justice.",
-        "L’an dernier, après sa première condamnation, il avait passé 20 jours à la prison de la Santé.",
-        "La plateforme Tidal va supprimer plus de 27 millions de morceaux générés par IA"
+        "Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort, a appris France Inter auprès de la police du Nebraska mardi 1er décembre.",
+        "Terry, originaire de Haute-Savoie, est soupçonné d'avoir poignardé à mort Lauren, 22 ans, à Omaha (Nebraska) le 24 novembre après que cette dernière a mis fin à leur courte relation.",
+        "Le suspect et la victime avaient entretenu une brève relation débutée à distance sur internet en 2023."
       ],
-      "publishedAt": "2026-12-01T07:00:01+00:00",
-      "updatedAt": "2026-12-01T07:00:01+00:00",
-      "importance": 55,
+      "publishedAt": "2026-12-01T13:04:08+00:00",
+      "updatedAt": "2026-12-01T13:04:08+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-ira-t-il-en-prison_8307579.html",
+          "url": "https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-accuse-d-avoir-tue-son-ex-compagne-est-emprisonne-aux-etats-unis-et-risque-la-peine-de-mort_8309541.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "article-extract",
-      "summaryInput": "0296d77ffada36e3dc8049fde6d4ce512b2058cc470500d76b05c49ba18eb2c4",
+      "summaryInput": "075b49c20f50930ad1546d873711526f09f7daaff80570f6f398067be2138f98",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T07:30:39.763127+00:00",
+      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
       "context": null
     },
     {
@@ -951,6 +948,30 @@
       "context": null
     },
     {
+      "id": "rss-ebc05f1b2a194826b1",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Abandon de Parcoursup : l’impossible sélection après le bac « pour tous »",
+      "bullets": [
+        "DÉCRYPTAGE - Huit ans après la mise en place de la plateforme d’orientation, l’exécutif a décrété son « remplacement » pour calmer la grogne lycéenne."
+      ],
+      "publishedAt": "2026-11-29T21:54:08+00:00",
+      "updatedAt": "2026-11-29T21:54:08+00:00",
+      "importance": 70,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/abandon-de-parcoursup-l-impossible-selection-apres-le-bac-pour-tous-20261129",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "141cc696cc26065ec55f6d0320d164850efc43acae8d1c95505b526007e0b62e",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-5cd8405135b515c576",
       "revision": 1,
       "category": "france",
@@ -979,102 +1000,80 @@
       "context": null
     },
     {
-      "id": "rss-9133ae3df7f24f13b3",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "En Pologne, le président de la République, Karol Nawrocki, met son veto à un assouplissement de la législation sur l’avortement",
-      "bullets": [
-        "Les lois défendues par la majorité de centre droit et votées le 20 octobre ont été écartées par Karol Nawrocki, proche du parti nationaliste Droit et justice.",
-        "Elles entérinaient une dépénalisation partielle de l’aide à l’avortement et le rétablissement de l’autorisation de l’IVG en cas d’anomalie fœtale."
-      ],
-      "publishedAt": "2026-11-30T15:58:55+00:00",
-      "updatedAt": "2026-11-30T15:58:55+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/30/en-pologne-le-president-de-la-republique-karol-nawrocki-met-son-veto-a-un-assouplissement-de-la-legislation-sur-l-avortement_6816650_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ffea7b0fff3fe8b32bfd9d20f39f270766eadb6a3e4dabf1132478a3ad6717d8",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-0c0c6218e11c612b2e",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Jean-Pierre Farandou, un ministre du travail qui revendique son rôle de facilitateur au sein d’un gouvernement percuté par les mobilisations sociales",
-      "bullets": [
-        "Reconnu par Matignon et par les partenaires sociaux comme un interlocuteur fiable, l’ancien PDG de la SNCF est en première ligne de la contestation sociale tout en disposant de peu de marges de manœuvre politiques et budgétaires."
-      ],
-      "publishedAt": "2026-12-01T10:11:07+00:00",
-      "updatedAt": "2026-12-01T10:11:07+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/01/jean-pierre-farandou-un-ministre-du-travail-qui-revendique-son-role-de-facilitateur-au-sein-d-un-gouvernement-percute-par-les-mobilisations-sociales_6817175_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c3cbd2fed9e7776e4814fd5affdfa958a73c2c03264d62a6db9fc21154346ade",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-8ac95cbbd0795006d8",
+      "id": "rss-fb381acc2e46035d22",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "« Le Monde » répond à vos questions, en particulier sur sa couverture de l’élection présidentielle de 2027",
+      "title": "Présidentielle 2027 : les destins croisés de Théo Am’Saadi, soutien de Bruno Retailleau, et d’Alexandre Neigel, engagé derrière David Lisnard",
       "bullets": [
-        "Le tchat « Rendez-vous avec Le Monde » est consacré aujourd’hui en priorité à notre couverture de l’échéance électorale française à venir en 2027.",
-        "Gilles van Kote, directeur délégué aux relations avec les lecteurs, et Gwennoline Le Cornec, cocheffe du service Politique, répondent en direct aux questions des internautes."
+        "Alors que les deux candidats à l’élection présidentielle plaident pour l’organisation d’une primaire de la droite et du centre, « Le Monde » a rencontré les deux responsables de leurs mouvements de jeunesse."
       ],
-      "publishedAt": "2026-12-01T09:06:34+00:00",
-      "updatedAt": "2026-12-01T09:06:34+00:00",
+      "publishedAt": "2026-12-01T13:00:29+00:00",
+      "updatedAt": "2026-12-01T13:00:29+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/le-monde-et-vous/live/2026/12/01/le-monde-repond-a-vos-questions-en-particulier-sur-sa-couverture-de-la-prochaine-election-en-france_6817167_6065879.html",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-les-destins-croises-de-theo-am-saadi-soutien-de-bruno-retailleau-et-d-alexandre-neigel-engage-derriere-david-lisnard_6817205_6205049.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "6e335770d5bffb7ff2a3a583c81a8eab1c0943d318e1901b80aa495c38c056d0",
+      "summaryInput": "0e798a653eade7284a9ba557a882fd0909dfba1f4cae984dd6c647fd1f99037d",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-e4f2e426b741afea39",
+      "id": "rss-a68815152837f873ca",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : Bruno Le Maire annonce ne pas être candidat à l’élection",
+      "title": "Présidentielle 2027 : l’intégralité du protocole d’accord entre La France insoumise et Les Ecologistes",
       "bullets": [
-        "L’ancien ministre de l’économie, qui avait dévoilé 50 propositions à la mi-novembre, s’était engagé à statuer sur sa candidature à la fin d’octobre. « Je continue de défendre un projet », a-t-il toutefois affirmé, dénonçant « le désordre ambiant » et « l’incapacité consternante » à désigner un candidat unique…"
+        "Cet accord doit encore être validé par les adhérents du parti vert entre les 10 et 13 décembre, ce qui devrait être une formalité."
       ],
-      "publishedAt": "2026-12-01T08:45:14+00:00",
-      "updatedAt": "2026-12-01T08:45:14+00:00",
+      "publishedAt": "2026-12-01T12:44:26+00:00",
+      "updatedAt": "2026-12-01T12:44:26+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-l-integralite-du-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes_6817200_6205049.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "0589ade854d22a5c3f44508eb28c0ba2cd940caf3e24ca1e87ce45af0699c49a",
+      "summaryInput": "095e54088e7133d32f24f3e28e9a2ce5dff2fd432dba941e5509cedc8500bc35",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-bb84313b57468db7b9",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Présidentielle 2027 : \"Les Insoumis n'ont pas demandé aux Ecologistes de se renier\", assure Manuel Bompard",
+      "bullets": [
+        "Francis Letellier : Ce mardi 1er décembre, le smic augmente de 1,6 %, mais ce n'est pas assez pour les syndicats qui appellent à manifester et à des grèves.",
+        "Vous dites que le gouvernement vient de décider une augmentation du smic de 1,6 %.",
+        "Au moment où on se parle, le prix du gaz augmente de quasiment 6 %."
+      ],
+      "publishedAt": "2026-12-01T08:17:50+00:00",
+      "updatedAt": "2026-12-01T08:17:50+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/presidentielle-2027-les-insoumis-n-ont-pas-demande-aux-ecologistes-de-se-renier-assure-manuel-bompard_8308206.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "provenance": "article-extract",
+      "summaryInput": "05bba6931560c9fb518dbffbf52e85e1237a4781d6897f5afd15c57f19e574ac",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
+      "context": null
     },
     {
       "id": "rss-94178ca7f9a0b04af4",
@@ -1173,7 +1172,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 11
+      "candidates": 12
     },
     {
       "publisher": "Franceinfo",
@@ -1197,7 +1196,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 6
+      "candidates": 3
     },
     {
       "publisher": "Le Figaro",
@@ -1215,7 +1214,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
@@ -1227,7 +1226,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
@@ -1245,13 +1244,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 26
+      "candidates": 25
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
