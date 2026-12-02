@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-02",
-  "preparedAt": "2026-12-02T00:51:30.571939+00:00",
+  "preparedAt": "2026-12-02T03:31:34.773328+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
-    {
-      "id": "rss-bdd5950beb343ae012",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
-      "bullets": [
-        "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre."
-      ],
-      "publishedAt": "2026-12-01T19:45:04+00:00",
-      "updatedAt": "2026-12-01T19:45:04+00:00",
-      "importance": 99,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f99a639cfea6cff4b48e2f9e940a49715549428dc067ac9af8ac21f0003bb128",
-      "detailLevel": "preview"
-    },
     {
       "id": "rss-6635feb9a015cc4e31",
       "revision": 1,
@@ -55,32 +31,8 @@
       "provenance": "article-extract",
       "summaryInput": "1804ed87107c2e29d27314ec9eb284c5e56204085f163ee5804ef210f887474d",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
+      "enrichedAt": "2026-12-02T03:31:34.773328+00:00",
       "context": null
-    },
-    {
-      "id": "rss-02b98bdd7cad0930c8",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
-      "bullets": [
-        "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine."
-      ],
-      "publishedAt": "2026-12-01T17:02:28+00:00",
-      "updatedAt": "2026-12-01T17:02:28+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c29364f784002df462ea4d200eaafb962defb18abd0f80aae0d07bd7169fdb04",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-cbf542599162aa4112",
@@ -170,7 +122,7 @@
       ],
       "publishedAt": "2026-12-01T14:00:14+00:00",
       "updatedAt": "2026-12-01T14:00:14+00:00",
-      "importance": 69,
+      "importance": 68,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -320,6 +272,58 @@
       "context": null
     },
     {
+      "id": "rss-ebc7dbaed02d30b5e2",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Mobilisation du 1er décembre : \"Une journée de protestation pour permettre aux salariés du privé et aux agents publics de s'exprimer\", selon Marylise Léon",
+      "bullets": [
+        "Marylise Léon milite pour des négociations \"par secteurs d'activités\" et dénonce les bas salaires, notamment concernant les \"1,1 million d'agents qui sont payés sous le Smic, soit un agent sur cinq\", affirme-t-elle, dénonçant \"une situation honteuse\" dans un contexte de \"fonctionnaire bashing\".",
+        "Sur les retraites, \"il y a un enjeu d'équilibre financier\"\"On souffre aujourd'hui d'absence de perspective avec des personnalités politiques focalisées sur avril 2027\", estime la CFDT.",
+        "LFI propose de revenir à un âge légal de départ à 60 ans avec 40 annuités de cotisations."
+      ],
+      "publishedAt": "2026-12-01T12:49:34+00:00",
+      "updatedAt": "2026-12-01T12:49:34+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/syndicats/mobilisation-du-1er-decembre-une-journee-de-protestation-pour-permettre-aux-salaries-du-prive-et-aux-agents-publics-de-s-exprimer-selon-marylise-leon_8309526.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "7baa1a5665528be33a8d65577ed8f7489be3eeee34e6389055e9ff410eea0dd0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T03:31:34.773328+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-5f4f358c424cacf14f",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Unique en son genre », « un mentor » : les hommages se succèdent après la mort de l’investisseur américain Warren Buffet",
+      "bullets": [
+        "Les patrons des géants de la tech américains et les légendes de la finance ont salué la personnalité attachante et le sens des affaires du multimilliardaire, septième fortune mondiale selon « Forbes », et donateur extrêmement généreux."
+      ],
+      "publishedAt": "2026-12-02T02:05:42+00:00",
+      "updatedAt": "2026-12-02T02:05:42+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/unique-en-son-genre-un-mentor-les-hommages-se-succedent-apres-la-mort-de-l-investisseur-americain-warren-buffet_6817408_3382.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1afe07a2f174d93b22289428ec202efa2e9525aad4724b4bf98ee2748932ace3",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-ac63ec75209547ae47",
       "revision": 1,
       "category": "markets",
@@ -431,6 +435,30 @@
       "context": null
     },
     {
+      "id": "rss-bdd5950beb343ae012",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
+      "bullets": [
+        "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre."
+      ],
+      "publishedAt": "2026-12-01T19:45:04+00:00",
+      "updatedAt": "2026-12-01T19:45:04+00:00",
+      "importance": 99,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f99a639cfea6cff4b48e2f9e940a49715549428dc067ac9af8ac21f0003bb128",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-d2ee0f906078267252",
       "revision": 1,
       "category": "world",
@@ -508,6 +536,30 @@
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "f8297ac7fcc3e17445da06f8fc10c161eb75d2e2e78c8ed3fe4d22558654d3d9",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-02b98bdd7cad0930c8",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+      "bullets": [
+        "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine."
+      ],
+      "publishedAt": "2026-12-01T17:02:28+00:00",
+      "updatedAt": "2026-12-01T17:02:28+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c29364f784002df462ea4d200eaafb962defb18abd0f80aae0d07bd7169fdb04",
       "detailLevel": "preview"
     },
     {
@@ -685,59 +737,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5f2a3e66a7dee56f8a",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La ville de Grenoble veut mettre fin à son jumelage avec la ville israélienne de Rehovot en raison de la guerre à Gaza",
-      "bullets": [
-        "La ville de Grenoble annonce qu'elle s'apprête à cesser son jumelage avec la ville israélienne de Rehovot, rapporte mardi 1er décembre ICI Isère.",
-        "\"Les conditions de cette relation d'amitié ne sont plus réunies\", indique un communiqué publié mardi et relayé par ICI Isère.",
-        "Les deux villes sont liées depuis plus de 40 ans (1984) mais en raison de la guerre à Gaza et de la poursuite de la colonisation en Cisjordanie, la ville de Grenoble annonce la fin prochaine du jumelage."
-      ],
-      "publishedAt": "2026-12-01T17:03:47+00:00",
-      "updatedAt": "2026-12-01T17:03:47+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/la-ville-de-grenoble-veut-mettre-fin-a-son-jumelage-avec-la-ville-israelienne-de-rehovot-en-raison-de-la-guerre-a-gaza_8309844.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "00ebef42a9116fe6201acb6e91d4dfbb612dcad92aabd2173ce528fdfe72a8fc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T00:51:30.571939+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-61497751204cc7ca41",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
-      "bullets": [
-        "En raison des puissantes intempéries, divers grands sites touristiques de Los Angeles ont décidé de garder portes closes.",
-        "De nombreuses écoles du sud de la Californie sont également fermées."
-      ],
-      "publishedAt": "2026-12-01T16:58:45+00:00",
-      "updatedAt": "2026-12-01T16:58:45+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "70ae908247cebf2f8f794be9fc4f33060ed26ae3ffb5466f5c42f5815846ed46",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-bb7fbb0e4fa9ba1bfd",
       "revision": 1,
       "category": "france",
@@ -879,7 +878,7 @@
       ],
       "publishedAt": "2026-12-01T13:04:08+00:00",
       "updatedAt": "2026-12-01T13:04:08+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1024,6 +1023,30 @@
       "context": null
     },
     {
+      "id": "rss-2063fe0fac260a87c9",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Sébastien Lecornu prêt à recourir au 49.3 pour faire passer les budgets de l’Etat et de la Sécurité sociale",
+      "bullets": [
+        "Le premier ministre répète vouloir un budget « dans les temps, avant Noël », conforme à l’objectif que s’est fixé le gouvernement de ramener le déficit public à 5 % en 2027, malgré un contexte économique dégradé."
+      ],
+      "publishedAt": "2026-12-02T01:17:28+00:00",
+      "updatedAt": "2026-12-02T01:17:28+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/02/sebastien-lecornu-pret-a-recourir-au-49-3-pour-faire-passer-les-budgets-de-l-etat-et-de-la-securite-sociale_6817375_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "229c7dac991e4342b783a0b30efdb11bca228a9367504de04d39ac524542d4ff",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-09645bae3c389cc396",
       "revision": 1,
       "category": "france",
@@ -1098,30 +1121,6 @@
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "f4ff74e28695da05d1ea1d473f30682681fe13145da5b33d1c4ba154443aeab3",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-fb381acc2e46035d22",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : les destins croisés de Théo Am’Saadi, soutien de Bruno Retailleau, et d’Alexandre Neigel, engagé derrière David Lisnard",
-      "bullets": [
-        "Alors que les deux candidats à l’élection présidentielle plaident pour l’organisation d’une primaire de la droite et du centre, « Le Monde » a rencontré les deux responsables de leurs mouvements de jeunesse."
-      ],
-      "publishedAt": "2026-12-01T13:20:34+00:00",
-      "updatedAt": "2026-12-01T13:20:34+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-les-destins-croises-de-theo-am-saadi-soutien-de-bruno-retailleau-et-d-alexandre-neigel-engage-derriere-david-lisnard_6817205_6205049.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0e798a653eade7284a9ba557a882fd0909dfba1f4cae984dd6c647fd1f99037d",
       "detailLevel": "preview"
     },
     {
@@ -1230,7 +1229,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 12
+      "candidates": 13
     },
     {
       "publisher": "Le Monde",
