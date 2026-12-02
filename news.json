@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-02",
-  "preparedAt": "2026-12-02T06:19:10.571428+00:00",
+  "preparedAt": "2026-12-02T09:46:07.280575+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
+    {
+      "id": "rss-bdd5950beb343ae012",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
+      "bullets": [
+        "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre."
+      ],
+      "publishedAt": "2026-12-01T19:45:04+00:00",
+      "updatedAt": "2026-12-01T19:45:04+00:00",
+      "importance": 98,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f99a639cfea6cff4b48e2f9e940a49715549428dc067ac9af8ac21f0003bb128",
+      "detailLevel": "preview"
+    },
     {
       "id": "rss-417ff3949b9816c0d9",
       "revision": 1,
@@ -70,7 +94,7 @@
       ],
       "publishedAt": "2026-12-01T21:22:29+00:00",
       "updatedAt": "2026-12-01T21:22:29+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -86,106 +110,105 @@
       "context": null
     },
     {
-      "id": "rss-6c52ec5ef32ae225a0",
+      "id": "rss-095beae11979b3d4f1",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "«Vous avez utilisé votre ministère pour réaliser une étude hostile» : le RN et le ministre du Travail s’étrillent sur la réforme des retraites",
+      "title": "Catherine MacGregor, directrice générale d’Engie : « Ne plus dépendre d’un seul partenaire est la priorité numéro un, dans l’énergie comme pour les métaux rares ou l’intelligence artificielle »",
       "bullets": [
-        "L’entourage de Jean-Pierre Farandou a décortiqué la réforme des retraites du Rassemblement national pour en souligner les failles.",
-        "De quoi faire bondir le conseiller économique de Marine Le Pen, Jean-Philippe Tanguy."
+        "Invitée d’« Un Monde d’avance », le nouveau rendez-vous entre des dirigeants de grandes entreprises, des journalistes du « Monde » et des jeunes, la directrice générale d’Engie appelle à une transition énergétique qui repose sur une complémentarité entre le nucléaire, les renouvelables et les gaz verts."
       ],
-      "publishedAt": "2026-12-01T20:15:00+00:00",
-      "updatedAt": "2026-12-01T20:15:00+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/vous-avez-utilise-votre-ministere-pour-realiser-une-etude-hostile-le-rn-et-le-ministre-du-travail-s-etrillent-sur-la-reforme-des-retraites-20261201",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f7aa1417982166e47fd0d71c703c6fb90243c4d069695c19c9cabc5eb28e2871",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-1237b59b9d8683cc7f",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Au Bangladesh, un fragile accord entre syndicats et patrons du textile sur l’augmentation du salaire minimum après des semaines de contestation",
-      "bullets": [
-        "Depuis le mois d’octobre, des milliers d’ouvriers du secteur du textile, durement touchés par l’inflation, manifestent pour obtenir une hausse du salaire minimum, dans un contexte de fortes tensions politiques."
-      ],
-      "publishedAt": "2026-12-01T14:00:14+00:00",
-      "updatedAt": "2026-12-01T14:00:14+00:00",
-      "importance": 68,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/au-bangladesh-un-fragile-accord-entre-syndicats-et-patrons-du-textile-sur-l-augmentation-du-salaire-minimum-apres-des-semaines-de-contestation_6817219_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "71058fadb5af9ed406e11434f1c6db3c10da69a1a4a3b9175845b229c295eb1f",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-b86a386526b305a561",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Guerre mondiale, superintelligence : pour assurer la survie de l’humanité, Elon Musk propose de stocker «tout le savoir de la Terre» dans l’espace",
-      "bullets": [
-        "Elon Musk est en tout cas l’un des partisans de cette thèse audacieuse.",
-        "Nous avons passé 500 ans à patauger dans la boue, c’est très long», avance Elon Musk.",
-        "Dès 2015, il défendait l’idée d’envoyer jusqu’à un million d’humains sur Mars pour assurer la survie de l’espèce en cas de catastrophe majeure sur Terre."
-      ],
-      "publishedAt": "2026-12-01T20:43:59+00:00",
-      "updatedAt": "2026-12-01T20:43:59+00:00",
+      "publishedAt": "2026-12-02T08:35:32+00:00",
+      "updatedAt": "2026-12-02T08:35:32+00:00",
       "importance": 67,
       "sources": [
         {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/video/2026/12/02/catherine-macgregor-directrice-generale-d-engie-ne-plus-dependre-d-un-partenaire-est-la-priorite-numero-un-dans-l-energie-comme-pour-les-metaux-rares-ou-l-intelligence-artificielle_6817511_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "456061f144f3f9bf01fb402eb1a655da587f51d1df4d539ac2c29ffc8aa91cd8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-85db9c3c016d2686b5",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "L’invasion des jeux vidéo générés par IA fait dérailler le marché et provoque la colère des développeurs indépendants",
+      "bullets": [
+        "RÉCIT - La plateforme Steam, l’un des plus importants marchés de ventes de jeux vidéo, a annoncé l’annulation d’un événement mettant en avant les titres de petits développeurs indépendants.",
+        "En cause, un engorgement provoqué par l’intelligence artificielle."
+      ],
+      "publishedAt": "2026-12-01T21:15:07+00:00",
+      "updatedAt": "2026-12-01T21:15:07+00:00",
+      "importance": 66,
+      "sources": [
+        {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/guerre-mondiale-superintelligence-pour-assurer-la-survie-de-l-humanite-elon-musk-propose-de-stocker-tout-le-savoir-de-la-terre-dans-l-espace-20261201",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/l-invasion-des-jeux-video-generes-par-ia-fait-derailler-le-marche-et-provoque-la-colere-des-developpeurs-independants-20261201",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "af96d8a1724785200425b7c524cf4cc3cb79e298daa1b58843fcdfa23b2b0127",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4bb839c77965c3e631",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Présidentielle 2027 : des candidats sans vision pour le tourisme, secteur-clé de l’économie française",
+      "bullets": [
+        "Fiscalité, emploi, climat… Sept prétendants à l’Elysée ont déroulé des propositions rarement spécifiques au secteur lors d’un grand oral organisé mardi à Paris."
+      ],
+      "publishedAt": "2026-12-02T08:30:09+00:00",
+      "updatedAt": "2026-12-02T08:30:09+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/02/presidentielle-2027-des-candidats-sans-vision-pour-le-tourisme-secteur-cle-de-l-economie-francaise_6817510_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "49c91cc09d38722080e0216604000842012940a9d19d96f9fe448bf49c3d9b64",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d3ea22d1db0a38ec2a",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Présidentielle 2027 : les principaux candidats attendus ce mercredi pour exposer leurs propositions en faveur de l’industrie",
+      "bullets": [
+        "Six des principaux candidats déclarés à la présidentielle, notamment Marine Le Pen, Édouard Philippe, David Lisnard ou Raphaël Glucksmann mais pas Jean-Luc Mélenchon, sont attendus mercredi par l'organisation professionnelle France Industrie pour connaître leurs propositions pour ce secteur économique incontournable mais très divers.",
+        "Tous les principaux candidats ont été invités par France Industrie, et six d'entre eux ont répondu à l'appel.",
+        "Les principaux favoris des sondages sont annoncés, à l'exception du candidat La France Insoumise Jean-Luc Mélenchon."
+      ],
+      "publishedAt": "2026-12-02T06:31:31+00:00",
+      "updatedAt": "2026-12-02T06:31:31+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-principaux-candidats-attendus-ce-mercredi-pour-exposer-leurs-propositions-en-faveur-de-l-industrie-20261202",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "90588cf319b08bb07f4326baa7ea4912b28fae3e5ac036633e83b3ec5a396838",
+      "summaryInput": "a5c10f72965d507d25a9fd824891c0fd01a338a258978ad84d706dfb948778f3",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
-    },
-    {
-      "id": "rss-136c55b739bc8a4ac9",
-      "revision": 2,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Victime d’une cyberattaque, l’AFP ne rouvrira pas l’une de ses principales plateformes avant le 7 décembre",
-      "bullets": [
-        "L’Agence France-Presse travaille à la sécurisation de la plateforme de diffusion de dépêches et d’images AFP Forum, qui a subi une intrusion hostile dans la nuit du 25 au 26 novembre.",
-        "Le flux des dépêches est par ailleurs ralenti depuis lundi par un mouvement de grève."
-      ],
-      "publishedAt": "2026-12-01T16:15:03+00:00",
-      "updatedAt": "2026-12-01T16:15:03+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/victime-d-une-cyberattaque-l-afp-ne-rouvrira-pas-l-une-de-ses-principales-plateformes-avant-le-7-decembre_6817246_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0dcdd39e01ad9397b09387d7ba7ec40a317950d32bc0b48b274b0aebbe275807",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-87d91e4f33b097805e",
@@ -240,86 +263,58 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-6b9eb6caddf246c033",
+      "id": "rss-d2bd3d76a801dab570",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
+      "title": "Affaire Nvidia : Jensen Huang a admis sous serment que des puces de sa firme avaient été détournées vers la Chine",
       "bullets": [
-        "Les principaux candidats à la présidentielle consacrent, en moyenne, la plus grande \"part de leur parole\" (18,8 %) au thème du \"travail et de l'emploi\", selon les dernières données publiées lundi 30 novembre par la plateforme d'analyse Datapolitics en partenariat avec Visibrain, outil d'analyse des réseaux sociaux.",
-        "Concernant le thème du \"travail et de l'emploi\" [qui est différent de celui des \"salaires et des revenus du travail\"], la candidate qui y accorde la plus grande part de sa parole, c'est Nathalie Arthaud pour Lutte ouvrière (69,7 %)."
+        "Le patron de Nvidia, Jensen Huang, a admis sous serment mardi que des puces électroniques de sa société avaient bien été détournées vers la Chine, contrairement à ses déclarations liminaires au début de son audition au Congrès à Washington, a assuré un élu démocrate.",
+        "«Jensen Huang a admis sous serment convenir que des puces Nvidia avaient été détournées vers la Chine, ce qui n’était pas le cas avec ses déclarations précédentes qui niaient ce détournement», a écrit dans un communiqué Gregory Meeks, de la commission des Affaires étrangères de la Chambre des représentants."
       ],
-      "publishedAt": "2026-12-01T17:07:57+00:00",
-      "updatedAt": "2026-12-01T17:07:57+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "2aad93fc6419f020f771d50d742a75a95ba6e29e1e6bfc4bdfe106018d8ef122",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1ce2c141fc85e47758",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "A Montréal, une polémique à base de pâtes au fromage enflamme les débats sur les finances de la ville",
-      "bullets": [
-        "A Montréal (Canada), des centaines de personnes ont manifesté jeudi 26 novembre aux abords de l'hôtel de ville en brandissant des paquets de cette préparation de pâtes au fromage très répandue en Amérique du Nord.",
-        "La maire comparée à Marie-AntoinettePour y remédier, elle annonce une augmentation des taxes municipales, de 9,8% en moyenne l’an prochain.",
-        "Soraya Martinez Ferrada a aussi annoncé, le lendemain, que la hausse des taxes foncières serait finalement revue à la baisse, à 6,5 %."
-      ],
-      "publishedAt": "2026-12-01T16:10:04+00:00",
-      "updatedAt": "2026-12-01T16:10:04+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/canada/quebec/a-montreal-une-polemique-a-base-de-pates-au-fromage-enflamme-les-debats-sur-les-finances-de-la-ville_8309331.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "406af55baf59b6e4b1badb85f50e6eda02b9436a40291a0fbfc7f6832ac48a1d",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T20:27:36.258684+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-9d6c01372d5e39a5ae",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "États-Unis : un comté californien débaptise l’aéroport John Wayne, accusé de propos racistes",
-      "bullets": [
-        "Au terme d’un débat animé, les autorités de ce comté situé au sud de Los Angeles ont décidé de retirer le nom de l’acteur de l’aéroport, sobrement rebaptisé «Aéroport du comté d’Orange».",
-        "Pour un autre intervenant lors de la réunion, John Irvine, l’idée que les choses étaient différentes dans les années 70 ne tient pas: «Le suprémacisme blanc était anti-américain en 1971, comme il l’est aujourd’hui».",
-        "John Wayne a joué dans plus de 150 films."
-      ],
-      "publishedAt": "2026-12-02T06:13:27+00:00",
-      "updatedAt": "2026-12-02T06:13:27+00:00",
+      "publishedAt": "2026-12-02T08:40:02+00:00",
+      "updatedAt": "2026-12-02T08:40:02+00:00",
       "importance": 59,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/un-vote-prevu-ce-mardi-en-californie-pour-debaptiser-l-aeroport-john-wayne-accuse-d-avoir-tenu-des-propos-racistes-20261201",
+          "url": "https://www.lefigaro.fr/societes/affaire-nvidia-jensen-huang-a-admis-sous-serment-que-des-puces-de-sa-firme-avaient-ete-detournees-vers-la-chine-20261202",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "93d094845a619ade57f06aaf2dbc131ac9a9d24af6c706ae2e751896312ed5de",
+      "summaryInput": "c8a722970aa9ab7a3256305314bff0782c058e4288caf11bbeb1f1ed3f4f3fd3",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6ad5bf47c8583f5610",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Inditex : le bénéfice net de la maison mère de Zara atteint près de 5 milliards d’euros sur neuf mois, en hausse de 7,8%",
+      "bullets": [
+        "Le numéro un mondial du prêt-à-porter Inditex, propriétaire de la marque Zara, a annoncé mercredi un bénéfice net en hausse de 7,8 % en rythme annuel, à 4,98 milliards d'euros, sur les neuf premiers mois de son exercice décalé.",
+        "Sur le seul troisième trimestre, entre août et octobre, les ventes d'Inditex ont augmenté de 9,7 %, à 10,77 milliards d'euros.",
+        "Inditex a prévu environ 2,3 milliards d'euros d'investissements en 2026, notamment pour intégrer de plus en plus l'intelligence artificielle (IA) au sein de ses entreprises."
+      ],
+      "publishedAt": "2026-12-02T08:23:20+00:00",
+      "updatedAt": "2026-12-02T08:23:20+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/inditex-le-benefice-net-de-la-maison-mere-de-zara-atteint-pres-de-5-milliards-d-euros-sur-neuf-mois-en-hausse-de-7-8-20261202",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "235796a9ab93d4df9daa9a45cc734dac5a7899e6d49e9ddb2f3764933f2ba8af",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
     },
     {
@@ -335,7 +330,7 @@
       ],
       "publishedAt": "2026-12-01T08:31:22+00:00",
       "updatedAt": "2026-12-01T08:31:22+00:00",
-      "importance": 68,
+      "importance": 67,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -379,56 +374,31 @@
       "context": null
     },
     {
-      "id": "rss-d4ce86efe1b4b49541",
+      "id": "rss-dbcf617f1c223de090",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : Alors que Jensen Huang passe sous les fourches caudines du Congrès américain, le CAC 40 termine en hausse",
+      "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.38%",
       "bullets": [
-        "L'indice phare de la Bourse de Paris s'est adjugé 0,83% à 8.217,69 points.",
-        "L'ex-filiale de PSA a annoncé lundi soir avoir finalisé la vente de son activité de panneaux de porte, de tableaux de bord et de consoles centrales au fonds Apollo pour 1,82 milliard d'euros en valeur d'entreprise, ce qui réduira sa dette nette à hauteur d'1,1 milliard d'euros.",
-        "Compagnie des Alpes a grimpé de 0,6% après avoir annoncé ses résultats annuels 2025-2026."
+        "(BFM Bourse) - Après avoir fini en hausse de +0.83% à 8217.6904 points lors de sa dernière séance, le CAC 40 continue sur sa lancée en ouvrant à 8248.6396 points (+0.38%).",
+        "Les informations à suivre à l'ouverture des marchés : - Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.68%- Societe generale : Société Générale pourrait durcir ses critères de …- Shell boucle la cession de ses actifs d'énergies renouvelables terrestres en Europe à …- Jc decaux sa."
       ],
-      "publishedAt": "2026-12-01T16:59:54+00:00",
-      "updatedAt": "2026-12-01T16:59:54+00:00",
-      "importance": 62,
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "updatedAt": "2026-12-02T08:00:00+00:00",
+      "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-jensen-huang-passe-sous-les-fourches-caudines-du-congres-americain-le-cac-40-termine-en-hausse-1174757.html",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-038-1174791.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "b871ae4023640aa2113fa57b3dc871c5b4d8ab00e0aba5abb30daeafa82804a3",
+      "summaryInput": "2f5f3e7585c0a3b778667819f708c8bdc1186834b2b1c046acca40a37798a9d3",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
-    },
-    {
-      "id": "rss-bdd5950beb343ae012",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
-      "bullets": [
-        "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre."
-      ],
-      "publishedAt": "2026-12-01T19:45:04+00:00",
-      "updatedAt": "2026-12-01T19:45:04+00:00",
-      "importance": 99,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f99a639cfea6cff4b48e2f9e940a49715549428dc067ac9af8ac21f0003bb128",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-d2ee0f906078267252",
@@ -443,7 +413,7 @@
       ],
       "publishedAt": "2026-12-01T21:00:02+00:00",
       "updatedAt": "2026-12-01T21:00:02+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -471,7 +441,7 @@
       ],
       "publishedAt": "2026-12-01T20:40:43+00:00",
       "updatedAt": "2026-12-01T20:40:43+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -497,7 +467,7 @@
       ],
       "publishedAt": "2026-12-01T20:00:00+00:00",
       "updatedAt": "2026-12-01T20:00:00+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -511,17 +481,69 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ca6550dbd1687ea26d",
+      "id": "rss-3dfd218c2808b2f30b",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Après la défaite de Pedro Sanchez en Espagne, jamais l’Union européenne n’a été aussi à droite",
+      "title": "Aux Etats-Unis, J. D. Vance tire les leçons des midterms et tente de renouer avec la base conservatrice démoralisée",
+      "bullets": [
+        "Le vice-président américain, qui envisage une candidature à l’élection de 2028, a cherché, mardi, lors d’un discours dans l’Alabama, à se démarquer prudemment de Donald Trump sur l’intelligence artificielle et les questions sociales."
+      ],
+      "publishedAt": "2026-12-02T09:00:07+00:00",
+      "updatedAt": "2026-12-02T09:00:07+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/aux-etats-unis-j-d-vance-tire-les-lecons-des-midterms-et-tente-de-renouer-avec-la-base-conservatrice-demoralisee_6817513_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "84eb72fc1f07bed041487d7bd5bfee76bb8870693df4b56b9d6a2acb184d990a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3705216cfd0534ed2c",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
+      "bullets": [
+        "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de cet accord\", affirme mercredi sur franceinfo Marine Tondelier, secrétaire nationale des Écologistes, qui a annoncé lundi que son parti avait conclu un accord avec La France insoumise.",
+        "Sur franceinfo, Marine Tondelier rappelle qu'au Parlement européen, \"on a deux délégations écologiste et insoumise qui votent ensemble sur 83% des votes, à l'Assemblée nationale c'est 86%\".",
+        "Au sujet de l'Otan, l'accord prévoit une sortie graduelle."
+      ],
+      "publishedAt": "2026-12-02T08:27:29+00:00",
+      "updatedAt": "2026-12-02T08:27:29+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "e32fa88281a2dde15315aaf50442863a8a833735599bb4f93b554e1d7a00f08f",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-ca6550dbd1687ea26d",
+      "revision": 2,
+      "category": "world",
+      "topic": "International",
+      "title": "Après la défaite des socialistes en Espagne, jamais l’Union européenne n’a été aussi à droite",
       "bullets": [
         "Les sociaux-démocrates ne sont aujourd’hui plus au pouvoir que dans trois des vingt-sept Etats membres de l’Union.",
-        "L’extrême droite est déjà présente dans sept gouvernements aux manettes sur le Vieux Continent et le cycle électoral en 2027 – en France, en Italie ou en Pologne – pourrait encore renforcer son…"
+        "L’extrême droite est déjà présente dans sept gouvernements du Vieux Continent, et le cycle électoral en 2027 – comme en France, en Italie ou en Pologne – pourrait encore en renforcer l’influence."
       ],
-      "publishedAt": "2026-12-02T05:00:18+00:00",
-      "updatedAt": "2026-12-02T05:00:18+00:00",
+      "publishedAt": "2026-12-02T05:00:12+00:00",
+      "updatedAt": "2026-12-02T05:00:12+00:00",
       "importance": 77,
       "sources": [
         {
@@ -532,35 +554,35 @@
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "cb88468eec5ebbba8b1939c4ba27bcfbec2a295ef50b1bdf099c79f7b068e36e",
+      "summaryInput": "39df91087a2eee4932cb40384562fc9dfb296276b963b4f3090c79c02c4a13cd",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-068255a824bcf3703b",
+      "id": "rss-acacb947cf2e304dee",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Kiev visée par une attaque russe d'ampleur : une quarantaine de missiles tirés, au moins cinq morts et 54 blessés",
+      "title": "L’Estonie ferme sa frontière avec la Russie, la Lettonie va-t-elle suivre ?",
       "bullets": [
-        "Une pluie de missiles russes s'est abattue sur Kiev, mardi 1er décembre.",
-        "En bas d'un immeuble touché, Zhanna Makeyeva a également pointé : \"Du premier au 25e étage, toutes les portes et les fenêtres ont été complètement soufflées !\"Cinq morts et 54 blessés, selon un premier bilanLe niveau d'alerte est maximal.",
-        "Un bilan, encore provisoire, fait état de cinq morts et 54 blessés."
+        "De l'autre côté de la barrière, les habitants restent stoïques \"Je suis née en Estonie, mais je vis en Russie depuis plus de 50 ans.",
+        "La Lettonie prévoit aussi une fermeture de frontièreEn Lettonie voisine, les camions russes empêchés de traverser l'Estonie s'agglutinent déjà.",
+        "À peine dix véhicules ont pu passer ces dernières 24 heures."
       ],
-      "publishedAt": "2026-12-01T19:38:18+00:00",
-      "updatedAt": "2026-12-01T19:38:18+00:00",
+      "publishedAt": "2026-12-02T06:42:29+00:00",
+      "updatedAt": "2026-12-02T06:42:29+00:00",
       "importance": 75,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-visee-par-une-attaque-russe-d-ampleur-une-quarantaine-de-missiles-tires-au-moins-cinq-morts-et-54-blesses_8310000.html",
+          "url": "https://www.franceinfo.fr/monde/europe/l-estonie-ferme-sa-frontiere-avec-la-russie-la-lettonie-va-t-elle-suivre_8310615.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "71b8990ac485b87e8aa0d89041811dfcc23ff11df7b0863309c6279e45266c07",
+      "summaryInput": "5a665c78c5dc53e34febea690e9930d6fa7b39fe83b6c4cb6d0f074c78bbc42e",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T20:27:36.258684+00:00",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
     },
     {
@@ -574,7 +596,7 @@
       ],
       "publishedAt": "2026-11-30T18:25:00+00:00",
       "updatedAt": "2026-11-30T18:25:00+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -636,91 +658,72 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-dbe4351ab8e0494dae",
+      "id": "rss-f20269a39a798ee225",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "«C’est le prix que nous payons pour être avant toute chose palestiniens, puis chrétiens» : en Cisjordanie, des attaques en série contre les églises",
+      "title": "La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts",
       "bullets": [
-        "REPORTAGE - Trois sites chrétiens ont été visés par des colons israéliens dans la nuit de lundi à mardi, à Taybeh.",
-        "L’incendie de l’église Saint-Georges ravive les craintes d’une communauté fragilisée par les violences et les départs."
+        "La Russie a annoncé, mercredi 2 décembre, avoir abattu 852 drones ukrainiens dans la nuit au-dessus d'une quinzaine de ses régions et de la Crimée annexée, une vague d'attaques dans laquelle trois personnes ont été tuées par un drone explosif.",
+        "La Russie, qui a lancé en février 2022 une offensive à grande échelle contre son voisin, et l'Ukraine sont engagées depuis plusieurs mois dans une nette escalade des frappes à longue portée, visant de plus en plus souvent des sites civils."
       ],
-      "publishedAt": "2026-12-02T05:07:17+00:00",
-      "updatedAt": "2026-12-02T05:07:17+00:00",
+      "publishedAt": "2026-12-02T08:42:47+00:00",
+      "updatedAt": "2026-12-02T08:42:47+00:00",
       "importance": 67,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/c-est-le-prix-que-nous-payons-pour-etre-avant-toute-chose-palestiniens-puis-chretiens-en-cisjordanie-des-attaques-en-serie-contre-les-eglises-20261201",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ea6d67a172b6820f2de25c0f099f2ed76d65a3b9e57d5310c0df22ee6933bed9",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "d57f2734cae10f56616d2de31dfcbbf0657b4f3e54f041f03048d8aef287e179",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "context": null
     },
     {
-      "id": "rss-e249c93110fab62a4e",
+      "id": "rss-f78db196bff7edecbd",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Au Nigeria, plus de 50 morts dans des attaques de gangs armés dans le centre du pays",
+      "title": "\"C'est très humiliant d'en être arrivé là\", à Kiev, la précarité touche de plus en plus de personnes",
       "bullets": [
-        "Les attaques, menées lundi et mardi dans l’Etat du Niger, ont visé des localités habitées par des membres de la communauté kambari, selon un rapport de renseignement consulté par l’Agence France-Presse.",
-        "La police a déclaré qu’elle vérifiait ces informations."
+        "Les nouveaux visages de la précarité dans ce quartier de Kiev.",
+        "Pour survivre, ils n'ont d'autre choix que les repas chauds, ou le pain des bénévoles.",
+        "Beaucoup de retraités comme moi sont très pauvres."
       ],
-      "publishedAt": "2026-12-01T21:34:55+00:00",
-      "updatedAt": "2026-12-01T21:34:55+00:00",
+      "publishedAt": "2026-12-02T06:25:49+00:00",
+      "updatedAt": "2026-12-02T06:25:49+00:00",
       "importance": 67,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/01/au-nigeria-plus-de-50-morts-dans-des-attaques-de-gangs-armes-dans-le-centre-du-pays_6817289_3212.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/c-est-tres-humiliant-d-en-etre-arrive-la-a-kiev-la-precarite-touche-de-plus-en-plus-de-personnes_8310603.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "88c1eed01560c35b1983db5db0d1687bcfda7f5d14f62961bd016af48a9a777d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7f9bde83b0222ce7de",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le Liban va livrer à la France l’ancien général syrien Bassam Al-Hassan, accusé d’être impliqué dans des attaques chimiques",
-      "bullets": [
-        "Poursuivi depuis novembre 2023 comme d’autres mis en cause, notamment Bachar Al-Assad, pour complicité de crimes contre l’humanité et de guerre, il a été arrêté la semaine dernière à Beyrouth."
-      ],
-      "publishedAt": "2026-12-01T18:29:37+00:00",
-      "updatedAt": "2026-12-01T18:29:37+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/01/le-liban-va-livrer-a-la-france-l-ancien-general-syrien-bassam-al-hassan-accuse-d-etre-implique-dans-des-attaques-chimiques_6817274_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "cf84e14be8ec1d558139edf9300a5109e4a1ab0b36ed4971d880189abe76973d",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "2467728601d9cdb720412da323ee2fe25875e9d7621790c9d7058fcd554370c3",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "context": null
     },
     {
       "id": "rss-bb7fbb0e4fa9ba1bfd",
-      "revision": 1,
+      "revision": 2,
       "category": "france",
       "topic": "Politique",
       "title": "Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation des victimes des essais nucléaires",
       "bullets": [
         "Les députés ont voté à l’unanimité, mardi, en faveur de la proposition de loi visant à reconnaître les personnes exposées aux retombées radioactives et à améliorer leur dédommagement.",
-        "La ministre des armées, Catherine Vautrin, a pointé le coût de l’application du texte, estimé à 2,3 milliards d’euros sur dix ans."
+        "La ministre des armées, Catherine Vautrin, a souligné le coût de l’application du texte, estimé à 2,3 milliards d’euros sur dix ans."
       ],
-      "publishedAt": "2026-12-01T21:52:21+00:00",
-      "updatedAt": "2026-12-01T21:52:21+00:00",
+      "publishedAt": "2026-12-01T21:52:16+00:00",
+      "updatedAt": "2026-12-01T21:52:16+00:00",
       "importance": 97,
       "sources": [
         {
@@ -731,35 +734,35 @@
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "856a0629fff144a10d42445c32896225582e16fbbe6cc88a34f68af9997aaf6e",
+      "summaryInput": "31c94fc39cb96eea27f2b75f98007a759c995119db8c983c6f08aecb66d64f51",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b1c4ad621fe453545a",
-      "revision": 2,
+      "id": "rss-633280967cde37eb7c",
+      "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+      "title": "Dîner de la droite et du centre au Sénat : Sébastien Chenu, président du groupe RN à l'Assemblée, annonce avoir saisi la justice",
       "bullets": [
-        "Le député Rassemblement national (RN) de la Somme, Jean-Philippe Tanguy, a annoncé lors des questions au gouvernement, mardi 1er décembre, saisir la justice.",
-        "La candidate du RN pour la prochaine présidentielle propose un retour de l'âge légal à 62 ans avec quarante-deux années de cotisation, voire 60 ans avec quarante annuités pour ceux qui ont commencé leur carrière avant 20 ans.",
-        "Ce retour à 60 ou 62 ans ne pourrait se faire qu'au détriment des futurs retraités, est-il estimé dans le document de 14 pages du ministère du Travail."
+        "Francis Letellier : Hier soir, vous étiez dans le bureau de Sébastien Lecornu, qui reçoit tout le monde dans l'espoir d'un compromis sur le budget.",
+        "Si le budget n'était pas corrigeable, réversible, si la technique utilisée par Sébastien Lecornu nous empêchait, si nous arrivions au pouvoir dans quelques mois, de modifier les choses, alors nous nous permettrons évidemment de pouvoir censurer.",
+        "Les locaux du Sénat doivent-ils se permettre d'être utilisés pour élaborer les stratégies politiques du bloc central ?"
       ],
-      "publishedAt": "2026-12-01T20:07:52+00:00",
-      "updatedAt": "2026-12-01T20:07:52+00:00",
+      "publishedAt": "2026-12-02T08:24:08+00:00",
+      "updatedAt": "2026-12-02T08:24:08+00:00",
       "importance": 85,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html",
+          "url": "https://www.franceinfo.fr/politique/front-national/diner-de-la-droite-et-du-centre-au-senat-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-annonce-avoir-saisi-la-justice_8310672.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "15a131ef847dc1d38fbfa4b9bc54d3700657e0bc71d2f482373080cc699aceaf",
+      "summaryInput": "e522726a7891ded7c4961483354b5d7cb29aa135813db5710ffe49462b855195",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T20:27:36.258684+00:00",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
     },
     {
@@ -788,14 +791,14 @@
     },
     {
       "id": "rss-5ebfa8e7c24ddd42c2",
-      "revision": 3,
+      "revision": 4,
       "category": "france",
       "topic": "Santé",
       "title": "Vers une autorisation du DPIA-A en France ?",
       "bullets": [
         "\"Ça va juste plonger des personnes dans la misère\" : des milliers de personnes handicapées privées de 600 euros de revenu par mois",
-        "La lettre sur la fertilité bientôt envoyée aux Français·es de 29 ans",
-        "Nicolas Sarkozy condamné en appel à 5 ans de prison ferme"
+        "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans",
+        "L'acteur Michael Caine s'est éteint à l'âge de 93 ans"
       ],
       "publishedAt": "2026-11-30T15:56:07+00:00",
       "updatedAt": "2026-11-30T15:56:07+00:00",
@@ -811,7 +814,7 @@
       "provenance": "article-extract",
       "summaryInput": "c1f62e5a527c8dcc4dc34fc550ce4c4b76abf45d0fd35315dd71af637dc381df",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T20:27:36.258684+00:00",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
     },
     {
@@ -842,31 +845,31 @@
       "context": null
     },
     {
-      "id": "rss-7c7ee8566392a95e4d",
+      "id": "rss-7893a45ca6571abf6f",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort",
+      "title": "Un Français accusé de meurtre risque la peine de mort aux États-Unis",
       "bullets": [
-        "Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort, a appris France Inter auprès de la police du Nebraska mardi 1er décembre.",
-        "Terry, originaire de Haute-Savoie, est soupçonné d'avoir poignardé à mort Lauren, 22 ans, à Omaha (Nebraska) le 24 novembre après que cette dernière a mis fin à leur courte relation.",
-        "Le suspect et la victime avaient entretenu une brève relation débutée à distance sur internet en 2023."
+        "Terry Kanmacher, un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort.",
+        "Originaire de Haute-Savoie, il est soupçonné d'avoir poignardé à mort Lauren, 22 ans, à Omaha (Nebraska) le 24 novembre, après que cette dernière a mis fin à leur courte relation.",
+        "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans"
       ],
-      "publishedAt": "2026-12-01T13:04:08+00:00",
-      "updatedAt": "2026-12-01T13:04:08+00:00",
-      "importance": 58,
+      "publishedAt": "2026-12-02T08:27:58+00:00",
+      "updatedAt": "2026-12-02T08:27:58+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-accuse-d-avoir-tue-son-ex-compagne-est-emprisonne-aux-etats-unis-et-risque-la-peine-de-mort_8309541.html",
+          "url": "https://www.franceinfo.fr/faits-divers/un-francais-accuse-de-meurtre-risque-la-peine-de-mort-aux-etats-unis_8310708.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "075b49c20f50930ad1546d873711526f09f7daaff80570f6f398067be2138f98",
+      "summaryInput": "8a37e3742bd9bb08b8bf2e048f9821b4d0cfc4424a3df8d31e4b639d15931cbe",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
     },
     {
@@ -929,7 +932,7 @@
       ],
       "publishedAt": "2026-12-01T09:14:19+00:00",
       "updatedAt": "2026-12-01T09:14:19+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -953,7 +956,7 @@
       ],
       "publishedAt": "2026-12-01T09:00:08+00:00",
       "updatedAt": "2026-12-01T09:00:08+00:00",
-      "importance": 72,
+      "importance": 71,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -965,34 +968,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "24dd727a7555ef51b7023e38544b65a4c3e6b351ee53707dfd9ee3371604134b",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bcb0613b2b8ae6a9c3",
-      "revision": 2,
-      "category": "france",
-      "topic": "Santé",
-      "title": "\"Il y aura une inflation alimentaire\" : les négociations commerciales s'ouvrent sur fond de tensions autour du pouvoir d'achat",
-      "bullets": [
-        "En 2025, les industriels demandaient une hausse de 3,5% et n'avaient presque rien obtenu.",
-        "Le blé par exemple a augmenté de 30%.",
-        "Maintenant que le court mondial du café a baissé de 12%, je ne comprends pas pourquoi on me demande 8%."
-      ],
-      "publishedAt": "2026-12-01T07:04:30+00:00",
-      "updatedAt": "2026-12-01T07:04:30+00:00",
-      "importance": 68,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/pouvoir-achat/il-y-aura-une-inflation-alimentaire-les-negociations-commerciales-s-ouvrent-sur-fond-de-tensions-autour-du-pouvoir-d-achat_8307495.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "5d75056614a0032e186d2a5e6861a0fd5ea44be92986864fcca5cb8e34aa63ea",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T20:27:36.258684+00:00",
-      "context": null
     },
     {
       "id": "rss-203e51f3e8f20bfaeb",
@@ -1020,55 +995,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-1c6bdb53aa80fd1c63",
-      "revision": 1,
+      "id": "rss-bcb0613b2b8ae6a9c3",
+      "revision": 2,
       "category": "france",
       "topic": "Santé",
-      "title": "\"C'est trop bon, il me faut du stock\" : star des réseaux sociaux, la sardine est victime de son succès",
+      "title": "\"Il y aura une inflation alimentaire\" : les négociations commerciales s'ouvrent sur fond de tensions autour du pouvoir d'achat",
       "bullets": [
-        "Avec le \"#sardine\", le poisson gras est devenu depuis plusieurs mois la star sur les réseaux sociaux.",
-        "Je t'assure que même si tu n'aimes pas les sardines, tu vas adorer ça.\" \"C'est trop bon.",
-        "Car le Conseil international pour l’exploration de la mer est en train d’évaluer l’état des stocks de ce poisson au niveau européen.\"Des œufs de moins bonne qualité\"Les ventes de conserves de sardines affichent une croissance de 6% depuis le début de l'année 2025."
+        "En 2025, les industriels demandaient une hausse de 3,5% et n'avaient presque rien obtenu.",
+        "Le blé par exemple a augmenté de 30%.",
+        "Maintenant que le court mondial du café a baissé de 12%, je ne comprends pas pourquoi on me demande 8%."
       ],
-      "publishedAt": "2026-12-01T06:59:08+00:00",
-      "updatedAt": "2026-12-01T06:59:08+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-01T07:04:30+00:00",
+      "updatedAt": "2026-12-01T07:04:30+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/alimentation/c-est-trop-bon-il-me-faut-du-stock-star-des-reseaux-sociaux-la-sardine-est-victime-de-son-succes_8305758.html",
+          "url": "https://www.franceinfo.fr/economie/pouvoir-achat/il-y-aura-une-inflation-alimentaire-les-negociations-commerciales-s-ouvrent-sur-fond-de-tensions-autour-du-pouvoir-d-achat_8307495.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "cd8b9525033c2e60059ece744ac0e51a0aca5f180148cc0b277052c36add9f85",
+      "summaryInput": "5d75056614a0032e186d2a5e6861a0fd5ea44be92986864fcca5cb8e34aa63ea",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
     },
     {
-      "id": "rss-002196f15f0cf75ace",
+      "id": "rss-b1f1851b7deddcd988",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
+      "title": "Présidentielle 2027 : « La primaire, j’ai compris que ce n’était pas la volonté », reconnaît Gérard Larcher, qui évoque l’organisation de débats pour désigner le candidat de la droite et du centre",
       "bullets": [
-        "Ces derniers jours, le chef de l’Etat est intervenu à plusieurs reprises dans le débat politique. Les prémices d’un activisme qui ne devrait pas faiblir d’ici à la fin de son mandat. Il n’écarte pas l’idée de se représenter à partir de 2032."
+        "Le président du Sénat a réuni lundi soir les candidats de la droite et du centre pour tenter de trouver une méthode pour les départager et aboutir à une candidature unique, sans succès. « Je pense qu’on va avancer », a affirmé Gérard Larcher, soulignant que, selon lui, « tout…"
       ],
-      "publishedAt": "2026-12-02T05:00:24+00:00",
-      "updatedAt": "2026-12-02T05:00:24+00:00",
+      "publishedAt": "2026-12-02T09:21:04+00:00",
+      "updatedAt": "2026-12-02T09:21:04+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-la-primaire-j-ai-compris-que-ce-n-etait-pas-la-volonte-reconnait-gerard-larcher-qui-evoque-l-organisation-de-debats-pour-designer-le-candidat-de-la-droite-et-du-centre_6817516_6205049.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "bbdd8ad9a8617997490a9f0a299fd542bde98ad9f2880b4316383862ab4b6912",
+      "summaryInput": "0262fab15a6fe12329306c2d1cce5526ec7dfe51e54633c7be79d3b1ef515d34",
       "detailLevel": "preview"
     },
     {
@@ -1100,18 +1075,46 @@
       "context": null
     },
     {
-      "id": "rss-f1a4c81d32d6a61205",
+      "id": "rss-1c6bdb53aa80fd1c63",
       "revision": 1,
       "category": "france",
+      "topic": "Santé",
+      "title": "\"C'est trop bon, il me faut du stock\" : star des réseaux sociaux, la sardine est victime de son succès",
+      "bullets": [
+        "Avec le \"#sardine\", le poisson gras est devenu depuis plusieurs mois la star sur les réseaux sociaux.",
+        "Je t'assure que même si tu n'aimes pas les sardines, tu vas adorer ça.\" \"C'est trop bon.",
+        "Car le Conseil international pour l’exploration de la mer est en train d’évaluer l’état des stocks de ce poisson au niveau européen.\"Des œufs de moins bonne qualité\"Les ventes de conserves de sardines affichent une croissance de 6% depuis le début de l'année 2025."
+      ],
+      "publishedAt": "2026-12-01T06:59:08+00:00",
+      "updatedAt": "2026-12-01T06:59:08+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/alimentation/c-est-trop-bon-il-me-faut-du-stock-star-des-reseaux-sociaux-la-sardine-est-victime-de-son-succes_8305758.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "cd8b9525033c2e60059ece744ac0e51a0aca5f180148cc0b277052c36add9f85",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-f1a4c81d32d6a61205",
+      "revision": 2,
+      "category": "france",
       "topic": "Société",
-      "title": "Dans la fonction publique, l’unité syndicale tient bon malgré l’échéance des élections professionnelles",
+      "title": "Dans la fonction publique, l’unité syndicale tient bon, malgré l’échéance des élections professionnelles",
       "bullets": [
         "Face aux difficultés salariales des agents publics, la logique de rassemblement semble avoir pris le pas sur les rivalités électorales.",
         "Le scrutin du 10 décembre n’en demeure pas moins déterminant et lourd d’enjeux."
       ],
       "publishedAt": "2026-12-01T20:13:25+00:00",
       "updatedAt": "2026-12-01T20:13:25+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1121,7 +1124,7 @@
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "032d428bfa679cf14538c07d85c521bd9d28f6a7bf8d51746a481a6fceb50493",
+      "summaryInput": "94dcd5fb6deafc051f083b989170f70221243628fee10cb7c27afaaf05f5bc7b",
       "detailLevel": "preview"
     }
   ],
@@ -1136,7 +1139,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1148,7 +1151,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1160,13 +1163,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 16
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 16
     },
     {
       "publisher": "Le Figaro",
@@ -1184,7 +1187,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 7
+      "candidates": 11
     },
     {
       "publisher": "Le Figaro",
@@ -1202,7 +1205,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 12
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
@@ -1214,7 +1217,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
@@ -1226,13 +1229,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "BFM Bourse",
