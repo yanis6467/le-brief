@@ -1,36 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-02",
-  "preparedAt": "2026-12-02T15:27:13.629853+00:00",
+  "preparedAt": "2026-12-02T18:04:52.192983+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
-    {
-      "id": "rss-ac5cd339c59219d091",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
-      "bullets": [
-        "Le commissaire chargé de l’énergie, le Danois Dan Jorgensen, a présenté une proposition de règlement, mercredi, et en explique les grandes lignes au « Monde ».",
-        "Les Etats membres de l’Union européenne auraient notamment la liberté de gérer leurs stocks de gaz."
-      ],
-      "publishedAt": "2026-12-02T14:30:10+00:00",
-      "updatedAt": "2026-12-02T14:30:10+00:00",
-      "importance": 87,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "33ab402a70f6fa893223f84d150228b0b1e6c3ba3e57d8a1bfbe77433f01b972",
-      "detailLevel": "preview"
-    },
     {
       "id": "rss-6ead0d6d1807db3a1d",
       "revision": 1,
@@ -84,6 +59,55 @@
       "context": null
     },
     {
+      "id": "rss-cc1672015252405b9c",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les dépenses fiscales pour l’agriculture doivent être mieux orientées, estime un rapport remis au premier ministre",
+      "bullets": [
+        "A la demande de Sébastien Lecornu, deux députés ont passé à la loupe les plus de 3 milliards d’aides fiscales pour les agriculteurs."
+      ],
+      "publishedAt": "2026-12-02T17:10:45+00:00",
+      "updatedAt": "2026-12-02T17:10:45+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/02/les-depenses-fiscales-pour-l-agriculture-doivent-etre-mieux-orientees-estime-un-rapport-remis-au-premier-ministre_6817588_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f0c25920dd995323658e18f647feaf2cbcbada344ebecfdccf16b85bf3d22161",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-7ab4f6e1704fc94990",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Après le décès de Warren Buffett, que va devenir sa société d’investissement Berkshire Hathaway ?",
+      "bullets": [
+        "En près de six décennies, le conglomérat a rapporté à ses actionnaires presque deux fois plus par an que le S&P 500.",
+        "De quoi générer une certaine crainte après la mort de son dirigeant emblématique."
+      ],
+      "publishedAt": "2026-12-02T17:38:47+00:00",
+      "updatedAt": "2026-12-02T17:38:47+00:00",
+      "importance": 71,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/apres-le-deces-de-warren-buffett-que-va-devenir-sa-societe-d-investissement-berkshire-hathaway-20261202",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "529774ae4fa1835252adacbb69ae2ef5587bd2494a8ebca03dc2da7b4fad94cc",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-97dad110ba47978573",
       "revision": 1,
       "category": "eco",
@@ -109,6 +133,34 @@
       "summaryInput": "cea2b9f7de5afc6b90bbecfb4d4bc1e727b392c3fc2b7a80de37e656af06027d",
       "detailLevel": "article",
       "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-764fb02275c08b56ce",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Cyberattaque : touchée par une «fuite de données», la Bred suspend l'accès à son site internet et à son appli",
+      "bullets": [
+        "Bred Banque Populaire (groupe BPCE) a été la cible le 1er décembre d’une attaque informatique «ayant engendré une fuite de données», indique mercredi l’établissement, qui a suspendu l’accès pour les clients à son site internet et son appli.",
+        "Le vol de données «concerne moins de 3% de nos clients», a précisé la banque à l’AFP.",
+        "Début novembre, une cyberattaque a touché le Crédit Mutuel Arkéa pour un préjudice qui pourrait dépasser 100 millions d’euros."
+      ],
+      "publishedAt": "2026-12-02T15:45:26+00:00",
+      "updatedAt": "2026-12-02T15:45:26+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/cyberattaque-touchee-par-une-fuite-de-donnees-la-bred-suspend-l-acces-a-son-site-internet-et-a-son-appli-20261202",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "abc21cac6f3706b5e601945742c5f49dcfb842026f1c9cca1d87789485eb5c62",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T18:04:52.192983+00:00",
       "context": null
     },
     {
@@ -157,6 +209,30 @@
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "456061f144f3f9bf01fb402eb1a655da587f51d1df4d539ac2c29ffc8aa91cd8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1f83b814854252b835",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "En Allemagne, la coalition fait adopter le budget… et progresse sur l’épineux sujet des retraites",
+      "bullets": [
+        "DÉCRYPTAGE - Quelques jours après l’adoption du budget 2027 par le Bundestag, CDU-CSU et SPD auraient trouvé un compromis sur la principale pierre d’achoppement de la « Rentenreform » : la retraite anticipée sans décote après 45 années de cotisation."
+      ],
+      "publishedAt": "2026-12-02T17:45:00+00:00",
+      "updatedAt": "2026-12-02T17:45:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/economie/en-allemagne-la-coalition-fait-adopter-le-budget-et-progresse-sur-l-epineux-sujet-des-retraites-20261202",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "dcec840bf18e3c34ca843be668c27501ab3ec851547820d400975117ee301223",
       "detailLevel": "preview"
     },
     {
@@ -237,86 +313,6 @@
       "context": null
     },
     {
-      "id": "rss-9cb209a63862b437ad",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
-      "bullets": [
-        "Dans une interview accordée au Figaro, le Premier ministre Sébastien Lecornu a indiqué se préparer à tous les scénarios, y compris le recours au 49.3, un outil qui lui permettrait de faire adopter le texte sans vote, mais qui l'exposerait à une motion de censure.",
-        "Je n'ai pas encore décidé quel sera l'outil utilisé, je les prépare tous.",
-        "Si la copie n'est pas satisfaisante, nous ne nous interdirons rien\", a affirmé Jordan Bardella, président du RN."
-      ],
-      "publishedAt": "2026-12-02T10:14:05+00:00",
-      "updatedAt": "2026-12-02T10:14:05+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-n-exclut-pas-le-recours-au-49-3-ou-aux-ordonnances_8310834.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "b65051ed93731945fa02b19fb0ef64c0bb11c0f81052d7f0864d158b36f9b0ba",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-4bb839c77965c3e631",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Présidentielle 2027 : des candidats sans vision pour le tourisme, secteur-clé de l’économie française",
-      "bullets": [
-        "Fiscalité, emploi, climat… Sept prétendants à l’Elysée ont déroulé des propositions rarement spécifiques au secteur lors d’un grand oral organisé mardi à Paris."
-      ],
-      "publishedAt": "2026-12-02T08:30:09+00:00",
-      "updatedAt": "2026-12-02T08:30:09+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/02/presidentielle-2027-des-candidats-sans-vision-pour-le-tourisme-secteur-cle-de-l-economie-francaise_6817510_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "49c91cc09d38722080e0216604000842012940a9d19d96f9fe448bf49c3d9b64",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-d3ea22d1db0a38ec2a",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Présidentielle 2027 : les principaux candidats attendus ce mercredi pour exposer leurs propositions en faveur de l’industrie",
-      "bullets": [
-        "Six des principaux candidats déclarés à la présidentielle, notamment Marine Le Pen, Édouard Philippe, David Lisnard ou Raphaël Glucksmann mais pas Jean-Luc Mélenchon, sont attendus mercredi par l'organisation professionnelle France Industrie pour connaître leurs propositions pour ce secteur économique incontournable mais très divers.",
-        "Tous les principaux candidats ont été invités par France Industrie, et six d'entre eux ont répondu à l'appel.",
-        "Les principaux favoris des sondages sont annoncés, à l'exception du candidat La France Insoumise Jean-Luc Mélenchon."
-      ],
-      "publishedAt": "2026-12-02T06:31:31+00:00",
-      "updatedAt": "2026-12-02T06:31:31+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-principaux-candidats-attendus-ce-mercredi-pour-exposer-leurs-propositions-en-faveur-de-l-industrie-20261202",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "a5c10f72965d507d25a9fd824891c0fd01a338a258978ad84d706dfb948778f3",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
-      "context": null
-    },
-    {
       "id": "rss-ac63ec75209547ae47",
       "revision": 1,
       "category": "markets",
@@ -345,6 +341,34 @@
       "context": null
     },
     {
+      "id": "rss-b4ce071f6713f92ac6",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "CAC 40 : Catapulté par Airbus, le CAC 40 se réconcilie avec les 8.300 points",
+      "bullets": [
+        "Son indice phare, le CAC 40, a clôturé ce mercredi 2 décembre en progression de 1,72%, à 8.359,09 points.",
+        "À Wall Street, l'action Nvidia recule de 3%.",
+        "Sur les autres marchés, l'euro recule de 0,2% face au dollar à 1,0841 dollar."
+      ],
+      "publishedAt": "2026-12-02T16:52:48+00:00",
+      "updatedAt": "2026-12-02T16:52:48+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "98d79340a3135daeffac741ebc31d21404bd01e6153036fe93a308376ed925be",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T18:04:52.192983+00:00",
+      "context": null
+    },
+    {
       "id": "rss-b717b52aa79efd57b3",
       "revision": 1,
       "category": "markets",
@@ -357,7 +381,7 @@
       ],
       "publishedAt": "2026-12-01T17:54:57+00:00",
       "updatedAt": "2026-12-01T17:54:57+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -370,34 +394,6 @@
       "summaryInput": "c416f4d6c34bad89e5eb86391beb621680e7cb53042e7d98f77384a51611a2da",
       "detailLevel": "article",
       "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-3529d6c2ff1ec22b95",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "CAC 40 : Porté par Airbus et surveillant l'actualité de Nvidia, le CAC 40 gagne du terrain",
-      "bullets": [
-        "À Wall Street, l'action Nvidia recule de 1,7% en préouverture.",
-        "Le CAC 40 se porte toutefois bien, grâce à la hausse de près de 5% d'Airbus.",
-        "Safran recule de 0,5% après avoir confirmé avoir approché le groupe de vision nocturne militaire grec Theon International pour le racheter à un prix de 47 euros par titre, ce qui valorise ses actions à un total de 3,7 milliards d'euros."
-      ],
-      "publishedAt": "2026-12-02T12:46:20+00:00",
-      "updatedAt": "2026-12-02T12:46:20+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-porte-par-airbus-et-surveillant-l-actualite-de-nvidia-le-cac-40-gagne-du-terrain-1174828.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "5c8957ec3fee993dbf50f546b31064ec75e8d80b2ad8b6e5d6edcdd1babbb0be",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T15:27:13.629853+00:00",
       "context": null
     },
     {
@@ -429,6 +425,59 @@
       "context": null
     },
     {
+      "id": "rss-ac5cd339c59219d091",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
+      "bullets": [
+        "Le commissaire chargé de l’énergie, le Danois Dan Jorgensen, a présenté une proposition de règlement, mercredi, et en explique les grandes lignes au « Monde ».",
+        "Les Etats membres de l’Union européenne auraient notamment la liberté de gérer leurs stocks de gaz."
+      ],
+      "publishedAt": "2026-12-02T14:30:10+00:00",
+      "updatedAt": "2026-12-02T14:30:10+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "33ab402a70f6fa893223f84d150228b0b1e6c3ba3e57d8a1bfbe77433f01b972",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f5bb5d1fcb61c962d9",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Soyez prêts\" : au Royaume-Uni, le gouvernement incite les habitants à faire des stocks pour 72 heures en cas de crise",
+      "bullets": [
+        "Et les Britanniques se sont littéralement rués dans les magasins pour répondre à cet appel : en une dizaine de jours, plus 67 % de ventes de bouteilles d'eau, plus 37 % pour les boîtes de conserve.",
+        "J'ai arrêté de compter mes boîtes de conserve à 600, donc pour une personne, en mangeant 6 conserves par jour, je peux tenir 100 jours.",
+        "Selon une enquête nationale officielle, seuls 13 % des ménages britanniques se sentent prêts à faire face à une situation d'urgence."
+      ],
+      "publishedAt": "2026-12-02T15:36:14+00:00",
+      "updatedAt": "2026-12-02T15:36:14+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/royaume-uni/soyez-prets-au-royaume-uni-le-gouvernement-incite-les-habitants-a-faire-des-stocks-pour-72-heures-en-cas-de-crise_8311272.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "32c4732c5b2c68d245f889e2d5650adc1411db25d459763c225fbff229a49878",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T18:04:52.192983+00:00",
+      "context": null
+    },
+    {
       "id": "rss-478f859a609a0d60a1",
       "revision": 1,
       "category": "world",
@@ -453,56 +502,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-3dfd218c2808b2f30b",
+      "id": "rss-c76cdd6432c41dd306",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Aux Etats-Unis, J. D. Vance tire les leçons des midterms et tente de renouer avec la base conservatrice démoralisée",
+      "title": "Au Maroc, l’ancien chef du gouvernement Aziz Akhannouch tire un trait sur la vie politique",
       "bullets": [
-        "Le vice-président américain, qui envisage une candidature à l’élection de 2028, a cherché, mardi, lors d’un discours dans l’Alabama, à se démarquer prudemment de Donald Trump sur l’intelligence artificielle et les questions sociales."
+        "Après la défaite de son parti aux élections législatives de septembre, le milliardaire a annoncé, mercredi 2 décembre, qu’il démissionnait de son poste de maire de la ville d’Agadir."
       ],
-      "publishedAt": "2026-12-02T09:00:01+00:00",
-      "updatedAt": "2026-12-02T09:00:01+00:00",
+      "publishedAt": "2026-12-02T18:00:21+00:00",
+      "updatedAt": "2026-12-02T18:00:21+00:00",
       "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/aux-etats-unis-j-d-vance-tire-les-lecons-des-midterms-et-tente-de-renouer-avec-la-base-conservatrice-demoralisee_6817513_3210.html",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/02/au-maroc-l-ancien-chef-du-gouvernement-aziz-akhannouch-tire-un-trait-sur-la-vie-politique_6817595_3212.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "84eb72fc1f07bed041487d7bd5bfee76bb8870693df4b56b9d6a2acb184d990a",
+      "summaryInput": "6c3e18674b7e1e76b645d8da02e99b8dfb3eb765808879dcf2478a44fc6942c2",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-3705216cfd0534ed2c",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
-      "bullets": [
-        "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de cet accord\", affirme mercredi sur franceinfo Marine Tondelier, secrétaire nationale des Écologistes, qui a annoncé lundi que son parti avait conclu un accord avec La France insoumise.",
-        "Sur franceinfo, Marine Tondelier rappelle qu'au Parlement européen, \"on a deux délégations écologiste et insoumise qui votent ensemble sur 83% des votes, à l'Assemblée nationale c'est 86%\".",
-        "Au sujet de l'Otan, l'accord prévoit une sortie graduelle."
-      ],
-      "publishedAt": "2026-12-02T08:27:29+00:00",
-      "updatedAt": "2026-12-02T08:27:29+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "e32fa88281a2dde15315aaf50442863a8a833735599bb4f93b554e1d7a00f08f",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
-      "context": null
     },
     {
       "id": "rss-42b1063a75948b8c5c",
@@ -529,30 +550,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-97e8f0828340ae1da1",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Suède, le premier ministre et les conservateurs se maintiennent finalement au pouvoir",
-      "bullets": [
-        "DÉCRYPTAGE - Après deux mois et demi d’impasse politique, Ulf Kristersson reste à la tête du gouvernement, mais il aura besoin du soutien du parti national-populiste des Démocrates de Suède."
-      ],
-      "publishedAt": "2026-11-30T17:14:58+00:00",
-      "updatedAt": "2026-11-30T17:14:58+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/en-suede-le-premier-ministre-et-les-conservateurs-se-maintiennent-finalement-au-pouvoir-20261130",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "8331e064fa85574c125a0a39b3e3872e0340a29bd6bac4f13836d29c64e588f5",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-a84589def4286dbb02",
       "revision": 1,
       "category": "world",
@@ -575,6 +572,82 @@
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "5001685c13b24dbc27ca4ca81ceffcf4a19a1e1b3c111640dc87463b721116f2",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-97e8f0828340ae1da1",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "En Suède, le premier ministre et les conservateurs se maintiennent finalement au pouvoir",
+      "bullets": [
+        "DÉCRYPTAGE - Après deux mois et demi d’impasse politique, Ulf Kristersson reste à la tête du gouvernement, mais il aura besoin du soutien du parti national-populiste des Démocrates de Suède."
+      ],
+      "publishedAt": "2026-11-30T17:14:58+00:00",
+      "updatedAt": "2026-11-30T17:14:58+00:00",
+      "importance": 73,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-suede-le-premier-ministre-et-les-conservateurs-se-maintiennent-finalement-au-pouvoir-20261130",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "8331e064fa85574c125a0a39b3e3872e0340a29bd6bac4f13836d29c64e588f5",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1b04e962f9928419ce",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "De nouvelles frappes russes font huit morts dans Kiev et sa région, l'ambassade d'Allemagne endommagée",
+      "bullets": [
+        "Des frappes russes à Kiev et dans sa région ont fait au moins huit morts, mercredi 2 décembre, et une attaque de drone a endommagé l'ambassade d'Allemagne dans la capitale ukrainienne, a déclaré le président Volodymyr Zelensky.",
+        "Toute la journée, les Russes ont terrorisé Kiev et la région avec des drones (…).",
+        "De la fumée s'élevant au-dessus du bâtiment de l'Opéra national d'Ukraine à la suite d'une attaque aérienne russe contre la capitale ukrainienne, Kiev, le 2 décembre 2026."
+      ],
+      "publishedAt": "2026-12-02T17:30:19+00:00",
+      "updatedAt": "2026-12-02T17:30:19+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "62b6deeb800da2aeae20a17b0734140f9b34ecfc4c434ac0660fd37b90e241b8",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T18:04:52.192983+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-325d21ae08cc446db1",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Harmattan AI, un fabricant de drones français qui s’implante au Maroc pour préparer la « guerre de demain »",
+      "bullets": [
+        "L’entreprise française ouvre, à la fin de 2026, une usine d’armement en banlieue de Casablanca, convaincue, entre autres, par une main-d’œuvre qualifiée et l’« hospitalité administrative » du royaume."
+      ],
+      "publishedAt": "2026-12-02T16:00:07+00:00",
+      "updatedAt": "2026-12-02T16:00:07+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/02/au-maroc-le-fabricant-de-drones-francais-harmattan-ai-s-implante-pour-preparer-la-guerre-de-demain_6817574_3212.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "a4bbda7cf375006409d363d35d43b3fb322f12d96a1f37a3aa0e43a60c18946d",
       "detailLevel": "preview"
     },
     {
@@ -657,86 +730,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d167f1a6c9e32209e6",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le secrétaire d'Etat américain Marco Rubio met en garde contre un risque d'extension de la guerre en Ukraine à d'autres pays",
-      "bullets": [
-        "\"Une guerre qui est déjà suffisamment grave en soi présente désormais la menace de métastaser et de s'étendre à d'autres endroits, de façon presque inimaginable\", a insisté Marco Rubio.",
-        "Un haut responsable du Pentagone avait déjà critiqué le mois dernier les frappes en profondeur ukrainiennes contre la Russie, source d'\"escalade\" du conflit actuel.",
-        "Plusieurs pays européens ont également exprimé mercredi leur préoccupation face à un risque d'extension du conflit, tout en soulignant la nécessité de défendre l'Ukraine et ne pas baisser la garde face à la Russie."
-      ],
-      "publishedAt": "2026-12-02T12:12:14+00:00",
-      "updatedAt": "2026-12-02T12:12:14+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-secretaire-d-etat-americain-marco-rubio-met-en-garde-contre-un-risque-d-extension-de-la-guerre-en-ukraine-a-d-autres-pays_8310972.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "ffaeb65e2c602adeaa0d7d934d92bd00b2417b51b21dba7e55426bba2882dbc1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T15:27:13.629853+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-f8bf21dcbc27394a25",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Cisjordanie occupée : le pape, Léon XIV, dénonce des attaques « à caractère raciste et antichrétien » de lieux de culte par des colons israéliens",
-      "bullets": [
-        "Mardi, des assaillants ont incendié une église et le véhicule d’un prêtre, tenté de mettre le feu à un autre lieu de culte catholique et vandalisé un monastère dans le territoire palestinien occupé illégalement par plus de 500 000 Israéliens."
-      ],
-      "publishedAt": "2026-12-02T11:05:44+00:00",
-      "updatedAt": "2026-12-02T11:05:44+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/cisjordanie-occupee-le-pape-leon-xiv-denonce-des-attaques-a-caractere-raciste-et-antichretien-de-lieux-de-culte-par-des-colons-israeliens_6817534_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b49902fe269a532511b29bae20dc860c1c57e25c67c64f045718cf982a9847ff",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-981442f56a4841f94b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Grenoble veut rompre son jumelage avec une ville israélienne",
-      "bullets": [
-        "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans",
-        "L'acteur Michael Caine s'est éteint à l'âge de 93 ans",
-        "Le restaurant d’altitude La Folie Douce écope de 10 000 euros d’amende pour avoir refusé de servir de l'eau gratuitement"
-      ],
-      "publishedAt": "2026-12-02T10:11:19+00:00",
-      "updatedAt": "2026-12-02T10:11:19+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/grenoble/grenoble-veut-rompre-son-jumelage-avec-une-ville-israelienne_8310846.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "ba1846183d86ce8337365c2592342a505f60681f5dd12b1cc429f28f0ac1418e",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
-      "context": null
-    },
-    {
       "id": "rss-a1ce1994733cee3595",
       "revision": 1,
       "category": "france",
@@ -796,7 +789,7 @@
       ],
       "publishedAt": "2026-12-01T18:00:11+00:00",
       "updatedAt": "2026-12-01T18:00:11+00:00",
-      "importance": 72,
+      "importance": 71,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -891,28 +884,28 @@
       "context": null
     },
     {
-      "id": "rss-3cfb0143fe397205be",
+      "id": "rss-203e51f3e8f20bfaeb",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Les séries de la semaine : « The Body », « Mix Tape », « Bad Monkey » et « Alice »",
+      "title": "Les films à l’affiche : « Fatherland », « Un peu avant minuit », « Les Horizons disparus », « 27 ans et demi »…",
       "bullets": [
-        "Chaque mardi, La Matinale du Monde propose une sélection de séries à découvrir sur petit écran.",
-        "Aujourd’hui, notamment, une farce mélodramatique dans un lycée catholique jugée blasphématoire par certains."
+        "Chaque mercredi dans La Matinale, les rédacteurs cinéma du « Monde » livrent leurs critiques des œuvres à voir en salle.",
+        "Aujourd’hui, notamment, le retour ambigu et douloureux du Prix Nobel de littérature Thomas Mann et de sa fille dans l’Allemagne de l’après-guerre."
       ],
-      "publishedAt": "2026-12-01T04:15:01+00:00",
-      "updatedAt": "2026-12-01T04:15:01+00:00",
-      "importance": 71,
+      "publishedAt": "2026-12-02T03:45:08+00:00",
+      "updatedAt": "2026-12-02T03:45:08+00:00",
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/01/les-series-de-la-semaine-the-body-mix-tape-bad-monkey-et-alice_6816947_3246.html",
+          "url": "https://www.lemonde.fr/cinema/article/2026/12/02/les-films-a-l-affiche-fatherland-un-peu-avant-minuit-les-horizons-disparus-27-ans-et-demi_6817474_3476.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "523896ae5741f0212924ea9b3d631f0669cf705791bf79957f11243cf03d5c28",
+      "summaryInput": "8dd81d0fc6906304f6937046656fb19088304d84dfdc47c003b2894c08e151c4",
       "detailLevel": "preview"
     },
     {
@@ -947,7 +940,7 @@
       "id": "rss-f35ab07bbc5b3e4b50",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
+      "topic": "Société",
       "title": "PMA : l’autorisation du diagnostic préimplantatoire des aneuploïdies, un test génétique sur les embryons, en débat à l’Assemblée nationale",
       "bullets": [
         "Cette technique permettant de savoir si un embryon est porteur d’anomalies chromosomiques, utile principalement dans le cadre des procréations médicalement assistées, demeure proscrite en France sauf exceptions.",
@@ -1017,52 +1010,51 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-203e51f3e8f20bfaeb",
-      "revision": 1,
-      "category": "france",
-      "topic": "Culture",
-      "title": "Les films à l’affiche : « Fatherland », « Un peu avant minuit », « Les Horizons disparus », « 27 ans et demi »…",
-      "bullets": [
-        "Chaque mercredi dans La Matinale, les rédacteurs cinéma du « Monde » livrent leurs critiques des œuvres à voir en salle.",
-        "Aujourd’hui, notamment, le retour ambigu et douloureux du Prix Nobel de littérature Thomas Mann et de sa fille dans l’Allemagne de l’après-guerre."
-      ],
-      "publishedAt": "2026-12-02T03:45:08+00:00",
-      "updatedAt": "2026-12-02T03:45:08+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/cinema/article/2026/12/02/les-films-a-l-affiche-fatherland-un-peu-avant-minuit-les-horizons-disparus-27-ans-et-demi_6817474_3476.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "8dd81d0fc6906304f6937046656fb19088304d84dfdc47c003b2894c08e151c4",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7b8cfd2ef95ab66b23",
+      "id": "rss-afd7304ec35832541e",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter",
+      "title": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »",
       "bullets": [
-        "Citant un élu qu’il ne nomme pas, Maxence Lambrecq suggère dans le podcast « On/Off » que, « forcément », une « puissance économique ou étrangère se cache derrière cet énorme bond sur les réseaux »."
+        "Dans le podcast « On/Off », Maxence Lambrecq cite un élu, qu’il ne nomme pas, et qui estime qu’il « y a forcément une puissance économique ou étrangère […] derrière cet énorme bond sur les réseaux » de David Lisnard."
       ],
-      "publishedAt": "2026-12-02T14:01:20+00:00",
-      "updatedAt": "2026-12-02T14:01:20+00:00",
+      "publishedAt": "2026-12-02T17:47:37+00:00",
+      "updatedAt": "2026-12-02T17:47:37+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-tenus-par-le-chef-du-service-politique-de-france-inter_6817557_6205049.html",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-du-chef-du-service-politique-de-france-inter-la-radio-denonce-une-reaction-demesuree_6817557_6205050.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "85ea63f895d3eaa9261752f0944e18cc3953a7e7e2493360c1f36f89cde5158b",
+      "summaryInput": "549d7f279b77c668fa9cccdc83a52058badbc2c725d83012fcefc27248bc3575",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-9f2e031b438c9cea01",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : Edouard Philippe veut « changer d’approche » avec l’Algérie et souhaite mettre fin aux dispositions du traité de 1968",
+      "bullets": [
+        "Les relations Paris-Alger ont traversé une grave crise diplomatique ces dernières années, à la limite de la rupture à l’été 2024 lorsque Emmanuel Macron a apporté son soutien à un plan d’autonomie sous « souveraineté marocaine » pour le territoire disputé du Sahara occidental."
+      ],
+      "publishedAt": "2026-12-02T16:21:59+00:00",
+      "updatedAt": "2026-12-02T16:21:59+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-edouard-philippe-veut-changer-d-approche-avec-l-algerie-et-souhaite-mettre-fin-aux-dispositions-du-traite-de-1968_6817579_6205049.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d61af6ca7d7a6a31e4ff733dba9d1ff06559de9100b500ec7c9ae48f0659b17e",
       "detailLevel": "preview"
     },
     {
@@ -1078,7 +1070,7 @@
       ],
       "publishedAt": "2026-12-02T05:00:02+00:00",
       "updatedAt": "2026-12-02T05:00:02+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1094,56 +1086,56 @@
       "context": null
     },
     {
-      "id": "rss-1c6bdb53aa80fd1c63",
+      "id": "rss-4ddcc5cddf29f8d1e2",
       "revision": 1,
       "category": "france",
-      "topic": "Santé",
-      "title": "\"C'est trop bon, il me faut du stock\" : star des réseaux sociaux, la sardine est victime de son succès",
+      "topic": "France",
+      "title": "Maux de tête, nausées et nuisances olfactives persistantes : la culture du chanvre, pomme de la discorde entre riverains et agriculteurs",
       "bullets": [
-        "Avec le \"#sardine\", le poisson gras est devenu depuis plusieurs mois la star sur les réseaux sociaux.",
-        "Je t'assure que même si tu n'aimes pas les sardines, tu vas adorer ça.\" \"C'est trop bon.",
-        "Car le Conseil international pour l’exploration de la mer est en train d’évaluer l’état des stocks de ce poisson au niveau européen.\"Des œufs de moins bonne qualité\"Les ventes de conserves de sardines affichent une croissance de 6% depuis le début de l'année 2025."
+        "Une sénatrice des Alpes-Maritimes interpelle le gouvernement pour qu’il encadre mieux l’exploitation de cette plante pendant sa floraison."
       ],
-      "publishedAt": "2026-12-01T06:59:08+00:00",
-      "updatedAt": "2026-12-01T06:59:08+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-01T17:20:20+00:00",
+      "updatedAt": "2026-12-01T17:20:20+00:00",
+      "importance": 63,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/alimentation/c-est-trop-bon-il-me-faut-du-stock-star-des-reseaux-sociaux-la-sardine-est-victime-de-son-succes_8305758.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "cd8b9525033c2e60059ece744ac0e51a0aca5f180148cc0b277052c36add9f85",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-4333160ab4386e46ff",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
-      "bullets": [
-        "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
-      ],
-      "publishedAt": "2026-12-02T03:08:06+00:00",
-      "updatedAt": "2026-12-02T03:08:06+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/maux-de-tete-nausees-et-nuisances-olfactives-persistantes-la-culture-du-chanvre-pomme-de-la-discorde-entre-riverains-et-agriculteurs-20261201",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "349bdde572ab3cdbcc8d611d8905fc166f916e2446ea51124dc288223cb16445",
+      "summaryInput": "f4ff74e28695da05d1ea1d473f30682681fe13145da5b33d1c4ba154443aeab3",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-b23edcd0fdb2100604",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "\"Les délais sont hyper longs\" : bilan mitigé un an après la réforme du remboursement des fauteuils roulants",
+      "bullets": [
+        "Quel est le bilan au 1er décembre 2026, un an pile après l'entrée en vigueur de la loi, fin 2025, permettant le remboursement des fauteuils roulants sans reste à charge par l'Assurance maladie ?",
+        "Le ministère de l’Autonomie et des Personnes handicapées a annoncé que 138 000 fauteuils ont été remboursés.",
+        "Un chiffre est en très légère baisse par rapport aux années précédentes, 150 000, et une mesure qui a coûté, rien que sur cette première année, 255,8 millions d'euros."
+      ],
+      "publishedAt": "2026-12-01T14:58:50+00:00",
+      "updatedAt": "2026-12-01T14:58:50+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/handicap/les-delais-sont-hyper-longs-bilan-mitige-un-an-apres-la-reforme-du-remboursement-des-fauteuils-roulants_8308227.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "f8ace2c454bd36e8e62feec372312aed9bf12d6caa8cb2440c914a3de978b930",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T18:04:52.192983+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1157,7 +1149,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 7
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1169,7 +1161,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1187,7 +1179,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 16
     },
     {
       "publisher": "Le Figaro",
@@ -1205,13 +1197,13 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
@@ -1223,19 +1215,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
