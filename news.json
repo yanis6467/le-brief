@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-01",
-  "preparedAt": "2026-12-01T22:53:53.027343+00:00",
+  "edition": "2026-12-02",
+  "preparedAt": "2026-12-02T00:51:30.571939+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
+    {
+      "id": "rss-bdd5950beb343ae012",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
+      "bullets": [
+        "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre."
+      ],
+      "publishedAt": "2026-12-01T19:45:04+00:00",
+      "updatedAt": "2026-12-01T19:45:04+00:00",
+      "importance": 99,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f99a639cfea6cff4b48e2f9e940a49715549428dc067ac9af8ac21f0003bb128",
+      "detailLevel": "preview"
+    },
     {
       "id": "rss-6635feb9a015cc4e31",
       "revision": 1,
@@ -27,12 +51,36 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "1804ed87107c2e29d27314ec9eb284c5e56204085f163ee5804ef210f887474d",
       "detailLevel": "article",
       "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
       "context": null
+    },
+    {
+      "id": "rss-02b98bdd7cad0930c8",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+      "bullets": [
+        "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine."
+      ],
+      "publishedAt": "2026-12-01T17:02:28+00:00",
+      "updatedAt": "2026-12-01T17:02:28+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c29364f784002df462ea4d200eaafb962defb18abd0f80aae0d07bd7169fdb04",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-cbf542599162aa4112",
@@ -45,7 +93,7 @@
       ],
       "publishedAt": "2026-12-01T12:27:00+00:00",
       "updatedAt": "2026-12-01T12:27:00+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -53,7 +101,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "a9264eecceedca5550f4f85a3b7920b0139273b4df585a593f439d917ceb4e9a",
       "detailLevel": "preview"
@@ -79,7 +127,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "be59a2925191d4aac3bad8415a70ca56d6f85e3a876ef7b53b8d8b48379445ef",
       "detailLevel": "article",
@@ -106,9 +154,33 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "f7aa1417982166e47fd0d71c703c6fb90243c4d069695c19c9cabc5eb28e2871",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1237b59b9d8683cc7f",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Au Bangladesh, un fragile accord entre syndicats et patrons du textile sur l’augmentation du salaire minimum après des semaines de contestation",
+      "bullets": [
+        "Depuis le mois d’octobre, des milliers d’ouvriers du secteur du textile, durement touchés par l’inflation, manifestent pour obtenir une hausse du salaire minimum, dans un contexte de fortes tensions politiques."
+      ],
+      "publishedAt": "2026-12-01T14:00:14+00:00",
+      "updatedAt": "2026-12-01T14:00:14+00:00",
+      "importance": 69,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/au-bangladesh-un-fragile-accord-entre-syndicats-et-patrons-du-textile-sur-l-augmentation-du-salaire-minimum-apres-des-semaines-de-contestation_6817219_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "71058fadb5af9ed406e11434f1c6db3c10da69a1a4a3b9175845b229c295eb1f",
       "detailLevel": "preview"
     },
     {
@@ -132,7 +204,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "90588cf319b08bb07f4326baa7ea4912b28fae3e5ac036633e83b3ec5a396838",
       "detailLevel": "article",
@@ -159,7 +231,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "0dcdd39e01ad9397b09387d7ba7ec40a317950d32bc0b48b274b0aebbe275807",
       "detailLevel": "preview"
@@ -184,7 +256,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "2aad93fc6419f020f771d50d742a75a95ba6e29e1e6bfc4bdfe106018d8ef122",
       "detailLevel": "article",
@@ -212,7 +284,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "9ecb7b935d7cfee3ef7390cfb7621746c2a7f1863181ae9ff6e906212271585b",
       "detailLevel": "article",
@@ -240,93 +312,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "406af55baf59b6e4b1badb85f50e6eda02b9436a40291a0fbfc7f6832ac48a1d",
       "detailLevel": "article",
       "enrichedAt": "2026-12-01T20:27:36.258684+00:00",
       "context": null
-    },
-    {
-      "id": "rss-ebc7dbaed02d30b5e2",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Mobilisation du 1er décembre : \"Une journée de protestation pour permettre aux salariés du privé et aux agents publics de s'exprimer\", selon Marylise Léon",
-      "bullets": [
-        "Marylise Léon milite pour des négociations \"par secteurs d'activités\" et dénonce les bas salaires, notamment concernant les \"1,1 million d'agents qui sont payés sous le Smic, soit un agent sur cinq\", affirme-t-elle, dénonçant \"une situation honteuse\" dans un contexte de \"fonctionnaire bashing\".",
-        "Sur les retraites, \"il y a un enjeu d'équilibre financier\"\"On souffre aujourd'hui d'absence de perspective avec des personnalités politiques focalisées sur avril 2027\", estime la CFDT.",
-        "LFI propose de revenir à un âge légal de départ à 60 ans avec 40 annuités de cotisations."
-      ],
-      "publishedAt": "2026-12-01T12:49:34+00:00",
-      "updatedAt": "2026-12-01T12:49:34+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/syndicats/mobilisation-du-1er-decembre-une-journee-de-protestation-pour-permettre-aux-salaries-du-prive-et-aux-agents-publics-de-s-exprimer-selon-marylise-leon_8309526.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "7baa1a5665528be33a8d65577ed8f7489be3eeee34e6389055e9ff410eea0dd0",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T13:19:30.931663+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-4ebb2d3df526380280",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Les retraités suisses touchent pour la première fois un 13e mois",
-      "bullets": [
-        "Une Norvégienne, qui dispose d’une retraite suisse, s’en satisfait : elle touche 2 300 francs suisses par mois.",
-        "\"Ici, on a une assurance maladie très onéreuse, qui est de l’ordre, pour des rentiers, de 900 francs suisses par mois\", affirme-t-elle.",
-        "Car pour financer ce coup de pouce équivalent à plus de 4 milliards d’euros, la Confédération helvétique a proposé aux Suisses d’augmenter la TVA de 0,4 point, ce qu’ils ont refusé dimanche 29 novembre par référendum."
-      ],
-      "publishedAt": "2026-12-01T20:23:40+00:00",
-      "updatedAt": "2026-12-01T20:23:40+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/les-retraites-suisses-touchent-pour-la-premiere-fois-un-13e-mois_8310012.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "article-extract",
-      "summaryInput": "24a52219cfae36373b1c1869ccb28dfe80c203856b24009748642e97e1d620ec",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-c251419c0bc5e478e0",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "L’Europe tente de préserver son industrie automobile face à l’offensive des constructeurs chinois de véhicules électriques",
-      "bullets": [
-        "Le ministre délégué à l’industrie, Sébastien Martin, défend le projet d’accord européen qui prévoit un minimum de composants « made in Europe » dans les voitures.",
-        "Il milite pour accueillir les constructeurs chinois et préserver une partie des emplois."
-      ],
-      "publishedAt": "2026-12-01T19:15:10+00:00",
-      "updatedAt": "2026-12-01T19:15:10+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/sebastien-martin-ministre-delegue-a-l-industrie-sans-l-accord-franco-allemand-sur-l-automobile-byd-n-aurait-pas-choisi-la-france_6817280_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "6508dbb7dfa6a6f1847049e203f79d2f737557ff181bb700709a76d3bde85468",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-ac63ec75209547ae47",
@@ -349,7 +340,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "f4cb7b0620fbe36541aef4f5439df43c584197a455eb9b791d2d2102b66a1355",
       "detailLevel": "article",
@@ -377,7 +368,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "c416f4d6c34bad89e5eb86391beb621680e7cb53042e7d98f77384a51611a2da",
       "detailLevel": "article",
@@ -405,7 +396,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "b871ae4023640aa2113fa57b3dc871c5b4d8ab00e0aba5abb30daeafa82804a3",
       "detailLevel": "article",
@@ -432,36 +423,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "13148c2ddf9fbe475cba8bc94761700d7d961e90bb9ba740461e8967c03b9f10",
       "detailLevel": "article",
       "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
       "context": null
-    },
-    {
-      "id": "rss-bdd5950beb343ae012",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
-      "bullets": [
-        "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre."
-      ],
-      "publishedAt": "2026-12-01T19:45:04+00:00",
-      "updatedAt": "2026-12-01T19:45:04+00:00",
-      "importance": 99,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f99a639cfea6cff4b48e2f9e940a49715549428dc067ac9af8ac21f0003bb128",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-d2ee0f906078267252",
@@ -484,7 +451,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "3ef7930c1506921fbb13651a36c5003b68eec29211bb449ecff7a8a840daa6c1",
       "detailLevel": "article",
@@ -512,7 +479,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "ba85a6ab30238d396437b6b93c17d04e4ac20c82bb55dd876058c032c3399092",
       "detailLevel": "article",
@@ -538,33 +505,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "f8297ac7fcc3e17445da06f8fc10c161eb75d2e2e78c8ed3fe4d22558654d3d9",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-02b98bdd7cad0930c8",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
-      "bullets": [
-        "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine."
-      ],
-      "publishedAt": "2026-12-01T17:02:28+00:00",
-      "updatedAt": "2026-12-01T17:02:28+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c29364f784002df462ea4d200eaafb962defb18abd0f80aae0d07bd7169fdb04",
       "detailLevel": "preview"
     },
     {
@@ -586,7 +529,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "7819ad9d1eb7003d0471e849c948506eee1ec1c0ef40be19f793696a86f9f3d9",
       "detailLevel": "preview"
@@ -612,7 +555,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "71b8990ac485b87e8aa0d89041811dfcc23ff11df7b0863309c6279e45266c07",
       "detailLevel": "article",
@@ -638,7 +581,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "72ef943c17fd0b08d245548554f4842a744158dc63766667af75d5881dcf09bc",
       "detailLevel": "preview"
@@ -662,33 +605,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "8331e064fa85574c125a0a39b3e3872e0340a29bd6bac4f13836d29c64e588f5",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-1237b59b9d8683cc7f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Au Bangladesh, un fragile accord entre syndicats et patrons du textile sur l’augmentation du salaire minimum après des semaines de contestation",
-      "bullets": [
-        "Depuis le mois d’octobre, des milliers d’ouvriers du secteur du textile, durement touchés par l’inflation, manifestent pour obtenir une hausse du salaire minimum, dans un contexte de fortes tensions politiques."
-      ],
-      "publishedAt": "2026-12-01T14:00:14+00:00",
-      "updatedAt": "2026-12-01T14:00:14+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/au-bangladesh-un-fragile-accord-entre-syndicats-et-patrons-du-textile-sur-l-augmentation-du-salaire-minimum-apres-des-semaines-de-contestation_6817219_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "71058fadb5af9ed406e11434f1c6db3c10da69a1a4a3b9175845b229c295eb1f",
       "detailLevel": "preview"
     },
     {
@@ -711,7 +630,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "88c1eed01560c35b1983db5db0d1687bcfda7f5d14f62961bd016af48a9a777d",
       "detailLevel": "preview"
@@ -736,9 +655,86 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "ea6d67a172b6820f2de25c0f099f2ed76d65a3b9e57d5310c0df22ee6933bed9",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-7f9bde83b0222ce7de",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le Liban va livrer à la France l’ancien général syrien Bassam Al-Hassan, accusé d’être impliqué dans des attaques chimiques",
+      "bullets": [
+        "Poursuivi depuis novembre 2023 comme d’autres mis en cause, notamment Bachar Al-Assad, pour complicité de crimes contre l’humanité et de guerre, il a été arrêté la semaine dernière à Beyrouth."
+      ],
+      "publishedAt": "2026-12-01T18:29:37+00:00",
+      "updatedAt": "2026-12-01T18:29:37+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/le-liban-va-livrer-a-la-france-l-ancien-general-syrien-bassam-al-hassan-accuse-d-etre-implique-dans-des-attaques-chimiques_6817274_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "cf84e14be8ec1d558139edf9300a5109e4a1ab0b36ed4971d880189abe76973d",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-5f2a3e66a7dee56f8a",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "La ville de Grenoble veut mettre fin à son jumelage avec la ville israélienne de Rehovot en raison de la guerre à Gaza",
+      "bullets": [
+        "La ville de Grenoble annonce qu'elle s'apprête à cesser son jumelage avec la ville israélienne de Rehovot, rapporte mardi 1er décembre ICI Isère.",
+        "\"Les conditions de cette relation d'amitié ne sont plus réunies\", indique un communiqué publié mardi et relayé par ICI Isère.",
+        "Les deux villes sont liées depuis plus de 40 ans (1984) mais en raison de la guerre à Gaza et de la poursuite de la colonisation en Cisjordanie, la ville de Grenoble annonce la fin prochaine du jumelage."
+      ],
+      "publishedAt": "2026-12-01T17:03:47+00:00",
+      "updatedAt": "2026-12-01T17:03:47+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/la-ville-de-grenoble-veut-mettre-fin-a-son-jumelage-avec-la-ville-israelienne-de-rehovot-en-raison-de-la-guerre-a-gaza_8309844.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "00ebef42a9116fe6201acb6e91d4dfbb612dcad92aabd2173ce528fdfe72a8fc",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T00:51:30.571939+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-61497751204cc7ca41",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+      "bullets": [
+        "En raison des puissantes intempéries, divers grands sites touristiques de Los Angeles ont décidé de garder portes closes.",
+        "De nombreuses écoles du sud de la Californie sont également fermées."
+      ],
+      "publishedAt": "2026-12-01T16:58:45+00:00",
+      "updatedAt": "2026-12-01T16:58:45+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "70ae908247cebf2f8f794be9fc4f33060ed26ae3ffb5466f5c42f5815846ed46",
       "detailLevel": "preview"
     },
     {
@@ -761,7 +757,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "856a0629fff144a10d42445c32896225582e16fbbe6cc88a34f68af9997aaf6e",
       "detailLevel": "preview"
@@ -787,7 +783,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "15a131ef847dc1d38fbfa4b9bc54d3700657e0bc71d2f482373080cc699aceaf",
       "detailLevel": "article",
@@ -813,7 +809,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "416057f29897e2816024054db265c2d5b97015dda0b998c4f593b0f8b4967654",
       "detailLevel": "preview"
@@ -839,7 +835,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "c1f62e5a527c8dcc4dc34fc550ce4c4b76abf45d0fd35315dd71af637dc381df",
       "detailLevel": "article",
@@ -865,7 +861,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "0943181ce942fc7fd582742b91a55c242d407ae372be4dc05766a14ec4a5d824",
       "detailLevel": "preview"
@@ -891,7 +887,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "075b49c20f50930ad1546d873711526f09f7daaff80570f6f398067be2138f98",
       "detailLevel": "article",
@@ -918,7 +914,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "523896ae5741f0212924ea9b3d631f0669cf705791bf79957f11243cf03d5c28",
       "detailLevel": "preview"
@@ -942,7 +938,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "1437210f8d1a18cceb05e26336354b79ab83e44b78b61737792899cedecd08a2",
       "detailLevel": "preview"
@@ -966,7 +962,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "24dd727a7555ef51b7023e38544b65a4c3e6b351ee53707dfd9ee3371604134b",
       "detailLevel": "preview"
@@ -992,7 +988,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "5d75056614a0032e186d2a5e6861a0fd5ea44be92986864fcca5cb8e34aa63ea",
       "detailLevel": "article",
@@ -1020,7 +1016,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "cd8b9525033c2e60059ece744ac0e51a0aca5f180148cc0b277052c36add9f85",
       "detailLevel": "article",
@@ -1048,7 +1044,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "c095db8c6898b3b85f9d93da9284093c7f05c19f6c87af48d74d1f552d3dc203",
       "detailLevel": "article",
@@ -1075,7 +1071,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "d78bf6181510df9d78f4f15f92a3d518912edaa2c3d000430614ee5e26918922",
       "detailLevel": "preview"
@@ -1099,7 +1095,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "f4ff74e28695da05d1ea1d473f30682681fe13145da5b33d1c4ba154443aeab3",
       "detailLevel": "preview"
@@ -1123,7 +1119,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "0e798a653eade7284a9ba557a882fd0909dfba1f4cae984dd6c647fd1f99037d",
       "detailLevel": "preview"
@@ -1149,7 +1145,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
       "summaryInput": "c4f02848822e6afad289dc5453f27057473ed606aeb76592471f074203add945",
       "detailLevel": "article",
@@ -1234,7 +1230,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 13
+      "candidates": 12
     },
     {
       "publisher": "Le Monde",
