@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-02",
-  "preparedAt": "2026-12-02T18:04:52.192983+00:00",
+  "preparedAt": "2026-12-02T20:10:42.446134+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -137,17 +137,17 @@
     },
     {
       "id": "rss-764fb02275c08b56ce",
-      "revision": 1,
+      "revision": 2,
       "category": "eco",
       "topic": "Économie",
       "title": "Cyberattaque : touchée par une «fuite de données», la Bred suspend l'accès à son site internet et à son appli",
       "bullets": [
-        "Bred Banque Populaire (groupe BPCE) a été la cible le 1er décembre d’une attaque informatique «ayant engendré une fuite de données», indique mercredi l’établissement, qui a suspendu l’accès pour les clients à son site internet et son appli.",
-        "Le vol de données «concerne moins de 3% de nos clients», a précisé la banque à l’AFP.",
-        "Début novembre, une cyberattaque a touché le Crédit Mutuel Arkéa pour un préjudice qui pourrait dépasser 100 millions d’euros."
+        "Quelques jours après Crédit mutuel Arkéa et la banque Delubac, c’est au tour de la Bred Banque populaire de faire l’objet d’une cyberattaque.",
+        "Le vol concerne « moins de 3 % de nos clients », assure la banque.",
+        "Braquage d’un nouveau genre Début novembre, Crédit mutuel Arkéa a été victime d’un « braquage » numérique, dont le préjudice pourrait dépasser les 100 millions d’euros."
       ],
-      "publishedAt": "2026-12-02T15:45:26+00:00",
-      "updatedAt": "2026-12-02T15:45:26+00:00",
+      "publishedAt": "2026-12-02T18:08:28+00:00",
+      "updatedAt": "2026-12-02T18:08:28+00:00",
       "importance": 67,
       "sources": [
         {
@@ -158,9 +158,9 @@
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "abc21cac6f3706b5e601945742c5f49dcfb842026f1c9cca1d87789485eb5c62",
+      "summaryInput": "8f6ad3a56ae7e1b3f14f5996a712695a095cbaef9b113ca7f034b27f0b096abd",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T18:04:52.192983+00:00",
+      "enrichedAt": "2026-12-02T20:10:42.446134+00:00",
       "context": null
     },
     {
@@ -393,7 +393,7 @@
       "provenance": "article-extract",
       "summaryInput": "c416f4d6c34bad89e5eb86391beb621680e7cb53042e7d98f77384a51611a2da",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
+      "enrichedAt": "2026-12-02T20:10:42.446134+00:00",
       "context": null
     },
     {
@@ -478,6 +478,59 @@
       "context": null
     },
     {
+      "id": "rss-fa55978ddbca2c8cc6",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine",
+      "bullets": [
+        "Emmanuel Macron a célébré, mercredi 2 décembre à Paris, des annonces d’investissements dans l’intelligence artificielle, au sommet Tech Creators réunissant entreprises et dirigeants européens.",
+        "Les huit plus gros projets généreraient « jusqu’à 150 milliards d’euros de PIB européen supplémentaire par an » à l’horizon 2030-2035, assure l’Elysée, sans préciser les…"
+      ],
+      "publishedAt": "2026-12-02T19:03:27+00:00",
+      "updatedAt": "2026-12-02T19:03:27+00:00",
+      "importance": 81,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/02/l-elysee-promeut-une-equipe-d-europe-de-l-ia-industrielle-face-a-la-domination-sino-americaine_6817602_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "660b444af9a31c8cf7444469440ac779cfedfd3c1a32b0a46e935225af7b4952",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-10d3887025d1f35e4c",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Ukraine : au moins huit morts dans des frappes russes sur Kiev et sa région",
+      "bullets": [
+        "De nouvelles frappes russes font huit morts dans Kiev et sa région, l'ambassade d'Allemagne endommagée",
+        "Un Français de 21 ans risque la peine de mort aux États-Unis",
+        "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans"
+      ],
+      "publishedAt": "2026-12-02T20:03:16+00:00",
+      "updatedAt": "2026-12-02T20:03:16+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ukraine-au-moins-huit-morts-dans-des-frappes-russes-sur-kiev-et-sa-region_8311692.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "b01b7f74295ed3e6cf2bd553d91eeb480642d7a0b30af13a4c45150c5fe724e0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T20:10:42.446134+00:00",
+      "context": null
+    },
+    {
       "id": "rss-478f859a609a0d60a1",
       "revision": 1,
       "category": "world",
@@ -502,16 +555,65 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-c76cdd6432c41dd306",
+      "id": "rss-96ff7c644e6c4b6c59",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Au Maroc, l’ancien chef du gouvernement Aziz Akhannouch tire un trait sur la vie politique",
+      "title": "Aux États-Unis, les démocrates fourbissent leurs armes à l’approche d’une cohabitation à haut risque",
+      "bullets": [
+        "DÉCRYPTAGE - Malgré leurs divisions internes, les démocrates entendent transformer leur victoire aux élections de mi-mandat en reconquête de la Maison-Blanche en 2028."
+      ],
+      "publishedAt": "2026-12-02T19:37:37+00:00",
+      "updatedAt": "2026-12-02T19:37:37+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/les-democrates-fourbissent-leurs-armes-a-l-approche-d-une-cohabitation-a-haut-risque-20261202",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e49abdf10fe38e3caef32a9099b292a8ad036118a88fe05d260bf3d6c06269e4",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-e68a010dac136654d8",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force",
+      "bullets": [
+        "Les Etats-Unis n’ont pas précisé la nature de l’arme spatiale que la Chine aurait récemment testée.",
+        "Cette annonce survient alors que les Américains ont annoncé eux-mêmes il y a deux mois disposer « d’armes de contrôle spatial en orbite »."
+      ],
+      "publishedAt": "2026-12-02T18:30:08+00:00",
+      "updatedAt": "2026-12-02T18:30:08+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d085cae2358fac01464c20c76930cc76719a6bfd352bab4ec5c601e20cb7fbef",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c76cdd6432c41dd306",
+      "revision": 2,
+      "category": "world",
+      "topic": "International",
+      "title": "Aziz Akhannouch, l’ancien chef du gouvernement marocain, tire un trait sur la vie politique",
       "bullets": [
         "Après la défaite de son parti aux élections législatives de septembre, le milliardaire a annoncé, mercredi 2 décembre, qu’il démissionnait de son poste de maire de la ville d’Agadir."
       ],
-      "publishedAt": "2026-12-02T18:00:21+00:00",
-      "updatedAt": "2026-12-02T18:00:21+00:00",
+      "publishedAt": "2026-12-02T18:00:06+00:00",
+      "updatedAt": "2026-12-02T18:00:06+00:00",
       "importance": 77,
       "sources": [
         {
@@ -522,31 +624,7 @@
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "6c3e18674b7e1e76b645d8da02e99b8dfb3eb765808879dcf2478a44fc6942c2",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-42b1063a75948b8c5c",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "«Onde de choc dans toute l’Europe» : la presse internationale analyse la défaite de Sánchez, après la victoire de la droite aux législatives",
-      "bullets": [
-        "REVUE DE PRESSE - Le premier ministre socialiste a subi un camouflet cinglant lors des législatives espagnoles ce dimanche, qui pourraient porter pour la première fois depuis les années 1970 un parti «d’extrême droite» au gouvernement."
-      ],
-      "publishedAt": "2026-11-30T18:25:00+00:00",
-      "updatedAt": "2026-11-30T18:25:00+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/onde-de-choc-dans-toute-l-europe-la-presse-internationale-analyse-la-defaite-de-sanchez-apres-la-victoire-de-la-droite-aux-legislatives-20261130",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "72ef943c17fd0b08d245548554f4842a744158dc63766667af75d5881dcf09bc",
+      "summaryInput": "5f50ade8c8bce9979af63d4a45147cf1e872018b4dde1f1b25c42b6bfb4f2c3d",
       "detailLevel": "preview"
     },
     {
@@ -599,184 +677,109 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-1b04e962f9928419ce",
+      "id": "rss-7571925fffad0c465b",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "De nouvelles frappes russes font huit morts dans Kiev et sa région, l'ambassade d'Allemagne endommagée",
+      "title": "\"On pense qu'en parlant avec Poutine, la guerre en Ukraine s'arrêtera aussi simplement que ça\" : Mélina Huet, grand reporter",
       "bullets": [
-        "Des frappes russes à Kiev et dans sa région ont fait au moins huit morts, mercredi 2 décembre, et une attaque de drone a endommagé l'ambassade d'Allemagne dans la capitale ukrainienne, a déclaré le président Volodymyr Zelensky.",
-        "Toute la journée, les Russes ont terrorisé Kiev et la région avec des drones (…).",
-        "De la fumée s'élevant au-dessus du bâtiment de l'Opéra national d'Ukraine à la suite d'une attaque aérienne russe contre la capitale ukrainienne, Kiev, le 2 décembre 2026."
+        "Le secrétaire d'Etat américain Marco Rubio met en garde contre un risque d'extension de la guerre en Ukraine à d'autres pays",
+        "Un Français de 21 ans risque la peine de mort aux États-Unis",
+        "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans"
       ],
-      "publishedAt": "2026-12-02T17:30:19+00:00",
-      "updatedAt": "2026-12-02T17:30:19+00:00",
+      "publishedAt": "2026-12-02T20:00:02+00:00",
+      "updatedAt": "2026-12-02T20:00:02+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-pense-qu-en-parlant-avec-poutine-la-guerre-en-ukraine-s-arretera-aussi-simplement-que-ca-melina-huet-grand-reporter_8311653.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "62b6deeb800da2aeae20a17b0734140f9b34ecfc4c434ac0660fd37b90e241b8",
+      "summaryInput": "f6365758151c0ade0cd5505b55873c5bb62b63e185f6ab33100286b4f1a9c190",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T18:04:52.192983+00:00",
+      "enrichedAt": "2026-12-02T20:10:42.446134+00:00",
       "context": null
     },
     {
-      "id": "rss-325d21ae08cc446db1",
+      "id": "rss-2f26d1edb6ee4fc344",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Harmattan AI, un fabricant de drones français qui s’implante au Maroc pour préparer la « guerre de demain »",
+      "title": "Guerre en Ukraine : le cœur de Kiev ciblé par des drones russes",
       "bullets": [
-        "L’entreprise française ouvre, à la fin de 2026, une usine d’armement en banlieue de Casablanca, convaincue, entre autres, par une main-d’œuvre qualifiée et l’« hospitalité administrative » du royaume."
+        "Selon notre envoyée spéciale, les vitres de l’ambassade d’Allemagne ont été brisées, et un morceau de drone gît devant un bout du mur de Berlin, rapporté d’Allemagne.",
+        "Le maire de Kiev ajoute qu’au moins 49 personnes ont également été blessées dans ces attaques."
       ],
-      "publishedAt": "2026-12-02T16:00:07+00:00",
-      "updatedAt": "2026-12-02T16:00:07+00:00",
+      "publishedAt": "2026-12-02T19:20:40+00:00",
+      "updatedAt": "2026-12-02T19:20:40+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/02/au-maroc-le-fabricant-de-drones-francais-harmattan-ai-s-implante-pour-preparer-la-guerre-de-demain_6817574_3212.html",
+          "url": "https://www.lemonde.fr/international/video/2026/12/02/guerre-en-ukraine-le-c-ur-de-kiev-cible-par-des-drones-russes_6817604_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "a4bbda7cf375006409d363d35d43b3fb322f12d96a1f37a3aa0e43a60c18946d",
+      "summaryInput": "1444892a776f8894c8458b065af5b84a7e6d4e690e8e63d0f57908b23a5df3f3",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d55ba431f3493e200f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le pape Léon XIV dénonce les attaques \"racistes\" et \"antichrétiennes\" contre des lieux de culte en Cisjordanie occupée",
-      "bullets": [
-        "Le pape Léon XIV a dénoncé, mercredi 2 décembre, les attaques \"à caractère raciste et antichrétien\" menées dans la nuit de lundi à mardi contre des lieux de culte chrétiens en Cisjordanie occupée.",
-        "La cheffe du gouvernement italien Giorgia Meloni a condamné mardi \"avec la plus grande fermeté les très graves attaques incendiaires et les actes de vandalisme perpétrés (…) contre trois lieux de culte chrétiens en Cisjordanie\"."
-      ],
-      "publishedAt": "2026-12-02T15:14:01+00:00",
-      "updatedAt": "2026-12-02T15:14:01+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "77bf53f1b51e6665b013e01dcbc3be4e2c49114845ab878bdf445857bf3e89cb",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T15:27:13.629853+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-67b0cdfeae654fd117",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Un Français de 21 ans, accusé d'avoir assassiné son ex-petite amie aux États-Unis, risque la peine de mort",
-      "bullets": [
-        "Photographié en tenue orange de prisonnier aux États-Unis, un Français accusé de meurtre dans le Nebraska fait la une des télévisions locales.",
-        "Lauren Becker, 22 ans, a été agressée sur le parking de la crèche où elle travaillait, à Omaha, mardi 24 novembre.",
-        "Au moment où elle entrait dans la crèche, elle a été attaquée par surprise par l'assaillant qui a utilisé un couteau pour la tuer."
-      ],
-      "publishedAt": "2026-12-02T13:37:02+00:00",
-      "updatedAt": "2026-12-02T13:37:02+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-accuse-d-avoir-assassine-son-ex-petite-amie-aux-etats-unis-risque-la-peine-de-mort_8311116.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "51466ae9a13d6cea31d7f1a5f7207072d12957d0e38bfb075c4f8af59cbf5e3f",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T15:27:13.629853+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1bbce5092958e272ef",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre au Soudan : les Emirats arabes unis se retirent des négociations",
-      "bullets": [
-        "Abou Dhabi, qui dit avoir informé les médiateurs américains, saoudiens et égyptiens de sa décision, l’explique par une « différence d’approche, et non d’objectif »."
-      ],
-      "publishedAt": "2026-12-02T13:29:32+00:00",
-      "updatedAt": "2026-12-02T13:29:32+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/02/guerre-au-soudan-les-emirats-arabes-unis-se-retirent-des-negociations_6817551_3212.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "1400fef02ae5358cb457bb41105f37109251a8fb3f98cebfbd447996abff0ea4",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-a1ce1994733cee3595",
+      "id": "rss-5ce9a33ba1ecaf4a42",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution",
+      "title": "Haute fonction publique : le bilan encore mitigé de la réforme de l’ENA voulue par Emmanuel Macron",
       "bullets": [
-        "Mais « il faudra que le Conseil constitutionnel accepte aussi que c’est la volonté du peuple qui doit être respectée, et pas son avis personnel [concernant] les modifications constitutionnelles que nous entendons soumettre par référendum au peuple français », a mis en garde la candidate du Rassemblement national à l’élection…"
+        "L’objectif de « diversification sociale, géographique et académique » de l’Institut national du service public, sur lequel insistait le premier ministre Sébastien Lecornu en mai, « n’est que marginalement réalisé », explique l’universitaire Pierre Mathiot, dans un rapport remis à l’établissement et consulté par « Le Monde »."
       ],
-      "publishedAt": "2026-12-02T14:08:01+00:00",
-      "updatedAt": "2026-12-02T14:08:01+00:00",
+      "publishedAt": "2026-12-02T18:54:36+00:00",
+      "updatedAt": "2026-12-02T18:54:36+00:00",
       "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/02/haute-fonction-publique-le-bilan-encore-mitige-de-la-reforme-de-l-ena-voulue-par-emmanuel-macron_6817600_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "3844c26aee909d0ee336e2cbff4078c185e8d0d6e6aa41887c37b4d48a84cfcd",
+      "summaryInput": "92d84f21b6f3d3ea9815262b4fad4f895dc96651fcf9105fb9d888a54338737b",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bb7fbb0e4fa9ba1bfd",
-      "revision": 2,
+      "id": "rss-633280967cde37eb7c",
+      "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation des victimes des essais nucléaires",
+      "title": "Dîner de la droite et du centre au Sénat : Sébastien Chenu, président du groupe RN à l'Assemblée, annonce avoir saisi la justice",
       "bullets": [
-        "Les députés ont voté à l’unanimité, mardi, en faveur de la proposition de loi visant à reconnaître les personnes exposées aux retombées radioactives et à améliorer leur dédommagement.",
-        "La ministre des armées, Catherine Vautrin, a souligné le coût de l’application du texte, estimé à 2,3 milliards d’euros sur dix ans."
+        "Francis Letellier : Hier soir, vous étiez dans le bureau de Sébastien Lecornu, qui reçoit tout le monde dans l'espoir d'un compromis sur le budget.",
+        "Si le budget n'était pas corrigeable, réversible, si la technique utilisée par Sébastien Lecornu nous empêchait, si nous arrivions au pouvoir dans quelques mois, de modifier les choses, alors nous nous permettrons évidemment de pouvoir censurer.",
+        "Les locaux du Sénat doivent-ils se permettre d'être utilisés pour élaborer les stratégies politiques du bloc central ?"
       ],
-      "publishedAt": "2026-12-01T21:52:16+00:00",
-      "updatedAt": "2026-12-01T21:52:16+00:00",
-      "importance": 96,
+      "publishedAt": "2026-12-02T08:24:08+00:00",
+      "updatedAt": "2026-12-02T08:24:08+00:00",
+      "importance": 85,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/outre-mer/article/2026/12/01/polynesie-francaise-malgre-l-opposition-du-gouvernement-l-assemblee-nationale-adopte-definitivement-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires_6817290_1840826.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/diner-de-la-droite-et-du-centre-au-senat-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-annonce-avoir-saisi-la-justice_8310672.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "31c94fc39cb96eea27f2b75f98007a759c995119db8c983c6f08aecb66d64f51",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "e522726a7891ded7c4961483354b5d7cb29aa135813db5710ffe49462b855195",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "context": null
     },
     {
       "id": "rss-eab34a4d82137c49f7",
@@ -803,31 +806,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bcb0613b2b8ae6a9c3",
+      "id": "rss-87d91e4f33b097805e",
       "revision": 2,
       "category": "france",
       "topic": "Santé",
-      "title": "\"Il y aura une inflation alimentaire\" : les négociations commerciales s'ouvrent sur fond de tensions autour du pouvoir d'achat",
+      "title": "Alimentation \"saine et durable\" : 12 propositions aux candidats à la présidentielle",
       "bullets": [
-        "En 2025, les industriels demandaient une hausse de 3,5% et n'avaient presque rien obtenu.",
-        "Le blé par exemple a augmenté de 30%.",
-        "Maintenant que le court mondial du café a baissé de 12%, je ne comprends pas pourquoi on me demande 8%."
+        "Plus de 300 scientifiques et 141 associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\".",
+        "Parmi les mesure concrètes attendues : l'encadrement des marges des distributeurs et des industriels, l'inscription obligatoire du Nutri-Score et \"100 produits sains à prix coûtant\" dans tous supermarchés en France.",
+        "Un Français de 21 ans risque la peine de mort aux États-Unis"
       ],
-      "publishedAt": "2026-12-01T07:04:30+00:00",
-      "updatedAt": "2026-12-01T07:04:30+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-02T05:00:02+00:00",
+      "updatedAt": "2026-12-02T05:00:02+00:00",
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/pouvoir-achat/il-y-aura-une-inflation-alimentaire-les-negociations-commerciales-s-ouvrent-sur-fond-de-tensions-autour-du-pouvoir-d-achat_8307495.html",
+          "url": "https://www.franceinfo.fr/sante/alimentation/alimentation-saine-et-durable-12-propositions-aux-candidats-a-la-presidentielle_8309865.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "5d75056614a0032e186d2a5e6861a0fd5ea44be92986864fcca5cb8e34aa63ea",
+      "summaryInput": "a0203ef1bc0e9437d08d9a77e06db9375690d8f1d480eb89c9583464a8b34608",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "enrichedAt": "2026-12-02T20:10:42.446134+00:00",
       "context": null
     },
     {
@@ -909,32 +912,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-633280967cde37eb7c",
+      "id": "rss-a1ce1994733cee3595",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
-      "title": "Dîner de la droite et du centre au Sénat : Sébastien Chenu, président du groupe RN à l'Assemblée, annonce avoir saisi la justice",
+      "topic": "Politique",
+      "title": "Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution",
       "bullets": [
-        "Francis Letellier : Hier soir, vous étiez dans le bureau de Sébastien Lecornu, qui reçoit tout le monde dans l'espoir d'un compromis sur le budget.",
-        "Si le budget n'était pas corrigeable, réversible, si la technique utilisée par Sébastien Lecornu nous empêchait, si nous arrivions au pouvoir dans quelques mois, de modifier les choses, alors nous nous permettrons évidemment de pouvoir censurer.",
-        "Les locaux du Sénat doivent-ils se permettre d'être utilisés pour élaborer les stratégies politiques du bloc central ?"
+        "Mais « il faudra que le Conseil constitutionnel accepte aussi que c’est la volonté du peuple qui doit être respectée, et pas son avis personnel [concernant] les modifications constitutionnelles que nous entendons soumettre par référendum au peuple français », a mis en garde la candidate du Rassemblement national à l’élection…"
       ],
-      "publishedAt": "2026-12-02T08:24:08+00:00",
-      "updatedAt": "2026-12-02T08:24:08+00:00",
-      "importance": 85,
+      "publishedAt": "2026-12-02T14:08:01+00:00",
+      "updatedAt": "2026-12-02T14:08:01+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/front-national/diner-de-la-droite-et-du-centre-au-senat-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-annonce-avoir-saisi-la-justice_8310672.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "e522726a7891ded7c4961483354b5d7cb29aa135813db5710ffe49462b855195",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "3844c26aee909d0ee336e2cbff4078c185e8d0d6e6aa41887c37b4d48a84cfcd",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-f35ab07bbc5b3e4b50",
@@ -962,30 +961,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-8db4405ee243c0e1ba",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Aide pour les couples en PMA, crainte d’eugénisme et bataille d’experts : le DPI-A, ce test sur les embryons qui soulève les passions",
-      "bullets": [
-        "ANALYSE - Examinée à l’Assemblée nationale, une proposition de loi vise à autoriser dans certains cas cet examen pour détecter des anomalies chromosomiques."
-      ],
-      "publishedAt": "2026-12-01T09:14:19+00:00",
-      "updatedAt": "2026-12-01T09:14:19+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/aide-pour-les-couples-en-pma-crainte-d-eugenisme-et-bataille-d-experts-le-dpi-a-ce-test-sur-les-embryons-qui-souleve-les-passions-20261130",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "1437210f8d1a18cceb05e26336354b79ab83e44b78b61737792899cedecd08a2",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-a65730f3d6b85774cb",
       "revision": 1,
       "category": "france",
@@ -1010,80 +985,102 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-afd7304ec35832541e",
+      "id": "rss-bbe014d5a54c4974a7",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »",
+      "topic": "France",
+      "title": "Quand la DGSI alerte sur les activités d’un diplomate chinois lié à la police secrète",
       "bullets": [
-        "Dans le podcast « On/Off », Maxence Lambrecq cite un élu, qu’il ne nomme pas, et qui estime qu’il « y a forcément une puissance économique ou étrangère […] derrière cet énorme bond sur les réseaux » de David Lisnard."
+        "INFO LE FIGARO - Accusé d’être en contact avec le ministère de la Sécurité de l’État, ce ministre conseiller à l’ambassade de la RPC à Paris est visé par une note de la DGSI adressée à l’ensemble de ses anciens condisciples de l’ENA, où il a suivi le cycle international…"
       ],
-      "publishedAt": "2026-12-02T17:47:37+00:00",
-      "updatedAt": "2026-12-02T17:47:37+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-02T18:48:30+00:00",
+      "updatedAt": "2026-12-02T18:48:30+00:00",
+      "importance": 67,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-du-chef-du-service-politique-de-france-inter-la-radio-denonce-une-reaction-demesuree_6817557_6205050.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/quand-la-dgsi-alerte-sur-les-activites-d-un-diplomate-chinois-lie-a-la-police-secrete-20261202",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "549d7f279b77c668fa9cccdc83a52058badbc2c725d83012fcefc27248bc3575",
+      "summaryInput": "a9763947d31fff7095b152014b7a55a6e44fb28fecc96472f8e27719ee3696c8",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9f2e031b438c9cea01",
+      "id": "rss-99372b316deea660c1",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : Edouard Philippe veut « changer d’approche » avec l’Algérie et souhaite mettre fin aux dispositions du traité de 1968",
+      "title": "Budget de la « Sécu » : le texte à nouveau rejeté en commission par les députés",
       "bullets": [
-        "Les relations Paris-Alger ont traversé une grave crise diplomatique ces dernières années, à la limite de la rupture à l’été 2024 lorsque Emmanuel Macron a apporté son soutien à un plan d’autonomie sous « souveraineté marocaine » pour le territoire disputé du Sahara occidental."
+        "Le gouvernement n’a pas encore dévoilé ses intentions sur ce texte.",
+        "Mais s’il choisissait de recourir à l’article 49 alinéa 3 de la Constitution, il pourrait le faire dès mardi, lorsque débutera l’examen en séance publique."
       ],
-      "publishedAt": "2026-12-02T16:21:59+00:00",
-      "updatedAt": "2026-12-02T16:21:59+00:00",
+      "publishedAt": "2026-12-02T19:40:32+00:00",
+      "updatedAt": "2026-12-02T19:40:32+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-edouard-philippe-veut-changer-d-approche-avec-l-algerie-et-souhaite-mettre-fin-aux-dispositions-du-traite-de-1968_6817579_6205049.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/02/budget-de-la-secu-le-texte-a-nouveau-rejete-en-commission-par-les-deputes_6817606_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "d61af6ca7d7a6a31e4ff733dba9d1ff06559de9100b500ec7c9ae48f0659b17e",
+      "summaryInput": "e68261d0468baceb29451fc9c1c616c0abe6e79248d9872db6ae2bfa6a42f554",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-87d91e4f33b097805e",
+      "id": "rss-a018050c51a485bf2f",
       "revision": 1,
       "category": "france",
-      "topic": "Santé",
-      "title": "Alimentation \"saine et durable\" : 12 propositions aux candidats à la présidentielle",
+      "topic": "Société",
+      "title": "Cancer du sein : le gouvernement appelé à reconnaître son origine professionnelle aujourd’hui « invisibilisée »",
       "bullets": [
-        "Plus de 300 scientifiques et 141 associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\".",
-        "Parmi les mesure concrètes attendues : l'encadrement des marges des distributeurs et des industriels, l'inscription obligatoire du Nutri-Score et \"100 produits sains à prix coûtant\" dans tous supermarchés en France.",
-        "\"Ça va juste plonger des personnes dans la misère\" : des milliers de personnes handicapées privées de 600 euros de revenu par mois"
+        "L’Assemblée vote, jeudi, sur une proposition de résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle.",
+        "Travail de nuit, rayonnements ionisants, produits chimiques : les femmes sont exposées à des facteurs de risque sans en être informées."
       ],
-      "publishedAt": "2026-12-02T05:00:02+00:00",
-      "updatedAt": "2026-12-02T05:00:02+00:00",
+      "publishedAt": "2026-12-02T17:00:02+00:00",
+      "updatedAt": "2026-12-02T17:00:02+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/02/cancer-du-sein-le-gouvernement-appele-a-reconnaitre-son-origine-professionnelle-aujourd-hui-invisibilisee_6817587_3244.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1d224ef3bdf58dcedb9a96efcf5807977f4e510cb58b3558c64d9a3a9d5a9ddc",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4333160ab4386e46ff",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
+      "bullets": [
+        "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
+      ],
+      "publishedAt": "2026-12-02T03:08:06+00:00",
+      "updatedAt": "2026-12-02T03:08:06+00:00",
       "importance": 64,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/alimentation/alimentation-saine-et-durable-12-propositions-aux-candidats-a-la-presidentielle_8309865.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "a0203ef1bc0e9437d08d9a77e06db9375690d8f1d480eb89c9583464a8b34608",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "349bdde572ab3cdbcc8d611d8905fc166f916e2446ea51124dc288223cb16445",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-4ddcc5cddf29f8d1e2",
@@ -1173,7 +1170,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1215,13 +1212,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
@@ -1245,7 +1242,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "BFM Bourse",
