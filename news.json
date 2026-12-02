@@ -1,33 +1,34 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-02",
-  "preparedAt": "2026-12-02T12:22:32.984992+00:00",
+  "preparedAt": "2026-12-02T15:27:13.629853+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
     {
-      "id": "rss-bdd5950beb343ae012",
+      "id": "rss-ac5cd339c59219d091",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
+      "title": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
       "bullets": [
-        "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre."
+        "Le commissaire chargé de l’énergie, le Danois Dan Jorgensen, a présenté une proposition de règlement, mercredi, et en explique les grandes lignes au « Monde ».",
+        "Les Etats membres de l’Union européenne auraient notamment la liberté de gérer leurs stocks de gaz."
       ],
-      "publishedAt": "2026-12-01T19:45:04+00:00",
-      "updatedAt": "2026-12-01T19:45:04+00:00",
-      "importance": 98,
+      "publishedAt": "2026-12-02T14:30:10+00:00",
+      "updatedAt": "2026-12-02T14:30:10+00:00",
+      "importance": 87,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "f99a639cfea6cff4b48e2f9e940a49715549428dc067ac9af8ac21f0003bb128",
+      "summaryInput": "33ab402a70f6fa893223f84d150228b0b1e6c3ba3e57d8a1bfbe77433f01b972",
       "detailLevel": "preview"
     },
     {
@@ -83,33 +84,6 @@
       "context": null
     },
     {
-      "id": "rss-417ff3949b9816c0d9",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs «dans quelques jours»",
-      "bullets": [
-        "Emmanuel Macron a affirmé mardi qu'il annoncerait «dans quelques jours» huit nouveaux grands réacteurs nucléaires, après les six annoncés en 2022, avec l'espoir de faire de l'électricité nucléaire l'un des «atouts» de la France dans la course à l'intelligence artificielle (IA).",
-        "En 2022, Emmanuel Macron avait annoncé la construction de six réacteurs de nouvelle génération EPR2, dont le coût est estimé à plus de 70 milliards d'euros et dont les deux premiers doivent entrer en service en 2038, et le lancement d'études sur huit autres."
-      ],
-      "publishedAt": "2026-12-02T05:40:44+00:00",
-      "updatedAt": "2026-12-02T05:40:44+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/nucleaire-emmanuel-macron-va-annoncer-huit-nouveaux-reacteurs-dans-quelques-jours-20261202",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "ba6592845857e91775b569dd4c4a618e5ab8a1b97fd226ce84faa116b77f1596",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
-      "context": null
-    },
-    {
       "id": "rss-97dad110ba47978573",
       "revision": 1,
       "category": "eco",
@@ -138,6 +112,30 @@
       "context": null
     },
     {
+      "id": "rss-ab8eec12f53d388677",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Antonio Filosa prend la tête du lobby des constructeurs automobiles européens",
+      "bullets": [
+        "Le patron de Stellantis dit qu’il « finira le travail » de son prédécesseur pour que la prise de conscience européenne en faveur de l’industrie se traduise en décisions politiques."
+      ],
+      "publishedAt": "2026-12-02T14:10:25+00:00",
+      "updatedAt": "2026-12-02T14:10:25+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/antonio-filosa-prend-la-tete-du-lobby-des-constructeurs-automobiles-europeens-20261202",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e0044664b3eb0a29f65042680c9d310efd1a8592c0df54cd7b0c2a26fd582d6c",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-095beae11979b3d4f1",
       "revision": 1,
       "category": "eco",
@@ -159,6 +157,55 @@
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
       "summaryInput": "456061f144f3f9bf01fb402eb1a655da587f51d1df4d539ac2c29ffc8aa91cd8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-801e66d23cd7442fce",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "SCPI et SCI en assurance-vie : quels placements privilégier dans un marché incertain ?",
+      "bullets": [
+        "Bousculées par les incertitudes du marché immobilier et confrontées à de nouvelles exigences réglementaires, les SCPI et les SCI restent des outils de diversification patrimoniale.",
+        "Mais leur sélection exige désormais une vigilance accrue."
+      ],
+      "publishedAt": "2026-12-02T14:30:14+00:00",
+      "updatedAt": "2026-12-02T14:30:14+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/02/scpi-et-sci-en-assurance-vie-quels-placements-privilegier-dans-un-marche-incertain_6817561_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "6172be6d4f961a3190d7539e50bf2ae062ca525f8f924060189583afa33b7226",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-094edd1cf80aac06d8",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Présidentielle 2027 : « Les agences de l’Etat sont accusés de tous les maux par des candidats de droite et d’extrême droite, taxées d’être coûteuses et inefficaces »",
+      "bullets": [
+        "La volonté de supprimer les agences publiques, émise par plusieurs candidats à l’élection présidentielle, n’est qu’une brique de plus au projet de démocratie illibérale, analyse l’économiste Philippe Askenazy, dans une chronique au « Monde »."
+      ],
+      "publishedAt": "2026-12-02T13:30:04+00:00",
+      "updatedAt": "2026-12-02T13:30:04+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/02/presidentielle-2027-les-agences-de-l-etat-sont-accuses-de-tous-les-maux-par-des-candidats-de-droite-et-d-extreme-droite-taxees-d-etre-couteuses-et-inefficaces_6817552_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "6978bd2aba69b2e0a66804faf2ea3320f2504320a651bcb80c8f0553f0af7e07",
       "detailLevel": "preview"
     },
     {
@@ -270,58 +317,6 @@
       "context": null
     },
     {
-      "id": "rss-87d91e4f33b097805e",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Alimentation \"saine et durable\" : 12 propositions aux candidats à la présidentielle",
-      "bullets": [
-        "Plus de 300 scientifiques et 141 associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\".",
-        "Parmi les mesure concrètes attendues : l'encadrement des marges des distributeurs et des industriels, l'inscription obligatoire du Nutri-Score et \"100 produits sains à prix coûtant\" dans tous supermarchés en France.",
-        "\"Ça va juste plonger des personnes dans la misère\" : des milliers de personnes handicapées privées de 600 euros de revenu par mois"
-      ],
-      "publishedAt": "2026-12-02T05:00:02+00:00",
-      "updatedAt": "2026-12-02T05:00:02+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/alimentation/alimentation-saine-et-durable-12-propositions-aux-candidats-a-la-presidentielle_8309865.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "a0203ef1bc0e9437d08d9a77e06db9375690d8f1d480eb89c9583464a8b34608",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-2b42b24b80a6c56a02",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Entre colère des salariés et fronde patronale, les négociations salariales se tiennent dans un climat social tendu",
-      "bullets": [
-        "Avec des salariés et des syndicats dans la rue et la pression du gouvernement sur les entreprises, l’enjeu des augmentations de salaires est au cœur de multiples batailles ces dernières semaines."
-      ],
-      "publishedAt": "2026-12-02T04:55:04+00:00",
-      "updatedAt": "2026-12-02T04:55:04+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/02/entre-colere-des-salaries-et-fronde-patronale-les-negociations-salariales-se-tiennent-dans-un-climat-social-tendu_6817486_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d23d8f452266d7888bd4a1a0eea973be5ada5ca2acc59bf867c9936b76ea4ffe",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-ac63ec75209547ae47",
       "revision": 1,
       "category": "markets",
@@ -378,30 +373,31 @@
       "context": null
     },
     {
-      "id": "rss-dbcf617f1c223de090",
+      "id": "rss-3529d6c2ff1ec22b95",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.38%",
+      "title": "CAC 40 : Porté par Airbus et surveillant l'actualité de Nvidia, le CAC 40 gagne du terrain",
       "bullets": [
-        "(BFM Bourse) - Après avoir fini en hausse de +0.83% à 8217.6904 points lors de sa dernière séance, le CAC 40 continue sur sa lancée en ouvrant à 8248.6396 points (+0.38%).",
-        "Les informations à suivre à l'ouverture des marchés : - Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.68%- Societe generale : Société Générale pourrait durcir ses critères de …- Shell boucle la cession de ses actifs d'énergies renouvelables terrestres en Europe à …- Jc decaux sa."
+        "À Wall Street, l'action Nvidia recule de 1,7% en préouverture.",
+        "Le CAC 40 se porte toutefois bien, grâce à la hausse de près de 5% d'Airbus.",
+        "Safran recule de 0,5% après avoir confirmé avoir approché le groupe de vision nocturne militaire grec Theon International pour le racheter à un prix de 47 euros par titre, ce qui valorise ses actions à un total de 3,7 milliards d'euros."
       ],
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "updatedAt": "2026-12-02T08:00:00+00:00",
+      "publishedAt": "2026-12-02T12:46:20+00:00",
+      "updatedAt": "2026-12-02T12:46:20+00:00",
       "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-038-1174791.html",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-porte-par-airbus-et-surveillant-l-actualite-de-nvidia-le-cac-40-gagne-du-terrain-1174828.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "2f5f3e7585c0a3b778667819f708c8bdc1186834b2b1c046acca40a37798a9d3",
+      "summaryInput": "5c8957ec3fee993dbf50f546b31064ec75e8d80b2ad8b6e5d6edcdd1babbb0be",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "enrichedAt": "2026-12-02T15:27:13.629853+00:00",
       "context": null
     },
     {
@@ -509,87 +505,6 @@
       "context": null
     },
     {
-      "id": "rss-ca6550dbd1687ea26d",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Après la défaite des socialistes en Espagne, jamais l’Union européenne n’a été aussi à droite",
-      "bullets": [
-        "Les sociaux-démocrates ne sont aujourd’hui plus au pouvoir que dans trois des vingt-sept Etats membres de l’Union.",
-        "L’extrême droite est déjà présente dans sept gouvernements du Vieux Continent, et le cycle électoral en 2027 – comme en France, en Italie ou en Pologne – pourrait encore en renforcer l’influence."
-      ],
-      "publishedAt": "2026-12-02T05:00:12+00:00",
-      "updatedAt": "2026-12-02T05:00:12+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/apres-la-defaite-de-pedro-sanchez-en-espagne-jamais-l-union-europeenne-n-a-ete-aussi-a-droite_6817491_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "39df91087a2eee4932cb40384562fc9dfb296276b963b4f3090c79c02c4a13cd",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-5446e0e501c5f657fd",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
-      "bullets": [
-        "Dès mardi 1er décembre, ils vont gagner davantage, car le salaire minimum franchit une barre symbolique : 1 501,94 euros net par mois, une augmentation de 1,6%.",
-        "Concrètement, les travailleurs au Smic vont gagner 24 euros net de plus chaque mois, 15 euros sont liés à l'inflation.",
-        "Au total, 2,1 millions de salariés du privé bénéficient de cette hausse."
-      ],
-      "publishedAt": "2026-12-01T21:22:29+00:00",
-      "updatedAt": "2026-12-01T21:22:29+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "be59a2925191d4aac3bad8415a70ca56d6f85e3a876ef7b53b8d8b48379445ef",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-acacb947cf2e304dee",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L’Estonie ferme sa frontière avec la Russie, la Lettonie va-t-elle suivre ?",
-      "bullets": [
-        "De l'autre côté de la barrière, les habitants restent stoïques \"Je suis née en Estonie, mais je vis en Russie depuis plus de 50 ans.",
-        "La Lettonie prévoit aussi une fermeture de frontièreEn Lettonie voisine, les camions russes empêchés de traverser l'Estonie s'agglutinent déjà.",
-        "À peine dix véhicules ont pu passer ces dernières 24 heures."
-      ],
-      "publishedAt": "2026-12-02T06:42:29+00:00",
-      "updatedAt": "2026-12-02T06:42:29+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/l-estonie-ferme-sa-frontiere-avec-la-russie-la-lettonie-va-t-elle-suivre_8310615.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "5a665c78c5dc53e34febea690e9930d6fa7b39fe83b6c4cb6d0f074c78bbc42e",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
-      "context": null
-    },
-    {
       "id": "rss-42b1063a75948b8c5c",
       "revision": 1,
       "category": "world",
@@ -638,6 +553,138 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-a84589def4286dbb02",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Au Liban, nuit de colère après la décision du gouvernement de poursuivre des membres du Hezbollah devant une justice d’exception",
+      "bullets": [
+        "Le gouvernement libanais a décidé de renvoyer des membres du mouvement armé devant le Conseil de justice, une instance judiciaire exceptionnelle, pour transport d’armes.",
+        "Une décision sans précédent, contestée par le groupe chiite."
+      ],
+      "publishedAt": "2026-12-02T14:00:02+00:00",
+      "updatedAt": "2026-12-02T14:00:02+00:00",
+      "importance": 73,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-nuit-de-colere-apres-la-decision-du-gouvernement-de-poursuivre-des-membres-du-hezbollah-devant-une-justice-d-exception_6817556_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "5001685c13b24dbc27ca4ca81ceffcf4a19a1e1b3c111640dc87463b721116f2",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d55ba431f3493e200f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le pape Léon XIV dénonce les attaques \"racistes\" et \"antichrétiennes\" contre des lieux de culte en Cisjordanie occupée",
+      "bullets": [
+        "Le pape Léon XIV a dénoncé, mercredi 2 décembre, les attaques \"à caractère raciste et antichrétien\" menées dans la nuit de lundi à mardi contre des lieux de culte chrétiens en Cisjordanie occupée.",
+        "La cheffe du gouvernement italien Giorgia Meloni a condamné mardi \"avec la plus grande fermeté les très graves attaques incendiaires et les actes de vandalisme perpétrés (…) contre trois lieux de culte chrétiens en Cisjordanie\"."
+      ],
+      "publishedAt": "2026-12-02T15:14:01+00:00",
+      "updatedAt": "2026-12-02T15:14:01+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "77bf53f1b51e6665b013e01dcbc3be4e2c49114845ab878bdf445857bf3e89cb",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T15:27:13.629853+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-67b0cdfeae654fd117",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Un Français de 21 ans, accusé d'avoir assassiné son ex-petite amie aux États-Unis, risque la peine de mort",
+      "bullets": [
+        "Photographié en tenue orange de prisonnier aux États-Unis, un Français accusé de meurtre dans le Nebraska fait la une des télévisions locales.",
+        "Lauren Becker, 22 ans, a été agressée sur le parking de la crèche où elle travaillait, à Omaha, mardi 24 novembre.",
+        "Au moment où elle entrait dans la crèche, elle a été attaquée par surprise par l'assaillant qui a utilisé un couteau pour la tuer."
+      ],
+      "publishedAt": "2026-12-02T13:37:02+00:00",
+      "updatedAt": "2026-12-02T13:37:02+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-accuse-d-avoir-assassine-son-ex-petite-amie-aux-etats-unis-risque-la-peine-de-mort_8311116.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "51466ae9a13d6cea31d7f1a5f7207072d12957d0e38bfb075c4f8af59cbf5e3f",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T15:27:13.629853+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-1bbce5092958e272ef",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Guerre au Soudan : les Emirats arabes unis se retirent des négociations",
+      "bullets": [
+        "Abou Dhabi, qui dit avoir informé les médiateurs américains, saoudiens et égyptiens de sa décision, l’explique par une « différence d’approche, et non d’objectif »."
+      ],
+      "publishedAt": "2026-12-02T13:29:32+00:00",
+      "updatedAt": "2026-12-02T13:29:32+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/02/guerre-au-soudan-les-emirats-arabes-unis-se-retirent-des-negociations_6817551_3212.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1400fef02ae5358cb457bb41105f37109251a8fb3f98cebfbd447996abff0ea4",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d167f1a6c9e32209e6",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le secrétaire d'Etat américain Marco Rubio met en garde contre un risque d'extension de la guerre en Ukraine à d'autres pays",
+      "bullets": [
+        "\"Une guerre qui est déjà suffisamment grave en soi présente désormais la menace de métastaser et de s'étendre à d'autres endroits, de façon presque inimaginable\", a insisté Marco Rubio.",
+        "Un haut responsable du Pentagone avait déjà critiqué le mois dernier les frappes en profondeur ukrainiennes contre la Russie, source d'\"escalade\" du conflit actuel.",
+        "Plusieurs pays européens ont également exprimé mercredi leur préoccupation face à un risque d'extension du conflit, tout en soulignant la nécessité de défendre l'Ukraine et ne pas baisser la garde face à la Russie."
+      ],
+      "publishedAt": "2026-12-02T12:12:14+00:00",
+      "updatedAt": "2026-12-02T12:12:14+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-secretaire-d-etat-americain-marco-rubio-met-en-garde-contre-un-risque-d-extension-de-la-guerre-en-ukraine-a-d-autres-pays_8310972.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "ffaeb65e2c602adeaa0d7d934d92bd00b2417b51b21dba7e55426bba2882dbc1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T15:27:13.629853+00:00",
+      "context": null
+    },
+    {
       "id": "rss-f8bf21dcbc27394a25",
       "revision": 1,
       "category": "world",
@@ -660,34 +707,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "b49902fe269a532511b29bae20dc860c1c57e25c67c64f045718cf982a9847ff",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-f78db196bff7edecbd",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "\"C'est très humiliant d'en être arrivé là\" : à Kiev, la précarité touche de plus en plus de personnes",
-      "bullets": [
-        "Les nouveaux visages de la précarité dans ce quartier de Kiev.",
-        "Pour survivre, ils n'ont d'autre choix que les repas chauds distribués par des bénévoles.",
-        "Beaucoup de retraités comme moi sont très pauvres."
-      ],
-      "publishedAt": "2026-12-02T10:38:43+00:00",
-      "updatedAt": "2026-12-02T10:38:43+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/c-est-tres-humiliant-d-en-etre-arrive-la-a-kiev-la-precarite-touche-de-plus-en-plus-de-personnes_8310603.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "6d5b9a3f848c4154829c2ae5eaaacb56eee52a0e1a32f78e42a339579cd74ed1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
-      "context": null
     },
     {
       "id": "rss-981442f56a4841f94b",
@@ -718,35 +737,34 @@
       "context": null
     },
     {
-      "id": "rss-484f37dee7b0a2f2fb",
+      "id": "rss-a1ce1994733cee3595",
       "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La scandaleuse déshumanisation des Palestiniens",
+      "category": "france",
+      "topic": "Politique",
+      "title": "Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution",
       "bullets": [
-        "En représailles à l’attaque terroriste du Hamas le 7 octobre 2023, les autorités israéliennes ont transformé leurs prisons en enfer pour les Palestiniens.",
-        "Mais les rapports des organisations de défense des droits humains ou les enquêtes de la presse n’ébranlent pas l’impunité qu’accordent à Israël de nombreux pays occidentaux."
+        "Mais « il faudra que le Conseil constitutionnel accepte aussi que c’est la volonté du peuple qui doit être respectée, et pas son avis personnel [concernant] les modifications constitutionnelles que nous entendons soumettre par référendum au peuple français », a mis en garde la candidate du Rassemblement national à l’élection…"
       ],
-      "publishedAt": "2026-12-02T09:45:04+00:00",
-      "updatedAt": "2026-12-02T09:45:04+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-02T14:08:01+00:00",
+      "updatedAt": "2026-12-02T14:08:01+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/02/la-scandaleuse-deshumanisation-des-palestiniens_6817519_3232.html",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "fafdb72b378b9296ee3d13d8b0eabd8adbce020e944e30abb439bdd38be534ec",
+      "summaryInput": "3844c26aee909d0ee336e2cbff4078c185e8d0d6e6aa41887c37b4d48a84cfcd",
       "detailLevel": "preview"
     },
     {
       "id": "rss-bb7fbb0e4fa9ba1bfd",
       "revision": 2,
       "category": "france",
-      "topic": "Politique",
+      "topic": "Société",
       "title": "Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation des victimes des essais nucléaires",
       "bullets": [
         "Les députés ont voté à l’unanimité, mardi, en faveur de la proposition de loi visant à reconnaître les personnes exposées aux retombées radioactives et à améliorer leur dédommagement.",
@@ -766,34 +784,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "31c94fc39cb96eea27f2b75f98007a759c995119db8c983c6f08aecb66d64f51",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-633280967cde37eb7c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Dîner de la droite et du centre au Sénat : Sébastien Chenu, président du groupe RN à l'Assemblée, annonce avoir saisi la justice",
-      "bullets": [
-        "Francis Letellier : Hier soir, vous étiez dans le bureau de Sébastien Lecornu, qui reçoit tout le monde dans l'espoir d'un compromis sur le budget.",
-        "Si le budget n'était pas corrigeable, réversible, si la technique utilisée par Sébastien Lecornu nous empêchait, si nous arrivions au pouvoir dans quelques mois, de modifier les choses, alors nous nous permettrons évidemment de pouvoir censurer.",
-        "Les locaux du Sénat doivent-ils se permettre d'être utilisés pour élaborer les stratégies politiques du bloc central ?"
-      ],
-      "publishedAt": "2026-12-02T08:24:08+00:00",
-      "updatedAt": "2026-12-02T08:24:08+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/front-national/diner-de-la-droite-et-du-centre-au-senat-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-annonce-avoir-saisi-la-justice_8310672.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "e522726a7891ded7c4961483354b5d7cb29aa135813db5710ffe49462b855195",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
-      "context": null
     },
     {
       "id": "rss-eab34a4d82137c49f7",
@@ -820,29 +810,29 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5ebfa8e7c24ddd42c2",
-      "revision": 4,
+      "id": "rss-bcb0613b2b8ae6a9c3",
+      "revision": 2,
       "category": "france",
       "topic": "Santé",
-      "title": "Vers une autorisation du DPIA-A en France ?",
+      "title": "\"Il y aura une inflation alimentaire\" : les négociations commerciales s'ouvrent sur fond de tensions autour du pouvoir d'achat",
       "bullets": [
-        "\"Ça va juste plonger des personnes dans la misère\" : des milliers de personnes handicapées privées de 600 euros de revenu par mois",
-        "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans",
-        "L'acteur Michael Caine s'est éteint à l'âge de 93 ans"
+        "En 2025, les industriels demandaient une hausse de 3,5% et n'avaient presque rien obtenu.",
+        "Le blé par exemple a augmenté de 30%.",
+        "Maintenant que le court mondial du café a baissé de 12%, je ne comprends pas pourquoi on me demande 8%."
       ],
-      "publishedAt": "2026-11-30T15:56:07+00:00",
-      "updatedAt": "2026-11-30T15:56:07+00:00",
-      "importance": 74,
+      "publishedAt": "2026-12-01T07:04:30+00:00",
+      "updatedAt": "2026-12-01T07:04:30+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vers-une-autorisation-du-dpia-a-en-france_8307183.html",
+          "url": "https://www.franceinfo.fr/economie/pouvoir-achat/il-y-aura-une-inflation-alimentaire-les-negociations-commerciales-s-ouvrent-sur-fond-de-tensions-autour-du-pouvoir-d-achat_8307495.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "c1f62e5a527c8dcc4dc34fc550ce4c4b76abf45d0fd35315dd71af637dc381df",
+      "summaryInput": "5d75056614a0032e186d2a5e6861a0fd5ea44be92986864fcca5cb8e34aa63ea",
       "detailLevel": "article",
       "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
       "context": null
@@ -924,6 +914,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "523896ae5741f0212924ea9b3d631f0669cf705791bf79957f11243cf03d5c28",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-633280967cde37eb7c",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Dîner de la droite et du centre au Sénat : Sébastien Chenu, président du groupe RN à l'Assemblée, annonce avoir saisi la justice",
+      "bullets": [
+        "Francis Letellier : Hier soir, vous étiez dans le bureau de Sébastien Lecornu, qui reçoit tout le monde dans l'espoir d'un compromis sur le budget.",
+        "Si le budget n'était pas corrigeable, réversible, si la technique utilisée par Sébastien Lecornu nous empêchait, si nous arrivions au pouvoir dans quelques mois, de modifier les choses, alors nous nous permettrons évidemment de pouvoir censurer.",
+        "Les locaux du Sénat doivent-ils se permettre d'être utilisés pour élaborer les stratégies politiques du bloc central ?"
+      ],
+      "publishedAt": "2026-12-02T08:24:08+00:00",
+      "updatedAt": "2026-12-02T08:24:08+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/diner-de-la-droite-et-du-centre-au-senat-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-annonce-avoir-saisi-la-justice_8310672.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "e522726a7891ded7c4961483354b5d7cb29aa135813db5710ffe49462b855195",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "context": null
     },
     {
       "id": "rss-f35ab07bbc5b3e4b50",
@@ -1024,81 +1042,56 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bcb0613b2b8ae6a9c3",
-      "revision": 2,
+      "id": "rss-7b8cfd2ef95ab66b23",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter",
+      "bullets": [
+        "Citant un élu qu’il ne nomme pas, Maxence Lambrecq suggère dans le podcast « On/Off » que, « forcément », une « puissance économique ou étrangère se cache derrière cet énorme bond sur les réseaux »."
+      ],
+      "publishedAt": "2026-12-02T14:01:20+00:00",
+      "updatedAt": "2026-12-02T14:01:20+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-tenus-par-le-chef-du-service-politique-de-france-inter_6817557_6205049.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "85ea63f895d3eaa9261752f0944e18cc3953a7e7e2493360c1f36f89cde5158b",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-87d91e4f33b097805e",
+      "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "\"Il y aura une inflation alimentaire\" : les négociations commerciales s'ouvrent sur fond de tensions autour du pouvoir d'achat",
+      "title": "Alimentation \"saine et durable\" : 12 propositions aux candidats à la présidentielle",
       "bullets": [
-        "En 2025, les industriels demandaient une hausse de 3,5% et n'avaient presque rien obtenu.",
-        "Le blé par exemple a augmenté de 30%.",
-        "Maintenant que le court mondial du café a baissé de 12%, je ne comprends pas pourquoi on me demande 8%."
+        "Plus de 300 scientifiques et 141 associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\".",
+        "Parmi les mesure concrètes attendues : l'encadrement des marges des distributeurs et des industriels, l'inscription obligatoire du Nutri-Score et \"100 produits sains à prix coûtant\" dans tous supermarchés en France.",
+        "\"Ça va juste plonger des personnes dans la misère\" : des milliers de personnes handicapées privées de 600 euros de revenu par mois"
       ],
-      "publishedAt": "2026-12-01T07:04:30+00:00",
-      "updatedAt": "2026-12-01T07:04:30+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-02T05:00:02+00:00",
+      "updatedAt": "2026-12-02T05:00:02+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/pouvoir-achat/il-y-aura-une-inflation-alimentaire-les-negociations-commerciales-s-ouvrent-sur-fond-de-tensions-autour-du-pouvoir-d-achat_8307495.html",
+          "url": "https://www.franceinfo.fr/sante/alimentation/alimentation-saine-et-durable-12-propositions-aux-candidats-a-la-presidentielle_8309865.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "5d75056614a0032e186d2a5e6861a0fd5ea44be92986864fcca5cb8e34aa63ea",
+      "summaryInput": "a0203ef1bc0e9437d08d9a77e06db9375690d8f1d480eb89c9583464a8b34608",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
       "context": null
-    },
-    {
-      "id": "rss-8f929868913c3fb9f2",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Teddy Riner dans « Le Monde », de grand espoir du judo français à candidat surprise à la présidentielle",
-      "bullets": [
-        "Le quintuple champion olympique a jeté un pavé dans la mare politique en se présentant début novembre à la magistrature suprême.",
-        "Son nom était apparu dans les pages sports du quotidien le 6 avril 2007, où il était présenté, à 18 ans, comme le digne successeur de David Douillet sur…"
-      ],
-      "publishedAt": "2026-12-02T10:00:23+00:00",
-      "updatedAt": "2026-12-02T10:00:23+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/02/teddy-riner-dans-le-monde-de-grand-espoir-du-judo-francais-a-candidat-surprise-a-la-presidentielle_6817524_4500055.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "868ed97424c9aba492308d2642edf77256a918ebebc82a03759b26d3f35e5337",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-4333160ab4386e46ff",
-      "revision": 1,
-      "category": "france",
-      "topic": "Culture",
-      "title": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
-      "bullets": [
-        "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
-      ],
-      "publishedAt": "2026-12-02T03:08:06+00:00",
-      "updatedAt": "2026-12-02T03:08:06+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "349bdde572ab3cdbcc8d611d8905fc166f916e2446ea51124dc288223cb16445",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-1c6bdb53aa80fd1c63",
@@ -1129,32 +1122,28 @@
       "context": null
     },
     {
-      "id": "rss-09645bae3c389cc396",
-      "revision": 2,
+      "id": "rss-4333160ab4386e46ff",
+      "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
+      "title": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
       "bullets": [
-        "Le Premier ministre Sébastien Lecornu a insisté dans un entretien au Figaro, publié mardi 1er décembre, sur la nécessité d'adopter le budget 2027 \"avant Noël\" pour éviter une crise financière et pour garantir une campagne présidentielle \"loyale\".",
-        "\"L'absence de budget provoquerait un désordre absolu, une dinguerie\", a-t-il affirmé.",
-        "Face aux blocages parlementaires, il déclare ne pas écarter le recours à l'article 49.3 de la Constitution : \"Le scénario préférable pour le pays reste un vote classique par les deux chambres."
+        "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
       ],
-      "publishedAt": "2026-12-01T22:46:36+00:00",
-      "updatedAt": "2026-12-01T22:46:36+00:00",
+      "publishedAt": "2026-12-02T03:08:06+00:00",
+      "updatedAt": "2026-12-02T03:08:06+00:00",
       "importance": 64,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "c095db8c6898b3b85f9d93da9284093c7f05c19f6c87af48d74d1f552d3dc203",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "349bdde572ab3cdbcc8d611d8905fc166f916e2446ea51124dc288223cb16445",
+      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1168,7 +1157,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 9
+      "candidates": 7
     },
     {
       "publisher": "Franceinfo",
@@ -1192,19 +1181,19 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 16
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 17
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Figaro",
@@ -1216,7 +1205,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 8
     },
     {
       "publisher": "Le Figaro",
@@ -1240,7 +1229,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
@@ -1264,13 +1253,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 26
+      "candidates": 25
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
