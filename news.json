@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-02",
-  "preparedAt": "2026-12-02T09:46:07.280575+00:00",
+  "preparedAt": "2026-12-02T12:22:32.984992+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -31,6 +31,58 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-6ead0d6d1807db3a1d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les scénarios de RTE prévoient un boom de la consommation d’électricité en France et confortent la relance du nucléaire",
+      "bullets": [
+        "Le gestionnaire du réseau national de transport d’électricité a élaboré cinq scénarios de production à l’horizon 2050, dont trois impliquent d’ambitieux programmes de construction de réacteurs EPR2."
+      ],
+      "publishedAt": "2026-12-02T10:00:10+00:00",
+      "updatedAt": "2026-12-02T10:00:10+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0774e7bc4b5baf730b93a2a239d3c5f4ee98fb48aabef6e281c49b371b1dc907",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-b63c71bc5064437294",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"Complément d'enquête\". Dette : qui a coulé la France ?",
+      "bullets": [
+        "3 500 milliards d’euros, soit 119% du PIB.",
+        "Dès 2027, le paiement des intérêts de notre dette — plus de 90 milliards d’euros — deviendra le premier poste de dépenses de l’État.",
+        "À la tête du gouvernement pendant neuf mois, François Bayrou a tenté d’imposer une cure d’austérité de 40 milliards d’euros aux Français."
+      ],
+      "publishedAt": "2026-12-02T09:59:23+00:00",
+      "updatedAt": "2026-12-02T09:59:23+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/complement-d-enquete-dette-qui-a-coule-la-france_8280212.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "0dc1d3d4922ba7f1d2ec566985df172ad960d6424ce11f2da50ae51f40135bd8",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
+      "context": null
+    },
+    {
       "id": "rss-417ff3949b9816c0d9",
       "revision": 1,
       "category": "eco",
@@ -58,55 +110,31 @@
       "context": null
     },
     {
-      "id": "rss-02b98bdd7cad0930c8",
+      "id": "rss-97dad110ba47978573",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+      "title": "Autoroutes : le prix des péages augmentera de 2,5% en moyenne au 1er février 2027",
       "bullets": [
-        "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine."
+        "Si cette augmentation est largement supérieure à celles de 2025 (0,92%) et 2026 (0,86%), ce chiffre reste inférieur à l’inflation moyenne constatée en France entre octobre 2025 et octobre 2026 (3,4%).",
+        "«Cette évolution est sensiblement inférieure à l’inflation prise en compte pendant la période de référence concernée, d’octobre 2025 à octobre 2026», souligne le ministère des Transports, contacté par Le Figaro.",
+        "Plus marquant, l’annonce de ces nouveaux tarifs a été plutôt bien accueillie par l’association «40 millions d’automobilistes»."
       ],
-      "publishedAt": "2026-12-01T17:02:28+00:00",
-      "updatedAt": "2026-12-01T17:02:28+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-02T10:57:25+00:00",
+      "updatedAt": "2026-12-02T10:57:25+00:00",
+      "importance": 69,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c29364f784002df462ea4d200eaafb962defb18abd0f80aae0d07bd7169fdb04",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-5446e0e501c5f657fd",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
-      "bullets": [
-        "Dès mardi 1er décembre, ils vont gagner davantage, car le salaire minimum franchit une barre symbolique : 1 501,94 euros net par mois, une augmentation de 1,6%.",
-        "Concrètement, les travailleurs au Smic vont gagner 24 euros net de plus chaque mois, 15 euros sont liés à l'inflation.",
-        "Au total, 2,1 millions de salariés du privé bénéficient de cette hausse."
-      ],
-      "publishedAt": "2026-12-01T21:22:29+00:00",
-      "updatedAt": "2026-12-01T21:22:29+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conso/autoroutes-le-prix-des-peages-augmentera-de-2-5-en-moyenne-au-1er-fevrier-2027-20261202",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "be59a2925191d4aac3bad8415a70ca56d6f85e3a876ef7b53b8d8b48379445ef",
+      "summaryInput": "cea2b9f7de5afc6b90bbecfb4d4bc1e727b392c3fc2b7a80de37e656af06027d",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
       "context": null
     },
     {
@@ -134,29 +162,60 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-85db9c3c016d2686b5",
+      "id": "rss-e18d3df17283f8a6c5",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "L’invasion des jeux vidéo générés par IA fait dérailler le marché et provoque la colère des développeurs indépendants",
+      "title": "Le Conseil des ministres ouvre la porte à une possible utilisation du 49.3 pour faire adopter le budget 2027",
       "bullets": [
-        "RÉCIT - La plateforme Steam, l’un des plus importants marchés de ventes de jeux vidéo, a annoncé l’annulation d’un événement mettant en avant les titres de petits développeurs indépendants.",
-        "En cause, un engorgement provoqué par l’intelligence artificielle."
+        "Comment doter la France d'un budget pour l'année 2027 ?",
+        "Le Conseil des ministres a \"délibéré sur la possibilité\" du Premier ministre d'utiliser l'article 49.3 de la Constitution pour faire adopter le budget 2027, a annoncé le porte-parole du gouvernement, mercredi 2 décembre.",
+        "Le Premier ministre Sébastien Lecornu a insisté, dans un entretien au Figaro publié mardi, sur la nécessité d'adopter le budget \"avant Noël\" pour éviter une crise financière et pour garantir une campagne présidentielle \"loyale\"."
       ],
-      "publishedAt": "2026-12-01T21:15:07+00:00",
-      "updatedAt": "2026-12-01T21:15:07+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-02T11:06:14+00:00",
+      "updatedAt": "2026-12-02T11:06:14+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/l-invasion-des-jeux-video-generes-par-ia-fait-derailler-le-marche-et-provoque-la-colere-des-developpeurs-independants-20261201",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/le-conseil-des-ministres-ouvre-la-porte-a-une-possible-utilisation-de-l-article-49-3-de-la-constitution-pour-faire-adopter-le-budget-2027_8310888.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "af96d8a1724785200425b7c524cf4cc3cb79e298daa1b58843fcdfa23b2b0127",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "4b25e961954e60904aa88d5e4b11630e0242dc7516a9f2624eb3c3ab2806abcb",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-9cb209a63862b437ad",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
+      "bullets": [
+        "Dans une interview accordée au Figaro, le Premier ministre Sébastien Lecornu a indiqué se préparer à tous les scénarios, y compris le recours au 49.3, un outil qui lui permettrait de faire adopter le texte sans vote, mais qui l'exposerait à une motion de censure.",
+        "Je n'ai pas encore décidé quel sera l'outil utilisé, je les prépare tous.",
+        "Si la copie n'est pas satisfaisante, nous ne nous interdirons rien\", a affirmé Jordan Bardella, président du RN."
+      ],
+      "publishedAt": "2026-12-02T10:14:05+00:00",
+      "updatedAt": "2026-12-02T10:14:05+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-n-exclut-pas-le-recours-au-49-3-ou-aux-ordonnances_8310834.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "b65051ed93731945fa02b19fb0ef64c0bb11c0f81052d7f0864d158b36f9b0ba",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
+      "context": null
     },
     {
       "id": "rss-4bb839c77965c3e631",
@@ -263,61 +322,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d2bd3d76a801dab570",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Affaire Nvidia : Jensen Huang a admis sous serment que des puces de sa firme avaient été détournées vers la Chine",
-      "bullets": [
-        "Le patron de Nvidia, Jensen Huang, a admis sous serment mardi que des puces électroniques de sa société avaient bien été détournées vers la Chine, contrairement à ses déclarations liminaires au début de son audition au Congrès à Washington, a assuré un élu démocrate.",
-        "«Jensen Huang a admis sous serment convenir que des puces Nvidia avaient été détournées vers la Chine, ce qui n’était pas le cas avec ses déclarations précédentes qui niaient ce détournement», a écrit dans un communiqué Gregory Meeks, de la commission des Affaires étrangères de la Chambre des représentants."
-      ],
-      "publishedAt": "2026-12-02T08:40:02+00:00",
-      "updatedAt": "2026-12-02T08:40:02+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/affaire-nvidia-jensen-huang-a-admis-sous-serment-que-des-puces-de-sa-firme-avaient-ete-detournees-vers-la-chine-20261202",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "c8a722970aa9ab7a3256305314bff0782c058e4288caf11bbeb1f1ed3f4f3fd3",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-6ad5bf47c8583f5610",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Inditex : le bénéfice net de la maison mère de Zara atteint près de 5 milliards d’euros sur neuf mois, en hausse de 7,8%",
-      "bullets": [
-        "Le numéro un mondial du prêt-à-porter Inditex, propriétaire de la marque Zara, a annoncé mercredi un bénéfice net en hausse de 7,8 % en rythme annuel, à 4,98 milliards d'euros, sur les neuf premiers mois de son exercice décalé.",
-        "Sur le seul troisième trimestre, entre août et octobre, les ventes d'Inditex ont augmenté de 9,7 %, à 10,77 milliards d'euros.",
-        "Inditex a prévu environ 2,3 milliards d'euros d'investissements en 2026, notamment pour intégrer de plus en plus l'intelligence artificielle (IA) au sein de ses entreprises."
-      ],
-      "publishedAt": "2026-12-02T08:23:20+00:00",
-      "updatedAt": "2026-12-02T08:23:20+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/inditex-le-benefice-net-de-la-maison-mere-de-zara-atteint-pres-de-5-milliards-d-euros-sur-neuf-mois-en-hausse-de-7-8-20261202",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "235796a9ab93d4df9daa9a45cc734dac5a7899e6d49e9ddb2f3764933f2ba8af",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
-      "context": null
-    },
-    {
       "id": "rss-ac63ec75209547ae47",
       "revision": 1,
       "category": "markets",
@@ -342,7 +346,7 @@
       "provenance": "article-extract",
       "summaryInput": "f4cb7b0620fbe36541aef4f5439df43c584197a455eb9b791d2d2102b66a1355",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
       "context": null
     },
     {
@@ -401,59 +405,31 @@
       "context": null
     },
     {
-      "id": "rss-d2ee0f906078267252",
+      "id": "rss-d2f28bd226b3afce1a",
       "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Des églises attaquées par des colons israéliens en Cisjordanie",
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "SAFRAN : Le groupe français Safran veut s'offrir pour 3,7 milliards d'euros le spécialiste européen des équipements qui permettent aux soldats de voir la nuit, son action bondit de 40%",
       "bullets": [
-        "Des églises incendiées et un monastère vandalisé : des attaques contre plusieurs sites chrétiens palestiniens - imputées à des colons israéliens- ont été perpétrées en Cisjordanie occupée, dans la nuit de lundi 30 novembre.",
-        "L'acteur Michael Caine s'est éteint à l'âge de 93 ans",
-        "Le restaurant d’altitude La Folie Douce écope de 10 000 euros d’amende pour avoir refusé de servir de l'eau gratuitement"
+        "Les négociations portent sur l’acquisition de la participation de 70,1% détenue par le fondateur dans le capital de l’entreprise.",
+        "Le prix envisagé s’élève à environ 47 euros par action.",
+        "Coté à Amsterdam, le titre de Theon prend 40% à la mi-journée, tandis que Safran recule d'un peu plus de 1% à la Bourse de Paris."
       ],
-      "publishedAt": "2026-12-01T21:00:02+00:00",
-      "updatedAt": "2026-12-01T21:00:02+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-02T10:41:19+00:00",
+      "updatedAt": "2026-12-02T10:41:19+00:00",
+      "importance": 59,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/des-eglises-attaquees-par-des-colons-israeliens-en-cisjordanie_8310057.html",
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/safran-FR0000073272/actualites/safran-le-groupe-francais-safran-veut-s-offrir-pour-37-milliards-d-euros-le-specialiste-europeen-des-equipements-qui-permettent-aux-soldats-de-voir-la-nuit-son-action-bondit-de-40-1174813.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "3ef7930c1506921fbb13651a36c5003b68eec29211bb449ecff7a8a840daa6c1",
+      "summaryInput": "ac67bb4c93a7d2f7cc1aa6ebdf538ab9c85193a864de97b3a7995d49e0501bfc",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-2e3ba2160dd4f7201b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Incendies, tags, vandalisme… Des sites chrétiens attaqués par des colons israéliens en Cisjordanie occupée",
-      "bullets": [
-        "À Taybeth, le seul village chrétien de Cisjordanie, c’est la consternation.",
-        "Des condamnations unanimesCe n’est pas la première attaque ou agression sur place.",
-        "Les condamnations sont unanimes dans le monde et en Israël."
-      ],
-      "publishedAt": "2026-12-01T20:40:43+00:00",
-      "updatedAt": "2026-12-01T20:40:43+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-tags-vandalisme-des-sites-chretiens-attaques-par-des-colons-israeliens-en-cisjordanie-occupee_8310003.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "ba85a6ab30238d396437b6b93c17d04e4ac20c82bb55dd876058c032c3399092",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
       "context": null
     },
     {
@@ -465,9 +441,9 @@
       "bullets": [
         "ANALYSE - Le secrétaire général de l’Otan, Mark Rutte, a exhorté Kiev à prendre en compte les enjeux de stabilité et de sécurité lorsque sont menées des opérations hors du théâtre russo-ukrainien."
       ],
-      "publishedAt": "2026-12-01T20:00:00+00:00",
-      "updatedAt": "2026-12-01T20:00:00+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-02T11:17:30+00:00",
+      "updatedAt": "2026-12-02T11:17:30+00:00",
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -489,8 +465,8 @@
       "bullets": [
         "Le vice-président américain, qui envisage une candidature à l’élection de 2028, a cherché, mardi, lors d’un discours dans l’Alabama, à se démarquer prudemment de Donald Trump sur l’intelligence artificielle et les questions sociales."
       ],
-      "publishedAt": "2026-12-02T09:00:07+00:00",
-      "updatedAt": "2026-12-02T09:00:07+00:00",
+      "publishedAt": "2026-12-02T09:00:01+00:00",
+      "updatedAt": "2026-12-02T09:00:01+00:00",
       "importance": 77,
       "sources": [
         {
@@ -556,6 +532,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "39df91087a2eee4932cb40384562fc9dfb296276b963b4f3090c79c02c4a13cd",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-5446e0e501c5f657fd",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+      "bullets": [
+        "Dès mardi 1er décembre, ils vont gagner davantage, car le salaire minimum franchit une barre symbolique : 1 501,94 euros net par mois, une augmentation de 1,6%.",
+        "Concrètement, les travailleurs au Smic vont gagner 24 euros net de plus chaque mois, 15 euros sont liés à l'inflation.",
+        "Au total, 2,1 millions de salariés du privé bénéficient de cette hausse."
+      ],
+      "publishedAt": "2026-12-01T21:22:29+00:00",
+      "updatedAt": "2026-12-01T21:22:29+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "be59a2925191d4aac3bad8415a70ca56d6f85e3a876ef7b53b8d8b48379445ef",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
+      "context": null
     },
     {
       "id": "rss-acacb947cf2e304dee",
@@ -634,69 +638,42 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9a8779df2ea266a5f8",
+      "id": "rss-f8bf21dcbc27394a25",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’exception",
+      "title": "Cisjordanie occupée : le pape, Léon XIV, dénonce des attaques « à caractère raciste et antichrétien » de lieux de culte par des colons israéliens",
       "bullets": [
-        "Des partisans du groupe pro-iranien ont manifesté et bloqué des routes pour protester contre la décision de porter devant le Conseil de justice les personnes arrêtées après la saisie d’une demi-tonne d’explosifs appartenant au Hezbollah, en octobre."
+        "Mardi, des assaillants ont incendié une église et le véhicule d’un prêtre, tenté de mettre le feu à un autre lieu de culte catholique et vandalisé un monastère dans le territoire palestinien occupé illégalement par plus de 500 000 Israéliens."
       ],
-      "publishedAt": "2026-12-02T03:58:30+00:00",
-      "updatedAt": "2026-12-02T03:58:30+00:00",
-      "importance": 73,
+      "publishedAt": "2026-12-02T11:05:44+00:00",
+      "updatedAt": "2026-12-02T11:05:44+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/cisjordanie-occupee-le-pape-leon-xiv-denonce-des-attaques-a-caractere-raciste-et-antichretien-de-lieux-de-culte-par-des-colons-israeliens_6817534_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "84ec05e51d483e7d4be4c6873a9ac7eb23e58b8672ff2d9af5ee464650b29637",
+      "summaryInput": "b49902fe269a532511b29bae20dc860c1c57e25c67c64f045718cf982a9847ff",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-f20269a39a798ee225",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts",
-      "bullets": [
-        "La Russie a annoncé, mercredi 2 décembre, avoir abattu 852 drones ukrainiens dans la nuit au-dessus d'une quinzaine de ses régions et de la Crimée annexée, une vague d'attaques dans laquelle trois personnes ont été tuées par un drone explosif.",
-        "La Russie, qui a lancé en février 2022 une offensive à grande échelle contre son voisin, et l'Ukraine sont engagées depuis plusieurs mois dans une nette escalade des frappes à longue portée, visant de plus en plus souvent des sites civils."
-      ],
-      "publishedAt": "2026-12-02T08:42:47+00:00",
-      "updatedAt": "2026-12-02T08:42:47+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "d57f2734cae10f56616d2de31dfcbbf0657b4f3e54f041f03048d8aef287e179",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
-      "context": null
-    },
-    {
       "id": "rss-f78db196bff7edecbd",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
-      "title": "\"C'est très humiliant d'en être arrivé là\", à Kiev, la précarité touche de plus en plus de personnes",
+      "title": "\"C'est très humiliant d'en être arrivé là\" : à Kiev, la précarité touche de plus en plus de personnes",
       "bullets": [
         "Les nouveaux visages de la précarité dans ce quartier de Kiev.",
-        "Pour survivre, ils n'ont d'autre choix que les repas chauds, ou le pain des bénévoles.",
+        "Pour survivre, ils n'ont d'autre choix que les repas chauds distribués par des bénévoles.",
         "Beaucoup de retraités comme moi sont très pauvres."
       ],
-      "publishedAt": "2026-12-02T06:25:49+00:00",
-      "updatedAt": "2026-12-02T06:25:49+00:00",
+      "publishedAt": "2026-12-02T10:38:43+00:00",
+      "updatedAt": "2026-12-02T10:38:43+00:00",
       "importance": 67,
       "sources": [
         {
@@ -707,10 +684,63 @@
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "article-extract",
-      "summaryInput": "2467728601d9cdb720412da323ee2fe25875e9d7621790c9d7058fcd554370c3",
+      "summaryInput": "6d5b9a3f848c4154829c2ae5eaaacb56eee52a0e1a32f78e42a339579cd74ed1",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-02T09:46:07.280575+00:00",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
       "context": null
+    },
+    {
+      "id": "rss-981442f56a4841f94b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Grenoble veut rompre son jumelage avec une ville israélienne",
+      "bullets": [
+        "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans",
+        "L'acteur Michael Caine s'est éteint à l'âge de 93 ans",
+        "Le restaurant d’altitude La Folie Douce écope de 10 000 euros d’amende pour avoir refusé de servir de l'eau gratuitement"
+      ],
+      "publishedAt": "2026-12-02T10:11:19+00:00",
+      "updatedAt": "2026-12-02T10:11:19+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/grenoble/grenoble-veut-rompre-son-jumelage-avec-une-ville-israelienne_8310846.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "article-extract",
+      "summaryInput": "ba1846183d86ce8337365c2592342a505f60681f5dd12b1cc429f28f0ac1418e",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-484f37dee7b0a2f2fb",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "La scandaleuse déshumanisation des Palestiniens",
+      "bullets": [
+        "En représailles à l’attaque terroriste du Hamas le 7 octobre 2023, les autorités israéliennes ont transformé leurs prisons en enfer pour les Palestiniens.",
+        "Mais les rapports des organisations de défense des droits humains ou les enquêtes de la presse n’ébranlent pas l’impunité qu’accordent à Israël de nombreux pays occidentaux."
+      ],
+      "publishedAt": "2026-12-02T09:45:04+00:00",
+      "updatedAt": "2026-12-02T09:45:04+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/02/la-scandaleuse-deshumanisation-des-palestiniens_6817519_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "fafdb72b378b9296ee3d13d8b0eabd8adbce020e944e30abb439bdd38be534ec",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-bb7fbb0e4fa9ba1bfd",
@@ -724,7 +754,7 @@
       ],
       "publishedAt": "2026-12-01T21:52:16+00:00",
       "updatedAt": "2026-12-01T21:52:16+00:00",
-      "importance": 97,
+      "importance": 96,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -818,31 +848,29 @@
       "context": null
     },
     {
-      "id": "rss-368c539382504c2f58",
+      "id": "rss-e0399e8c7d72dc66cc",
       "revision": 1,
       "category": "france",
       "topic": "Justice",
-      "title": "Les condamnations des trois policiers dans l'affaire Michel Zecler sont désormais définitives",
+      "title": "« Dubaï Papers » : le Parquet national financier requiert six ans de prison ferme avec mandat de dépôt différé contre Henri de Croÿ",
       "bullets": [
-        "Aucun appel n’a été formé dans l’affaire de l’agression du producteur Michel Zecler avant l’expiration du délai légal, lundi 30 novembre au soir, rendant ainsi définitives les condamnations des trois policiers prononcées le 20 novembre, a appris mardi 1er décembre franceinfo auprès du parquet général de Paris.",
-        "Malgré des peines nettement inférieures aux réquisitions de l’avocate générale, qui avait demandé de quatre à six ans de prison ferme, l’avocat de Michel Zecler, Serge Money, avait assuré après l’annonce du verdict : \"La justice est passée\"."
+        "Le PNF a estimé que le prince belge était le responsable d’une entreprise de fraude fiscale dont les agissements ont débuté dans les années 1990, jusqu’à son effondrement en 2018.",
+        "Il a demandé des peines de prison contre onze prévenus."
       ],
-      "publishedAt": "2026-12-01T16:15:02+00:00",
-      "updatedAt": "2026-12-01T16:15:02+00:00",
-      "importance": 54,
+      "publishedAt": "2026-12-01T11:50:37+00:00",
+      "updatedAt": "2026-12-01T11:50:37+00:00",
+      "importance": 57,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/producteur-passe-a-tabac-par-des-policiers/affaire-michel-zecler-notre-suivi-du-proces/les-condamnations-des-trois-policiers-dans-l-affaire-michel-zecler-sont-desormais-definitives_8309742.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/dubai-papers-le-parquet-national-financier-requiert-six-ans-de-prison-ferme-avec-mandat-de-depot-differe-contre-henri-de-croy_6817191_4355770.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "0d501d04fe31269c1201d8e7dc72bbc95cd46265306ae8199de4f3b7363ba646",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-02T06:19:10.571428+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "98a1f3bb16da02742074ecfa1b89d23d2fc1df446566fd373b56e6582ab64765",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-7893a45ca6571abf6f",
@@ -898,27 +926,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-cbe9409d99bda603f8",
-      "revision": 2,
+      "id": "rss-f35ab07bbc5b3e4b50",
+      "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : dans leur accord avec LFI, Les Ecologistes décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
+      "title": "PMA : l’autorisation du diagnostic préimplantatoire des aneuploïdies, un test génétique sur les embryons, en débat à l’Assemblée nationale",
       "bullets": [
-        "L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance militaire."
+        "Cette technique permettant de savoir si un embryon est porteur d’anomalies chromosomiques, utile principalement dans le cadre des procréations médicalement assistées, demeure proscrite en France sauf exceptions.",
+        "Un projet de loi propose d’en élargir la pratique."
       ],
-      "publishedAt": "2026-12-01T17:45:38+00:00",
-      "updatedAt": "2026-12-01T17:45:38+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-02T10:21:24+00:00",
+      "updatedAt": "2026-12-02T10:21:24+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/02/pma-l-autorisation-du-diagnostic-preimplantatoire-des-aneuploidies-un-test-genetique-sur-les-embryons-en-debat-a-l-assemblee-nationale_6817528_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "7819ad9d1eb7003d0471e849c948506eee1ec1c0ef40be19f793696a86f9f3d9",
+      "summaryInput": "9153f714f5cd2460863789e1a9e3e3a77414b94b6b9a2b82bbae45b5df6e6124",
       "detailLevel": "preview"
     },
     {
@@ -1023,56 +1052,53 @@
       "context": null
     },
     {
-      "id": "rss-b1f1851b7deddcd988",
+      "id": "rss-8f929868913c3fb9f2",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : « La primaire, j’ai compris que ce n’était pas la volonté », reconnaît Gérard Larcher, qui évoque l’organisation de débats pour désigner le candidat de la droite et du centre",
+      "title": "Teddy Riner dans « Le Monde », de grand espoir du judo français à candidat surprise à la présidentielle",
       "bullets": [
-        "Le président du Sénat a réuni lundi soir les candidats de la droite et du centre pour tenter de trouver une méthode pour les départager et aboutir à une candidature unique, sans succès. « Je pense qu’on va avancer », a affirmé Gérard Larcher, soulignant que, selon lui, « tout…"
+        "Le quintuple champion olympique a jeté un pavé dans la mare politique en se présentant début novembre à la magistrature suprême.",
+        "Son nom était apparu dans les pages sports du quotidien le 6 avril 2007, où il était présenté, à 18 ans, comme le digne successeur de David Douillet sur…"
       ],
-      "publishedAt": "2026-12-02T09:21:04+00:00",
-      "updatedAt": "2026-12-02T09:21:04+00:00",
+      "publishedAt": "2026-12-02T10:00:23+00:00",
+      "updatedAt": "2026-12-02T10:00:23+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-la-primaire-j-ai-compris-que-ce-n-etait-pas-la-volonte-reconnait-gerard-larcher-qui-evoque-l-organisation-de-debats-pour-designer-le-candidat-de-la-droite-et-du-centre_6817516_6205049.html",
+          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/02/teddy-riner-dans-le-monde-de-grand-espoir-du-judo-francais-a-candidat-surprise-a-la-presidentielle_6817524_4500055.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "0262fab15a6fe12329306c2d1cce5526ec7dfe51e54633c7be79d3b1ef515d34",
+      "summaryInput": "868ed97424c9aba492308d2642edf77256a918ebebc82a03759b26d3f35e5337",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-09645bae3c389cc396",
+      "id": "rss-4333160ab4386e46ff",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
-      "title": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
+      "topic": "Culture",
+      "title": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
       "bullets": [
-        "Le Premier ministre Sébastien Lecornu a insisté dans un entretien au Figaro, publié mardi 1er décembre, sur la nécessité d'adopter le budget 2027 \"avant Noël\" pour éviter une crise financière et pour garantir une campagne présidentielle \"loyale\".",
-        "\"L’absence de budget provoquerait un désordre absolu, une dinguerie\", a-t-il affirmé.",
-        "Le Premier ministre a précisé avoir saisi le Conseil d'Etat pour préparer une loi spéciale \"en cas d’absence de budget\"."
+        "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
       ],
-      "publishedAt": "2026-12-01T22:46:36+00:00",
-      "updatedAt": "2026-12-01T22:46:36+00:00",
+      "publishedAt": "2026-12-02T03:08:06+00:00",
+      "updatedAt": "2026-12-02T03:08:06+00:00",
       "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "article-extract",
-      "summaryInput": "c095db8c6898b3b85f9d93da9284093c7f05c19f6c87af48d74d1f552d3dc203",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-01T22:53:53.027343+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "349bdde572ab3cdbcc8d611d8905fc166f916e2446ea51124dc288223cb16445",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-1c6bdb53aa80fd1c63",
@@ -1103,29 +1129,32 @@
       "context": null
     },
     {
-      "id": "rss-f1a4c81d32d6a61205",
+      "id": "rss-09645bae3c389cc396",
       "revision": 2,
       "category": "france",
       "topic": "Société",
-      "title": "Dans la fonction publique, l’unité syndicale tient bon, malgré l’échéance des élections professionnelles",
+      "title": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
       "bullets": [
-        "Face aux difficultés salariales des agents publics, la logique de rassemblement semble avoir pris le pas sur les rivalités électorales.",
-        "Le scrutin du 10 décembre n’en demeure pas moins déterminant et lourd d’enjeux."
+        "Le Premier ministre Sébastien Lecornu a insisté dans un entretien au Figaro, publié mardi 1er décembre, sur la nécessité d'adopter le budget 2027 \"avant Noël\" pour éviter une crise financière et pour garantir une campagne présidentielle \"loyale\".",
+        "\"L'absence de budget provoquerait un désordre absolu, une dinguerie\", a-t-il affirmé.",
+        "Face aux blocages parlementaires, il déclare ne pas écarter le recours à l'article 49.3 de la Constitution : \"Le scénario préférable pour le pays reste un vote classique par les deux chambres."
       ],
-      "publishedAt": "2026-12-01T20:13:25+00:00",
-      "updatedAt": "2026-12-01T20:13:25+00:00",
+      "publishedAt": "2026-12-01T22:46:36+00:00",
+      "updatedAt": "2026-12-01T22:46:36+00:00",
       "importance": 64,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/01/dans-la-fonction-publique-l-unite-syndicale-tient-bon-malgre-l-echeance-des-elections-professionnelles_6817286_823448.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "94dcd5fb6deafc051f083b989170f70221243628fee10cb7c27afaaf05f5bc7b",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "c095db8c6898b3b85f9d93da9284093c7f05c19f6c87af48d74d1f552d3dc203",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-02T12:22:32.984992+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1139,7 +1168,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Franceinfo",
@@ -1163,7 +1192,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "publisher": "Franceinfo",
@@ -1187,7 +1216,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 10
     },
     {
       "publisher": "Le Figaro",
@@ -1205,7 +1234,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
@@ -1241,7 +1270,7 @@
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 25
+      "candidates": 26
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
