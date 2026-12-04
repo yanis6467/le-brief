@@ -1,36 +1,138 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-04",
-  "preparedAt": "2026-12-04T13:33:15.875954+00:00",
+  "preparedAt": "2026-12-04T22:00:48.473572+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
     {
-      "id": "rss-a2613f6b6f911e9695",
+      "id": "rss-15b3e05248366e66df",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Cyberattaque au CHU de Bordeaux : une fuite de données d’identité et de santé concerne «près de quatre millions de personnes»",
+      "title": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
       "bullets": [
-        "Une cyberattaque constatée le 23 novembre par le Centre hospitalier universitaire de Bordeaux a conduit à une fuite de données d'identité et de santé qui concerne «près de quatre millions de personnes», a annoncé vendredi la direction du CHU.",
-        "L'expertise en cours de l'intrusion informatique «a revu à la hausse ses premières estimations», a précisé dans un communiqué la direction, qui avait fait état dans un premier temps d'une fuite de seulement 30 gigaoctets de données, dont «environ 2 Go» concernant des dossiers de patients."
+        "La confidentialité des données bancaires est menacée par les progrès fulgurants de l’intelligence artificielle. Partout dans le monde, les régulateurs exhortent les établissements financiers à renforcer leurs défenses. En Europe, la quasi-totalité des banques supervisées par la Banque centrale européenne présente un niveau de risque informatique « moyen ou élevé…"
       ],
-      "publishedAt": "2026-12-04T12:26:30+00:00",
-      "updatedAt": "2026-12-04T12:26:30+00:00",
-      "importance": 87,
+      "publishedAt": "2026-12-04T14:13:21+00:00",
+      "updatedAt": "2026-12-04T14:13:21+00:00",
+      "importance": 99,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "7ec08f11b473629d53aa0c9047b5f28b41fab4809040b4a170c090c3fa8b7fe3",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4721663fbbfcdf669b",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Christine Lagarde élue présidente du Forum économique mondial",
+      "bullets": [
+        "Une nouvelle ligne prestigieuse sur un CV international déjà amplement fourni.",
+        "Ironie du calendrier, au moment où le communiqué a été publié, la présidente de la Banque centrale européenne qui avait annoncé quitter sa fonction le 7 février 2027, ce qui a suscité des spéculations sur une éventuelle candidature à la présidentielle, se rendait à l’Élysée.",
+        "Lors de la prochaine édition, qui démarre le 18 janvier, Christine Lagarde, habituée de l’événement et membre de l’instance dirigeante depuis 2008, viendra encore ès qualités de présidente de la Banque centrale européenne."
+      ],
+      "publishedAt": "2026-12-04T18:13:15+00:00",
+      "updatedAt": "2026-12-04T18:13:15+00:00",
+      "importance": 81,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-au-chu-de-bordeaux-une-fuite-de-donnees-d-identite-et-de-sante-concerne-pres-de-quatre-millions-de-personnes-20261204",
+          "url": "https://www.lefigaro.fr/conjoncture/christine-lagarde-elue-presidente-du-forum-economique-mondial-20261204",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "article-extract",
-      "summaryInput": "f4a8292ece721648d998508296baceda063d6bc4093198b65f8746d3851451cf",
+      "summaryInput": "0c2ac46218cd207ba80851d72ff8521448caec01f93917c790367f698b7dbd95",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6be89082acde1fdf2c",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Christine Lagarde élue à la tête du Forum économique mondial de Davos",
+      "bullets": [
+        "L’ancienne ministre des finances française avait annoncé le 29 octobre qu’elle quitterait la présidence de la Banque centrale européenne le 7 février 2027, à l’issue d’une réunion du conseil des gouverneurs de l’institution monétaire."
+      ],
+      "publishedAt": "2026-12-04T17:42:04+00:00",
+      "updatedAt": "2026-12-04T17:42:04+00:00",
+      "importance": 81,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "883b73d56e926380a7a8d99fa8f06ae73a20d5c8657e7e9605f97be946bfbae0",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-610ebd1825e3187024",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Christine Lagarde à la tête du Forum de Davos : les coulisses d’une lutte d’influence pour un poste très convoité",
+      "bullets": [
+        "ENQUÊTE - La présidente de la BCE a été élue ce vendredi par le conseil d’administration pour diriger le Forum économique mondial.",
+        "La consensuelle Française au parcours international exceptionnel comptait aussi des adversaires - américains - de poids."
+      ],
+      "publishedAt": "2026-12-04T17:40:54+00:00",
+      "updatedAt": "2026-12-04T17:40:54+00:00",
+      "importance": 81,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/christine-lagarde-a-la-tete-du-forum-de-davos-les-coulisses-d-une-lutte-d-influence-pour-un-poste-tres-convoite-20261203",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1f04bfd81808d1109aa21f233af532b8e686f902bc4bd888ad64f0f9c2eeca41",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-b003c95261e69e194e",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"Il y a quelque chose qui ne va pas\" : des matelas chinois vendus à des prix imbattables font polémique",
+      "bullets": [
+        "Des matelas à des prix défiant toute concurrence : 111 euros, 79 euros et même 69 euros.",
+        "Un matelas à ressorts ensachés à 400 euros sur le marché français, vendu dans de grandes enseignes plutôt discount, c'est 300, 400 euros, et il y a 400 ressorts, 500 ressorts.",
+        "Entre 2022 et 2026, les importations de matelas chinois ont progressé de 194%."
+      ],
+      "publishedAt": "2026-12-04T14:53:00+00:00",
+      "updatedAt": "2026-12-04T14:53:00+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/il-y-a-quelque-chose-qui-ne-va-pas-des-matelas-chinois-vendus-a-des-prix-imbattables-font-polemique_8314890.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "6815691380123610806c0520f9bdd82d3c240e5bdef5cced157143d22a008cc6",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
       "context": null
     },
     {
@@ -62,83 +164,55 @@
       "context": null
     },
     {
-      "id": "rss-960de8d407eb59cf3c",
+      "id": "rss-52f8c8146e8602e3b6",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "VIDEO. Dette de la France : et si le président Macron avait trop coupé dans les impôts ?",
+      "title": "« Une extraordinaire révolution » : le grand oral des candidats à la présidentielle sur l’IA",
       "bullets": [
-        "En baisse également, les recettes fiscales : -2 points entre 2017 et 2025.",
-        "La suppression de cette taxe représente pourtant une perte de plus de 18 milliards d'euros par an pour l’État.",
-        "Selon lui, \"si Emmanuel Macron n'avait procédé à aucune baisse d'impôts, la dette publique aujourd'hui serait à 3 100 milliards d'euros au lieu d'être à plus de 3 400 milliards d'euros\"."
+        "DÉCRYPTAGE - Raphaël Glucksmann, Gabriel Attal, Marine Le Pen, Édouard Philippe et Bruno Retailleau ont débattu de leurs propositions concernant cette technologie et ses impacts."
       ],
-      "publishedAt": "2026-12-04T07:53:22+00:00",
-      "updatedAt": "2026-12-04T07:53:22+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-dette-de-la-france-et-si-le-president-macron-avait-trop-coupe-dans-les-impots_8311770.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "af005dfd24f9d34535c90bd5b5f687f304c9ecdfa17f99f4f0225363b36e5e35",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-ae3c6f0dd0911a523f",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Présidentielle 2027 : ce que proposent les entrepreneurs de CroissancePlus pour « libérer » l’économie",
-      "bullets": [
-        "DÉCRYPTAGE - Le mouvement patronal plaide notamment pour une baisse de la fiscalité des entreprises de 20 milliards d’euros sur cinq ans, couplée à une baisse équivalente des aides publiques."
-      ],
-      "publishedAt": "2026-12-03T18:15:18+00:00",
-      "updatedAt": "2026-12-03T18:15:18+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-04T18:45:00+00:00",
+      "updatedAt": "2026-12-04T18:45:00+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-ce-que-proposent-les-entrepreneurs-de-croissanceplus-pour-liberer-l-economie-20261203",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/une-extraordinaire-revolution-le-grand-oral-des-candidats-a-la-presidentielle-sur-l-ia-20261204",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "18c1a5c20887530d9fccddd3bb2ebcf4603f6e77eaf235e365df4c34d1fc1e92",
+      "summaryInput": "f5e185ccea837fbdc02c23c63b75e3c7ca64c16e9fa5b67bf2fa4eea2e70d70b",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a0e74127383d185572",
+      "id": "rss-bb67e0b10bde0f763e",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "France 2030 : Macron annonce le lancement de trois projets de petits réacteurs nucléaires modulaires",
+      "title": "Cybersécurité : le gouvernement précise les contours du plan de 200 millions d’euros annoncé en avril",
       "bullets": [
-        "Emmanuel Macron a annoncé jeudi «trois nouveaux projets» de petits réacteurs nucléaires modulaires (SMR), qui s’ajoutent aux deux déjà validés dans le cadre du programme d’investissement public France 2030, dont il a marqué en grande pompe à l’Élysée le cinquième anniversaire.",
-        "«Je peux vous dire aujourd’hui qu’il y a trois nouveaux projets qui passent en phase 2, Otrera, Blue Capsule et NUWARD», a-t-il déclaré lors d’une réception.",
-        "Au total, le plan était doté de 54 milliards d’euros pour développer la compétitivité industrielle et les technologies d’avenir, ou encore œuvrer à la décarbonation de l’économie."
+        "Ce vendredi 4 décembre, le ministère de l'Économie a précisé les contours d’un investissement de 200 millions d’euros dans la cybersécurité annoncé en avril.",
+        "Ces efforts prévoient notamment 130 millions pour le déploiement de solutions de cybersécurité s’appuyant sur l’intelligence artificielle.",
+        "Inscrite dans le cadre du plan d’investissement France 2030, cette enveloppe prévoit également 70 millions d’euros pour soutenir la filière française."
       ],
-      "publishedAt": "2026-12-03T19:41:16+00:00",
-      "updatedAt": "2026-12-03T19:41:16+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-04T13:51:54+00:00",
+      "updatedAt": "2026-12-04T13:51:54+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/macron-annonce-le-lancement-de-trois-projets-de-petits-reacteurs-nucleaires-modulaires-20261203",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cybersecurite-le-gouvernement-precise-les-contours-du-plan-de-200-millions-d-euros-annonce-en-avril-20261204",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "article-extract",
-      "summaryInput": "c7cc216975245d8e701c2726dbc89842b01ad723a73bf4f19b3a5cf7b8e558fb",
+      "summaryInput": "5549a657eda2fdeadf6d36ca772edf7d7d70658784700c2ecea015bc47d6e091",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
       "context": null
     },
     {
@@ -154,7 +228,7 @@
       ],
       "publishedAt": "2026-12-04T09:15:52+00:00",
       "updatedAt": "2026-12-04T09:15:52+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -182,7 +256,7 @@
       ],
       "publishedAt": "2026-12-04T09:02:47+00:00",
       "updatedAt": "2026-12-04T09:02:47+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -198,196 +272,80 @@
       "context": null
     },
     {
-      "id": "rss-22d58b1670a6d2a9ef",
+      "id": "rss-68e1182d64e2fbccc3",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Les entreprises françaises sont-elles les plus taxées au monde, comme l'affirme le président du Medef ?",
+      "title": "En Bourse, les banques françaises sont pénalisées par le « risque France »",
       "bullets": [
-        "Les efforts demandés aux entreprises dans le budget 2027 ont déclenché la colère des organisations patronales.",
-        "Sur France Inter, jeudi 3 décembre, Patrick Martin, le patron du Medef, a assuré que les entreprises françaises sont déjà les plus taxées au monde : \"Desquelles entreprises contribuent à hauteur de 400 milliards d'euros par an au financement du pays.",
-        "Hardi petit, taxons encore les entreprises.\"Le patron du Medef parle de 400 milliards d'euros déboursés par les entreprises chaque année, un chiffre qui se retrouve dans un rapport sénatorial en novembre."
+        "DÉCRYPTAGE - Elles font moins bien en Bourse que nombre de leurs concurrentes européennes.",
+        "Seule BNP Paribas tire son épingle du jeu."
       ],
-      "publishedAt": "2026-12-03T19:22:58+00:00",
-      "updatedAt": "2026-12-03T19:22:58+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/vrai-ou-fake/les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-comme-l-affirme-le-president-du-medef_8313231.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "cf54bda50e730b6d86d75b4a2099cdaeb1bdc5367bae3282a57ac6039f0e5cdc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-44dddfae16c35f8aee",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Des ultra-riches français échappent-ils à l'impôt sur le revenu ?",
-      "bullets": [
-        "Un patrimoine de 5,3 milliards d’euros, zéro impôt sur le revenu et...",
-        "Le coût des niches fiscales a-t-il doublé en 20 ans ?",
-        "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy"
-      ],
-      "publishedAt": "2026-12-04T10:40:21+00:00",
-      "updatedAt": "2026-12-04T10:40:21+00:00",
+      "publishedAt": "2026-12-04T19:30:00+00:00",
+      "updatedAt": "2026-12-04T19:30:00+00:00",
       "importance": 59,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/impots/des-milliers-d-ultra-riches-francais-echappent-ils-a-l-impot-sur-le-revenu_8313870.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "897db8e04bc5116bd57d3948b3b3c791ea7da9eb6ae3ca6eecbb780b43c440b0",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-4b06ee8771aefabfc9",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Maisons fissurées : trois habitations individuelles sur cinq sont exposées au retrait-gonflement des argiles en France",
-      "bullets": [
-        "Un coût de plus en plus importantAujourd'hui, 55 % du territoire français et trois maisons individuelles sur cinq sont concernés par ce phénomène, dont le coût ne cesse d'augmenter.",
-        "Sur les 30 dernières années, le RGA a coûté environ 14 milliards d'euros.",
-        "Sur les 30 prochaines années, ça pourrait coûter jusqu'à 43 milliards d'euros\", souligne Florence Lustman, présidente de France Assureurs."
-      ],
-      "publishedAt": "2026-12-04T10:40:09+00:00",
-      "updatedAt": "2026-12-04T10:40:09+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/immobilier/maisons-fissurees-trois-habitations-individuelles-sur-cinq-sont-exposees-au-retrait-gonflement-des-argiles-en-france_8314068.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "2e8b70a6c5ab8884c5362d441a75a0f6c0e8888e203c80a88e0aa3f5b31a79e4",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-630cbefc75081c967d",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "L’IA fait bondir le nombre de milliardaires : « Au-delà des objectifs financiers, certains veulent laisser une trace dans l’histoire »",
-      "bullets": [
-        "Pour la première fois, le cercle des milliardaires a dépassé les 3 000 personnes en 2026, d’après la banque suisse UBS.",
-        "Grâce à la tech et à la finance, les méga riches « self-made » représentent 70 % du club, excédant largement les héritiers, observe Isabelle Chaperon, chroniqueuse au service…"
-      ],
-      "publishedAt": "2026-12-04T10:00:01+00:00",
-      "updatedAt": "2026-12-04T10:00:01+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/04/l-ia-fait-bondir-le-nombre-de-milliardaires-au-dela-des-objectifs-financiers-certains-veulent-laisser-une-trace-dans-l-histoire_6818212_3234.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/en-bourse-les-banques-francaises-sont-penalisees-par-le-risque-france-20261204",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "f0f31544c9a858cb214782b57f037aefc68d2daf732334bba846cf21572703b7",
+      "summaryInput": "be43f08bfcbb0537da7286baeb81f5741ef624b6bc4324f5853e7462f9ccc4b2",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-e7d81ceb4d6f91566c",
+      "id": "rss-be7aa0e932e473e6f9",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy",
+      "title": "Recyclage de solvants, traitement des Pfas, purification de l’eau : en Asie, Veolia multiplie les innovations",
       "bullets": [
-        "La plus grosse fortune non imposée et remboursée par le fiscPourtant, ce document de l'administration fiscale reconstitue des fortunes allant de 431 millions à plus de cinq milliards d'euros.",
-        "Plus surprenant, cette année-là, le Fisc lui rembourse même plus de 35 000 euros en crédit d'impôt.",
-        "Bercy nous a dit récemment, parce qu'ils ont continué leur travail, que si on regardait cette fois-ci les gens qui payaient moins de 10% d'impôts sur le revenu, pas 0 mais 10, ce qui reste évidemment très faible, là on atteint 56 000 personnes."
+        "DÉCRYPTAGE - Le géant des solutions pour l’environnement déploie de nouveaux projets à Taïwan, Singapour ou en Chine."
       ],
-      "publishedAt": "2026-12-03T21:21:31+00:00",
-      "updatedAt": "2026-12-03T21:21:31+00:00",
-      "importance": 58,
+      "publishedAt": "2026-12-04T17:51:29+00:00",
+      "updatedAt": "2026-12-04T17:51:29+00:00",
+      "importance": 59,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/impots/jusqu-a-cinq-milliards-d-euros-et-non-imposables-ou-presque-de-grandes-fortunes-francaises-qui-ont-echappe-a-l-impot-en-2017-listees-dans-un-document-de-bercy_8313333.html",
-          "access": "public"
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/recyclage-de-solvants-traitement-des-pfas-purification-de-l-eau-en-asie-veolia-multiplie-les-innovations-20261204",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "d584e4d9a8f947039d87ace45efa13927eccfe1f91d2cc0889933bc4f2c0a150",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "ce8fb7d278b77d22942e0bf261debbd6a72fac067b36010d30de6d687ba44131",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-652ad99084f16e80fd",
+      "id": "rss-69c7c71debda33bd3a",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : En attendant l'emploi américain, le CAC 40 grappille du terrain",
+      "title": "CAC 40 : Vendredi sans relief pour le CAC 40, qui s'adjuge néanmoins 2,35% sur l'ensemble de la semaine",
       "bullets": [
-        "Soitec perd 6%, STMicroelectronics abandonne 3,5% et Schneider Electric recule de 2,2%.",
-        ">> Accédez à nos analyses graphiques exclusives, et entrez dans la confidence du Portefeuille Trading Derichebourg en forte hausse Les investisseurs attendent surtout la parution, à 14h30, du rapport sur l'emploi américain.",
-        "Du côté des valeurs, Derichebourg s'adjuge 5,3% après avoir publié des résultats semestriels nettement au-dessus des attentes."
+        "Vendredi 4 décembre, le CAC 40 a manqué de carburant, clôturant en baisse de 0,22% à 8.347,40 points.",
+        "Soitec a chuté de 5%, STMicroelectronics a cédé 3,5% et Schneider Electric a reculé de 2,8%.",
+        "Le S&P 500 reculait pour sa part de 1,2%."
       ],
-      "publishedAt": "2026-12-04T12:48:34+00:00",
-      "updatedAt": "2026-12-04T12:48:34+00:00",
+      "publishedAt": "2026-12-04T16:47:24+00:00",
+      "updatedAt": "2026-12-04T16:47:24+00:00",
       "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-l-emploi-americain-le-cac-40-grappille-du-terrain-1175010.html",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "article-extract",
-      "summaryInput": "aae4d5d4fbc7dec12e1a48d00c86bb5bb31056382b21263b3fe981f56d48f71d",
+      "summaryInput": "68ed6ceee922dea63d37f3bde6a17ae6fb55fc7f63eaf595f3835b5da2ad6e53",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-b717b52aa79efd57b3",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "Trump songerait à faire entrer le gouvernement américain au capital de Nvidia, le titre grimpe",
-      "bullets": [
-        "À Wall Street, l'action Nvidia grimpe de 3% vers 18h40, heure française, dans la foulée de ces informations de presse.",
-        "Washington, via le département du Commerce, a pris une participation de 9,9% pour un total de 8,9 milliards de dollars.",
-        "Autre prise de participations notable, celle d'1 milliard de dollars prise par le département de la Défense américaine dans l'activité missile du groupe de défense L3Harris, dont la capitalisation boursière s'élève autour de 50 milliards de dollars."
-      ],
-      "publishedAt": "2026-12-01T17:54:57+00:00",
-      "updatedAt": "2026-12-01T17:54:57+00:00",
-      "importance": 60,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/actualites/informations-societes/trump-songerait-a-faire-entrer-le-gouvernement-americain-au-capital-de-nvidia-le-titre-grimpe-1174767.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "c416f4d6c34bad89e5eb86391beb621680e7cb53042e7d98f77384a51611a2da",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
       "context": null
     },
     {
@@ -503,6 +461,58 @@
       "context": null
     },
     {
+      "id": "rss-311f6245c0a0467ea0",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Génocide des Rohingya : « Pour la Cour internationale de justice, une menace armée ou terroriste “n’exclut pas” l’intention génocidaire »",
+      "bullets": [
+        "En reconnaissant la Birmanie coupable d’un génocide, la CIJ a rendu un arrêt qui pourra appuyer les incriminations envers Israël dans la guerre menée contre le Hamas dans la bande de Gaza, expliquent, dans une tribune au « Monde », Julien Seroussi et Leïla Bourguiba, spécialistes de droit international."
+      ],
+      "publishedAt": "2026-12-04T15:00:08+00:00",
+      "updatedAt": "2026-12-04T15:00:08+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/04/genocide-des-rohingya-pour-la-cour-internationale-de-justice-une-menace-armee-ou-terroriste-n-exclut-pas-l-intention-genocidaire_6818257_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c5e87a93a7ca2ae584f16fb59e073930e3e6db592cc39aee3bc12c5938076375",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c3a310d4f491a38b6e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+      "bullets": [
+        "Une supposée conversation datée d'octobre dernier entre Emmanuel Macron et le Premier ministre britannique, Andy Burnham, au sujet de la guerre en Ukraine.",
+        "Le commentateur accuse : \"Les échanges ont été publiés dans des dizaines de médias à travers le monde.",
+        "\"Si la Russie est la première à utiliser des armes nucléaires contre la Grande-Bretagne, la France et l'Allemagne, il n'y aura pas de frappe de représailles\", a déclaré Dmitri Medvedev."
+      ],
+      "publishedAt": "2026-12-04T20:29:46+00:00",
+      "updatedAt": "2026-12-04T20:29:46+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "a1fd859de1c73c0210f8838066039fa0af90611815430fa8e3f190c4736b70c2",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
+      "context": null
+    },
+    {
       "id": "rss-ac44f3cd8fd378de5b",
       "revision": 1,
       "category": "world",
@@ -514,7 +524,7 @@
       ],
       "publishedAt": "2026-12-03T18:45:36+00:00",
       "updatedAt": "2026-12-03T18:45:36+00:00",
-      "importance": 86,
+      "importance": 85,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -552,52 +562,162 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b3b39ed856f4519fae",
+      "id": "rss-8708c153e7b32502e6",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Les difficultés d’organiser un sommet entre Kim Jong-un et Donald Trump, signe du nouveau statut acquis par la Corée du Nord",
+      "title": "Kim Jong-un : une escapade chinoise en grande pompe",
       "bullets": [
-        "Le leader nord-coréen a désormais le luxe de pouvoir s’interroger sur les pouvoirs réels du président américain, après avoir consolidé la place de la Corée du Nord comme détentrice de l’arme nucléaire et renforcé significativement ses coopérations avec la Chine et la Russie."
+        "Kim Jong-Un tout sourire faisant du shopping en Chine, une séquence qui clôt 3 jours de visite d’État, avec “d’importants accords commerciaux”, selon Kim Jung-un.",
+        "\"Pour moi, la critique, c'est 20% de ce que j'ai vécu\", confie Edgar Grospiron, trois mois après son départ du Cojop Alpes 2030",
+        "Six autochtones guyanais rentrent chez eux, 134 ans après leur mort"
       ],
-      "publishedAt": "2026-12-04T07:00:10+00:00",
-      "updatedAt": "2026-12-04T07:00:10+00:00",
+      "publishedAt": "2026-12-04T20:00:02+00:00",
+      "updatedAt": "2026-12-04T20:00:02+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-une-escapade-chinoise-en-grande-pompe_8315316.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "2448247d2c3fd05a1aa317558b1890c79c90c4f763f20dce04f37857d0eb6beb",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6c23d9395de3cfa7f2",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
+      "bullets": [
+        "Au lendemain des midterms, la réalisatrice américaine raconte la naissance de son documentaire, chronique des attaques du camp MAGA contre l’égalité instituée par le 14ᵉ amendement."
+      ],
+      "publishedAt": "2026-12-04T17:40:02+00:00",
+      "updatedAt": "2026-12-04T17:40:02+00:00",
       "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/04/les-difficultes-d-organiser-un-sommet-entre-kim-jong-un-et-donald-trump-signe-du-nouveau-statut-acquis-par-la-coree-du-nord_6818192_3232.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "fb31f890d6d98281f6b121f76bae9639489a76b7e1284ea92ddce0da3fa0bba3",
+      "summaryInput": "78ade45b3ce0243e475005506bd5845d1c7180014d3c46a8c51bcf82786923f9",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a72d88ed6ad3b91038",
+      "id": "rss-8a64a480ae386c634a",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
+      "title": "Russie, la stratégie de l'escalade",
       "bullets": [
-        "A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la flotte fantôme russe doit avoir lieu, à Paris, vendredi 4 décembre.",
-        "L’Ukraine et ses soutiens veulent renforcer leur coordination contre les navires sous sanctions, notamment en matière de renseignement."
+        "\"Pour moi, la critique, c'est 20% de ce que j'ai vécu\", confie Edgar Grospiron, trois mois après son départ du Cojop Alpes 2030",
+        "Six autochtones guyanais rentrent chez eux, 134 ans après leur mort",
+        "Des ultra-riches français échappent-ils à l'impôt sur le revenu ?"
       ],
-      "publishedAt": "2026-12-04T04:00:07+00:00",
-      "updatedAt": "2026-12-04T04:00:07+00:00",
+      "publishedAt": "2026-12-04T17:00:02+00:00",
+      "updatedAt": "2026-12-04T17:00:02+00:00",
       "importance": 79,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-la-strategie-de-l-escalade_8314272.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "b5ec82d84337a83ee926b27da90bdb6b624640f08ce79e150ce25ecef7889a00",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-49e985ed3a3ea3ff0e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Les Européens vont renforcer les sanctions contre la \"flotte fantôme\" russe",
+      "bullets": [
+        "Les pays européens sont tombés d'accord, vendredi 4 décembre, pour \"renforcer leur politique de sanctions\" contre la \"flotte fantôme\" russe, un réseau de pétroliers utilisés par Moscou pour contourner les sanctions occidentales et financer son effort de guerre en Ukraine.",
+        "Ces mesures devraient être incluses dans un 22epaquet de sanctions que s'apprête à adopter l'Union européenne (UE).",
+        "Ces sanctions ont déjà permis de priver la Russie de 500 milliards d'euros depuis 2022, soit \"l'équivalent de trois années d'efforts de guerre\", selon lui."
+      ],
+      "publishedAt": "2026-12-04T15:37:14+00:00",
+      "updatedAt": "2026-12-04T15:37:14+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "83af2816a0556528afd26497714eafd1cfb375867a4d5121e1177180e0a3ee76",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-feac015d4a7fe244af",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+      "bullets": [
+        "L'ambassadeur de France à Moscou, convoqué par la diplomatie russe, vendredi 4 décembre, a estimé qu'il était \"temps que les Européens participent\" aux pourparlers visant à mettre fin à la guerre en Ukraine, dont il a dénoncé le coût humain \"astronomique\".",
+        "\"Si l'on regarde cette crise, aucun de (ses) différents paramètres ne peut se régler sans la participation des Européens\", a déclaré Nicolas de Rivière à des journalistes, en sortant de sa convocation au ministère des Affaires étrangères russe ."
+      ],
+      "publishedAt": "2026-12-04T19:46:57+00:00",
+      "updatedAt": "2026-12-04T19:46:57+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "e750a90e50d93440cbcfbf7a79a9b95ff0275af4b00fd01c790884568c353c56",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T22:00:48.473572+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-839f346cb9eb68aab6",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Les manœuvres de Poutine pour discréditer les Européens",
+      "bullets": [
+        "La « fuite » d’une prétendue conversation entre le président français et le premier ministre britannique, Andy Burnham, dans laquelle ils auraient notamment souhaité que la Russie « perde la Crimée et Kaliningrad », est soupçonnée par les Européens d’avoir été montée par Moscou pour les écarter des négociations sur…"
+      ],
+      "publishedAt": "2026-12-04T17:49:21+00:00",
+      "updatedAt": "2026-12-04T17:49:21+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/les-manoeuvres-de-poutine-pour-discrediter-les-europeens-20261204",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "a0a85067e5831161a2f6ef73eb6518807ba69c81405ada5e03f343a887d1d716",
+      "summaryInput": "82e2b799b8c1cdce6a38f46627702222594d7b340d3680e6ca93347691b3a0ca",
       "detailLevel": "preview"
     },
     {
@@ -611,7 +731,7 @@
       ],
       "publishedAt": "2026-12-03T21:50:19+00:00",
       "updatedAt": "2026-12-03T21:50:19+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -622,156 +742,6 @@
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
       "summaryInput": "9fd59ea519316cee904492e8253599758a79d37f705c14d7e02d0344d67d9c17",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-2250d986dbda505252",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : les images de la fuite des danseurs et musiciens après la frappe mortelle sur l'opéra de Kiev",
-      "bullets": [
-        "En pleine heure de pointe, ce jeudi 3 décembre au matin, un drone russe a perforé le toit d'une galerie marchande de Kiev (Ukraine).",
-        "Un contrebassiste de l'opéra tuéAu moment de l'attaque, mercredi, des ballerines de l'opéra s'entraînaient.",
-        "L'équipe de France Télévisions a rencontré l'une des chefs d'orchestre de l'opéra national d'Ukraine, Alla Koulbaba."
-      ],
-      "publishedAt": "2026-12-03T20:25:23+00:00",
-      "updatedAt": "2026-12-03T20:25:23+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-images-de-la-fuite-des-danseurs-et-musiciens-apres-la-frappe-mortelle-sur-l-opera-de-kiev_8313261.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "c3e7a55eee03958c01089798f3d8e6def12a8d0afa7f25b0b1401824dfcfae86",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-be028261b121d8f236",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "«Nous reprendrons dès que possible, notre musique est notre arme» : après une frappe russe meurtrière, l’Opéra national d’Ukraine ferme ses portes",
-      "bullets": [
-        "REPORTAGE - L’orchestre pleure la mort de l’un de ses contrebassistes, tué sur le coup dans l’attaque massive qui a touché Kiev mercredi.",
-        "La programmation, maintenue depuis 2022, est suspendue le temps des réparations."
-      ],
-      "publishedAt": "2026-12-03T17:38:49+00:00",
-      "updatedAt": "2026-12-03T17:38:49+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/nous-reprendrons-des-que-possible-notre-musique-est-notre-arme-apres-une-frappe-russe-meurtriere-l-opera-national-d-ukraine-ferme-ses-portes-20261203",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "67217c890458ddb3a73e3dc0326a5affb25c0f0e25a152ed9bd5a44c91c1f6f9",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-4993062c74becd11b1",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
-      "bullets": [
-        "La candidate du Rassemblement national prône en cas de victoire une sortie du commandement militaire intégré de l’Alliance atlantique, alors que son rival de La France insoumise se fixe toujours pour objectif une sortie « par étapes » de l’OTAN."
-      ],
-      "publishedAt": "2026-12-04T09:00:05+00:00",
-      "updatedAt": "2026-12-04T09:00:05+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "347432f3d0fb6f19540f96785580eace0f7a8586f255f04b4e2540859c2f8a33",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-036ebb5226b5f679f6",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Grenade capitale européenne de la culture 2031 : «La flamme de Federico García Lorca s’est réveillée et nous sommes déjà en pleine action»",
-      "bullets": [
-        "ENTRETIEN - C’est «la belle andalouse» qui vient de remporter les suffrages de la Commission européenne pour le titre qui consacre et promeut son dynamisme culturel.",
-        "Le Figaro Hors-Série avait rencontré Marifrán Carazo, maire de Grenade, quelques jours avant la sélection."
-      ],
-      "publishedAt": "2026-12-03T14:56:16+00:00",
-      "updatedAt": "2026-12-03T14:56:16+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/grenade-capitale-europeenne-de-la-culture-2031-la-flamme-de-federico-garcia-lorca-s-est-reveillee-et-nous-sommes-deja-en-pleine-action-20261203",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "73a8165af2ba12f822d166fb2ecfb14ca08f06498111e9a2dcc39cca3219b111",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-c7ebc91b782800271f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Droit de vote à 16 ans : ces pays européens qui ont déjà mis en œuvre le projet de LFI",
-      "bullets": [
-        "Le débat sur un éventuel abaissement de la majorité électorale resurgit en France à l’occasion du mouvement de contestation de la jeunesse et de la campagne présidentielle."
-      ],
-      "publishedAt": "2026-12-03T14:14:07+00:00",
-      "updatedAt": "2026-12-03T14:14:07+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/ces-pays-europeens-qui-ont-deja-instaure-le-droit-de-vote-a-16-ans-que-lfi-reclame-aujourd-hui-en-france-20261203",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f998c84b1f1dfe272a06ed0e1c545715af8f092c3e226fdeb9b69279c2daa10d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bfdceefa3523f5d4af",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "«Les Iraniens se sont adaptés aux attaques d’Israël et des États-Unis» : Téhéran et le détroit d’Ormuz menacés par une reprise des combats",
-      "bullets": [
-        "DÉCRYPTAGE - Benyamin Netanyahou voulait convaincre le président américain de se joindre à un troisième « round » de la guerre en Iran."
-      ],
-      "publishedAt": "2026-12-02T20:30:00+00:00",
-      "updatedAt": "2026-12-02T20:30:00+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/les-iraniens-se-sont-adaptes-aux-attaques-d-israel-et-des-etats-unis-teheran-et-le-detroit-d-ormuz-menaces-par-une-reprise-des-combats-20261202",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "2bc18db2cbc3e792983640e1b6165602e39c013981f2cead8c599ce951b4f4b5",
       "detailLevel": "preview"
     },
     {
@@ -801,12 +771,12 @@
     },
     {
       "id": "rss-26c2960ed3d06323ab",
-      "revision": 1,
+      "revision": 2,
       "category": "france",
       "topic": "Société",
       "title": "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 millions de patients exposées",
       "bullets": [
-        "D’après le site spécialisé FrenchBreaches, les auteurs de la cyberattaque revendiquent l’extraction de près de quatre millions de fiches d’identité de patients, de plus de 71 millions de prescriptions médicales, de près de 22 millions d’enregistrements de séjours hospitaliers et de centaines de millions de résultats d’analyses médicales."
+        "D’après le site spécialisé FrenchBreaches, les auteurs de la cyberattaque revendiquent l’extraction de près de 4 millions de fiches d’identité de patients, de plus de 71 millions de prescriptions médicales, de près de 22 millions d’enregistrements de séjours hospitaliers et de centaines de millions de résultats d’analyses médicales."
       ],
       "publishedAt": "2026-12-04T13:21:23+00:00",
       "updatedAt": "2026-12-04T13:21:23+00:00",
@@ -820,7 +790,7 @@
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "f5be4a54838f7bc75ee974ff8a5ba773159ae516a7bd9825d93fc651660dd649",
+      "summaryInput": "c528f5cd693e4b14ed1d54952cf70e3eff9a545e0a04b922b8716b78e1b064c8",
       "detailLevel": "preview"
     },
     {
@@ -834,7 +804,7 @@
       ],
       "publishedAt": "2026-12-04T09:22:45+00:00",
       "updatedAt": "2026-12-04T09:22:45+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -848,29 +818,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-fd38c97ffaf96bb38e",
+      "id": "rss-eba19980e6a6b0dc7f",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "\"C'est une question de santé publique, féministe et de droit du travail\" : le cancer du sein sera-t-il reconnu comme maladie professionnelle ?",
+      "title": "Travail de nuit, radiations, produits chimiques... Que dit la science sur le lien entre activité professionnelle et cancer du sein ?",
       "bullets": [
-        "Ce texte, soutenu par quasiment tous les partis politiques, pourrait inciter le gouvernement à signer des décrets pour inscrire ce cancer, qui touche chaque année plus de 60 000 femmes et provoque plus de 12 000 décès, dans le tableau des maladies professionnelles.",
-        "10% des cancers du sein pourraient être évités\"Dans ce labo, rapporte la députée écologiste, vous aviez 170 salariées, 40 cas de cancer, dont une majorité de femmes atteintes de cancer du sein.",
-        "D'après l'Institut syndical européen, 10% des cancers du sein pourraient ainsi être évités."
+        "Au sujet du cancer du sein, plusieurs études menées depuis les années 2010 en France et ailleurs dans le monde ont tout de même permis de conclure que le travail de nuit augmente de façon significative le risque de développer un cancer du sein.",
+        "Travail de nuit intenseDans une synthèse publiée par l'INRS en septembre 2026 (Institut national de recherche et de sécurité), la docteure en neurosciences Laurence Weibel relève \"les discordances\" des études publiées depuis 2007 sur le lien entre travail de nuit et cancer du sein, \"liées à la grande variabilité des protocoles\"."
       ],
-      "publishedAt": "2026-12-03T05:46:20+00:00",
-      "updatedAt": "2026-12-03T05:46:20+00:00",
-      "importance": 83,
+      "publishedAt": "2026-12-04T09:35:49+00:00",
+      "updatedAt": "2026-12-04T09:35:49+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/cancer/c-est-une-question-de-sante-publique-feministe-et-de-droit-du-travail-le-cancer-du-sein-sera-t-il-reconnu-comme-maladie-professionnelle_8311584.html",
+          "url": "https://www.franceinfo.fr/sante/travail-de-nuit-radiations-produits-chimiques-que-dit-la-science-sur-le-lien-entre-activite-professionnelle-et-cancer-du-sein_8312847.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "article-extract",
-      "summaryInput": "73b511e906edbffbe0ce5e50b2beda3613bf03daa0117f4e1864228dfa70538a",
+      "summaryInput": "09586adfe4fe1e0637d1c15bc62616c7914d7ee6afa1c69c11a243e6f4061667",
       "detailLevel": "article",
       "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
@@ -929,27 +898,28 @@
       "context": null
     },
     {
-      "id": "rss-87398d368ed55042d4",
+      "id": "rss-e6e9c1ddfa19801c16",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Le tableau « Boulevard vu d’en haut » de Caillebotte, trésor national, exposé au Musée d’Orsay",
+      "title": "« André Malraux, un ministre de la culture médiocre mais d’une brûlante actualité à cinq mois de la présidentielle »",
       "bullets": [
-        "Ce tableau a été acquis grâce au mécénat de la Société générale, car « cette œuvre fait écho » à l’histoire de la banque, qui a établi son siège en 1912 dans cet immeuble, a affirmé Slawomir Krupa, le directeur général du groupe bancaire."
+        "Alors que l’on commémore les 50 ans de la mort d’André Malraux, il est utile de se retourner sur les ambitions du premier ministre de la culture de la Vᵉ République, qui souhaitait aider autant la création que le patrimoine.",
+        "Un patrimoine devenu une priorité pour le Rassemblement national et…"
       ],
-      "publishedAt": "2026-12-03T21:06:02+00:00",
-      "updatedAt": "2026-12-03T21:06:02+00:00",
-      "importance": 58,
+      "publishedAt": "2026-12-04T04:40:02+00:00",
+      "updatedAt": "2026-12-04T04:40:02+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "0ba0028f4bc133678a292f4b3a1f59f1e8bab70e36920d8e88b5eaaf6a4c3800",
+      "summaryInput": "4b4a8bfe76dca2c7405d7e1dac4d62f5ba76a9e9b7be8858a7f30156f7537d59",
       "detailLevel": "preview"
     },
     {
@@ -974,6 +944,31 @@
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
       "summaryInput": "a854c6545b0492fca9b82d149f98ecb5b0f5320cdc7411a7a6afbd08c58f5a66",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-0fd70dfa2d4930666d",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Attentat de Trappes : après les divisions, un hommage national aux Invalides pour «regarder en face le racisme qui tue»",
+      "bullets": [
+        "REPORTAGE - Sur fond de tensions politiques autour de la présence du RN, Sébastien Lecornu a décoré les victimes de l’attaque raciste des Yvelines.",
+        "La famille de Pengo Bossio Wangi, tué le 23 octobre dernier, a ensuite organisé une marche entre République et Bastille, à Paris."
+      ],
+      "publishedAt": "2026-12-04T16:43:00+00:00",
+      "updatedAt": "2026-12-04T16:43:00+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/attentat-de-trappes-apres-les-divisions-un-hommage-national-aux-invalides-pour-regarder-en-face-le-racisme-qui-tue-20261204",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1618b3771702a27299de98b68863a43c640f66e2df7d9e253ef3b86cae0da947",
       "detailLevel": "preview"
     },
     {
@@ -1017,7 +1012,7 @@
       ],
       "publishedAt": "2026-12-04T09:51:23+00:00",
       "updatedAt": "2026-12-04T09:51:23+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1031,6 +1026,80 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
+    },
+    {
+      "id": "rss-2c7bd626cda738b79d",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
+      "bullets": [
+        "Le ministre du logement a réuni en visioconférence vendredi 4 décembre les maires et parlementaires des régions sinistrées par les incendies.",
+        "Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine prochaine à l’Assemblée nationale."
+      ],
+      "publishedAt": "2026-12-04T20:30:07+00:00",
+      "updatedAt": "2026-12-04T20:30:07+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0d09986aae2a23acda7c67988412ae25681d57e358db49b5a11c86f95f0f2504",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1d4eb94a1a2011f99a",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "« Nous ferons le ménage dans le corps préfectoral » : tensions entre LFI et les préfets après l’interdiction d’une conférence du député Raphaël Arnault",
+      "bullets": [
+        "Des membres de la préfectorale sont sortis de leur traditionnelle réserve pour dénoncer des propos de l’élu « insoumis » de Seine-Saint-Denis Thomas Portes contre le préfet des Hauts-de-Seine, Alexandre Brugère.",
+        "En cause : l’interdiction d’une conférence de son collègue à l’Assemblée nationale et militant antifasciste Raphaël Arnault."
+      ],
+      "publishedAt": "2026-12-04T18:00:03+00:00",
+      "updatedAt": "2026-12-04T18:00:03+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e7932c4047ed53aa008e9e35478099b4ad216d92dc0c20ff51aba342beace9c8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-dd07231f9582d02c3a",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
+      "bullets": [
+        "Anciens membres du GUD (groupe étudiant d’extrême droite violent dissous en 2024) et proches de Marine Le Pen, les deux néofascistes sont visés par des investigations qui concernent les campagnes électorales du Rassemblement national de 2022 (présidentielle et législatives) et de 2024 (législatives)."
+      ],
+      "publishedAt": "2026-12-04T17:08:12+00:00",
+      "updatedAt": "2026-12-04T17:08:12+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "4218e2ac74575374cbda73be5a0683198fd564765d5b0152fb7e6a5d98ca6abe",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-4bd6bc3e0d3d3aa894",
@@ -1057,133 +1126,29 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-2ea8ba91cd46bbeef9",
+      "id": "rss-989bb3b6c2fd80e3f1",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA",
+      "topic": "Justice",
+      "title": "Dans la police, des élections professionnelles sous haute tension",
       "bullets": [
-        "Gabriel Attal (Renaissance), Raphaël Glucksmann (Place publique), Marine Le Pen (Rassemblement national), Edouard Philippe (Horizons) et Bruno Retailleau (Les Républicains) se retrouvent à 14 h 30, pour un débat diffusé par BFM-TV."
+        "Les policiers votent entre les 3 et 10 décembre dans le cadre des élections dans la fonction publique.",
+        "Le scrutin se tient sur fond de concurrence syndicale rude, alors que le mouvement lycéen et social qui surmobilise les troupes depuis deux mois."
       ],
-      "publishedAt": "2026-12-04T11:41:13+00:00",
-      "updatedAt": "2026-12-04T11:41:13+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-04T08:00:02+00:00",
+      "updatedAt": "2026-12-04T08:00:02+00:00",
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-cinq-candidats-a-l-election-debattent-vendredi-sur-l-ia_6818228_823448.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/dans-la-police-des-elections-professionnelles-sous-haute-tension_6818198_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "63e732f1bd334146ce0569cde3a8e73aba42d3a0a26f08333d59f27980aa37d4",
+      "summaryInput": "4bb3824ca9f57bd302f332c51ff3d4ca2c6f10c03a0f23a170bcf5014ea8135d",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-0b2f444ddc3adf83bb",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Dans les sondages, le risque des « données synthétiques » générées par IA, ces réponses conçues pour imiter le monde réel",
-      "bullets": [
-        "Pour extrapoler des sondages existants ou créer de toutes pièces des répondants fictifs, l’IA s’installe dans le champ des études de marché.",
-        "Elle a été utilisée en 2024 par l’IFOP concernant le vote des enseignants aux élections européennes de 2024."
-      ],
-      "publishedAt": "2026-12-04T11:00:03+00:00",
-      "updatedAt": "2026-12-04T11:00:03+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/04/dans-les-sondages-le-risque-des-donnees-synthetiques-generees-par-ia_6818222_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d18bd14060273be0310608765668ec09c8d6c4e0e68e28edab8a44b5ca9a634a",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-eba19980e6a6b0dc7f",
-      "revision": 1,
-      "category": "france",
-      "topic": "Santé",
-      "title": "Travail de nuit, radiations, produits chimiques... Que dit la science sur le lien entre activité professionnelle et cancer du sein ?",
-      "bullets": [
-        "Au sujet du cancer du sein, plusieurs études menées depuis les années 2010 en France et ailleurs dans le monde ont tout de même permis de conclure que le travail de nuit augmente de façon significative le risque de développer un cancer du sein.",
-        "Travail de nuit intenseDans une synthèse publiée par l'INRS en septembre 2026 (Institut national de recherche et de sécurité), la docteure en neurosciences Laurence Weibel relève \"les discordances\" des études publiées depuis 2007 sur le lien entre travail de nuit et cancer du sein, \"liées à la grande variabilité des protocoles\"."
-      ],
-      "publishedAt": "2026-12-04T09:35:49+00:00",
-      "updatedAt": "2026-12-04T09:35:49+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/travail-de-nuit-radiations-produits-chimiques-que-dit-la-science-sur-le-lien-entre-activite-professionnelle-et-cancer-du-sein_8312847.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "09586adfe4fe1e0637d1c15bc62616c7914d7ee6afa1c69c11a243e6f4061667",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-c26a641a0e9aef61fd",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "La « négrophobie », ce racisme hérité de l’esclavage et des colonisations",
-      "bullets": [
-        "Après l’attentat de Trappes, le terme a refait surface dans le débat public.",
-        "Utilisé par les militants anticolonialistes de l’entre-deux-guerres, il est régulièrement brandi pour dénoncer les préjugés raciaux qui persistent dans la société."
-      ],
-      "publishedAt": "2026-12-04T09:00:05+00:00",
-      "updatedAt": "2026-12-04T09:00:05+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/04/la-negrophobie-ce-racisme-herite-de-l-esclavage-et-des-colonisations_6818203_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d3a7eb3eceef0a6942b3286a67a916389cb465c1f047f79499fe53694579e928",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-dcf8dc64602d3395f1",
-      "revision": 2,
-      "category": "france",
-      "topic": "Santé",
-      "title": "L'Assemblée nationale vote l'autorisation, dans certains cas, du DPI-A, un dépistage des anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
-      "bullets": [
-        "Les députés ont adopté, mercredi 2 décembre, une proposition de loi visant à autoriser, dans certains cas, des tests d'anomalies chromosomiques sur les embryons, avant leur implantation dans le cadre d'une procréation médicalement assistée (PMA), afin que les femmes ne subissent plus des fausses couches pouvant être évitées.",
-        "Le texte, transpartisan, a été adopté en première lecture par 121 voix contre 26, avec le soutien de députés de tous les groupes.",
-        "Le texte initial prévoyait aussi de l'ouvrir à toutes les femmes de plus de 35 ans, le risque d'anomalies chromosomiques augmentant avec l'âge."
-      ],
-      "publishedAt": "2026-12-03T08:11:47+00:00",
-      "updatedAt": "2026-12-03T08:11:47+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "f6506092119a871d230abf8eb69ca222242e276e21c15a9a2ad95e69a0263fa2",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
-      "context": null
     }
   ],
   "feedHealth": [
@@ -1197,7 +1162,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 10
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1209,7 +1174,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1221,19 +1186,19 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 14
+      "candidates": 17
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "Le Figaro",
@@ -1263,7 +1228,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 7
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
@@ -1287,13 +1252,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "BFM Bourse",
