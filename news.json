@@ -1,34 +1,65 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-04",
-  "preparedAt": "2026-12-04T01:07:19.246930+00:00",
+  "preparedAt": "2026-12-04T13:33:15.875954+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
     {
-      "id": "rss-ae3c6f0dd0911a523f",
+      "id": "rss-a2613f6b6f911e9695",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Présidentielle 2027 : ce que proposent les entrepreneurs de CroissancePlus pour « libérer » l’économie",
+      "title": "Cyberattaque au CHU de Bordeaux : une fuite de données d’identité et de santé concerne «près de quatre millions de personnes»",
       "bullets": [
-        "DÉCRYPTAGE - Le mouvement patronal plaide notamment pour une baisse de la fiscalité des entreprises de 20 milliards d’euros sur cinq ans, couplée à une baisse équivalente des aides publiques."
+        "Une cyberattaque constatée le 23 novembre par le Centre hospitalier universitaire de Bordeaux a conduit à une fuite de données d'identité et de santé qui concerne «près de quatre millions de personnes», a annoncé vendredi la direction du CHU.",
+        "L'expertise en cours de l'intrusion informatique «a revu à la hausse ses premières estimations», a précisé dans un communiqué la direction, qui avait fait état dans un premier temps d'une fuite de seulement 30 gigaoctets de données, dont «environ 2 Go» concernant des dossiers de patients."
       ],
-      "publishedAt": "2026-12-03T18:15:18+00:00",
-      "updatedAt": "2026-12-03T18:15:18+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-04T12:26:30+00:00",
+      "updatedAt": "2026-12-04T12:26:30+00:00",
+      "importance": 87,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-ce-que-proposent-les-entrepreneurs-de-croissanceplus-pour-liberer-l-economie-20261203",
-          "access": "extrait"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-au-chu-de-bordeaux-une-fuite-de-donnees-d-identite-et-de-sante-concerne-pres-de-quatre-millions-de-personnes-20261204",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "18c1a5c20887530d9fccddd3bb2ebcf4603f6e77eaf235e365df4c34d1fc1e92",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "f4a8292ece721648d998508296baceda063d6bc4093198b65f8746d3851451cf",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-c114d02d451357ed21",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "VIDEO. Au printemps 2024, un \"deal\" entre le ministre de l'Économie et des Finances Bruno Le Maire et Emmanuel Macron, au détriment de la dette publique",
+      "bullets": [
+        "L'autre reproche qui colle aussi à la peau de Bruno Le Maire, locataire de Bercy pendant sept ans (mai 2017-septembre 2024), c'est d'avoir caché pendant des mois l'aggravation du déficit public de la France.",
+        "Ainsi, cette note confidentielle de la Direction du Trésor en date du 16 février 2024, qui prévoit pour cette année-là un déficit public atteignant 5,7% du PIB.",
+        "avant de revenir le surlendemain annoncer, cette fois, de mauvaises nouvelles : 10 milliards d'euros d'économies seraient nécessaires."
+      ],
+      "publishedAt": "2026-12-04T10:02:04+00:00",
+      "updatedAt": "2026-12-04T10:02:04+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-au-printemps-2024-un-deal-entre-le-ministre-de-l-economie-et-des-finances-bruno-le-maire-et-emmanuel-macron-au-detriment-de-la-dette-publique_8311608.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "c5270364ad7e1b61c4f4b4e35a3407c3cb280e91d85f725d3764e7d8632b5509",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
     },
     {
       "id": "rss-960de8d407eb59cf3c",
@@ -41,8 +72,8 @@
         "La suppression de cette taxe représente pourtant une perte de plus de 18 milliards d'euros par an pour l’État.",
         "Selon lui, \"si Emmanuel Macron n'avait procédé à aucune baisse d'impôts, la dette publique aujourd'hui serait à 3 100 milliards d'euros au lieu d'être à plus de 3 400 milliards d'euros\"."
       ],
-      "publishedAt": "2026-12-03T18:00:59+00:00",
-      "updatedAt": "2026-12-03T18:00:59+00:00",
+      "publishedAt": "2026-12-04T07:53:22+00:00",
+      "updatedAt": "2026-12-04T07:53:22+00:00",
       "importance": 77,
       "sources": [
         {
@@ -55,58 +86,31 @@
       "provenance": "article-extract",
       "summaryInput": "af005dfd24f9d34535c90bd5b5f687f304c9ecdfa17f99f4f0225363b36e5e35",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
-      "id": "rss-23338623ba70c701e2",
+      "id": "rss-ae3c6f0dd0911a523f",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le maire du Porge déplore le désaccord parlementaire sur le texte visant à faciliter la reconstruction après les incendies de l'été",
+      "title": "Présidentielle 2027 : ce que proposent les entrepreneurs de CroissancePlus pour « libérer » l’économie",
       "bullets": [
-        "Martial Zaninetti, maire du Porge, commune de Gironde touchée par les incendies de l'été, décrit jeudi 3 décembre sur franceinfo \"une situation impossible pour l'ensemble de nos administrés\", après que les députés et les sénateurs ont échoué mercredi soir à s'accorder sur le projet de loi sur le logement.",
-        "Un volet de ce texte prévoit de lancer un troisième programme de rénovation urbaine et de faciliter la reconstruction des maisons détruites par les incendies de l'été en Gironde et dans les Landes."
+        "DÉCRYPTAGE - Le mouvement patronal plaide notamment pour une baisse de la fiscalité des entreprises de 20 milliards d’euros sur cinq ans, couplée à une baisse équivalente des aides publiques."
       ],
-      "publishedAt": "2026-12-03T12:12:18+00:00",
-      "updatedAt": "2026-12-03T12:12:18+00:00",
+      "publishedAt": "2026-12-03T18:15:18+00:00",
+      "updatedAt": "2026-12-03T18:15:18+00:00",
       "importance": 76,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/le-maire-du-porge-deplore-le-desaccord-parlementaire-sur-le-texte-visant-a-faciliter-la-reconstruction-apres-les-incendies-de-l-ete_8312619.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "f4675459060a93c104e26f682751051c187274820a79ce4f0cd50a9731c9f792",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-eb4ab2702cc520a537",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Présidentielle 2027 : Patrick Martin, président du Medef, salue la « philosophie » libérale de David Lisnard",
-      "bullets": [
-        "« La philosophie du programme de David Lisnard s’inscrit dans cette perspective de liberté », contrairement à « un certain nombre de programmes qui sont très étatistes, de plus en plus étatistes, et d’ailleurs anti-européens », a estimé jeudi le patron du Medef sur RTL."
-      ],
-      "publishedAt": "2026-12-03T09:06:44+00:00",
-      "updatedAt": "2026-12-03T09:06:44+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-patrick-martin-president-du-medef-salue-la-philosophie-liberale-de-david-lisnard_6817851_6205049.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-ce-que-proposent-les-entrepreneurs-de-croissanceplus-pour-liberer-l-economie-20261203",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "01a93cd3743513a9b5fd231491905ccd84d26ba21bcc030ebf7961fef825f444",
+      "summaryInput": "18c1a5c20887530d9fccddd3bb2ebcf4603f6e77eaf235e365df4c34d1fc1e92",
       "detailLevel": "preview"
     },
     {
@@ -122,7 +126,7 @@
       ],
       "publishedAt": "2026-12-03T19:41:16+00:00",
       "updatedAt": "2026-12-03T19:41:16+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -134,32 +138,64 @@
       "provenance": "article-extract",
       "summaryInput": "c7cc216975245d8e701c2726dbc89842b01ad723a73bf4f19b3a5cf7b8e558fb",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
-      "id": "rss-e0f650676eae41e51d",
+      "id": "rss-e69f2cdd5e41153bf1",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Toute la sécurité d’Internet est-elle en jeu ? Une alerte de la NSA sème un vent de panique chez les entreprises",
+      "title": "Budget 2027 : \"La réforme de l'abattement de 10 % est indispensable\", estime David Amiel à propos de la fiscalité des retraités",
       "bullets": [
-        "DÉCRYPTAGE - L’Agence nationale de sécurité américaine avertit que la cryptographie qui sécurise l’économie numérique est en danger avec l’avancée de l’intelligence artificielle."
+        "Dans la cour des Invalides, c'est le décret de 1989 qui s'applique.",
+        "On proposait dans le budget initial, sur 54 milliards d'euros d'efforts budgétaires en 2027, 5,5 milliards qui concerneraient les retraités.",
+        "Je considère que la réforme de l'abattement de 10 % est indispensable et il est vrai que si les retraites sont indexées à 100 % sur l'inflation, ça suppose la suppression de l'abattement de 10 %."
       ],
-      "publishedAt": "2026-12-03T16:52:57+00:00",
-      "updatedAt": "2026-12-03T16:52:57+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-04T09:15:52+00:00",
+      "updatedAt": "2026-12-04T09:15:52+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/toute-la-securite-d-internet-est-elle-en-jeu-une-alerte-de-la-nsa-seme-un-vent-de-panique-chez-les-entreprises-20261203",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a5ccad02067289814a7ebb268d9e2f44164f419aaaa8f5e16a6c3962a5993646",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "6ac4155c552387a39efb567432fbe871969dbd450054a0dbd0ecdda99082f033",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-c702e0e1abb2ab4e64",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "VIDEO. La dette est \"un mal français qui ne date pas des dix dernières années\" : Roland Lescure, ministre de l'Economie, dans les fauteuils rouges de \"Complément d'enquête\"",
+      "bullets": [
+        "Mais si votre dette augmente de 10 000 euros et que vous gagnez 20 000 euros de plus, ce n'est pas grave.",
+        "Donc on est sur le podium, certes, mais le président qui a le plus augmenté la dette publique en France, c'est François Mitterrand : 35%.",
+        "La dette publique – le quinquennat n'est pas terminé –, elle a augmenté d'à peu près 17 points de PIB."
+      ],
+      "publishedAt": "2026-12-04T09:02:47+00:00",
+      "updatedAt": "2026-12-04T09:02:47+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-dans-les-fauteuils-rouges-de-complement-d-enquete-roland-lescure-ministre-de-l-economie-et-des-finances_8313087.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "69475712bb4cb2625fa8b6012f623186a62fcc86d306ae26da08e02e1be321bf",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
     },
     {
       "id": "rss-22d58b1670a6d2a9ef",
@@ -174,7 +210,7 @@
       ],
       "publishedAt": "2026-12-03T19:22:58+00:00",
       "updatedAt": "2026-12-03T19:22:58+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -186,57 +222,88 @@
       "provenance": "article-extract",
       "summaryInput": "cf54bda50e730b6d86d75b4a2099cdaeb1bdc5367bae3282a57ac6039f0e5cdc",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
-      "id": "rss-5a881addce6632d34d",
+      "id": "rss-44dddfae16c35f8aee",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "«Je préfère me priver moi que de priver mes enfants» : ces foyers qui se démènent pour optimiser leur budget de Noël",
+      "title": "Des ultra-riches français échappent-ils à l'impôt sur le revenu ?",
       "bullets": [
-        "Selon un baromètre Cofidis, 62 % des Français craignent que le contexte actuel ne pèse sur l’organisation des fêtes de fin d’année, contre 48 % l’an dernier.",
-        "Une inquiétude qui pousse les familles à innover pour maîtriser leurs dépenses."
+        "Un patrimoine de 5,3 milliards d’euros, zéro impôt sur le revenu et...",
+        "Le coût des niches fiscales a-t-il doublé en 20 ans ?",
+        "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy"
       ],
-      "publishedAt": "2026-12-03T13:21:54+00:00",
-      "updatedAt": "2026-12-03T13:21:54+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-04T10:40:21+00:00",
+      "updatedAt": "2026-12-04T10:40:21+00:00",
+      "importance": 59,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conso/je-prefere-me-priver-moi-que-de-priver-mes-enfants-ces-foyers-qui-se-demenent-pour-optimiser-leur-budget-de-noel-20261203",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/impots/des-milliers-d-ultra-riches-francais-echappent-ils-a-l-impot-sur-le-revenu_8313870.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "371b155bd4957ba6ab4d7015f39db1f704872cae48f18bb71c8b77acededfdc4",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "897db8e04bc5116bd57d3948b3b3c791ea7da9eb6ae3ca6eecbb780b43c440b0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
     },
     {
-      "id": "rss-8afc055446a5f791cd",
+      "id": "rss-4b06ee8771aefabfc9",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "A Suzhou, l’essor des « One Person Company », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+      "title": "Maisons fissurées : trois habitations individuelles sur cinq sont exposées au retrait-gonflement des argiles en France",
       "bullets": [
-        "De plus en plus de municipalités chinoises misent sur l’IA générative et l’autoentrepreneuriat pour éloigner une jeunesse diplômée du spectre du chômage.",
-        "Comme à Suzhou, qui finance le bureau, le lit et les « tokens » de ceux optant pour ce statut précaire."
+        "Un coût de plus en plus importantAujourd'hui, 55 % du territoire français et trois maisons individuelles sur cinq sont concernés par ce phénomène, dont le coût ne cesse d'augmenter.",
+        "Sur les 30 dernières années, le RGA a coûté environ 14 milliards d'euros.",
+        "Sur les 30 prochaines années, ça pourrait coûter jusqu'à 43 milliards d'euros\", souligne Florence Lustman, présidente de France Assureurs."
       ],
-      "publishedAt": "2026-12-03T07:00:04+00:00",
-      "updatedAt": "2026-12-03T07:00:04+00:00",
-      "importance": 62,
+      "publishedAt": "2026-12-04T10:40:09+00:00",
+      "updatedAt": "2026-12-04T10:40:09+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/immobilier/maisons-fissurees-trois-habitations-individuelles-sur-cinq-sont-exposees-au-retrait-gonflement-des-argiles-en-france_8314068.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "2e8b70a6c5ab8884c5362d441a75a0f6c0e8888e203c80a88e0aa3f5b31a79e4",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-630cbefc75081c967d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "L’IA fait bondir le nombre de milliardaires : « Au-delà des objectifs financiers, certains veulent laisser une trace dans l’histoire »",
+      "bullets": [
+        "Pour la première fois, le cercle des milliardaires a dépassé les 3 000 personnes en 2026, d’après la banque suisse UBS.",
+        "Grâce à la tech et à la finance, les méga riches « self-made » représentent 70 % du club, excédant largement les héritiers, observe Isabelle Chaperon, chroniqueuse au service…"
+      ],
+      "publishedAt": "2026-12-04T10:00:01+00:00",
+      "updatedAt": "2026-12-04T10:00:01+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/04/l-ia-fait-bondir-le-nombre-de-milliardaires-au-dela-des-objectifs-financiers-certains-veulent-laisser-une-trace-dans-l-histoire_6818212_3234.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "e050fa719e329d8211bbf3f3cb50458c4d1b4932a176b663a29a1ef50d123076",
+      "summaryInput": "f0f31544c9a858cb214782b57f037aefc68d2daf732334bba846cf21572703b7",
       "detailLevel": "preview"
     },
     {
@@ -252,7 +319,7 @@
       ],
       "publishedAt": "2026-12-03T21:21:31+00:00",
       "updatedAt": "2026-12-03T21:21:31+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -264,112 +331,35 @@
       "provenance": "article-extract",
       "summaryInput": "d584e4d9a8f947039d87ace45efa13927eccfe1f91d2cc0889933bc4f2c0a150",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
-      "id": "rss-1bff7389b28b948319",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "ASML, Mistral, Airbus, BMW… Que vaut la grande alliance d’industriels pour développer l’IA en Europe ?",
-      "bullets": [
-        "ANALYSE - Une coalition de huit entreprises s’engage à travailler ensemble pour ramener le Vieux Continent au niveau des États-Unis et de la Chine en matière d’intelligence artificielle.",
-        "Un chantier colossal."
-      ],
-      "publishedAt": "2026-12-03T18:45:00+00:00",
-      "updatedAt": "2026-12-03T18:45:00+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/asml-mistral-airbus-bmw-que-vaut-la-grande-alliance-d-industriels-pour-developper-l-ia-en-europe-20261203",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "59adac60f9ef86981ca2579732b7c335ffcd1e21584f103dd46e74f32d4d5148",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-c7202e8bcb04b2250e",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Un vaisseau spatial européen pour 2036 : le projet à 9 milliards d’euros qui pourrait changer la donne",
-      "bullets": [
-        "DÉCRYPTAGE - Aujourd’hui, le Vieux Continent est dépendant des États-Unis. Mais un consensus a émergé lors du sommet spatial de Paris, en septembre dernier. Et les Européens sont désormais prêts à développer un projet."
-      ],
-      "publishedAt": "2026-12-03T18:10:00+00:00",
-      "updatedAt": "2026-12-03T18:10:00+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/economie/un-vaisseau-spatial-europeen-pour-2036-le-projet-a-9-milliards-d-euros-qui-pourrait-changer-la-donne-20261203",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "24c00f2acaaddf53561671e461706f12e996b6b95e7d6f0cf356dca911db850d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ac63ec75209547ae47",
+      "id": "rss-652ad99084f16e80fd",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "Trump qui démissionne, la France qui devient la nouvelle Silicon Valley et l'inflation qui tombe à zéro... les prévisions extravagantes de Saxo Banque pour 2027",
+      "title": "CAC 40 : En attendant l'emploi américain, le CAC 40 grappille du terrain",
       "bullets": [
-        "À l’approche des fêtes, la banque danoise publie en effet ses traditionnelles prévisions \"chocs\", également présentées comme des scénarios de type \"cygne noir\".",
-        "L’introduction en Bourse de Lamine Yamal, valorisée à 5 milliards de dollars L’introduction en Bourse de la star du football Lamine Yamal figure également parmi les scénarios \"chocs\" envisagés par Saxo Banque pour 2027.",
-        "La jeune vedette championne du monde 2026 monétiserait sa notoriété en lançant une nouvelle catégorie d’actifs permettant aux investisseurs d’acquérir directement des parts de marques personnelles tokenisées."
+        "Soitec perd 6%, STMicroelectronics abandonne 3,5% et Schneider Electric recule de 2,2%.",
+        ">> Accédez à nos analyses graphiques exclusives, et entrez dans la confidence du Portefeuille Trading Derichebourg en forte hausse Les investisseurs attendent surtout la parution, à 14h30, du rapport sur l'emploi américain.",
+        "Du côté des valeurs, Derichebourg s'adjuge 5,3% après avoir publié des résultats semestriels nettement au-dessus des attentes."
       ],
-      "publishedAt": "2026-12-01T08:31:22+00:00",
-      "updatedAt": "2026-12-01T08:31:22+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/actualites/marches-financiers/trump-qui-demissionne-la-france-qui-devient-la-nouvelle-silicon-valley-et-l-inflation-qui-tombe-a-zero-les-previsions-extravagantes-de-saxo-banque-pour-2027-1174665.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "f4cb7b0620fbe36541aef4f5439df43c584197a455eb9b791d2d2102b66a1355",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-10e8e0c436ea6ce31f",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "CAC 40 : Alors que la défense a grimpé à la Bourse de Paris, le CAC 40 gagne encore un peu de terrain",
-      "bullets": [
-        "Le rendement de l'obligation française à dix ans recule de 2 points de base (0,02 point de pourcentage) ce jeudi et de 37 points de base sur un mois.",
-        "Hors CAC 40, Nanobiotix a finalement reculé de 0,6%, après avoir gagné jusqu’à 7,8% dans les premiers échanges.",
-        "MaaT Pharma a abandonné 4,4% après avoir annoncé mettre un terme à l’un de ses essais cliniques de phase intermédiaire."
-      ],
-      "publishedAt": "2026-12-03T16:47:24+00:00",
-      "updatedAt": "2026-12-03T16:47:24+00:00",
+      "publishedAt": "2026-12-04T12:48:34+00:00",
+      "updatedAt": "2026-12-04T12:48:34+00:00",
       "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-la-defense-a-grimpe-a-la-bourse-de-paris-le-cac-40-gagne-encore-un-peu-de-terrain-1174946.html",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-l-emploi-americain-le-cac-40-grappille-du-terrain-1175010.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "article-extract",
-      "summaryInput": "333f7c97574f9c555409652d09dd58e4296208b33c5b2ea61ce0dfe65f850bdf",
+      "summaryInput": "aae4d5d4fbc7dec12e1a48d00c86bb5bb31056382b21263b3fe981f56d48f71d",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
@@ -385,7 +375,7 @@
       ],
       "publishedAt": "2026-12-01T17:54:57+00:00",
       "updatedAt": "2026-12-01T17:54:57+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -397,7 +387,7 @@
       "provenance": "article-extract",
       "summaryInput": "c416f4d6c34bad89e5eb86391beb621680e7cb53042e7d98f77384a51611a2da",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
@@ -413,7 +403,7 @@
       ],
       "publishedAt": "2026-12-03T11:06:10+00:00",
       "updatedAt": "2026-12-03T11:06:10+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -425,7 +415,7 @@
       "provenance": "article-extract",
       "summaryInput": "35ef4e282ca8338e8ac9277a2964bdfe8a2f5769ae438bc4ffbb1e40a94f02a4",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
@@ -441,7 +431,7 @@
       ],
       "publishedAt": "2026-12-03T10:36:57+00:00",
       "updatedAt": "2026-12-03T10:36:57+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -453,7 +443,7 @@
       "provenance": "article-extract",
       "summaryInput": "48b3c3970fdfc226762a45dd7308ad01473a1df65718d157529b63ea6cca4182",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
@@ -469,7 +459,7 @@
       ],
       "publishedAt": "2026-12-02T10:41:19+00:00",
       "updatedAt": "2026-12-02T10:41:19+00:00",
-      "importance": 56,
+      "importance": 55,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -481,58 +471,36 @@
       "provenance": "article-extract",
       "summaryInput": "683f1ac7371bf7c528e85d73dc163772ff8b09e26bc93f66f7def973ad07fdc4",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
-      "id": "rss-27b3dbd7d3afa5824a",
+      "id": "rss-9a4eaa7f77d08e11cf",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Au Ghana, une cyberattaque paralyse le système financier du pays",
+      "title": "Guerre en Ukraine : la Russie estime qu'une participation européenne aux pourparlers serait \"problématique\"",
       "bullets": [
-        "Depuis une semaine, applications bancaires et services de monnaie électronique sont perturbés au Ghana.",
-        "La banque centrale a fini par reconnaître une cyberattaque, qu’elle attribue à des « essaims d’agents d’intelligence artificielle »."
+        "L'ambassadeur du Royaume-Uni à Moscou, Nigel Casey, s'est rendu vendredi à une convocation du ministère russe des Affaires étrangères, et l'ambassadeur de France, Nicolas de Rivière, y est attendu dans la journée.",
+        "Paris a de son côté annoncé la convocation du chargé d'affaires russe en France.",
+        "\"Eu égard au contenu de cette conversation téléphonique, il est évidemment très problématique de parler de l'opportunité de la participation des Européens\" aux négociations sur l'Ukraine, a commenté le porte-parole Dmitri Peskov."
       ],
-      "publishedAt": "2026-12-03T13:34:10+00:00",
-      "updatedAt": "2026-12-03T13:34:10+00:00",
-      "importance": 89,
+      "publishedAt": "2026-12-04T13:01:59+00:00",
+      "updatedAt": "2026-12-04T13:01:59+00:00",
+      "importance": 97,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/03/au-ghana-une-cyberattaque-paralyse-le-systeme-financier-du-pays_6817884_3212.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-estime-qu-une-participation-europeenne-aux-pourparlers-serait-problematique-compte-tenu-du-pretendu-appel-entre-macron-et-burnham_8314365.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c306ed1a03bae53942195865372bdff5bb07d931d2d634416e74e2e0370d157c",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-e039aeb62ba46341a0",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Birmanie, la junte militaire continue de mener des frappes aériennes sans « se soucier des dommages infligés aux populations civiles »",
-      "bullets": [
-        "En dépit de sa condamnation par la Cour internationale de justice, qui reconnaît la responsabilité de l’Etat birman dans le génocide des Rohingya, le régime de Min Aung Hlaing poursuit sa campagne de bombardements sur les zones rebelles.",
-        "Du 26 au 28 novembre, près de 80 civils ont été tués…"
-      ],
-      "publishedAt": "2026-12-03T19:00:09+00:00",
-      "updatedAt": "2026-12-03T19:00:09+00:00",
-      "importance": 87,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/en-birmanie-la-junte-militaire-continue-de-mener-des-frappes-aeriennes-sans-se-soucier-des-dommages-infliges-aux-populations-civiles_6817940_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "8e049faaf12419c41f4809c676bc4cec2e238401bde8f42f12ecb458b3fbf667",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "ec433feda3192cac943c05353cbce64c5c8b5bafd520483b7ee1c01baf01c468",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
     },
     {
       "id": "rss-ac44f3cd8fd378de5b",
@@ -546,7 +514,7 @@
       ],
       "publishedAt": "2026-12-03T18:45:36+00:00",
       "updatedAt": "2026-12-03T18:45:36+00:00",
-      "importance": 87,
+      "importance": 86,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -570,7 +538,7 @@
       ],
       "publishedAt": "2026-12-03T22:14:12+00:00",
       "updatedAt": "2026-12-03T22:14:12+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -584,27 +552,52 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0c1205d47eeae2b8b8",
+      "id": "rss-b3b39ed856f4519fae",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Cyberattaques : le Royaume-Uni interdit aux écoles et aux hôpitaux de payer des rançons",
+      "title": "Les difficultés d’organiser un sommet entre Kim Jong-un et Donald Trump, signe du nouveau statut acquis par la Corée du Nord",
       "bullets": [
-        "L’annonce du gouvernement britannique s’inscrit dans un plan plus large de lutte contre la cybercriminalité, qui sera dévoilé plus tard en décembre."
+        "Le leader nord-coréen a désormais le luxe de pouvoir s’interroger sur les pouvoirs réels du président américain, après avoir consolidé la place de la Corée du Nord comme détentrice de l’arme nucléaire et renforcé significativement ses coopérations avec la Chine et la Russie."
       ],
-      "publishedAt": "2026-12-03T13:30:52+00:00",
-      "updatedAt": "2026-12-03T13:30:52+00:00",
-      "importance": 85,
+      "publishedAt": "2026-12-04T07:00:10+00:00",
+      "updatedAt": "2026-12-04T07:00:10+00:00",
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/cyberattaques-le-royaume-uni-interdit-aux-ecoles-et-aux-hopitaux-de-payer-des-rancons_6817883_3210.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/04/les-difficultes-d-organiser-un-sommet-entre-kim-jong-un-et-donald-trump-signe-du-nouveau-statut-acquis-par-la-coree-du-nord_6818192_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "6b486e27a70249db32fc89c4cb090d8964d940ca510f48d659af1ae31d7758e3",
+      "summaryInput": "fb31f890d6d98281f6b121f76bae9639489a76b7e1284ea92ddce0da3fa0bba3",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-a72d88ed6ad3b91038",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
+      "bullets": [
+        "A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la flotte fantôme russe doit avoir lieu, à Paris, vendredi 4 décembre.",
+        "L’Ukraine et ses soutiens veulent renforcer leur coordination contre les navires sous sanctions, notamment en matière de renseignement."
+      ],
+      "publishedAt": "2026-12-04T04:00:07+00:00",
+      "updatedAt": "2026-12-04T04:00:07+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "a0a85067e5831161a2f6ef73eb6518807ba69c81405ada5e03f343a887d1d716",
       "detailLevel": "preview"
     },
     {
@@ -618,7 +611,7 @@
       ],
       "publishedAt": "2026-12-03T21:50:19+00:00",
       "updatedAt": "2026-12-03T21:50:19+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -644,7 +637,7 @@
       ],
       "publishedAt": "2026-12-03T20:25:23+00:00",
       "updatedAt": "2026-12-03T20:25:23+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -656,7 +649,7 @@
       "provenance": "article-extract",
       "summaryInput": "c3e7a55eee03958c01089798f3d8e6def12a8d0afa7f25b0b1401824dfcfae86",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
@@ -671,7 +664,7 @@
       ],
       "publishedAt": "2026-12-03T17:38:49+00:00",
       "updatedAt": "2026-12-03T17:38:49+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -685,180 +678,173 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bf01a6e4d9ce7ba3e1",
+      "id": "rss-4993062c74becd11b1",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "REPORTAGE. \"Nous sommes épuisés\" : à Gaza, les habitants placent leurs espoirs dans l'arrivée d'une force multinationale",
+      "title": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
       "bullets": [
-        "En début de semaine, nous vous révélions le plan du Conseil de la paix pour installer la base de la force multinationale à Gaza et les locaux de ses institutions en zone occupée, au sud de l’enclave.",
-        "On demande à Dieu que cette force multinationale puisse entrer à Gaza.",
-        "Nous sommes épuisés, il faut que ça change, que Dieu nous aide\", implore-t-elle."
+        "La candidate du Rassemblement national prône en cas de victoire une sortie du commandement militaire intégré de l’Alliance atlantique, alors que son rival de La France insoumise se fixe toujours pour objectif une sortie « par étapes » de l’OTAN."
       ],
-      "publishedAt": "2026-12-03T17:14:00+00:00",
-      "updatedAt": "2026-12-03T17:14:00+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/gaza/reportage-nous-sommes-epuises-a-gaza-les-habitants-placent-leurs-espoirs-dans-l-arrivee-d-une-force-multinationale_8313033.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "35e7c6e219f62ab5e7408a7d6f0d51c71000230f67cb8026bc0add6544ddde6c",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-8430c2b666779ba781",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : une campagne de mobilisation pour sauver les milliers de civils ukrainiens détenus par la Russie",
-      "bullets": [
-        "Des organisations ukrainiennes et françaises réunies mercredi, à Paris, ont appelé à créer une coalition internationale pour faire libérer les Ukrainiens des territoires occupés incarcérés illégalement par Moscou."
-      ],
-      "publishedAt": "2026-12-03T17:00:29+00:00",
-      "updatedAt": "2026-12-03T17:00:29+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-une-campagne-de-mobilisation-pour-sauver-les-milliers-de-civils-ukrainiens-detenus-par-la-russie_6817924_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "00b6573c3107b2c56564f564d4485f7d9e542bbaa9fa1b531b111a59aa8bda28",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-26c3e1ef76411216d0",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La Russie multiplie les frappes sur Kiev et frappe le centre historique de la capitale",
-      "bullets": [
-        "Un centre commercial de Kiev (Ukraine) a été visé jeudi 3 décembre par un drone russe.",
-        "Mercredi 2 décembre un drone a explosé dans le centre historique de la ville.",
-        "L'ambassadeur de Moscou à Berlin est convoquéDix personnes sont mortes à Kiev mercredi 2 décembre."
-      ],
-      "publishedAt": "2026-12-03T12:53:31+00:00",
-      "updatedAt": "2026-12-03T12:53:31+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-multiplie-les-frappes-sur-kiev-et-frappe-le-centre-historique-de-la-capitale_8312655.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "eec7b31548b87b374d58b65b3296d9762d6519e1eb1b8d9617e37ce9ad205488",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-ef98630fedc0944587",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
-      "bullets": [
-        "Au moment où son candidat pour Matignon, Jordan Bardella, s’enferre dans le déni de ses anciens écrits antisémites, la candidate du Rassemblement national promet, en cas de victoire, de « dénoncer » la reconnaissance de la Palestine et de couper les aides françaises à Kiev."
-      ],
-      "publishedAt": "2026-12-03T18:30:06+00:00",
-      "updatedAt": "2026-12-03T18:30:06+00:00",
+      "publishedAt": "2026-12-04T09:00:05+00:00",
+      "updatedAt": "2026-12-04T09:00:05+00:00",
       "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "a5eefa391df4e88c25d784d08406de21f5178990cd7baa43745f2e8d2a3b81c2",
+      "summaryInput": "347432f3d0fb6f19540f96785580eace0f7a8586f255f04b4e2540859c2f8a33",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0e723cf21e47322945",
+      "id": "rss-036ebb5226b5f679f6",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Grenade capitale européenne de la culture 2031 : «La flamme de Federico García Lorca s’est réveillée et nous sommes déjà en pleine action»",
+      "bullets": [
+        "ENTRETIEN - C’est «la belle andalouse» qui vient de remporter les suffrages de la Commission européenne pour le titre qui consacre et promeut son dynamisme culturel.",
+        "Le Figaro Hors-Série avait rencontré Marifrán Carazo, maire de Grenade, quelques jours avant la sélection."
+      ],
+      "publishedAt": "2026-12-03T14:56:16+00:00",
+      "updatedAt": "2026-12-03T14:56:16+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/grenade-capitale-europeenne-de-la-culture-2031-la-flamme-de-federico-garcia-lorca-s-est-reveillee-et-nous-sommes-deja-en-pleine-action-20261203",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "73a8165af2ba12f822d166fb2ecfb14ca08f06498111e9a2dcc39cca3219b111",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c7ebc91b782800271f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Droit de vote à 16 ans : ces pays européens qui ont déjà mis en œuvre le projet de LFI",
+      "bullets": [
+        "Le débat sur un éventuel abaissement de la majorité électorale resurgit en France à l’occasion du mouvement de contestation de la jeunesse et de la campagne présidentielle."
+      ],
+      "publishedAt": "2026-12-03T14:14:07+00:00",
+      "updatedAt": "2026-12-03T14:14:07+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/ces-pays-europeens-qui-ont-deja-instaure-le-droit-de-vote-a-16-ans-que-lfi-reclame-aujourd-hui-en-france-20261203",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f998c84b1f1dfe272a06ed0e1c545715af8f092c3e226fdeb9b69279c2daa10d",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-bfdceefa3523f5d4af",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "«Les Iraniens se sont adaptés aux attaques d’Israël et des États-Unis» : Téhéran et le détroit d’Ormuz menacés par une reprise des combats",
+      "bullets": [
+        "DÉCRYPTAGE - Benyamin Netanyahou voulait convaincre le président américain de se joindre à un troisième « round » de la guerre en Iran."
+      ],
+      "publishedAt": "2026-12-02T20:30:00+00:00",
+      "updatedAt": "2026-12-02T20:30:00+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/les-iraniens-se-sont-adaptes-aux-attaques-d-israel-et-des-etats-unis-teheran-et-le-detroit-d-ormuz-menaces-par-une-reprise-des-combats-20261202",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "2bc18db2cbc3e792983640e1b6165602e39c013981f2cead8c599ce951b4f4b5",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-08844017d731ad29f5",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Deux enquêtes ouvertes concernant Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
+      "title": "L’hommage du gouvernement aux victimes de l’attentat raciste de Trappes, aux Invalides : « Aimer la France oblige à regarder en face le racisme qui tue »",
       "bullets": [
-        "La première enquête a été ouverte par le parquet de Valenciennes après un signalement dénonçant des faits de « détournement de fonds publics », et l’autre fait suite à un signalement pour « faux et usage de faux ».",
-        "Le député du Nord dénonce une « opération politique » et…"
+        "Sébastien Lecornu a présidé la cérémonie d’hommage à Pengo Bossio Wangi, jeune homme de 26 ans tué le 23 octobre par un homme qui a revendiqué une attaque raciste, ainsi qu’aux sept personnes blessées.",
+        "La présence du RN a fait polémique."
       ],
-      "publishedAt": "2026-12-03T23:38:20+00:00",
-      "updatedAt": "2026-12-03T23:38:20+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-04T12:45:18+00:00",
+      "updatedAt": "2026-12-04T12:45:18+00:00",
+      "importance": 93,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/04/deux-enquetes-ouvertes-concernant-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_6817969_823448.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/aux-invalides-l-hommage-du-gouvernement-aux-victimes-de-l-attentat-raciste-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue_6818236_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "39ef3efcaee2f2bf09b46acd13f9f169b6ced29e976f6119d09e3ece30437e50",
+      "summaryInput": "7ec45f469dd4f7465efda5268a9096c2e3a254b64d0c464f72c3adee818d2d1f",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bb1de987294ce5e9e8",
+      "id": "rss-26c2960ed3d06323ab",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "« L’audiovisuel public ne cantonne personne à une case, à un genre, à un exercice imposé »",
+      "title": "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 millions de patients exposées",
       "bullets": [
-        "Le bilan du service public de l’audiovisuel en faveur de l’inclusion et de la représentation des personnes en situation de handicap est fidèle à la promesse républicaine, font valoir, dans une tribune au « Monde », Jérémie Boroy, président du Conseil national consultatif des personnes handicapées, et Delphine Ernotte Cunci…"
+        "D’après le site spécialisé FrenchBreaches, les auteurs de la cyberattaque revendiquent l’extraction de près de quatre millions de fiches d’identité de patients, de plus de 71 millions de prescriptions médicales, de près de 22 millions d’enregistrements de séjours hospitaliers et de centaines de millions de résultats d’analyses médicales."
       ],
-      "publishedAt": "2026-12-03T16:00:30+00:00",
-      "updatedAt": "2026-12-03T16:00:30+00:00",
-      "importance": 59,
+      "publishedAt": "2026-12-04T13:21:23+00:00",
+      "updatedAt": "2026-12-04T13:21:23+00:00",
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/03/l-audiovisuel-public-ne-cantonne-personne-a-une-case-a-un-genre-a-un-exercice-impose_6817910_3232.html",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/04/le-chu-de-bordeaux-vise-par-une-cyberattaque-les-donnees-personnes-de-4-millions-de-patients-divulguees_6818243_4408996.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "7fce74611d05bf6a6ccdc0076132f5037c867aba294894c59307e42c2a572c87",
+      "summaryInput": "f5be4a54838f7bc75ee974ff8a5ba773159ae516a7bd9825d93fc651660dd649",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-eab34a4d82137c49f7",
+      "id": "rss-8ed341546d41a7a837",
       "revision": 1,
       "category": "france",
       "topic": "Éducation",
-      "title": "« Le gouvernement disposait depuis un an d’un diagnostic et de propositions concrètes sur les difficultés des lycéens »",
+      "title": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
       "bullets": [
-        "Le rapport de la convention citoyenne sur les temps de l’enfant n’a jamais reçu de suites de la part de l’Elysée ou de Matignon, alimentant le scepticisme quant à la portée des démarches participatives, déplorent les sociologues Barbara Fouquet-Chauprade et Sandrine Rui, dans une tribune au « Monde »."
+        "Afin de tenter d’apaiser la mobilisation, le gouvernement avait déjà annoncé fin octobre la création de 20 000 places dans l’enseignement supérieur, le remplacement de Parcoursup et des créations de postes dans le second degré."
       ],
-      "publishedAt": "2026-12-01T18:00:11+00:00",
-      "updatedAt": "2026-12-01T18:00:11+00:00",
-      "importance": 69,
+      "publishedAt": "2026-12-04T09:22:45+00:00",
+      "updatedAt": "2026-12-04T09:22:45+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/01/le-gouvernement-disposait-depuis-un-an-d-un-diagnostic-et-de-propositions-concretes-sur-les-difficultes-des-lyceens_6817270_3232.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "416057f29897e2816024054db265c2d5b97015dda0b998c4f593b0f8b4967654",
+      "summaryInput": "5e545850d0c4be4fc92bec4fe491421116b25a571af300b192d31e0e0525f666",
       "detailLevel": "preview"
     },
     {
@@ -874,7 +860,7 @@
       ],
       "publishedAt": "2026-12-03T05:46:20+00:00",
       "updatedAt": "2026-12-03T05:46:20+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -886,108 +872,84 @@
       "provenance": "article-extract",
       "summaryInput": "73b511e906edbffbe0ce5e50b2beda3613bf03daa0117f4e1864228dfa70538a",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
-      "id": "rss-798d965d032fef80c9",
-      "revision": 1,
+      "id": "rss-0e723cf21e47322945",
+      "revision": 2,
       "category": "france",
       "topic": "Justice",
-      "title": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
+      "title": "Deux enquêtes ouvertes concernant Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
       "bullets": [
-        "Une quarantaine de députés du bloc central, de la droite et du groupe indépendant LIOT ont saisi la justice, estimant que les propos de Mme Panot pourraient relever d’une tentative d’influencer un vote par la « menace », un délit prévu par le code électoral."
+        "La première enquête a été ouverte par le parquet de Valenciennes après un signalement dénonçant des faits de « détournement de fonds publics », et la seconde fait suite à un signalement pour « faux et usage de faux ».",
+        "Le député du Nord, dénonçant une « opération politique »…"
       ],
-      "publishedAt": "2026-12-03T20:04:30+00:00",
-      "updatedAt": "2026-12-03T20:04:30+00:00",
-      "importance": 73,
+      "publishedAt": "2026-12-03T23:38:20+00:00",
+      "updatedAt": "2026-12-03T23:38:20+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/04/deux-enquetes-ouvertes-concernant-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_6817969_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "5221b99679b1eef587a93b748fd2d9407135c804419a6dfa0e8895fe9701f7c0",
+      "summaryInput": "636cded9ebc2af44199f1902e08b06173618a3eecf24933b6c4adf1d4fae0ab7",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0e79266ae4f064fa18",
+      "id": "rss-c3241bfffd182b068d",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Attentat de Trappes : des avocats de victimes et de leurs proches demandent aux élus RN de ne pas se rendre à l'hommage national prévu vendredi",
+      "title": "Hommage aux victimes de l’attentat de Trappes : “Il a été assassiné parce qu’il était noir” déclare la mère de Pengo Bossio Wangi",
       "bullets": [
-        "Le Rassemblement national, invité par Matignon, sera bien représenté vendredi 4 décembre à l'hommage national aux victimes de l'attentat de Trappes et de La Verrière (Yvelines), malgré la polémique, a confirmé jeudi la sénatrice Edwige Diaz.\"Le Premier ministre nous invite à un hommage national.",
-        "Certains d'entre eux ont par ailleurs indiqué que leurs clients ne se rendraient pas à l'hommage.",
-        "Le 23 octobre, à Trappes et La Verrière, Pengo Bossio Wangi, jeune espoir des arts martiaux mixtes (MMA), a été tué et sept autres personnes ont été blessées."
+        "“Il a été assassiné parce qu’il était noir”, a déclaré Valérie Brouziza, la mère de Pengo Bossio Wangi, tué lors de l’attaque, dans son discours lors de l’hommage national rendu aux victimes de l’attentat de Trappes aux Invalides, vendredi 4 décembre.",
+        "L'état de Ramatou \"s'améliore\", mais la petite fille de 11 ans gravement blessée par balles dans l'attentat raciste dans les Yvelines ne sera pas présente à l'hommage national",
+        "Six autochtones guyanais rentrent chez eux, 134 ans après leur mort"
       ],
-      "publishedAt": "2026-12-03T18:30:37+00:00",
-      "updatedAt": "2026-12-03T18:30:37+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-04T10:44:34+00:00",
+      "updatedAt": "2026-12-04T10:44:34+00:00",
+      "importance": 87,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-des-avocats-de-victimes-et-de-leurs-proches-demandent-aux-elus-rn-de-ne-pas-se-rendre-a-l-hommage-national-prevu-vendredi_8312883.html",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/hommage-aux-victimes-de-l-attentat-de-trappes-il-a-ete-assassine-parce-qu-il-etait-noir-declare-la-mere-de-pengo-bossio-wangi_8314125.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "article-extract",
-      "summaryInput": "79189ffed3a3348d92564860b0aca28879e7f3d43c05619ba67f4a0f5a9d05d6",
+      "summaryInput": "c50621d295cf646dc51931a8663115983d0f0cd2458f0273412ef82e11b0f48a",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
-      "id": "rss-203e51f3e8f20bfaeb",
+      "id": "rss-87398d368ed55042d4",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Les films à l’affiche : « Fatherland », « Un peu avant minuit », « Les Horizons disparus », « 27 ans et demi »…",
+      "title": "Le tableau « Boulevard vu d’en haut » de Caillebotte, trésor national, exposé au Musée d’Orsay",
       "bullets": [
-        "Chaque mercredi dans La Matinale, les rédacteurs cinéma du « Monde » livrent leurs critiques des œuvres à voir en salle.",
-        "Aujourd’hui, notamment, le retour ambigu et douloureux du Prix Nobel de littérature Thomas Mann et de sa fille dans l’Allemagne de l’après-guerre."
+        "Ce tableau a été acquis grâce au mécénat de la Société générale, car « cette œuvre fait écho » à l’histoire de la banque, qui a établi son siège en 1912 dans cet immeuble, a affirmé Slawomir Krupa, le directeur général du groupe bancaire."
       ],
-      "publishedAt": "2026-12-02T03:45:08+00:00",
-      "updatedAt": "2026-12-02T03:45:08+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-03T21:06:02+00:00",
+      "updatedAt": "2026-12-03T21:06:02+00:00",
+      "importance": 58,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/cinema/article/2026/12/02/les-films-a-l-affiche-fatherland-un-peu-avant-minuit-les-horizons-disparus-27-ans-et-demi_6817474_3476.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "8dd81d0fc6906304f6937046656fb19088304d84dfdc47c003b2894c08e151c4",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-e3f52d49efa403f3b4",
-      "revision": 1,
-      "category": "france",
-      "topic": "Environnement",
-      "title": "Les Ecologistes obtiennent quatre succès à l’Assemblée nationale sur le cancer du sein, les réparations liées à l’esclavage, le pouvoir d’achat et l’indemnisation des dégâts de la sécheresse",
-      "bullets": [
-        "Les députés écologistes ont en revanche retirer deux de leur proposition à l’occasion de leur niche parlementaire en raison du risque d’obstruction, l’un visant à créer un congé climatique, et l’autre destiné à taxer plus lourdement les grands héritages."
-      ],
-      "publishedAt": "2026-12-03T19:57:13+00:00",
-      "updatedAt": "2026-12-03T19:57:13+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/03/les-ecologistes-obtiennent-quatre-succes-a-l-assemblee-nationale-sur-le-cancer-du-sein-les-reparations-liees-a-l-esclavage-le-pouvoir-d-achat-et-l-indemnisation-des-degats-de-la-secheresse_6817895_823449.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4c3c7f43b28de91eeb1db76f176b37579c5ce5db934aebf77c48dfbccf64c4f8",
+      "summaryInput": "0ba0028f4bc133678a292f4b3a1f59f1e8bab70e36920d8e88b5eaaf6a4c3800",
       "detailLevel": "preview"
     },
     {
@@ -1015,6 +977,135 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-7100dfbf6864032070",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "La présence du RN à l'hommage national aux victimes de l'attentat raciste de Trappes suscite la polémique",
+      "bullets": [
+        "Le portrait de Pengo Bossio Wangi est entré dans la cour d'honneur des Invalides sur un air de gospel qu'il appréciait, vendredi 4 décembre.",
+        "\"Ils n'ont pas voulu respecter la demande des victimes qui ont expressément et collectivement demandé hier que le RN s'abstienne d'être présent\", a déploré Ali Rabeh.\"Garder la mémoire\"À Trappes, où l'attentat a eu lieu le 23 octobre dernier, les habitants espèrent que cette cérémonie marquera un tournant.",
+        "Après l'hommage officiel rendu vendredi matin, une marche contre le racisme doit s'élancer à 14 heures, place de la République, à Paris."
+      ],
+      "publishedAt": "2026-12-04T13:09:29+00:00",
+      "updatedAt": "2026-12-04T13:09:29+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/la-presence-du-rn-a-l-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-suscite-la-polemique_8314431.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "380f0e9794905b7be5eb9b72b75428d14120654664f99548ca1f381791d1fe78",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-41fcec2f7e83a6ec00",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "Présence du RN à l'hommage aux victimes de l'attentat raciste de Trappes : \"La décence aurait été de ne pas les inviter\", estime Grégory Abelli, directeur général de SOS Racisme",
+      "bullets": [
+        "Je pense qu'il aurait été digne et décent, finalement, de les écouter.",
+        "Pour autant, la décence et la morale auraient dû leur permettre de ne pas venir aujourd'hui.",
+        "Je pense qu'on ne peut pas vouloir venir à un hommage national contre le racisme et, tout au long de l'année, pointer du doigt les personnes noires, les personnes arabes, les personnes musulmanes, les personnes immigrées ou étrangères, perçues comme telles."
+      ],
+      "publishedAt": "2026-12-04T09:51:23+00:00",
+      "updatedAt": "2026-12-04T09:51:23+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/presence-du-rn-a-l-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-la-decence-aurait-ete-de-ne-pas-les-inviter-estime-gregory-abelli-directeur-general-de-sos-racisme_8313972.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "article-extract",
+      "summaryInput": "160b945e00637b5489eff218a82f9247468859a54c6d7a2231d677ffa8388027",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-4bd6bc3e0d3d3aa894",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Enseignement supérieur privé : « Quand l’argent public finance à ce point une activité commerciale, l’Etat doit savoir qui répond en cas de défaillance »",
+      "bullets": [
+        "La régulation du secteur, souhaitée dans le projet de loi qui doit être examiné par l’Assemblée nationale mi-décembre, doit reposer sur le groupe financier qui détient les établissements, estime Julien Jacqmin, professeur associé en économie, dans une tribune au « Monde »."
+      ],
+      "publishedAt": "2026-12-04T13:00:15+00:00",
+      "updatedAt": "2026-12-04T13:00:15+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/04/enseignement-superieur-prive-quand-l-argent-public-finance-a-ce-point-une-activite-commerciale-l-etat-doit-savoir-qui-repond-en-cas-de-defaillance_6818241_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "3a49aabcbf85302eacb854e4089fffb77d34c51d15bf2478585109d2a3eb5cd1",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-2ea8ba91cd46bbeef9",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA",
+      "bullets": [
+        "Gabriel Attal (Renaissance), Raphaël Glucksmann (Place publique), Marine Le Pen (Rassemblement national), Edouard Philippe (Horizons) et Bruno Retailleau (Les Républicains) se retrouvent à 14 h 30, pour un débat diffusé par BFM-TV."
+      ],
+      "publishedAt": "2026-12-04T11:41:13+00:00",
+      "updatedAt": "2026-12-04T11:41:13+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-cinq-candidats-a-l-election-debattent-vendredi-sur-l-ia_6818228_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "63e732f1bd334146ce0569cde3a8e73aba42d3a0a26f08333d59f27980aa37d4",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-0b2f444ddc3adf83bb",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Dans les sondages, le risque des « données synthétiques » générées par IA, ces réponses conçues pour imiter le monde réel",
+      "bullets": [
+        "Pour extrapoler des sondages existants ou créer de toutes pièces des répondants fictifs, l’IA s’installe dans le champ des études de marché.",
+        "Elle a été utilisée en 2024 par l’IFOP concernant le vote des enseignants aux élections européennes de 2024."
+      ],
+      "publishedAt": "2026-12-04T11:00:03+00:00",
+      "updatedAt": "2026-12-04T11:00:03+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/04/dans-les-sondages-le-risque-des-donnees-synthetiques-generees-par-ia_6818222_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d18bd14060273be0310608765668ec09c8d6c4e0e68e28edab8a44b5ca9a634a",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-eba19980e6a6b0dc7f",
       "revision": 1,
       "category": "france",
@@ -1024,8 +1115,8 @@
         "Au sujet du cancer du sein, plusieurs études menées depuis les années 2010 en France et ailleurs dans le monde ont tout de même permis de conclure que le travail de nuit augmente de façon significative le risque de développer un cancer du sein.",
         "Travail de nuit intenseDans une synthèse publiée par l'INRS en septembre 2026 (Institut national de recherche et de sécurité), la docteure en neurosciences Laurence Weibel relève \"les discordances\" des études publiées depuis 2007 sur le lien entre travail de nuit et cancer du sein, \"liées à la grande variabilité des protocoles\"."
       ],
-      "publishedAt": "2026-12-03T17:32:45+00:00",
-      "updatedAt": "2026-12-03T17:32:45+00:00",
+      "publishedAt": "2026-12-04T09:35:49+00:00",
+      "updatedAt": "2026-12-04T09:35:49+00:00",
       "importance": 77,
       "sources": [
         {
@@ -1038,32 +1129,32 @@
       "provenance": "article-extract",
       "summaryInput": "09586adfe4fe1e0637d1c15bc62616c7914d7ee6afa1c69c11a243e6f4061667",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
     },
     {
-      "id": "rss-d31c70b42687bcf61c",
+      "id": "rss-c26a641a0e9aef61fd",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Cancer du sein : l’Assemblée unanime pour faciliter sa reconnaissance comme maladie professionnelle",
+      "topic": "Société",
+      "title": "La « négrophobie », ce racisme hérité de l’esclavage et des colonisations",
       "bullets": [
-        "Le ministre du travail Jean-Pierre Farandou a soutenu cette démarche, sans s’engager sur les « cent vingt jours » réclamés par Mme Simonnet pour publier un décret.",
-        "Le gouvernement dit attendre une expertise de l’Agence nationale de sécurité sanitaire (Anses), dont les conclusions, initialement demandées pour 2025, ont été reportées…"
+        "Après l’attentat de Trappes, le terme a refait surface dans le débat public.",
+        "Utilisé par les militants anticolonialistes de l’entre-deux-guerres, il est régulièrement brandi pour dénoncer les préjugés raciaux qui persistent dans la société."
       ],
-      "publishedAt": "2026-12-03T17:15:21+00:00",
-      "updatedAt": "2026-12-03T17:15:21+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-04T09:00:05+00:00",
+      "updatedAt": "2026-12-04T09:00:05+00:00",
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/video/2026/12/03/cancer-du-sein-l-assemblee-unanime-pour-faciliter-sa-reconnaissance-comme-maladie-professionnelle_6817927_3224.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/04/la-negrophobie-ce-racisme-herite-de-l-esclavage-et-des-colonisations_6818203_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-04",
       "provenance": "rss-excerpt",
-      "summaryInput": "f86c11d9b0a47e6d74c0511dcdcb1413d9c8581f816a0baae6b25e15145dd165",
+      "summaryInput": "d3a7eb3eceef0a6942b3286a67a916389cb465c1f047f79499fe53694579e928",
       "detailLevel": "preview"
     },
     {
@@ -1079,7 +1170,7 @@
       ],
       "publishedAt": "2026-12-03T08:11:47+00:00",
       "updatedAt": "2026-12-03T08:11:47+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1091,108 +1182,8 @@
       "provenance": "article-extract",
       "summaryInput": "f6506092119a871d230abf8eb69ca222242e276e21c15a9a2ad95e69a0263fa2",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
+      "enrichedAt": "2026-12-04T13:33:15.875954+00:00",
       "context": null
-    },
-    {
-      "id": "rss-f91e883b54c427ca77",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Rémy Heitz, procureur général : « Sans garantie d’indépendance et d’impartialité des magistrats, il ne peut y avoir de confiance dans la justice »",
-      "bullets": [
-        "Le procureur général près la Cour de cassation estime, dans une tribune au « Monde », qu’une « règle d’or démocratique », à savoir la réforme constitutionnelle du statut des magistrats du parquet, est nécessaire pour consolider l’Etat de droit."
-      ],
-      "publishedAt": "2026-12-03T05:00:31+00:00",
-      "updatedAt": "2026-12-03T05:00:31+00:00",
-      "importance": 72,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/03/remy-heitz-procureur-general-sans-garantie-d-independance-et-d-impartialite-des-magistrats-il-ne-peut-y-avoir-de-confiance-dans-la-justice_6817821_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b41e649e0465bcf54769ca1bb3aa77ac34faacb59c15b9f0029dc3710cb0fdf0",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-a65730f3d6b85774cb",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Repenser la place et le rôle du baccalauréat, un enjeu pour l’élection présidentielle de 2027",
-      "bullets": [
-        "L’ambition de faire du lycée une introduction à l’enseignement supérieur s’est heurtée à un investissement insuffisant sur l’orientation des élèves et à d’incessants ajustements de la réforme du bac."
-      ],
-      "publishedAt": "2026-12-01T09:00:08+00:00",
-      "updatedAt": "2026-12-01T09:00:08+00:00",
-      "importance": 68,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/01/repenser-la-place-et-le-role-du-baccalaureat-un-enjeu-pour-l-election-presidentielle-de-2027_6817165_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "24dd727a7555ef51b7023e38544b65a4c3e6b351ee53707dfd9ee3371604134b",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-910b38bf973c7c493e",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Pau : le directeur de l’Immaculée-Conception obtient l’annulation de sa suspension en appel",
-      "bullets": [
-        "En septembre 2024, la rectrice de l’académie de Bordeaux l’avait suspendu pour trois ans à la suite d’une inspection.",
-        "Ce qui est confirmé, dans un jugement au fond, par le même tribunal en juin 2025.",
-        "Fin février 2024, Libération publie un article accusant le directeur d’endoctrinement et d’avoir organisé la venue de l’évêque dans l’établissement catholique."
-      ],
-      "publishedAt": "2026-12-03T17:07:55+00:00",
-      "updatedAt": "2026-12-03T17:07:55+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/pau-le-directeur-de-l-immaculee-conception-obtient-l-annulation-de-sa-suspension-en-appel-20261203",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "article-extract",
-      "summaryInput": "2557ef4284392735e2b7f437fc2120626e99bd452c5b38212637fb00ed67a91d",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-04T01:07:19.246930+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-9ecb9dd6f68cb890f3",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Hommage aux victimes de l’attentat de Trappes : « La présence de responsables du RN constitue pour nous une épreuve supplémentaire et une atteinte à la dignité de notre mémoire »",
-      "bullets": [
-        "A la veille de la cérémonie d’hommage national prévue vendredi 4 décembre à Paris, des victimes, leurs familles et leurs avocats ont rédigé un texte que le « Monde » publie en exclusivité."
-      ],
-      "publishedAt": "2026-12-03T15:02:42+00:00",
-      "updatedAt": "2026-12-03T15:02:42+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/03/hommage-aux-victimes-de-l-attentat-de-trappes-la-presence-de-responsables-du-rassemblement-national-constitue-pour-nous-une-epreuve-supplementaire-et-une-atteinte-a-la-dignite-de-notre-memoire_6817894_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-04",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b8d7494baa51fa5737444a34a7abc95b71d7b95de1dac958db17066ae7eb7250",
-      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1206,7 +1197,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 8
+      "candidates": 10
     },
     {
       "publisher": "Franceinfo",
@@ -1218,7 +1209,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Franceinfo",
@@ -1230,13 +1221,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 14
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 17
     },
     {
       "publisher": "Le Figaro",
@@ -1254,7 +1245,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "publisher": "Le Figaro",
@@ -1266,7 +1257,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/culture/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
@@ -1278,7 +1269,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 13
     },
     {
       "publisher": "Le Monde",
@@ -1296,13 +1287,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 18
     },
     {
       "publisher": "BFM Bourse",
