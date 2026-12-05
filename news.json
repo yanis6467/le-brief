@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-05",
-  "preparedAt": "2026-12-05T13:22:49.063033+00:00",
+  "preparedAt": "2026-12-05T21:54:24.477366+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -17,7 +17,7 @@
       ],
       "publishedAt": "2026-12-04T14:13:21+00:00",
       "updatedAt": "2026-12-04T14:13:21+00:00",
-      "importance": 88,
+      "importance": 87,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -43,7 +43,7 @@
       ],
       "publishedAt": "2026-12-04T18:13:15+00:00",
       "updatedAt": "2026-12-04T18:13:15+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -69,7 +69,7 @@
       ],
       "publishedAt": "2026-12-04T17:42:04+00:00",
       "updatedAt": "2026-12-04T17:42:04+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -94,7 +94,7 @@
       ],
       "publishedAt": "2026-12-04T17:40:54+00:00",
       "updatedAt": "2026-12-04T17:40:54+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -108,62 +108,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b003c95261e69e194e",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Il y a quelque chose qui ne va pas\" : des matelas chinois vendus à des prix imbattables font polémique",
-      "bullets": [
-        "Des matelas à des prix défiant toute concurrence : 111 euros, 79 euros et même 69 euros.",
-        "Un matelas à ressorts ensachés à 400 euros sur le marché français, vendu dans de grandes enseignes plutôt discount, c'est 300, 400 euros, et il y a 400 ressorts, 500 ressorts.",
-        "Entre 2022 et 2026, les importations de matelas chinois ont progressé de 194%."
-      ],
-      "publishedAt": "2026-12-04T14:53:00+00:00",
-      "updatedAt": "2026-12-04T14:53:00+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/il-y-a-quelque-chose-qui-ne-va-pas-des-matelas-chinois-vendus-a-des-prix-imbattables-font-polemique_8314890.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "6815691380123610806c0520f9bdd82d3c240e5bdef5cced157143d22a008cc6",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-c114d02d451357ed21",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "VIDEO. Au printemps 2024, un \"deal\" entre le ministre de l'Économie et des Finances Bruno Le Maire et Emmanuel Macron, au détriment de la dette publique",
-      "bullets": [
-        "L'autre reproche qui colle aussi à la peau de Bruno Le Maire, locataire de Bercy pendant sept ans (mai 2017-septembre 2024), c'est d'avoir caché pendant des mois l'aggravation du déficit public de la France.",
-        "Ainsi, cette note confidentielle de la Direction du Trésor en date du 16 février 2024, qui prévoit pour cette année-là un déficit public atteignant 5,7% du PIB.",
-        "avant de revenir le surlendemain annoncer, cette fois, de mauvaises nouvelles : 10 milliards d'euros d'économies seraient nécessaires."
-      ],
-      "publishedAt": "2026-12-04T10:02:04+00:00",
-      "updatedAt": "2026-12-04T10:02:04+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-au-printemps-2024-un-deal-entre-le-ministre-de-l-economie-et-des-finances-bruno-le-maire-et-emmanuel-macron-au-detriment-de-la-dette-publique_8311608.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "c5270364ad7e1b61c4f4b4e35a3407c3cb280e91d85f725d3764e7d8632b5509",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T03:39:12.728906+00:00",
-      "context": null
-    },
-    {
       "id": "rss-b89c14b6f731f2d1dd",
       "revision": 1,
       "category": "eco",
@@ -174,7 +118,7 @@
       ],
       "publishedAt": "2026-12-04T18:30:06+00:00",
       "updatedAt": "2026-12-04T18:30:06+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -188,6 +132,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-2dd607111c67a9d8c7",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
+      "bullets": [
+        "Dans un livre-enquête saisissant, la grande reporter à « L’Express » met au jour la guerre larvée à laquelle se livrent les cinq enfants de Bernard Arnault pour prendre sa succession à la tête du géant du luxe LVMH."
+      ],
+      "publishedAt": "2026-12-05T18:00:11+00:00",
+      "updatedAt": "2026-12-05T18:00:11+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "rss-excerpt",
+      "summaryInput": "3df5e46335b0bfda9affd8284f1b1180ee52bad40029ff8d3b728ad60a727630",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-52f8c8146e8602e3b6",
       "revision": 1,
       "category": "eco",
@@ -198,7 +166,7 @@
       ],
       "publishedAt": "2026-12-04T18:45:00+00:00",
       "updatedAt": "2026-12-04T18:45:00+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -212,31 +180,87 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-bb67e0b10bde0f763e",
+      "id": "rss-5f4546e3d76a6c14d4",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Cybersécurité : le gouvernement précise les contours du plan de 200 millions d’euros annoncé en avril",
+      "title": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
       "bullets": [
-        "Ce vendredi 4 décembre, le ministère de l'Économie a précisé les contours d’un investissement de 200 millions d’euros dans la cybersécurité annoncé en avril.",
-        "Ces efforts prévoient notamment 130 millions pour le déploiement de solutions de cybersécurité s’appuyant sur l’intelligence artificielle.",
-        "Inscrite dans le cadre du plan d’investissement France 2030, cette enveloppe prévoit également 70 millions d’euros pour soutenir la filière française."
+        "Dans un film de 2 minutes 30, Intermarché reprend les mêmes ingrédients.",
+        "Et là, on a dû en vendre plus de 200 en quatre jours\", raconte Perrine Vignon, directrice de l'Intermarché de Provins.",
+        "Parce qu'en fait, quand on aime une marque, on accepte de payer 5%, 10 %, 15 % plus cher que quand la marque est neutre\", assure Georges Lewi, expert en publicité chez Valomarques."
       ],
-      "publishedAt": "2026-12-04T13:51:54+00:00",
-      "updatedAt": "2026-12-04T13:51:54+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-05T19:56:36+00:00",
+      "updatedAt": "2026-12-05T19:56:36+00:00",
+      "importance": 59,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cybersecurite-le-gouvernement-precise-les-contours-du-plan-de-200-millions-d-euros-annonce-en-avril-20261204",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/le-mal-aime-2-le-loup-d-intermarche-fait-son-retour-dans-une-nouvelle-publicite-de-noel_8316516.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-05",
       "provenance": "article-extract",
-      "summaryInput": "5549a657eda2fdeadf6d36ca772edf7d7d70658784700c2ecea015bc47d6e091",
+      "summaryInput": "e08dec3360c6a5247682a7731b7376bfc7bc49306311cea4899cc9528418b42f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
+      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-47fe01eec4e2818425",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
+      "bullets": [
+        "Cette grève bloque en conséquence le trafic des grands navires.",
+        "Notre mouvement est reconduit de 72 heures, soit jusqu'à mardi 7 heures, et ce dans tous les ports de France.",
+        "Nous en sommes à notre quatrième jour de grève\", a annoncé samedi 5 décembre à l'AFP Frank Baez, délégué syndical CGT chez Boluda à Marseille.\"Ça ne nous fait pas plaisir d'être en grève, on sait que cela a un impact négatif sur beaucoup d'entreprises."
+      ],
+      "publishedAt": "2026-12-05T17:57:44+00:00",
+      "updatedAt": "2026-12-05T17:57:44+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "article-extract",
+      "summaryInput": "02899e97737e0ea260df1df66a8aec507156b2b7903dc042b578aef75f7ccfac",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-a48ddea45c452e249a",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes",
+      "bullets": [
+        "Le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50% en 2027 par rapport à 2025, une mesure de rétorsion à la guerre russe en Ukraine, a annoncé samedi le chef de la diplomatie française Jean-Noël Barrot.",
+        "Expulsions de deux touristes Le ministère français des Affaires étrangères n'a pas communiqué le nombre exact de visas accordés en 2025 aux touristes russes.",
+        "En France, l'annonce cette semaine de l'interpellation et l'expulsion de deux touristes russes après le survol des Invalides par un drone ont ravivé ces inquiétudes."
+      ],
+      "publishedAt": "2026-12-05T14:25:22+00:00",
+      "updatedAt": "2026-12-05T14:25:22+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "article-extract",
+      "summaryInput": "1938793a510aaa7e8b3ffcc4adb70615dcbcf71d5b40288a95670ce967ff7f04",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
       "context": null
     },
     {
@@ -251,7 +275,7 @@
       ],
       "publishedAt": "2026-12-04T19:30:00+00:00",
       "updatedAt": "2026-12-04T19:30:00+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -275,7 +299,7 @@
       ],
       "publishedAt": "2026-12-04T17:51:29+00:00",
       "updatedAt": "2026-12-04T17:51:29+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -287,34 +311,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "ce8fb7d278b77d22942e0bf261debbd6a72fac067b36010d30de6d687ba44131",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7ec93d1ad6be0f4729",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"On avait 100 tonnes par semaine, aujourd'hui, on en a zéro\" : l'aéroport de Vatry, dans la Marne, va cesser son activité de fret, mise à mal par la taxe sur les petits colis",
-      "bullets": [
-        "Au total, 90% des marchandises traitées sur place provenaient du commerce en ligne.",
-        "Les autres salariés devraient être tous réengagés par le département.",
-        "Même sentiment pour Michaël Bernier, responsable mécanique depuis 21 ans : \"Ça fait beaucoup de mal pour une petite taxe."
-      ],
-      "publishedAt": "2026-12-04T15:06:48+00:00",
-      "updatedAt": "2026-12-04T15:06:48+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-de-vatry-dans-la-marne-va-cesser-son-activite-de-fret-mise-a-mal-par-la-taxe-sur-les-petits-colis_8314905.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "69633f6346fd96676c6b80404f63dd0f652a36d05c670e2bd061f089d023b6d2",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
-      "context": null
     },
     {
       "id": "rss-69c7c71debda33bd3a",
@@ -329,7 +325,7 @@
       ],
       "publishedAt": "2026-12-04T16:47:24+00:00",
       "updatedAt": "2026-12-04T16:47:24+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -369,7 +365,7 @@
       "provenance": "article-extract",
       "summaryInput": "35ef4e282ca8338e8ac9277a2964bdfe8a2f5769ae438bc4ffbb1e40a94f02a4",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T03:39:12.728906+00:00",
+      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
       "context": null
     },
     {
@@ -397,7 +393,7 @@
       "provenance": "article-extract",
       "summaryInput": "48b3c3970fdfc226762a45dd7308ad01473a1df65718d157529b63ea6cca4182",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T03:39:12.728906+00:00",
+      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
       "context": null
     },
     {
@@ -412,7 +408,7 @@
       ],
       "publishedAt": "2026-12-05T05:00:21+00:00",
       "updatedAt": "2026-12-05T05:00:21+00:00",
-      "importance": 97,
+      "importance": 96,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -423,6 +419,31 @@
       "verifiedAt": "2026-12-05",
       "provenance": "rss-excerpt",
       "summaryInput": "f15fbe1beda6d7038381cc4753cf881b72cba8b8b6e549b0198776734a950425",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-aab046f54b5e75476a",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
+      "bullets": [
+        "Le gouvernement a annoncé, samedi, la mort de cinq civils pakistanais et de trois ressortissants étrangers à la suite de l’attaque qui a visé un site du géant canadien Barrick Mining Corporation, dans l’ouest du pays.",
+        "Le premier ministre a présenté ses condoléances à l’Australie et à l’Afrique du Sud."
+      ],
+      "publishedAt": "2026-12-05T13:00:07+00:00",
+      "updatedAt": "2026-12-05T13:00:07+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "rss-excerpt",
+      "summaryInput": "fa7cfe89a17268f8d5ca8d131cd0496a8b200f42ca9de67ac899c02d417a6f3a",
       "detailLevel": "preview"
     },
     {
@@ -437,7 +458,7 @@
       ],
       "publishedAt": "2026-12-05T08:05:22+00:00",
       "updatedAt": "2026-12-05T08:05:22+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -451,34 +472,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-c3a310d4f491a38b6e",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-      "bullets": [
-        "Les échanges ont été publiés dans des dizaines de médias à travers le monde.",
-        "Selon les médias pros russes, dans l'échange, Emmanuel Macron émettrait notamment le souhait de voir la guerre en Ukraine se prolonger jusqu'en 2029, le temps que l'Europe se réarme.\"Manipulations\", \"manœuvres grossières\", répondent conjointement la France et les Britanniques, qui nient l'authenticité de l'échange.",
-        "\"Si la Russie est la première à utiliser des armes nucléaires contre la Grande-Bretagne, la France et l'Allemagne, il n'y aura pas de frappe de représailles\", a déclaré Dmitri Medvedev."
-      ],
-      "publishedAt": "2026-12-04T20:29:46+00:00",
-      "updatedAt": "2026-12-04T20:29:46+00:00",
-      "importance": 84,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "a1fd859de1c73c0210f8838066039fa0af90611815430fa8e3f190c4736b70c2",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
-      "context": null
-    },
-    {
       "id": "rss-ac44f3cd8fd378de5b",
       "revision": 1,
       "category": "world",
@@ -490,7 +483,7 @@
       ],
       "publishedAt": "2026-12-03T18:45:36+00:00",
       "updatedAt": "2026-12-03T18:45:36+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -528,32 +521,29 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-8867fa0f35a9a96dfb",
+      "id": "rss-0a337ef45b9654b33f",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne",
+      "title": "« Ce sera toujours mieux qu’ici » : à Cuba, le prix exorbitant de la résistance aux sanctions de Donald Trump",
       "bullets": [
-        "Les événements climatiques de l'été 2026 ont créé des pertes économiques de près de 112 milliards d'euros en Europe rien que pour l'année 2026, selon une étude publiée dans la revue scientifique Nature, consultée par franceinfo samedi 5 décembre.",
-        "Selon eux, l'été 2026 aura un coût sur le plus long terme.",
-        "Les 112 milliards d'euros sur 2026 représentent 0,66% de la valeur ajoutée brute (GVA) totale de l'Union européenne."
+        "RÉCIT - Le régime castriste ne cède pas face aux pressions économiques américaines, mais le pays se délite petit à petit, entre misère et exode.",
+        "Même si la crainte d’une invasion se dissipe, plus de 2,5 millions de Cubains ont fui ces cinq dernières années."
       ],
-      "publishedAt": "2026-12-05T05:00:06+00:00",
-      "updatedAt": "2026-12-05T05:00:06+00:00",
-      "importance": 81,
+      "publishedAt": "2026-12-05T20:00:00+00:00",
+      "updatedAt": "2026-12-05T20:00:00+00:00",
+      "importance": 79,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html",
-          "access": "public"
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/ce-sera-toujours-mieux-qu-ici-a-cuba-le-prix-exorbitant-de-la-resistance-aux-sanctions-de-donald-trump-20261205",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "8a2ac7a20309ec37f3ae2d94cba5204e7ce26187914bf470f25753359cb33b54",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "93393846fb587eb6ab900bee5dc5de81b8fb493a3657e01aa382b4fad36b791e",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-be028261b121d8f236",
@@ -581,62 +571,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0263ef8cc241464a78",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie",
-      "bullets": [
-        "Une mesure prise \"pour la sécurité de toute l'Europe\".",
-        "Le ministre des Affaires étrangères de l'Estonie a confirmé sur X, lundi 30 novembre, que le pays fermait l'ensemble de ses postes-frontières avec la Russie pour au moins six mois – à l'exception du passage de marchandises –, comme annoncé quinze jours plus tôt.",
-        "Dans un rapport publié en novembre, l'Institut international d'études stratégiques relevait ainsi que les actes de sabotage attribués au Kremlin ont augmenté de 16% en Europe, entre septembre 2025 et septembre 2026."
-      ],
-      "publishedAt": "2026-12-05T05:59:32+00:00",
-      "updatedAt": "2026-12-05T05:59:32+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "7e8b5322ae3fb7d762bebd64e98606ceb2391d0557cce5da9e3c919add33317c",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-8708c153e7b32502e6",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Kim Jong-un : une escapade chinoise en grande pompe",
-      "bullets": [
-        "Kim Jong-Un tout sourire faisant du shopping en Chine, une séquence qui clôt 3 jours de visite d’État, avec “d’importants accords commerciaux”, selon Kim Jung-un.",
-        "Un accueil en grande pompe qui permet au dictateur de la Corée du nord de renforcer sa relation avec Xi Jinping et d’affirmer son statut de leader reçu comme les autres grands dirigeants V.",
-        "\"Pour moi, la critique, c'est 20% de ce que j'ai vécu\", confie Edgar Grospiron, trois mois après son départ du Cojop Alpes 2030"
-      ],
-      "publishedAt": "2026-12-04T20:00:02+00:00",
-      "updatedAt": "2026-12-04T20:00:02+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-une-escapade-chinoise-en-grande-pompe_8315316.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "2448247d2c3fd05a1aa317558b1890c79c90c4f763f20dce04f37857d0eb6beb",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
-      "context": null
-    },
-    {
       "id": "rss-6c23d9395de3cfa7f2",
       "revision": 1,
       "category": "world",
@@ -647,7 +581,7 @@
       ],
       "publishedAt": "2026-12-04T17:40:02+00:00",
       "updatedAt": "2026-12-04T17:40:02+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -661,82 +595,128 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-8a64a480ae386c634a",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Russie, la stratégie de l'escalade",
-      "bullets": [
-        "\"Pour moi, la critique, c'est 20% de ce que j'ai vécu\", confie Edgar Grospiron, trois mois après son départ du Cojop Alpes 2030",
-        "L'UE affirme que les attaques russes \"systématiques\" contre des civils ukrainiens pourraient constituer des \"crimes de guerre\"",
-        "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne"
-      ],
-      "publishedAt": "2026-12-04T17:00:02+00:00",
-      "updatedAt": "2026-12-04T17:00:02+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-la-strategie-de-l-escalade_8314272.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "b5ec82d84337a83ee926b27da90bdb6b624640f08ce79e150ce25ecef7889a00",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-feac015d4a7fe244af",
+      "id": "rss-839f346cb9eb68aab6",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+      "title": "Les manœuvres de Poutine pour discréditer les Européens",
       "bullets": [
-        "L'ambassadeur de France à Moscou, convoqué par la diplomatie russe, vendredi 4 décembre, a estimé qu'il était \"temps que les Européens participent\" aux pourparlers visant à mettre fin à la guerre en Ukraine, dont il a dénoncé le coût humain \"astronomique\".",
-        "\"Si l'on regarde cette crise, aucun de (ses) différents paramètres ne peut se régler sans la participation des Européens\", a déclaré Nicolas de Rivière à des journalistes, en sortant de sa convocation au ministère des Affaires étrangères russe ."
+        "La « fuite » d’une prétendue conversation entre le président français et le premier ministre britannique, Andy Burnham, dans laquelle ils auraient notamment souhaité que la Russie « perde la Crimée et Kaliningrad », est soupçonnée par les Européens d’avoir été montée par Moscou pour les écarter des négociations sur…"
       ],
-      "publishedAt": "2026-12-04T19:46:57+00:00",
-      "updatedAt": "2026-12-04T19:46:57+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-04T17:49:21+00:00",
+      "updatedAt": "2026-12-04T17:49:21+00:00",
+      "importance": 75,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "article-extract",
-      "summaryInput": "e750a90e50d93440cbcfbf7a79a9b95ff0275af4b00fd01c790884568c353c56",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T13:22:49.063033+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-76e752564ab2778e26",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Budget 2027 : le RN prêt à laisser passer le projet de Sébastien Lecornu",
-      "bullets": [
-        "Après avoir examiné la voie des ordonnances, le premier ministre privilégie l’article 49.3 de la Constitution pour faire adopter le projet de loi de finances. Le Rassemblement national se dit prêt à ne pas le censurer. Mais le gouvernement doit encore dévoiler les nouvelles mesures d’économie qu’il compte intégrer au…"
-      ],
-      "publishedAt": "2026-12-05T09:00:12+00:00",
-      "updatedAt": "2026-12-05T09:00:12+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/les-manoeuvres-de-poutine-pour-discrediter-les-europeens-20261204",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-05",
       "provenance": "rss-excerpt",
-      "summaryInput": "76f065c1e5d8091d6a0b9da1a7dd50c84b26887e5ee741f46934e4cf3a471c93",
+      "summaryInput": "82e2b799b8c1cdce6a38f46627702222594d7b340d3680e6ca93347691b3a0ca",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ad5409a958036f34db",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "« Nous ne voulons pas que la guerre se propage à la Baltique » : le président finlandais Alexander Stubb raconte son récent échange avec Vladimir Poutine",
+      "bullets": [
+        "ENTRETIEN EXCLUSIF - Le dirigeant finlandais, qui s’est entretenu le 27 octobre dernier avec Vladimir Poutine, refuse d’engager des discussions sur l’architecture de sécurité européenne tant que la guerre en Ukraine se prolongera."
+      ],
+      "publishedAt": "2026-12-03T21:50:19+00:00",
+      "updatedAt": "2026-12-03T21:50:19+00:00",
+      "importance": 75,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/nous-ne-voulons-pas-que-la-guerre-se-propage-a-la-baltique-le-president-finlandais-alexander-stubb-raconte-son-recent-echange-avec-vladimir-poutine-20261203",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "rss-excerpt",
+      "summaryInput": "9fd59ea519316cee904492e8253599758a79d37f705c14d7e02d0344d67d9c17",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-42f0bb34f220b520a3",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "« La coopération scientifique et la compréhension mutuelle entre la France et l’Allemagne ne sont pas des suppléments d’âme »",
+      "bullets": [
+        "A l’heure où l’Europe fait face à des défis majeurs, les réductions budgétaires qui touchent la coopération scientifique entre Paris et Berlin sont inquiétantes, alertent, dans une tribune au « Monde », des responsables d’université ainsi que des acteurs de la recherche et de l’enseignement supérieur franco-allemands."
+      ],
+      "publishedAt": "2026-12-05T14:30:06+00:00",
+      "updatedAt": "2026-12-05T14:30:06+00:00",
+      "importance": 73,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "rss-excerpt",
+      "summaryInput": "7e444bf279418848dc69b3eb815bd519aae52e68160042fc2f7c737cdb2935ea",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-b6dc8b45bc8c7712a2",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Une frappe russe près d'un sapin de Noël",
+      "bullets": [
+        "À Zaporijia, un drone russe a frappé des civils réunis près d’un sapin de Noël, faisant cinq blessés, dont deux enfants.",
+        "Volodymyr Zelensky dénonce une attaque délibérée contre la population.",
+        "En Ukraine, une frappe russe près d'un sapin de Noël fait cinq blessés à Zaporijjia"
+      ],
+      "publishedAt": "2026-12-05T21:25:38+00:00",
+      "updatedAt": "2026-12-05T21:25:38+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-pres-d-un-sapin-de-noel_8316579.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "article-extract",
+      "summaryInput": "2d6bbb70ad0c8ec5adb7c2ed735f56d0310034439c7575486a006715a50714e1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-fa4a091bafec6dfef4",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Marion Maréchal, artisane de la rencontre entre Marine Le Pen et Giorgia Meloni, cherche sa place dans la campagne présidentielle",
+      "bullets": [
+        "La députée européenne est tenue à l’écart par les cadres du RN.",
+        "Mais la nièce de la candidate entend se faire une place dans un futur pouvoir d’extrême droite."
+      ],
+      "publishedAt": "2026-12-05T14:00:02+00:00",
+      "updatedAt": "2026-12-05T14:00:02+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/05/marion-marechal-artisane-de-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-cherche-sa-place-dans-la-campagne-presidentielle_6818564_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "rss-excerpt",
+      "summaryInput": "b6d155ac5f483686c066abb45d86c58f227f749ccf261e47b05d2d2db501cb66",
       "detailLevel": "preview"
     },
     {
@@ -751,7 +731,7 @@
       ],
       "publishedAt": "2026-12-04T20:30:03+00:00",
       "updatedAt": "2026-12-04T20:30:03+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -800,7 +780,7 @@
       ],
       "publishedAt": "2026-12-04T09:35:49+00:00",
       "updatedAt": "2026-12-04T09:35:49+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -812,7 +792,7 @@
       "provenance": "article-extract",
       "summaryInput": "09586adfe4fe1e0637d1c15bc62616c7914d7ee6afa1c69c11a243e6f4061667",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T03:39:12.728906+00:00",
+      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
       "context": null
     },
     {
@@ -841,31 +821,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-7100dfbf6864032070",
+      "id": "rss-0150b45fb493951073",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "La présence du RN à l'hommage national aux victimes de l'attentat raciste de Trappes suscite la polémique",
+      "title": "VIDEO. \"Affaires sensibles\". \"Ma Dalton\" ou \"Mamie Trésor\" ? Autour de Marie-Thérèse Garcia, la plus vieille détenue de France, deux clans déchirés par une guerre familiale",
       "bullets": [
-        "Le portrait de Pengo Bossio Wangi est entré dans la cour d'honneur des Invalides sur un air de gospel qu'il appréciait, vendredi 4 décembre.",
-        "\"Ils n'ont pas voulu respecter la demande des victimes qui ont expressément et collectivement demandé hier que le RN s'abstienne d'être présent\", a déploré Ali Rabeh.\"Garder la mémoire\"À Trappes, où l'attentat a eu lieu le 23 octobre dernier, les habitants espèrent que cette cérémonie marquera un tournant.",
-        "Après l'hommage officiel rendu vendredi matin, une marche contre le racisme doit s'élancer à 14 heures, place de la République, à Paris."
+        "La victime, Corinne Di Dio, 37 ans, était mère d'un petit garçon de dix ans.",
+        "Je pense qu'elle est surtout coupable d'avoir traîné dans le milieu du grand banditisme.\"Jessica Vigliano, petite-fille de Marie-Thérèse GarciaLe 3 juillet 2026, quand le verdict tombe, c'est un autre coup dur pour les soutiens de Marie-Thérèse Garcia.",
+        "Au terme de six heures de délibération, l'octogénaire est reconnue coupable du meurtre de Corinne Di Dio et condamnée à 25 ans de réclusion criminelle."
       ],
-      "publishedAt": "2026-12-04T13:09:29+00:00",
-      "updatedAt": "2026-12-04T13:09:29+00:00",
-      "importance": 83,
+      "publishedAt": "2026-12-05T10:23:33+00:00",
+      "updatedAt": "2026-12-05T10:23:33+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/la-presence-du-rn-a-l-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-suscite-la-polemique_8314431.html",
+          "url": "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-affaires-sensibles-ma-dalton-ou-mamie-tresor-autour-de-marie-therese-garcia-la-plus-vieille-detenue-de-france-deux-clans-dechires-par-une-guerre-familiale_8314926.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-05",
       "provenance": "article-extract",
-      "summaryInput": "380f0e9794905b7be5eb9b72b75428d14120654664f99548ca1f381791d1fe78",
+      "summaryInput": "08c1ea37b9a25b1d85f1ec517a64cb193a78a25476230e205ac9821fdc127ba1",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T03:39:12.728906+00:00",
+      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
       "context": null
     },
     {
@@ -879,7 +859,7 @@
       ],
       "publishedAt": "2026-12-05T09:30:06+00:00",
       "updatedAt": "2026-12-05T09:30:06+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -928,7 +908,7 @@
       ],
       "publishedAt": "2026-12-04T16:43:00+00:00",
       "updatedAt": "2026-12-04T16:43:00+00:00",
-      "importance": 86,
+      "importance": 85,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -942,17 +922,41 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-3e90026dde7df282a1",
+      "id": "rss-76e752564ab2778e26",
       "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Budget 2027 : le RN prêt à laisser passer le projet de Sébastien Lecornu",
+      "bullets": [
+        "Après avoir examiné la voie des ordonnances, le premier ministre privilégie l’article 49.3 de la Constitution pour faire adopter le projet de loi de finances. Le Rassemblement national se dit prêt à ne pas le censurer. Mais le gouvernement doit encore dévoiler les nouvelles mesures d’économie qu’il compte intégrer au…"
+      ],
+      "publishedAt": "2026-12-05T09:00:12+00:00",
+      "updatedAt": "2026-12-05T09:00:12+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "provenance": "rss-excerpt",
+      "summaryInput": "76f065c1e5d8091d6a0b9da1a7dd50c84b26887e5ee741f46934e4cf3a471c93",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3e90026dde7df282a1",
+      "revision": 2,
       "category": "france",
       "topic": "Politique",
       "title": "Présidentielle 2027 : Jordan Bardella aux Antilles, entre opération de communication et contestation populaire",
       "bullets": [
-        "Le président du Rassemblement national, en campagne pour Marine Le Pen en Guadeloupe et Martinique, a essuyé, malgré un programme tenu longtemps tenu secret, plusieurs mouvements contestataires, sans jamais rencontrer spontanément la population."
+        "Le président du Rassemblement national, en campagne pour Marine Le Pen en Guadeloupe et Martinique, a essuyé, malgré un programme longtemps tenu secret, plusieurs mouvements contestataires, sans jamais rencontrer spontanément la population."
       ],
       "publishedAt": "2026-12-05T08:43:51+00:00",
       "updatedAt": "2026-12-05T08:43:51+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -962,7 +966,7 @@
       ],
       "verifiedAt": "2026-12-05",
       "provenance": "rss-excerpt",
-      "summaryInput": "dea1db4bebbb3894954d03347c0783e89e76529e14c11ec7415e68d6e67c4365",
+      "summaryInput": "06b47878dff241f257f39d5a0c15660d7ced228c7f24da3c88bf6c87e45b8733",
       "detailLevel": "preview"
     },
     {
@@ -977,7 +981,7 @@
       ],
       "publishedAt": "2026-12-04T18:00:03+00:00",
       "updatedAt": "2026-12-04T18:00:03+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1001,7 +1005,7 @@
       ],
       "publishedAt": "2026-12-04T17:08:12+00:00",
       "updatedAt": "2026-12-04T17:08:12+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1015,28 +1019,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-dd886a37f673d4475f",
+      "id": "rss-a1da10559b9ac965a2",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?",
+      "topic": "France",
+      "title": "Terrorisme : 15 ans après Mohammed Merah, le djihadisme demeure la menace principale",
       "bullets": [
-        "Revendication phare du mouvement lycéen, l’abaissement de l’âge du droit de vote de 18 à 16 ans divise les représentants politiques.",
-        "Sur le plan juridique, sa mise en œuvre s’annonce complexe, d’autant plus avant le scrutin de 2027."
+        "À 5 mois de l’élection présidentielle, l’antiterrorisme est aussi en alerte sur la montée en puissance de l’ultradroite et l’émergence depuis deux ans de nouvelles formes de terreur, comme les Incels.",
+        "Sans oublier les velléités insurrectionnelles de l’ultragauche."
       ],
-      "publishedAt": "2026-12-05T05:08:54+00:00",
-      "updatedAt": "2026-12-05T05:08:54+00:00",
+      "publishedAt": "2026-12-05T18:11:01+00:00",
+      "updatedAt": "2026-12-05T18:11:01+00:00",
       "importance": 73,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/terrorisme-15-ans-apres-mohammed-merah-le-djihadisme-demeure-la-menace-principale-20261205",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-05",
       "provenance": "rss-excerpt",
-      "summaryInput": "659fd097c09dcc7f18d21fa2fbf00fe7dc6bebfde37019665b957dc9d6974855",
+      "summaryInput": "29a7851c9258eb2de6ab81607d38f05edffcbc42344f2015c2340d2cf7ec0c27",
       "detailLevel": "preview"
     },
     {
@@ -1050,7 +1054,7 @@
       ],
       "publishedAt": "2026-12-04T09:22:45+00:00",
       "updatedAt": "2026-12-04T09:22:45+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1075,7 +1079,7 @@
       ],
       "publishedAt": "2026-12-04T08:00:02+00:00",
       "updatedAt": "2026-12-04T08:00:02+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1086,31 +1090,6 @@
       "verifiedAt": "2026-12-05",
       "provenance": "rss-excerpt",
       "summaryInput": "4bb3824ca9f57bd302f332c51ff3d4ca2c6f10c03a0f23a170bcf5014ea8135d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-43fdf88847f35d2e7c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "L’interminable chantier de la réforme du lycée en toile de fond du mouvement lycéen",
-      "bullets": [
-        "La refondation de l’enseignement secondaire lancée par Jean-Michel Blanquer en 2019 et menée au pas de charge n’a jamais trouvé son équilibre.",
-        "Ses conséquences se font encore ressentir aujourd’hui et se retrouvent en arrière-plan de la contestation."
-      ],
-      "publishedAt": "2026-12-04T04:00:19+00:00",
-      "updatedAt": "2026-12-04T04:00:19+00:00",
-      "importance": 71,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/04/l-interminable-chantier-de-la-reforme-du-lycee-en-toile-de-fond-du-mouvement-lyceen_6818172_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-05",
-      "provenance": "rss-excerpt",
-      "summaryInput": "6676d5fb4eaad5276a65978388efc52c7a83d657c11415be789c10cbea6aa379",
       "detailLevel": "preview"
     }
   ],
@@ -1125,7 +1104,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "publisher": "Franceinfo",
@@ -1137,7 +1116,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "Franceinfo",
@@ -1149,13 +1128,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 17
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Figaro",
@@ -1191,7 +1170,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "publisher": "Le Monde",
