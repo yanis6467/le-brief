@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-06",
-  "preparedAt": "2026-12-06T03:15:43.649222+00:00",
+  "preparedAt": "2026-12-06T12:11:24.647137+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
-    {
-      "id": "rss-15b3e05248366e66df",
-      "revision": 2,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
-      "bullets": [
-        "La confidentialité des données bancaires est menacée par les progrès fulgurants de l’intelligence artificielle. Partout dans le monde, les régulateurs exhortent les établissements à renforcer leurs défenses. En Europe, la quasi-totalité des banques supervisées par la BCE présente un niveau de risque informatique « moyen ou élevé »."
-      ],
-      "publishedAt": "2026-12-04T14:13:21+00:00",
-      "updatedAt": "2026-12-04T14:13:21+00:00",
-      "importance": 86,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3f30fdc3545cfc27a43b2b858e0d060b6af23c43524667317661e70954a6637d",
-      "detailLevel": "preview"
-    },
     {
       "id": "rss-4721663fbbfcdf669b",
       "revision": 1,
@@ -43,7 +19,7 @@
       ],
       "publishedAt": "2026-12-04T18:13:15+00:00",
       "updatedAt": "2026-12-04T18:13:15+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -69,7 +45,7 @@
       ],
       "publishedAt": "2026-12-04T17:42:04+00:00",
       "updatedAt": "2026-12-04T17:42:04+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -94,7 +70,7 @@
       ],
       "publishedAt": "2026-12-04T17:40:54+00:00",
       "updatedAt": "2026-12-04T17:40:54+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -118,7 +94,7 @@
       ],
       "publishedAt": "2026-12-04T18:30:06+00:00",
       "updatedAt": "2026-12-04T18:30:06+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -132,6 +108,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-6061ac44a68d236077",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«Je n’ai pas dormi pendant 48 heures» : immersion dans le cauchemar des petites entreprises victimes de cyberattaques",
+      "bullets": [
+        "RÉCIT - Selon une étude récente de l’Ifop, 11% des PME ont été victimes d’une cyberattaque en 2025 ou depuis le début de cette année.",
+        "Ces épisodes pèsent lourdement sur les sociétés et leurs dirigeants, qui se croient parfois à tort à l’abri, du fait de leur petite taille."
+      ],
+      "publishedAt": "2026-12-06T07:45:00+00:00",
+      "updatedAt": "2026-12-06T07:45:00+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/je-n-ai-pas-dormi-pendant-48-heures-immersion-dans-le-cauchemar-des-petites-entreprises-victimes-de-cyberattaques-20261206",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "8c09cb7e96caccb56fc42ae980610dff84627ab3382266c554306d861de8c515",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-2dd607111c67a9d8c7",
       "revision": 1,
       "category": "eco",
@@ -142,7 +143,7 @@
       ],
       "publishedAt": "2026-12-05T18:00:11+00:00",
       "updatedAt": "2026-12-05T18:00:11+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -166,7 +167,7 @@
       ],
       "publishedAt": "2026-12-04T18:45:00+00:00",
       "updatedAt": "2026-12-04T18:45:00+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -177,6 +178,83 @@
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
       "summaryInput": "f5e185ccea837fbdc02c23c63b75e3c7ca64c16e9fa5b67bf2fa4eea2e70d70b",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-5d089947da29e0e4c9",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
+      "bullets": [
+        "La monnaie unique de la zone euro n’est pas neutre, mais parler de ce problème est tabou dans le débat public, accuse l’économiste Michaël Lainé, dans une tribune au « Monde ».",
+        "Pour lui, l’architecture monétaire européenne asphyxie nos finances publiques et nuit à notre compétitivité."
+      ],
+      "publishedAt": "2026-12-06T11:00:10+00:00",
+      "updatedAt": "2026-12-06T11:00:10+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "61e65ee2001515440799445d6f337b9143bb8c90c5b9e027585555a17fe3d350",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-a4c978d48248763038",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les secrets du loup d'Intermarché, de retour dans une publicité de Noël",
+      "bullets": [
+        "Un an après le succès planétaire de son loup, Intermarché lance pour Noël une deuxième publicité avec un louveteau.",
+        "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
+        "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi"
+      ],
+      "publishedAt": "2026-12-06T10:43:32+00:00",
+      "updatedAt": "2026-12-06T10:43:32+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/les-secrets-du-loup-d-intermarche-de-retour-dans-une-publicite-de-noel_8317002.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "article-extract",
+      "summaryInput": "5369fe5c2512f8cfd54a0f6717a0ec37fb5ccb7eec05de98f3733b1a1a893f94",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6408f552b4a32d5b8a",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
+      "bullets": [
+        "Pour corriger les failles originelles de la zone euro, il faut développer des fonds d’investissement communs et créer une véritable union des marchés de capitaux, plaide l’économiste Jean-Paul Pollin, dans une tribune au « Monde »."
+      ],
+      "publishedAt": "2026-12-06T10:00:06+00:00",
+      "updatedAt": "2026-12-06T10:00:06+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-critiquer-l-existence-de-l-euro-ou-sa-gestion-il-serait-preferable-de-completer-son-architecture_6818799_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "aedb3286e9e7e4deb6c336c5505ab6f03771482c7d22129cee231a13554eb404",
       "detailLevel": "preview"
     },
     {
@@ -192,7 +270,7 @@
       ],
       "publishedAt": "2026-12-05T19:56:36+00:00",
       "updatedAt": "2026-12-05T19:56:36+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -204,7 +282,7 @@
       "provenance": "article-extract",
       "summaryInput": "e08dec3360c6a5247682a7731b7376bfc7bc49306311cea4899cc9528418b42f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
+      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
       "context": null
     },
     {
@@ -220,7 +298,7 @@
       ],
       "publishedAt": "2026-12-05T17:57:44+00:00",
       "updatedAt": "2026-12-05T17:57:44+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -232,85 +310,64 @@
       "provenance": "article-extract",
       "summaryInput": "02899e97737e0ea260df1df66a8aec507156b2b7903dc042b578aef75f7ccfac",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
+      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
       "context": null
     },
     {
-      "id": "rss-a48ddea45c452e249a",
+      "id": "rss-41f2bf226365512d57",
       "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes",
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "Bourse : Wall Street élargit ses horaires pour proposer des négociations presque 24h sur 24",
       "bullets": [
-        "Le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50% en 2027 par rapport à 2025, une mesure de rétorsion à la guerre russe en Ukraine, a annoncé samedi le chef de la diplomatie française Jean-Noël Barrot.",
-        "Expulsions de deux touristes Le ministère français des Affaires étrangères n'a pas communiqué le nombre exact de visas accordés en 2025 aux touristes russes.",
-        "En France, l'annonce cette semaine de l'interpellation et l'expulsion de deux touristes russes après le survol des Invalides par un drone ont ravivé ces inquiétudes."
+        "La séance boursière classique aux États-Unis débute à 09H30 (heure de New York) avec la célèbre cloche d'ouverture et se termine à 16H00.",
+        "Impact limité La bourse de Hong Kong (HKEX), troisième place financière mondiale, réfléchit elle aussi à ajouter des heures d'échanges, soit plus tôt, soit plus tard que la séance actuelle de 09H30 à 16H00, soit les deux.",
+        "Quant aux particuliers, «la grande majorité (...) ne devrait pas effectuer d'opérations boursières à 3 heures du matin», prévient Terrance Odean, professeur de finance à l'université de Berkeley."
       ],
-      "publishedAt": "2026-12-05T14:25:22+00:00",
-      "updatedAt": "2026-12-05T14:25:22+00:00",
-      "importance": 58,
+      "publishedAt": "2026-12-06T09:45:06+00:00",
+      "updatedAt": "2026-12-06T09:45:06+00:00",
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205",
+          "url": "https://www.lefigaro.fr/societes/bourse-wall-street-elargit-ses-horaires-pour-proposer-des-negociations-presque-24h-sur-24-20261206",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "article-extract",
-      "summaryInput": "1938793a510aaa7e8b3ffcc4adb70615dcbcf71d5b40288a95670ce967ff7f04",
+      "summaryInput": "c0d238cc231eb9cabba342bd357aa1a76aeb5306329eed67859094850aebadf3",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
+      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
       "context": null
     },
     {
-      "id": "rss-68e1182d64e2fbccc3",
+      "id": "rss-d78e6428d0f2832809",
       "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "En Bourse, les banques françaises sont pénalisées par le « risque France »",
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "Nasdaq Composite : «Les investisseurs souhaitent de plus en plus accéder aux marchés américains en fonction de leur propre fuseau horaire»... Le Nasdaq est désormais ouvert 23 heures sur 24 en semaine",
       "bullets": [
-        "DÉCRYPTAGE - Elles font moins bien en Bourse que nombre de leurs concurrentes européennes.",
-        "Seule BNP Paribas tire son épingle du jeu."
+        "Depuis ce dimanche 6 décembre 2026, les investisseurs peuvent désormais négocier des actions américaines vingt-trois heures sur vingt-quatre, cinq jours par semaine, du dimanche soir au vendredi soir.",
+        "Plus étonnant encore, 21,2 % des transactions nocturnes se concentraient entre 20 heures et 21 heures, précisément la plage horaire qui restera fermée pour permettre les opérations de maintenance\", détaille John Plassard.",
+        "Cette plateforme nocturne prendra le relais de la séance traditionnelle, ouverte de 8 heures à 16h30, afin de permettre des échanges presque 24 heures sur 24, cinq jours par semaine."
       ],
-      "publishedAt": "2026-12-04T19:30:00+00:00",
-      "updatedAt": "2026-12-04T19:30:00+00:00",
-      "importance": 57,
+      "publishedAt": "2026-12-06T06:00:00+00:00",
+      "updatedAt": "2026-12-06T06:00:00+00:00",
+      "importance": 63,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/en-bourse-les-banques-francaises-sont-penalisees-par-le-risque-france-20261204",
-          "access": "extrait"
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/nasdaq-composite-XC0009694271/actualites/nasdaq-composite-les-investisseurs-souhaitent-de-plus-en-plus-acceder-aux-marches-americains-en-fonction-de-leur-propre-fuseau-horaire-le-nasdaq-est-desormais-ouvert-23-heures-sur-24-en-semaine-1174663.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "be43f08bfcbb0537da7286baeb81f5741ef624b6bc4324f5853e7462f9ccc4b2",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-be7aa0e932e473e6f9",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Recyclage de solvants, traitement des Pfas, purification de l’eau : en Asie, Veolia multiplie les innovations",
-      "bullets": [
-        "DÉCRYPTAGE - Le géant des solutions pour l’environnement déploie de nouveaux projets à Taïwan, Singapour ou en Chine."
-      ],
-      "publishedAt": "2026-12-04T17:51:29+00:00",
-      "updatedAt": "2026-12-04T17:51:29+00:00",
-      "importance": 57,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/recyclage-de-solvants-traitement-des-pfas-purification-de-l-eau-en-asie-veolia-multiplie-les-innovations-20261204",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ce8fb7d278b77d22942e0bf261debbd6a72fac067b36010d30de6d687ba44131",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "92944a0ee5467123d9ba7503ad07b90a4f2495c54e4b10bade2f1ebc975f185f",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "context": null
     },
     {
       "id": "rss-69c7c71debda33bd3a",
@@ -325,7 +382,7 @@
       ],
       "publishedAt": "2026-12-04T16:47:24+00:00",
       "updatedAt": "2026-12-04T16:47:24+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -341,109 +398,52 @@
       "context": null
     },
     {
-      "id": "rss-139744bd8811619299",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "SAFRAN : Avec plus de 100 millions d'euros de synergies espérées, Safran fait-il un bon coup en rachetant au prix fort le spécialiste grec de la vision nocturne militaire Theon (près de 4 milliards d'euros) ?",
-      "bullets": [
-        "Safran n'a jamais caché son intention de se renforcer dans la défense, segment qui représente environ 20% de ses revenus.",
-        ">> Accédez à nos analyses graphiques exclusives, et entrez dans la confidence du Portefeuille Trading Après avoir confirmé le dépôt d'une offre auprès de cette société hellénique, Safran a annoncé ce jeudi le projet d'acquisition de cette entreprise fondée en 1997 et cotée à la Bourse d'Amsterdam.",
-        "Outre les économies, la transaction générera des synergies de revenus évaluée à 300 millions d'euros dans les cinq années post-finalisation de l'opération."
-      ],
-      "publishedAt": "2026-12-03T11:06:10+00:00",
-      "updatedAt": "2026-12-03T11:06:10+00:00",
-      "importance": 54,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/safran-FR0000073272/actualites/safran-avec-plus-de-100-millions-d-euros-de-synergies-esperees-safran-fait-il-un-bon-coup-en-rachetant-au-prix-fort-le-specialiste-grec-de-la-vision-nocturne-militaire-theon-pres-de-4-milliards-d-euros-1174915.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "article-extract",
-      "summaryInput": "35ef4e282ca8338e8ac9277a2964bdfe8a2f5769ae438bc4ffbb1e40a94f02a4",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-46c5d0f57bc29d8837",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "NANOBIOTIX : La procédure accélérée aux États-Unis pour son traitement expérimental contre certains cancers du poumon est une «excellente nouvelle» pour Nanobiotix, qui progresse en Bourse",
-      "bullets": [
-        "La Food and Drug Administration (FDA) américaine a accordé la désignation \"Fast Track\" à JNJ-1900 (NBTXR3), développé avec Johnson & Johnson, dans le traitement de certains cancers du poumon.",
-        "À l’occasion de la publication de ses résultats semestriels fin septembre, la société avait indiqué que sa trésorerie et ses équivalents de trésorerie atteignaient 110,9 millions d’euros au 30 juin 2026, contre 52,8 millions d’euros au 31 décembre 2025.",
-        "Dans le cas de Nanobiotix, les ressources disponibles devraient permettre de financer les activités jusqu’en 2029."
-      ],
-      "publishedAt": "2026-12-03T10:36:57+00:00",
-      "updatedAt": "2026-12-03T10:36:57+00:00",
-      "importance": 54,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/nanobiotix-FR0011341205/actualites/nanobiotix-la-procedure-acceleree-aux-etats-unis-pour-son-traitement-experimental-contre-certains-cancers-du-poumon-est-une-excellente-nouvelle-pour-nanobiotix-qui-progresse-en-bourse-1174903.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "article-extract",
-      "summaryInput": "48b3c3970fdfc226762a45dd7308ad01473a1df65718d157529b63ea6cca4182",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-aab046f54b5e75476a",
+      "id": "rss-b3651e91b1423db57e",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
+      "title": "En Slovénie, un référendum décisif sur une réforme fiscale et une libéralisation du secteur de la santé",
       "bullets": [
-        "Le gouvernement a annoncé, samedi, la mort de cinq civils pakistanais et de trois ressortissants étrangers à la suite de l’attaque qui a visé un site du géant canadien Barrick Mining Corporation, dans l’ouest du pays.",
-        "Le premier ministre a présenté ses condoléances à l’Australie et à l’Afrique du Sud."
+        "Les électeurs slovènes sont appelés à voter dimanche sur une loi controversée qui prévoit des allégements fiscaux pour les hauts revenus et une libéralisation partielle de la santé.",
+        "Une réforme présentée par le premier ministre nationaliste comme un moyen de renforcer la compétitivité du pays."
       ],
-      "publishedAt": "2026-12-05T13:00:07+00:00",
-      "updatedAt": "2026-12-05T13:00:07+00:00",
-      "importance": 84,
+      "publishedAt": "2026-12-06T09:41:32+00:00",
+      "updatedAt": "2026-12-06T09:41:32+00:00",
+      "importance": 85,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/en-slovenie-un-referendum-decisif-sur-une-reforme-fiscale-et-une-liberalisation-du-secteur-de-la-sante_6818796_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "fa7cfe89a17268f8d5ca8d131cd0496a8b200f42ca9de67ac899c02d417a6f3a",
+      "summaryInput": "50dd80dabe0d4e5661b7bbea3c6c38cea7f3451cd5ff8994b7671b380c3855da",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-302e2f8f7a7fb07cc6",
+      "id": "rss-a378cd352c8cb0ef73",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Au Pakistan, au moins 5 morts dans l’attaque d’une mine suivie d’une prise d’otages par des séparatistes du Baloutchistan",
+      "title": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
       "bullets": [
-        "Le gouvernement de la province pakistanaise a fait état de la prise en otage de 30 personnes, parmi lesquelles figurent des étrangers.",
-        "Selon les autorités locales, trois assaillants ont péri, et l’opération de secours est toujours en cours."
+        "Dans un communiqué du cabinet du premier ministre sortant, Benyamin Nétanyahou, Israël affirme qu’il s’agit du cinquième dirigeant de la branche militaire du Hamas tué depuis l’attaque du 7-Octobre."
       ],
-      "publishedAt": "2026-12-05T08:05:22+00:00",
-      "updatedAt": "2026-12-05T08:05:22+00:00",
-      "importance": 84,
+      "publishedAt": "2026-12-06T07:32:57+00:00",
+      "updatedAt": "2026-12-06T07:32:57+00:00",
+      "importance": 85,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "277abc5048fca22c2adee7f14c24b302f37c0a1faba7377bec0e142a24b39f6f",
+      "summaryInput": "3545121378bf9151bf75232ad6b1bbf6057410bf6c6e14245c1d2a32265d6a2c",
       "detailLevel": "preview"
     },
     {
@@ -458,7 +458,7 @@
       ],
       "publishedAt": "2026-12-03T18:45:36+00:00",
       "updatedAt": "2026-12-03T18:45:36+00:00",
-      "importance": 83,
+      "importance": 82,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -482,7 +482,7 @@
       ],
       "publishedAt": "2026-12-03T22:14:12+00:00",
       "updatedAt": "2026-12-03T22:14:12+00:00",
-      "importance": 81,
+      "importance": 80,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -507,7 +507,7 @@
       ],
       "publishedAt": "2026-12-05T20:00:00+00:00",
       "updatedAt": "2026-12-05T20:00:00+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -521,31 +521,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-be028261b121d8f236",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "«Nous reprendrons dès que possible, notre musique est notre arme» : après une frappe russe meurtrière, l’Opéra national d’Ukraine ferme ses portes",
-      "bullets": [
-        "REPORTAGE - L’orchestre pleure la mort de l’un de ses contrebassistes, tué sur le coup dans l’attaque massive qui a touché Kiev mercredi.",
-        "La programmation, maintenue depuis 2022, est suspendue le temps des réparations."
-      ],
-      "publishedAt": "2026-12-05T11:53:13+00:00",
-      "updatedAt": "2026-12-05T11:53:13+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/nous-reprendrons-des-que-possible-notre-musique-est-notre-arme-apres-une-frappe-russe-meurtriere-l-opera-national-d-ukraine-ferme-ses-portes-20261203",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "67217c890458ddb3a73e3dc0326a5affb25c0f0e25a152ed9bd5a44c91c1f6f9",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-6c23d9395de3cfa7f2",
       "revision": 1,
       "category": "world",
@@ -556,7 +531,7 @@
       ],
       "publishedAt": "2026-12-04T17:40:02+00:00",
       "updatedAt": "2026-12-04T17:40:02+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -604,7 +579,7 @@
       ],
       "publishedAt": "2026-12-04T17:49:21+00:00",
       "updatedAt": "2026-12-04T17:49:21+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -628,7 +603,7 @@
       ],
       "publishedAt": "2026-12-03T21:50:19+00:00",
       "updatedAt": "2026-12-03T21:50:19+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -642,56 +617,80 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-42f0bb34f220b520a3",
+      "id": "rss-6300001bafa5ae3adb",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "« La coopération scientifique et la compréhension mutuelle entre la France et l’Allemagne ne sont pas des suppléments d’âme »",
+      "title": "Venezuela : le convoi de l’opposante Maria Corina Machado, qui prône des élections libres, caillassé",
       "bullets": [
-        "A l’heure où l’Europe fait face à des défis majeurs, les réductions budgétaires qui touchent la coopération scientifique entre Paris et Berlin sont inquiétantes, alertent, dans une tribune au « Monde », des responsables d’université ainsi que des acteurs de la recherche et de l’enseignement supérieur franco-allemands."
+        "La présidente par intérim, Delcy Rodriguez, a appelé à la fin de la « violence politique » après cet incident visant son opposante, Prix Nobel de la paix 2025 et revenue en octobre dans le pays après dix mois d’exil."
       ],
-      "publishedAt": "2026-12-05T14:30:06+00:00",
-      "updatedAt": "2026-12-05T14:30:06+00:00",
-      "importance": 72,
+      "publishedAt": "2026-12-06T05:20:44+00:00",
+      "updatedAt": "2026-12-06T05:20:44+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "7e444bf279418848dc69b3eb815bd519aae52e68160042fc2f7c737cdb2935ea",
+      "summaryInput": "a994b17f106a1c8f81647f56865d4aa91b18a504ec4982c879425204fe4c3712",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b6dc8b45bc8c7712a2",
+      "id": "rss-253d5de7f08dbdf9ac",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Une frappe russe près d'un sapin de Noël",
+      "title": "Israël annonce avoir tué le chef militaire du Hamas dans la bande de Gaza",
       "bullets": [
-        "À Zaporijia, un drone russe a frappé des civils réunis près d’un sapin de Noël, faisant cinq blessés, dont deux enfants.",
-        "Volodymyr Zelensky dénonce une attaque délibérée contre la population.",
-        "En Ukraine, une frappe russe près d'un sapin de Noël fait cinq blessés à Zaporijjia"
+        "Le gouvernement israélien a annoncé, dimanche 6 décembre, que son armée a tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit.",
+        "L'armée \"a frappé la nuit dernière à Gaza (...) Nafaz Sabih, chef de la branche militaire\" du Hamas à Gaza, a précisé dans un communiqué le cabinet du Premier ministre Benyamin Nétanyahou.",
+        "Des sources proches du Hamas ont confirmé à l'AFP que Nafaz Sabih, \"chef d'al-Qassam à Gaza, a été tué dans une frappe aérienne israélienne qui a visé un appartement dans la tour résidentielle al-Quds à Gaza\"."
       ],
-      "publishedAt": "2026-12-05T21:25:38+00:00",
-      "updatedAt": "2026-12-05T21:25:38+00:00",
+      "publishedAt": "2026-12-06T06:33:20+00:00",
+      "updatedAt": "2026-12-06T06:33:20+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-pres-d-un-sapin-de-noel_8316579.html",
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "article-extract",
-      "summaryInput": "2d6bbb70ad0c8ec5adb7c2ed735f56d0310034439c7575486a006715a50714e1",
+      "summaryInput": "61b7a12add496b2112f86d585281ec858aa917965fedc8f5b73ea1030276961a",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
+      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
       "context": null
+    },
+    {
+      "id": "rss-a116df710095ca75b7",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Les informations sur la guerre en Ukraine, du 29 novembre au 5 décembre.",
+      "bullets": [
+        "En visite en Estonie, le ministre des affaires étrangères français, Jean-Noël Barrot, a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025."
+      ],
+      "publishedAt": "2026-12-05T21:51:08+00:00",
+      "updatedAt": "2026-12-05T21:51:08+00:00",
+      "importance": 66,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c8110665b1a563c63f1c772c2933ce2c6125bf2e01aa7c72556c3f3a96e73df7",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-0b957f23395307ecce",
@@ -705,7 +704,7 @@
       ],
       "publishedAt": "2026-12-05T22:41:52+00:00",
       "updatedAt": "2026-12-05T22:41:52+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -730,7 +729,7 @@
       ],
       "publishedAt": "2026-12-04T18:00:03+00:00",
       "updatedAt": "2026-12-04T18:00:03+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -755,7 +754,7 @@
       ],
       "publishedAt": "2026-12-05T23:34:36+00:00",
       "updatedAt": "2026-12-05T23:34:36+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -769,107 +768,132 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-eba19980e6a6b0dc7f",
+      "id": "rss-0e660cf19c54cd1d77",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Travail de nuit, radiations, produits chimiques... Que dit la science sur le lien entre activité professionnelle et cancer du sein ?",
+      "title": "Les sénateurs réduisent à nouveau le budget de l'aide médicale d'Etat pour les étrangers sans-papiers",
       "bullets": [
-        "Au sujet du cancer du sein, plusieurs études menées depuis les années 2010 en France et ailleurs dans le monde ont tout de même permis de conclure que le travail de nuit augmente de façon significative le risque de développer un cancer du sein.",
-        "Travail de nuit intenseDans une synthèse publiée par l'INRS en septembre 2026 (Institut national de recherche et de sécurité), la docteure en neurosciences Laurence Weibel relève \"les discordances\" des études publiées depuis 2007 sur le lien entre travail de nuit et cancer du sein, \"liées à la grande variabilité des protocoles\"."
+        "Le Sénat a réduit, jeudi 3 décembre, les crédits alloués dans le budget à l'aide médicale d'Etat (AME) pour les étrangers sans papiers de 400 millions d'euro.",
+        "Les sénateurs ont adopté divers amendements en ce sens par 196 voix pour et 130 contre.",
+        "Le rapporteur a notamment regretté que l'AME soit \"sous-budgétisée\" ces dernières années : fixés à 1,2 milliard d'euros, ses crédits devraient en réalité dépasser 1,5 milliard en 2027 selon la Sécurité sociale."
       ],
-      "publishedAt": "2026-12-04T09:35:49+00:00",
-      "updatedAt": "2026-12-04T09:35:49+00:00",
+      "publishedAt": "2026-12-04T06:32:17+00:00",
+      "updatedAt": "2026-12-04T06:32:17+00:00",
+      "importance": 61,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "article-extract",
+      "summaryInput": "ffdaa996fde715933c7de277571cf743c44f7fd000371426462797fcbb81757d",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-dd07231f9582d02c3a",
+      "revision": 1,
+      "category": "france",
+      "topic": "Justice",
+      "title": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
+      "bullets": [
+        "Anciens membres du GUD (groupe étudiant d’extrême droite violent dissous en 2024) et proches de Marine Le Pen, les deux néofascistes sont visés par des investigations qui concernent les campagnes électorales du Rassemblement national de 2022 (présidentielle et législatives) et de 2024 (législatives)."
+      ],
+      "publishedAt": "2026-12-04T17:08:12+00:00",
+      "updatedAt": "2026-12-04T17:08:12+00:00",
       "importance": 74,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/travail-de-nuit-radiations-produits-chimiques-que-dit-la-science-sur-le-lien-entre-activite-professionnelle-et-cancer-du-sein_8312847.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "article-extract",
-      "summaryInput": "09586adfe4fe1e0637d1c15bc62616c7914d7ee6afa1c69c11a243e6f4061667",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-0e723cf21e47322945",
-      "revision": 2,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Deux enquêtes ouvertes concernant Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
-      "bullets": [
-        "La première enquête a été ouverte par le parquet de Valenciennes après un signalement dénonçant des faits de « détournement de fonds publics », et la seconde fait suite à un signalement pour « faux et usage de faux ».",
-        "Le député du Nord, dénonçant une « opération politique »…"
-      ],
-      "publishedAt": "2026-12-03T23:38:20+00:00",
-      "updatedAt": "2026-12-03T23:38:20+00:00",
-      "importance": 73,
-      "sources": [
-        {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/04/deux-enquetes-ouvertes-concernant-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_6817969_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "636cded9ebc2af44199f1902e08b06173618a3eecf24933b6c4adf1d4fae0ab7",
+      "summaryInput": "4218e2ac74575374cbda73be5a0683198fd564765d5b0152fb7e6a5d98ca6abe",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0150b45fb493951073",
+      "id": "rss-4406fe202cf54cdbfd",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "VIDEO. \"Affaires sensibles\". \"Ma Dalton\" ou \"Mamie Trésor\" ? Autour de Marie-Thérèse Garcia, la plus vieille détenue de France, deux clans déchirés par une guerre familiale",
+      "title": "Mort de Quentin Deranque : le député Raphaël Arnault doit démissionner, assure le porte-parole du gouvernement",
       "bullets": [
-        "La victime, Corinne Di Dio, 37 ans, était mère d'un petit garçon de dix ans.",
-        "Je pense qu'elle est surtout coupable d'avoir traîné dans le milieu du grand banditisme.\"Jessica Vigliano, petite-fille de Marie-Thérèse GarciaLe 3 juillet 2026, quand le verdict tombe, c'est un autre coup dur pour les soutiens de Marie-Thérèse Garcia.",
-        "Au terme de six heures de délibération, l'octogénaire est reconnue coupable du meurtre de Corinne Di Dio et condamnée à 25 ans de réclusion criminelle."
+        "Le porte-parole du gouvernement, Mathieu Lefèvre, a encouragé dimanche 6 décembre sur CNews Raphaël Arnault à démissionner, après la révélation d'échanges entre le député LFI et des militants antifascistes mis en cause dans la mort de Quentin Deranque à Lyon.",
+        "Au moins son groupe parlementaire, la France Insoumise devrait-il l'exclure.",
+        "Raphaël Arnault, dont deux ex-collaborateurs ont été mis en examen dans l'enquête ouverte pour meurtre et complicité, avait affirmé le 1er avril au média Blast qu'il n'était \"pas au courant, évidemment, de ce qui allait se produire, de ce qui s'était produit\"."
       ],
-      "publishedAt": "2026-12-05T10:23:33+00:00",
-      "updatedAt": "2026-12-05T10:23:33+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-06T11:52:21+00:00",
+      "updatedAt": "2026-12-06T11:52:21+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-affaires-sensibles-ma-dalton-ou-mamie-tresor-autour-de-marie-therese-garcia-la-plus-vieille-detenue-de-france-deux-clans-dechires-par-une-guerre-familiale_8314926.html",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "article-extract",
-      "summaryInput": "08c1ea37b9a25b1d85f1ec517a64cb193a78a25476230e205ac9821fdc127ba1",
+      "summaryInput": "99ed90d5bfc1eda8b07a1a46842ef2132cf5fdb10600fdae4a8474c3c8b6e2c9",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-05T21:54:24.477366+00:00",
+      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
       "context": null
     },
     {
-      "id": "rss-37e83e4897b9658b43",
+      "id": "rss-e9f465aa6e5f7f5ab8",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Sélection galerie : Tom Wood chez Sit Down",
+      "title": "Le phénomène « Los Javis », réalisateurs de « La bola negra », de Cannes à Hollywood",
       "bullets": [
-        "Le photographe expose dans la galerie parisienne ses célèbres clichés sur les nuits de la jeunesse anglaise dans les années 1980."
+        "Leur deuxième long-métrage, prix de la mise en scène à Cannes, fait un carton au box-office ibérique.",
+        "Avec cette histoire d’amour homosexuelle pendant la guerre civile espagnole, les flamboyants réalisateurs espagnols mettent un peu de baume au cœur à l’Espagne progressiste, secouée par la montée de l’extrême droite aux élections…"
       ],
-      "publishedAt": "2026-12-05T09:30:06+00:00",
-      "updatedAt": "2026-12-05T09:30:06+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-06T04:00:16+00:00",
+      "updatedAt": "2026-12-06T04:00:16+00:00",
+      "importance": 85,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/05/selection-galerie-tom-wood-chez-sit-down_6818539_3246.html",
+          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/de-cannes-a-hollywood-le-phenomene-los-javis-realisateurs-de-la-bola-negra_6818764_4500055.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "ba91dd2e959a6c1eb4424e096de4cd4baeaaab367456328492f7a61a48d4494a",
+      "summaryInput": "ec21c5557f2c4e31ffece6cb3cae3ebd59c84183ca9371e91e97c9cae260348f",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3106ed6718d4cc5e18",
+      "revision": 1,
+      "category": "france",
+      "topic": "Environnement",
+      "title": "Présidentielle 2027 : « La question climatique a disparu du débat politique, beaucoup de candidats préfèrent regarder ailleurs »",
+      "bullets": [
+        "Alors que le réchauffement et l’effondrement de la biodiversité s’accélèrent, les prétendants à l’Elysée devraient marteler leurs solutions, mais ils ont choisi de faire l’impasse, jugeant qu’ils n’ont rien à y gagner, estime, dans sa chronique Raphaëlle Besse Desmoulières, journaliste au service Planète."
+      ],
+      "publishedAt": "2026-12-06T04:45:08+00:00",
+      "updatedAt": "2026-12-06T04:45:08+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "b2703f561e82d25d756370c5f2c4f1fa31b7ae65d72a9893933ab750c4e7219b",
       "detailLevel": "preview"
     },
     {
@@ -908,7 +932,7 @@
       ],
       "publishedAt": "2026-12-04T16:43:00+00:00",
       "updatedAt": "2026-12-04T16:43:00+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -947,54 +971,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-76e752564ab2778e26",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Budget 2027 : le RN prêt à laisser passer le projet de Sébastien Lecornu",
-      "bullets": [
-        "Après avoir examiné la voie des ordonnances, le premier ministre privilégie l’article 49.3 de la Constitution pour faire adopter le projet de loi de finances. Le Rassemblement national se dit prêt à ne pas le censurer. Mais le gouvernement doit encore dévoiler les nouvelles mesures d’économie qu’il compte intégrer au…"
-      ],
-      "publishedAt": "2026-12-05T09:00:12+00:00",
-      "updatedAt": "2026-12-05T09:00:12+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "76f065c1e5d8091d6a0b9da1a7dd50c84b26887e5ee741f46934e4cf3a471c93",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-dd07231f9582d02c3a",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
-      "bullets": [
-        "Anciens membres du GUD (groupe étudiant d’extrême droite violent dissous en 2024) et proches de Marine Le Pen, les deux néofascistes sont visés par des investigations qui concernent les campagnes électorales du Rassemblement national de 2022 (présidentielle et législatives) et de 2024 (législatives)."
-      ],
-      "publishedAt": "2026-12-04T17:08:12+00:00",
-      "updatedAt": "2026-12-04T17:08:12+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4218e2ac74575374cbda73be5a0683198fd564765d5b0152fb7e6a5d98ca6abe",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-4bd6bc3e0d3d3aa894",
       "revision": 1,
       "category": "france",
@@ -1030,7 +1006,7 @@
       ],
       "publishedAt": "2026-12-05T18:11:01+00:00",
       "updatedAt": "2026-12-05T18:11:01+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1054,7 +1030,7 @@
       ],
       "publishedAt": "2026-12-04T09:22:45+00:00",
       "updatedAt": "2026-12-04T09:22:45+00:00",
-      "importance": 70,
+      "importance": 69,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1079,7 +1055,7 @@
       ],
       "publishedAt": "2026-12-04T08:00:02+00:00",
       "updatedAt": "2026-12-04T08:00:02+00:00",
-      "importance": 70,
+      "importance": 69,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1090,6 +1066,31 @@
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
       "summaryInput": "4bb3824ca9f57bd302f332c51ff3d4ca2c6f10c03a0f23a170bcf5014ea8135d",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-bc7591242aa735a069",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Mort de Quentin Deranque : le porte-parole du gouvernement encourage le député LFI Raphaël Arnault à démissionner",
+      "bullets": [
+        "« Il appartient à Monsieur Arnault de tirer lui-même les conséquences de la position dans laquelle il est placé.",
+        "Il devrait, me semble-t-il, si j’étais lui, se faire relégitimer par ses électeurs, a minima », a déclaré dimanche Mathieu Lefèvre."
+      ],
+      "publishedAt": "2026-12-06T11:57:17+00:00",
+      "updatedAt": "2026-12-06T11:57:17+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d5bb6f8a784ad93888360135b1218c7996b4a81c36b59d7670f323678b63672f",
       "detailLevel": "preview"
     }
   ],
@@ -1104,7 +1105,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 4
+      "candidates": 6
     },
     {
       "publisher": "Franceinfo",
@@ -1128,13 +1129,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 15
     },
     {
       "publisher": "Le Figaro",
@@ -1152,7 +1153,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 7
+      "candidates": 8
     },
     {
       "publisher": "Le Figaro",
@@ -1170,7 +1171,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "publisher": "Le Monde",
@@ -1182,7 +1183,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
@@ -1194,7 +1195,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
