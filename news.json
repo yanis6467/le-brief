@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-06",
-  "preparedAt": "2026-12-06T12:11:24.647137+00:00",
+  "preparedAt": "2026-12-06T20:33:52.659788+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -19,7 +19,7 @@
       ],
       "publishedAt": "2026-12-04T18:13:15+00:00",
       "updatedAt": "2026-12-04T18:13:15+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -31,32 +31,8 @@
       "provenance": "article-extract",
       "summaryInput": "0c2ac46218cd207ba80851d72ff8521448caec01f93917c790367f698b7dbd95",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T03:15:43.649222+00:00",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
-    },
-    {
-      "id": "rss-6be89082acde1fdf2c",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Christine Lagarde élue à la tête du Forum économique mondial de Davos",
-      "bullets": [
-        "L’ancienne ministre des finances française avait annoncé le 29 octobre qu’elle quitterait la présidence de la Banque centrale européenne le 7 février 2027, à l’issue d’une réunion du conseil des gouverneurs de l’institution monétaire."
-      ],
-      "publishedAt": "2026-12-04T17:42:04+00:00",
-      "updatedAt": "2026-12-04T17:42:04+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "883b73d56e926380a7a8d99fa8f06ae73a20d5c8657e7e9605f97be946bfbae0",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-610ebd1825e3187024",
@@ -70,7 +46,7 @@
       ],
       "publishedAt": "2026-12-04T17:40:54+00:00",
       "updatedAt": "2026-12-04T17:40:54+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -84,27 +60,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b89c14b6f731f2d1dd",
+      "id": "rss-8d70b1cc3720abbfa7",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
+      "title": "Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3",
       "bullets": [
-        "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail."
+        "DÉCRYPTAGE - Aide aux agriculteurs, colères lycéennes… beaucoup d’annonces ont été faites depuis la présentation du budget début octobre.",
+        "Le gouvernement a déjà évoqué plusieurs évolutions qu’il souhaiterait apporter aux textes."
       ],
-      "publishedAt": "2026-12-04T18:30:06+00:00",
-      "updatedAt": "2026-12-04T18:30:06+00:00",
-      "importance": 72,
+      "publishedAt": "2026-12-06T16:20:46+00:00",
+      "updatedAt": "2026-12-06T16:20:46+00:00",
+      "importance": 73,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/retraites-entreprises-familles-ce-que-pourrait-contenir-le-budget-de-l-etat-en-cas-de-recours-au-49-3-20261206",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "e11cf535898aca29df97be71c443786b777a77ab045425ef77c1c3b9e74b7c0b",
+      "summaryInput": "1c0f2394e8d4e7cf09f8552653b857ac2c471508eab7a6b23c284a97c7d956a0",
       "detailLevel": "preview"
     },
     {
@@ -119,7 +96,7 @@
       ],
       "publishedAt": "2026-12-06T07:45:00+00:00",
       "updatedAt": "2026-12-06T07:45:00+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -143,7 +120,7 @@
       ],
       "publishedAt": "2026-12-05T18:00:11+00:00",
       "updatedAt": "2026-12-05T18:00:11+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -167,7 +144,7 @@
       ],
       "publishedAt": "2026-12-04T18:45:00+00:00",
       "updatedAt": "2026-12-04T18:45:00+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -178,31 +155,6 @@
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
       "summaryInput": "f5e185ccea837fbdc02c23c63b75e3c7ca64c16e9fa5b67bf2fa4eea2e70d70b",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-5d089947da29e0e4c9",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
-      "bullets": [
-        "La monnaie unique de la zone euro n’est pas neutre, mais parler de ce problème est tabou dans le débat public, accuse l’économiste Michaël Lainé, dans une tribune au « Monde ».",
-        "Pour lui, l’architecture monétaire européenne asphyxie nos finances publiques et nuit à notre compétitivité."
-      ],
-      "publishedAt": "2026-12-06T11:00:10+00:00",
-      "updatedAt": "2026-12-06T11:00:10+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "61e65ee2001515440799445d6f337b9143bb8c90c5b9e027585555a17fe3d350",
       "detailLevel": "preview"
     },
     {
@@ -234,30 +186,6 @@
       "context": null
     },
     {
-      "id": "rss-6408f552b4a32d5b8a",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
-      "bullets": [
-        "Pour corriger les failles originelles de la zone euro, il faut développer des fonds d’investissement communs et créer une véritable union des marchés de capitaux, plaide l’économiste Jean-Paul Pollin, dans une tribune au « Monde »."
-      ],
-      "publishedAt": "2026-12-06T10:00:06+00:00",
-      "updatedAt": "2026-12-06T10:00:06+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-critiquer-l-existence-de-l-euro-ou-sa-gestion-il-serait-preferable-de-completer-son-architecture_6818799_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "aedb3286e9e7e4deb6c336c5505ab6f03771482c7d22129cee231a13554eb404",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-5f4546e3d76a6c14d4",
       "revision": 1,
       "category": "eco",
@@ -270,7 +198,7 @@
       ],
       "publishedAt": "2026-12-05T19:56:36+00:00",
       "updatedAt": "2026-12-05T19:56:36+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -298,7 +226,7 @@
       ],
       "publishedAt": "2026-12-05T17:57:44+00:00",
       "updatedAt": "2026-12-05T17:57:44+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -308,10 +236,63 @@
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "article-extract",
-      "summaryInput": "02899e97737e0ea260df1df66a8aec507156b2b7903dc042b578aef75f7ccfac",
+      "summaryInput": "ea256747ce2f1f99c2d20b2208763a55d525a19cb183ceb51761d864fc8fa647",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
+    },
+    {
+      "id": "rss-a48ddea45c452e249a",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes",
+      "bullets": [
+        "Le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50% en 2027 par rapport à 2025, une mesure de rétorsion à la guerre russe en Ukraine, a annoncé samedi le chef de la diplomatie française Jean-Noël Barrot.",
+        "Expulsions de deux touristes Le ministère français des Affaires étrangères n'a pas communiqué le nombre exact de visas accordés en 2025 aux touristes russes.",
+        "En France, l'annonce cette semaine de l'interpellation et l'expulsion de deux touristes russes après le survol des Invalides par un drone ont ravivé ces inquiétudes."
+      ],
+      "publishedAt": "2026-12-05T14:25:22+00:00",
+      "updatedAt": "2026-12-05T14:25:22+00:00",
+      "importance": 57,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "article-extract",
+      "summaryInput": "1938793a510aaa7e8b3ffcc4adb70615dcbcf71d5b40288a95670ce967ff7f04",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-68e1182d64e2fbccc3",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "En Bourse, les banques françaises sont pénalisées par le « risque France »",
+      "bullets": [
+        "DÉCRYPTAGE - Elles font moins bien en Bourse que nombre de leurs concurrentes européennes.",
+        "Seule BNP Paribas tire son épingle du jeu."
+      ],
+      "publishedAt": "2026-12-04T19:30:00+00:00",
+      "updatedAt": "2026-12-04T19:30:00+00:00",
+      "importance": 55,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/en-bourse-les-banques-francaises-sont-penalisees-par-le-risque-france-20261204",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "be43f08bfcbb0537da7286baeb81f5741ef624b6bc4324f5853e7462f9ccc4b2",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-41f2bf226365512d57",
@@ -354,7 +335,7 @@
       ],
       "publishedAt": "2026-12-06T06:00:00+00:00",
       "updatedAt": "2026-12-06T06:00:00+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -382,7 +363,7 @@
       ],
       "publishedAt": "2026-12-04T16:47:24+00:00",
       "updatedAt": "2026-12-04T16:47:24+00:00",
-      "importance": 60,
+      "importance": 59,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -394,7 +375,7 @@
       "provenance": "article-extract",
       "summaryInput": "68ed6ceee922dea63d37f3bde6a17ae6fb55fc7f63eaf595f3835b5da2ad6e53",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T03:15:43.649222+00:00",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
     },
     {
@@ -423,30 +404,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a378cd352c8cb0ef73",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
-      "bullets": [
-        "Dans un communiqué du cabinet du premier ministre sortant, Benyamin Nétanyahou, Israël affirme qu’il s’agit du cinquième dirigeant de la branche militaire du Hamas tué depuis l’attaque du 7-Octobre."
-      ],
-      "publishedAt": "2026-12-06T07:32:57+00:00",
-      "updatedAt": "2026-12-06T07:32:57+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3545121378bf9151bf75232ad6b1bbf6057410bf6c6e14245c1d2a32265d6a2c",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-ac44f3cd8fd378de5b",
       "revision": 1,
       "category": "world",
@@ -458,7 +415,7 @@
       ],
       "publishedAt": "2026-12-03T18:45:36+00:00",
       "updatedAt": "2026-12-03T18:45:36+00:00",
-      "importance": 82,
+      "importance": 81,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -496,6 +453,108 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-ea9a8659787a1eb88f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "À Rome, Marine Le Pen et Giorgia Meloni mettent en scène leur rapprochement",
+      "bullets": [
+        "RÉCIT - La candidate du RN cultive sa stature internationale en soignant son alliance avec la première ministre italienne.",
+        "À cinq mois de la présidentielle, les deux femmes rêvent de l’émergence d’un « arc latin » capable de peser sur les équilibres politiques européens."
+      ],
+      "publishedAt": "2026-12-06T19:35:50+00:00",
+      "updatedAt": "2026-12-06T19:35:50+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/a-rome-marine-le-pen-et-giorgia-meloni-mettent-en-scene-leur-rapprochement-20261206",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "737332f35a346229271e243d114ffb5a579801013669c4abbdcb98d48aae9540",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-e6bd894490b4225f09",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+      "bullets": [
+        "Malgré un déjeuner et un discours de la candidate du RN à l’élection présidentielle 2027 à la fête du parti de la présidente du conseil italien, les deux figures d’extrême droite n’ont pas mis en scène leur rencontre, censée préfigurer une possible réorientation de l’Union européenne."
+      ],
+      "publishedAt": "2026-12-06T19:24:33+00:00",
+      "updatedAt": "2026-12-06T19:24:33+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d2d8b0c087df5a7acf5f48efa5e6629e3b6d2914379fcfdd0dac49d215918280",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-8c331a850960c9f6ee",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+      "bullets": [
+        "En déplacement à Rome pour y rencontrer la cheffe du gouvernement Giorgia Meloni, dimanche 6 décembre, Marine Le Pen, la candidate du Rassemblement national à la présidentielle, a appelé à une \"alliance\" entre la France, l'Italie et l'Espagne pour réaliser \"une grande réforme politique\" de l'Union européenne, qu'elle juge trop \"technocratique\".",
+        "Pour Marine Le Pen, l'UE est une \"organisation technocratique (...) égarée politiquement entre le principe de précaution et la logique de la décroissance\".",
+        "La favorite de l'élection présidentielle est à la recherche d'alliances européennes en cas de victoire en mai 2027."
+      ],
+      "publishedAt": "2026-12-06T16:39:53+00:00",
+      "updatedAt": "2026-12-06T16:39:53+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "article-extract",
+      "summaryInput": "9f33408633912da4cc10e146fa6ba639ba8bde70689151ef994879eca5e5a2d1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-5390d2916ad50b6b62",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
+      "bullets": [
+        "Les contrôles de douane introduits par le Brexit et la promesse du gouvernement d’interdire les ventes de foie gras au Royaume-Uni en avaient fait une denrée rare.",
+        "Mais le nouvel accord sanitaire conclu entre Londres et Bruxelles supprime ces obstacles."
+      ],
+      "publishedAt": "2026-12-06T16:00:23+00:00",
+      "updatedAt": "2026-12-06T16:00:23+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f938583ab39f04b651ccd6b53d59664bbaa80d22ade60c7939e656ee93dff7aa",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-0a337ef45b9654b33f",
       "revision": 1,
       "category": "world",
@@ -507,7 +566,7 @@
       ],
       "publishedAt": "2026-12-05T20:00:00+00:00",
       "updatedAt": "2026-12-05T20:00:00+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -521,76 +580,32 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-6c23d9395de3cfa7f2",
-      "revision": 1,
-      "category": "world",
-      "topic": "Culture",
-      "title": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
-      "bullets": [
-        "Au lendemain des midterms, la réalisatrice américaine raconte la naissance de son documentaire, chronique des attaques du camp MAGA contre l’égalité instituée par le 14ᵉ amendement."
-      ],
-      "publishedAt": "2026-12-04T17:40:02+00:00",
-      "updatedAt": "2026-12-04T17:40:02+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "78ade45b3ce0243e475005506bd5845d1c7180014d3c46a8c51bcf82786923f9",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-8d650abeaee18aad18",
+      "id": "rss-70d54d253ea920efe9",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Les réactions à l’exécution de Nidal Hasan par peloton militaire au Texas : « Il nous a tiré dessus avec une arme, c’est comme ça qu’il est parti »",
+      "title": "\"Une vie ôtée n'est pas quelque chose que l'on fête\" : un homme tué par un peloton d'exécution au Texas, une première depuis 1945",
       "bullets": [
-        "Malgré plusieurs recours présentés devant la justice, l’auteur de l’attentat mortel sur une base militaire du Texas en 2009 a été fusillé par plusieurs soldats, samedi, devant des proches de victimes et des survivants de l’attaque."
+        "Sur la base militaire de Fort Hood (Texas, États-Unis), 14 tireurs avec leurs fusils de snipers ont fait feu sur le condamné.",
+        "Nidal Hasan, alors psychiatre militaire, avait assassiné il y a 17 ans ici même 13 soldats et blessé une trentaine d'autres.",
+        "Les tireurs avaient des lunettes de visée et se trouvaient à environ 3 à 5 mètres de Nidal Hasan, qui était sanglé et portait une tenue rouge."
       ],
-      "publishedAt": "2026-12-06T01:18:23+00:00",
-      "updatedAt": "2026-12-06T01:18:23+00:00",
+      "publishedAt": "2026-12-06T12:32:01+00:00",
+      "updatedAt": "2026-12-06T12:32:01+00:00",
       "importance": 75,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/les-reactions-a-l-execution-de-nidal-hasan-par-peloton-militaire-au-texas-il-nous-a-tire-dessus-avec-une-arme-c-est-comme-ca-qu-il-est-parti_6818695_3210.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a6d3622f7501924150f8ff3f3b8332286242d60459c28ca470580c192f110d14",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-839f346cb9eb68aab6",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Les manœuvres de Poutine pour discréditer les Européens",
-      "bullets": [
-        "La « fuite » d’une prétendue conversation entre le président français et le premier ministre britannique, Andy Burnham, dans laquelle ils auraient notamment souhaité que la Russie « perde la Crimée et Kaliningrad », est soupçonnée par les Européens d’avoir été montée par Moscou pour les écarter des négociations sur…"
-      ],
-      "publishedAt": "2026-12-04T17:49:21+00:00",
-      "updatedAt": "2026-12-04T17:49:21+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/les-manoeuvres-de-poutine-pour-discrediter-les-europeens-20261204",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "82e2b799b8c1cdce6a38f46627702222594d7b340d3680e6ca93347691b3a0ca",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "f46446440635a835c851f4593a31380afc647080a48652d5385a5e8822dbc416",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
+      "context": null
     },
     {
       "id": "rss-ad5409a958036f34db",
@@ -617,87 +632,60 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-6300001bafa5ae3adb",
+      "id": "rss-da3b865714339e4230",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Venezuela : le convoi de l’opposante Maria Corina Machado, qui prône des élections libres, caillassé",
+      "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
       "bullets": [
-        "La présidente par intérim, Delcy Rodriguez, a appelé à la fin de la « violence politique » après cet incident visant son opposante, Prix Nobel de la paix 2025 et revenue en octobre dans le pays après dix mois d’exil."
+        "Le 14 décembre 2025, Naveed Akram et son père Sajid avaient ouvert le feu pendant une dizaine de minutes sur une foule rassemblée sur la plage de Sydney pour célébrer la fête juive de Hanoukka.",
+        "Dimanche, des milliers de personnes ont rendu hommage aux 16 personnes qui ont été tuées."
       ],
-      "publishedAt": "2026-12-06T05:20:44+00:00",
-      "updatedAt": "2026-12-06T05:20:44+00:00",
+      "publishedAt": "2026-12-06T12:39:36+00:00",
+      "updatedAt": "2026-12-06T12:39:36+00:00",
       "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "a994b17f106a1c8f81647f56865d4aa91b18a504ec4982c879425204fe4c3712",
+      "summaryInput": "481950f57dce2ed91daa13113f936271a6d047dedf7756fb04a82852a5127109",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-253d5de7f08dbdf9ac",
+      "id": "rss-839f346cb9eb68aab6",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Israël annonce avoir tué le chef militaire du Hamas dans la bande de Gaza",
+      "title": "Les manœuvres de Poutine pour discréditer les Européens",
       "bullets": [
-        "Le gouvernement israélien a annoncé, dimanche 6 décembre, que son armée a tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit.",
-        "L'armée \"a frappé la nuit dernière à Gaza (...) Nafaz Sabih, chef de la branche militaire\" du Hamas à Gaza, a précisé dans un communiqué le cabinet du Premier ministre Benyamin Nétanyahou.",
-        "Des sources proches du Hamas ont confirmé à l'AFP que Nafaz Sabih, \"chef d'al-Qassam à Gaza, a été tué dans une frappe aérienne israélienne qui a visé un appartement dans la tour résidentielle al-Quds à Gaza\"."
+        "La « fuite » d’une prétendue conversation entre le président français et le premier ministre britannique, Andy Burnham, dans laquelle ils auraient notamment souhaité que la Russie « perde la Crimée et Kaliningrad », est soupçonnée par les Européens d’avoir été montée par Moscou pour les écarter des négociations sur…"
       ],
-      "publishedAt": "2026-12-06T06:33:20+00:00",
-      "updatedAt": "2026-12-06T06:33:20+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-04T17:49:21+00:00",
+      "updatedAt": "2026-12-04T17:49:21+00:00",
+      "importance": 73,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "article-extract",
-      "summaryInput": "61b7a12add496b2112f86d585281ec858aa917965fedc8f5b73ea1030276961a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-a116df710095ca75b7",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Les informations sur la guerre en Ukraine, du 29 novembre au 5 décembre.",
-      "bullets": [
-        "En visite en Estonie, le ministre des affaires étrangères français, Jean-Noël Barrot, a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025."
-      ],
-      "publishedAt": "2026-12-05T21:51:08+00:00",
-      "updatedAt": "2026-12-05T21:51:08+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/les-manoeuvres-de-poutine-pour-discrediter-les-europeens-20261204",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "c8110665b1a563c63f1c772c2933ce2c6125bf2e01aa7c72556c3f3a96e73df7",
+      "summaryInput": "82e2b799b8c1cdce6a38f46627702222594d7b340d3680e6ca93347691b3a0ca",
       "detailLevel": "preview"
     },
     {
       "id": "rss-0b957f23395307ecce",
-      "revision": 1,
+      "revision": 2,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+      "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
       "bullets": [
         "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes.",
         "Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pour la première fois, à élargir sa base électorale."
@@ -714,33 +702,35 @@
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "138400342f1d98ea510f58471217d7a189dd0f5b234f44e90fad75d78d449912",
+      "summaryInput": "1646cde2594e7528154b57ccd950cc037e50960a5604aae8188d11678f209bec",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-1d4eb94a1a2011f99a",
-      "revision": 2,
+      "id": "rss-fa6d689f2bf870b4e6",
+      "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Tensions entre LFI et les préfets après les menaces d’un député de « faire le ménage dans le corps préfectoral »",
+      "title": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi",
       "bullets": [
-        "Des membres de la préfectorale sont sortis de leur traditionnelle réserve pour dénoncer des propos de l’élu « insoumis » de Seine-Saint-Denis Thomas Portes contre le préfet des Hauts-de-Seine, Alexandre Brugère.",
-        "En cause : l’interdiction d’une conférence de son collègue à l’Assemblée nationale et militant antifasciste Raphaël Arnault."
+        "\"Dans cet esprit de compromis, le gouvernement soutiendra l'amendement de suppression de ce droit de veto proposé par la rapporteure\" du projet de loi, Annaïg Le Meur, députée Renaissance, explique le ministre.",
+        "Vincent Jeanbrun annonce une accélération du calendrier pour le projet de loi, qui reviendra en commission à l'Assemblée nationale mardi, \"puis le 15 décembre en séance\", dans l'objectif \"d'aboutir avant fin janvier\"."
       ],
-      "publishedAt": "2026-12-04T18:00:03+00:00",
-      "updatedAt": "2026-12-04T18:00:03+00:00",
-      "importance": 74,
+      "publishedAt": "2026-12-06T07:23:03+00:00",
+      "updatedAt": "2026-12-06T07:23:03+00:00",
+      "importance": 64,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "18c94fa4f7921622f51ed629c46589e326500777200619d6ad502455f02b9393",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "5745339319d9243db45828ada9cdc6456ebca7d88d497cd0785e9a05dc083cf9",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
+      "context": null
     },
     {
       "id": "rss-8ecd2b407f0ce7cbf5",
@@ -768,31 +758,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0e660cf19c54cd1d77",
+      "id": "rss-7ca440c54ee378577a",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Les sénateurs réduisent à nouveau le budget de l'aide médicale d'Etat pour les étrangers sans-papiers",
+      "title": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
       "bullets": [
-        "Le Sénat a réduit, jeudi 3 décembre, les crédits alloués dans le budget à l'aide médicale d'Etat (AME) pour les étrangers sans papiers de 400 millions d'euro.",
-        "Les sénateurs ont adopté divers amendements en ce sens par 196 voix pour et 130 contre.",
-        "Le rapporteur a notamment regretté que l'AME soit \"sous-budgétisée\" ces dernières années : fixés à 1,2 milliard d'euros, ses crédits devraient en réalité dépasser 1,5 milliard en 2027 selon la Sécurité sociale."
+        "Le diagnostic a été confirmé lors de son dépistage.",
+        "Une maladie rarissime mais potentiellement très graveLes jours de ces trois patients ne sont pas en danger, mais pour éviter tout risque épidémique, une campagne de dépistage élargie à l'école de l'un des jeunes patients a été lancée, vendredi 4 décembre.",
+        "Les autorités de santé rappellent l'importance de la vaccination et des rappelsPourtant, la diphtérie fait partie des maladies pour lesquelles la vaccination est obligatoire pour les nourrissons et tout au long de la vie, et efficace à plus de 95%."
       ],
-      "publishedAt": "2026-12-04T06:32:17+00:00",
-      "updatedAt": "2026-12-04T06:32:17+00:00",
-      "importance": 61,
+      "publishedAt": "2026-12-06T12:24:25+00:00",
+      "updatedAt": "2026-12-06T12:24:25+00:00",
+      "importance": 55,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html",
+          "url": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "article-extract",
-      "summaryInput": "ffdaa996fde715933c7de277571cf743c44f7fd000371426462797fcbb81757d",
+      "summaryInput": "e240d6c3e89ce3408211c9125321cb9fa0b8553c8026d3d8a7fbd04eb691b6f0",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
     },
     {
@@ -806,7 +796,7 @@
       ],
       "publishedAt": "2026-12-04T17:08:12+00:00",
       "updatedAt": "2026-12-04T17:08:12+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -820,31 +810,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-4406fe202cf54cdbfd",
+      "id": "rss-0150b45fb493951073",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Mort de Quentin Deranque : le député Raphaël Arnault doit démissionner, assure le porte-parole du gouvernement",
+      "title": "VIDEO. \"Affaires sensibles\". \"Ma Dalton\" ou \"Mamie Trésor\" ? Autour de Marie-Thérèse Garcia, la plus vieille détenue de France, deux clans déchirés par une guerre familiale",
       "bullets": [
-        "Le porte-parole du gouvernement, Mathieu Lefèvre, a encouragé dimanche 6 décembre sur CNews Raphaël Arnault à démissionner, après la révélation d'échanges entre le député LFI et des militants antifascistes mis en cause dans la mort de Quentin Deranque à Lyon.",
-        "Au moins son groupe parlementaire, la France Insoumise devrait-il l'exclure.",
-        "Raphaël Arnault, dont deux ex-collaborateurs ont été mis en examen dans l'enquête ouverte pour meurtre et complicité, avait affirmé le 1er avril au média Blast qu'il n'était \"pas au courant, évidemment, de ce qui allait se produire, de ce qui s'était produit\"."
+        "La victime, Corinne Di Dio, 37 ans, était mère d'un petit garçon de 10 ans.",
+        "Je pense qu'elle est surtout coupable d'avoir traîné dans le milieu du grand banditisme.\"Jessica Vigliano, petite-fille de Marie-Thérèse GarciaLe 3 juillet 2026, quand le verdict tombe, c'est un autre coup dur pour les soutiens de Marie-Thérèse Garcia.",
+        "Au terme de six heures de délibération, l'octogénaire est reconnue coupable du meurtre de Corinne Di Dio et condamnée à 25 ans de réclusion criminelle."
       ],
-      "publishedAt": "2026-12-06T11:52:21+00:00",
-      "updatedAt": "2026-12-06T11:52:21+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-06T17:08:31+00:00",
+      "updatedAt": "2026-12-06T17:08:31+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html",
+          "url": "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-affaires-sensibles-ma-dalton-ou-mamie-tresor-autour-de-marie-therese-garcia-la-plus-vieille-detenue-de-france-deux-clans-dechires-par-une-guerre-familiale_8314926.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "article-extract",
-      "summaryInput": "99ed90d5bfc1eda8b07a1a46842ef2132cf5fdb10600fdae4a8474c3c8b6e2c9",
+      "summaryInput": "a4915e6301f0cc7ad862f84b9a15549ab7b21aba056991c0dadf16f5706754aa",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
     },
     {
@@ -859,7 +849,7 @@
       ],
       "publishedAt": "2026-12-06T04:00:16+00:00",
       "updatedAt": "2026-12-06T04:00:16+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -881,9 +871,9 @@
       "bullets": [
         "Alors que le réchauffement et l’effondrement de la biodiversité s’accélèrent, les prétendants à l’Elysée devraient marteler leurs solutions, mais ils ont choisi de faire l’impasse, jugeant qu’ils n’ont rien à y gagner, estime, dans sa chronique Raphaëlle Besse Desmoulières, journaliste au service Planète."
       ],
-      "publishedAt": "2026-12-06T04:45:08+00:00",
-      "updatedAt": "2026-12-06T04:45:08+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-06T04:45:05+00:00",
+      "updatedAt": "2026-12-06T04:45:05+00:00",
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -894,30 +884,6 @@
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
       "summaryInput": "b2703f561e82d25d756370c5f2c4f1fa31b7ae65d72a9893933ab750c4e7219b",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ff3f2f6e5a36146909",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Attentat de Trappes : l’hommage national prévu vendredi aux Invalides divise les familles des victimes",
-      "bullets": [
-        "Plusieurs blessés lors de l’attaque du 23 octobre ont indiqué qu’ils ne se rendraient pas à la cérémonie, présidée par le premier ministre Sébastien Lecornu, sur fond de critiques sur la gestion du drame par l’exécutif et de présence du RN."
-      ],
-      "publishedAt": "2026-12-03T17:12:13+00:00",
-      "updatedAt": "2026-12-03T17:12:13+00:00",
-      "importance": 99,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/attentat-de-trappes-l-hommage-national-prevu-vendredi-aux-invalides-divise-les-familles-des-victimes-20261203",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a854c6545b0492fca9b82d149f98ecb5b0f5320cdc7411a7a6afbd08c58f5a66",
       "detailLevel": "preview"
     },
     {
@@ -932,7 +898,7 @@
       ],
       "publishedAt": "2026-12-04T16:43:00+00:00",
       "updatedAt": "2026-12-04T16:43:00+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -946,28 +912,52 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-fa4a091bafec6dfef4",
+      "id": "rss-1597257cdb5c8b256c",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Marion Maréchal, artisane de la rencontre entre Marine Le Pen et Giorgia Meloni, cherche sa place dans la campagne présidentielle",
+      "title": "Raphaël Glucksmann veut instaurer la proportionnelle avant de dissoudre l’Assemblée nationale s’il est élu à l’Elysée",
       "bullets": [
-        "La députée européenne est tenue à l’écart par les cadres du RN.",
-        "Mais la nièce de la candidate entend se faire une place dans un futur pouvoir d’extrême droite."
+        "Raphaël Glucksmann a tenu à Paris son premier meeting de campagne présidentielle, près de deux mois après sa victoire lors de la primaire du Parti Socialiste."
       ],
-      "publishedAt": "2026-12-05T14:00:02+00:00",
-      "updatedAt": "2026-12-05T14:00:02+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-06T17:55:56+00:00",
+      "updatedAt": "2026-12-06T17:55:56+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/05/marion-marechal-artisane-de-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-cherche-sa-place-dans-la-campagne-presidentielle_6818564_823448.html",
+          "url": "https://www.lemonde.fr/politique/video/2026/12/06/video-presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale-s-il-est-elu-a-l-elysee_6818850_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-06",
       "provenance": "rss-excerpt",
-      "summaryInput": "b6d155ac5f483686c066abb45d86c58f227f749ccf261e47b05d2d2db501cb66",
+      "summaryInput": "743518da20892b5f8248cf429a020d9fd2c7ae0ecfb4e530f3fad0a6185bb591",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-e772337688755a6b05",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : 73 % des Français, dont la moitié des électeurs de Marine Le Pen, sont opposés à la préférence nationale selon notre enquête électorale",
+      "bullets": [
+        "La mesure la plus structurelle du programme de Marine Le Pen est rejetée par plus de la moitié de ses électeurs.",
+        "Un paradoxe qui révèle un décalage entre le projet du RN et les attentes de cet électorat, analyse Gilles Finchelstein, directeur de la Fondation Jean Jaurès, à partir l’enquête…"
+      ],
+      "publishedAt": "2026-12-06T17:29:16+00:00",
+      "updatedAt": "2026-12-06T17:29:16+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/06/presidentielle-2027-73-des-francais-sont-opposes-a-la-preference-nationale_6818848_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0c02788b7072a274f697a46e50c6516fa0c30d95a270e0486fb5fc6353afa2f9",
       "detailLevel": "preview"
     },
     {
@@ -981,7 +971,7 @@
       ],
       "publishedAt": "2026-12-04T13:00:15+00:00",
       "updatedAt": "2026-12-04T13:00:15+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1006,7 +996,7 @@
       ],
       "publishedAt": "2026-12-05T18:11:01+00:00",
       "updatedAt": "2026-12-05T18:11:01+00:00",
-      "importance": 72,
+      "importance": 71,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1044,54 +1034,60 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-989bb3b6c2fd80e3f1",
-      "revision": 1,
+      "id": "rss-4406fe202cf54cdbfd",
+      "revision": 2,
       "category": "france",
-      "topic": "Justice",
-      "title": "Dans la police, des élections professionnelles sous haute tension",
+      "topic": "Faits divers",
+      "title": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
       "bullets": [
-        "Les policiers votent entre les 3 et 10 décembre dans le cadre des élections dans la fonction publique.",
-        "Le scrutin se tient sur fond de concurrence syndicale rude, alors que le mouvement lycéen et social qui surmobilise les troupes depuis deux mois."
+        "Au moins son groupe parlementaire, la France Insoumise devrait-il l'exclure.",
+        "Raphaël Arnault, dont deux ex-collaborateurs ont été mis en examen dans l'enquête ouverte pour meurtre et complicité, avait affirmé le 1er avril au média Blast qu'il n'était \"pas au courant, évidemment, de ce qui allait se produire, de ce qui s'était produit\".",
+        "Mais selon Le Figaro, le député était membre de boucles sur la messagerie Signal sur lesquelles échangeaient les antifascistes proches de la Jeune Garde, le mouvement qu'il a cofondé et qui a été dissous en juin 2025."
       ],
-      "publishedAt": "2026-12-04T08:00:02+00:00",
-      "updatedAt": "2026-12-04T08:00:02+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/04/dans-la-police-des-elections-professionnelles-sous-haute-tension_6818198_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4bb3824ca9f57bd302f332c51ff3d4ca2c6f10c03a0f23a170bcf5014ea8135d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bc7591242aa735a069",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Mort de Quentin Deranque : le porte-parole du gouvernement encourage le député LFI Raphaël Arnault à démissionner",
-      "bullets": [
-        "« Il appartient à Monsieur Arnault de tirer lui-même les conséquences de la position dans laquelle il est placé.",
-        "Il devrait, me semble-t-il, si j’étais lui, se faire relégitimer par ses électeurs, a minima », a déclaré dimanche Mathieu Lefèvre."
-      ],
-      "publishedAt": "2026-12-06T11:57:17+00:00",
-      "updatedAt": "2026-12-06T11:57:17+00:00",
+      "publishedAt": "2026-12-06T12:40:01+00:00",
+      "updatedAt": "2026-12-06T12:40:01+00:00",
       "importance": 65,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d5bb6f8a784ad93888360135b1218c7996b4a81c36b59d7670f323678b63672f",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "0a03ac303fc833edbeaff6add692473ca00a1d41031437923e86b1733074cb4b",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-e8e3d2e785a58c66ab",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
+      "bullets": [
+        "\"Quatre Français sur dix prévoient d'acheter leurs cadeaux de Noël à la dernière minute, c'est-à-dire la semaine qui précède le réveillon\", indique dimanche 6 décembre une étude d'Ankorstore, plateforme européenne de vente entre professionnels, que France Inter a pu consulter.",
+        "À l'opposé, les Français de plus de 55 ans préfèrent acheter leurs cadeaux de Noël à l'avance.",
+        "Mais selon cette étude, les commerçants ne semblent pas préoccupés par la crise du pouvoir d'achat, alors qu'entre octobre 2025 et octobre 2026, les prix à la consommation ont augmenté de 3,4% selon l'Insee."
+      ],
+      "publishedAt": "2026-12-06T08:46:25+00:00",
+      "updatedAt": "2026-12-06T08:46:25+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/pour-noel-40-des-francais-prevoient-d-acheter-leurs-cadeaux-a-la-derniere-minute-selon-une-etude_8292335.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-06",
+      "provenance": "article-extract",
+      "summaryInput": "a5cbd1aac4bd9bf47988899aa3086cb258997ef575b40cc57cee3baa8360231e",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1105,7 +1101,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "publisher": "Franceinfo",
@@ -1117,7 +1113,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1129,13 +1125,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 13
     },
     {
       "publisher": "Le Figaro",
@@ -1177,7 +1173,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 13
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
@@ -1189,13 +1185,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/police-justice/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Le Monde",
