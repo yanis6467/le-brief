@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-06",
-  "preparedAt": "2026-12-06T20:33:52.659788+00:00",
+  "edition": "2026-12-07",
+  "preparedAt": "2026-12-07T02:34:25.244478+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -27,7 +27,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "0c2ac46218cd207ba80851d72ff8521448caec01f93917c790367f698b7dbd95",
       "detailLevel": "article",
@@ -54,7 +54,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "1f04bfd81808d1109aa21f233af532b8e686f902bc4bd888ad64f0f9c2eeca41",
       "detailLevel": "preview"
@@ -79,7 +79,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "1c0f2394e8d4e7cf09f8552653b857ac2c471508eab7a6b23c284a97c7d956a0",
       "detailLevel": "preview"
@@ -104,7 +104,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "8c09cb7e96caccb56fc42ae980610dff84627ab3382266c554306d861de8c515",
       "detailLevel": "preview"
@@ -128,7 +128,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "3df5e46335b0bfda9affd8284f1b1180ee52bad40029ff8d3b728ad60a727630",
       "detailLevel": "preview"
@@ -152,25 +152,50 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "f5e185ccea837fbdc02c23c63b75e3c7ca64c16e9fa5b67bf2fa4eea2e70d70b",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a4c978d48248763038",
+      "id": "rss-5d089947da29e0e4c9",
       "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
+      "bullets": [
+        "La monnaie unique de la zone euro n’est pas neutre, mais parler de ce problème est tabou dans le débat public, accuse l’économiste Michaël Lainé, dans une tribune au « Monde ».",
+        "Pour lui, l’architecture monétaire européenne asphyxie nos finances publiques et nuit à notre compétitivité."
+      ],
+      "publishedAt": "2026-12-06T11:00:10+00:00",
+      "updatedAt": "2026-12-06T11:00:10+00:00",
+      "importance": 58,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "provenance": "rss-excerpt",
+      "summaryInput": "61e65ee2001515440799445d6f337b9143bb8c90c5b9e027585555a17fe3d350",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-a4c978d48248763038",
+      "revision": 2,
       "category": "eco",
       "topic": "Économie",
       "title": "Les secrets du loup d'Intermarché, de retour dans une publicité de Noël",
       "bullets": [
         "Un an après le succès planétaire de son loup, Intermarché lance pour Noël une deuxième publicité avec un louveteau.",
-        "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
-        "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi"
+        "Fraude à l'assurance : 7 suspects interpellés après une escroquerie à 6 millions d'euros",
+        "Ce que l'on sait des accusations contre la journaliste Anne-Isabelle Tollet, soupçonnée d'avoir inventé sa participation à un marathon en Corée du Nord"
       ],
       "publishedAt": "2026-12-06T10:43:32+00:00",
       "updatedAt": "2026-12-06T10:43:32+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -178,12 +203,36 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "5369fe5c2512f8cfd54a0f6717a0ec37fb5ccb7eec05de98f3733b1a1a893f94",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "enrichedAt": "2026-12-07T02:34:25.244478+00:00",
       "context": null
+    },
+    {
+      "id": "rss-6408f552b4a32d5b8a",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
+      "bullets": [
+        "Pour corriger les failles originelles de la zone euro, il faut développer des fonds d’investissement communs et créer une véritable union des marchés de capitaux, plaide l’économiste Jean-Paul Pollin, dans une tribune au « Monde »."
+      ],
+      "publishedAt": "2026-12-06T10:00:06+00:00",
+      "updatedAt": "2026-12-06T10:00:06+00:00",
+      "importance": 58,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-critiquer-l-existence-de-l-euro-ou-sa-gestion-il-serait-preferable-de-completer-son-architecture_6818799_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "provenance": "rss-excerpt",
+      "summaryInput": "aedb3286e9e7e4deb6c336c5505ab6f03771482c7d22129cee231a13554eb404",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-5f4546e3d76a6c14d4",
@@ -206,11 +255,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "e08dec3360c6a5247682a7731b7376bfc7bc49306311cea4899cc9528418b42f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "enrichedAt": "2026-12-07T02:34:25.244478+00:00",
       "context": null
     },
     {
@@ -234,7 +283,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "ea256747ce2f1f99c2d20b2208763a55d525a19cb183ceb51761d864fc8fa647",
       "detailLevel": "article",
@@ -254,7 +303,7 @@
       ],
       "publishedAt": "2026-12-05T14:25:22+00:00",
       "updatedAt": "2026-12-05T14:25:22+00:00",
-      "importance": 57,
+      "importance": 56,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -262,37 +311,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "1938793a510aaa7e8b3ffcc4adb70615dcbcf71d5b40288a95670ce967ff7f04",
       "detailLevel": "article",
       "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
-    },
-    {
-      "id": "rss-68e1182d64e2fbccc3",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "En Bourse, les banques françaises sont pénalisées par le « risque France »",
-      "bullets": [
-        "DÉCRYPTAGE - Elles font moins bien en Bourse que nombre de leurs concurrentes européennes.",
-        "Seule BNP Paribas tire son épingle du jeu."
-      ],
-      "publishedAt": "2026-12-04T19:30:00+00:00",
-      "updatedAt": "2026-12-04T19:30:00+00:00",
-      "importance": 55,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/en-bourse-les-banques-francaises-sont-penalisees-par-le-risque-france-20261204",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "be43f08bfcbb0537da7286baeb81f5741ef624b6bc4324f5853e7462f9ccc4b2",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-41f2bf226365512d57",
@@ -307,7 +331,7 @@
       ],
       "publishedAt": "2026-12-06T09:45:06+00:00",
       "updatedAt": "2026-12-06T09:45:06+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -315,11 +339,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "c0d238cc231eb9cabba342bd357aa1a76aeb5306329eed67859094850aebadf3",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "enrichedAt": "2026-12-07T02:34:25.244478+00:00",
       "context": null
     },
     {
@@ -343,11 +367,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "92944a0ee5467123d9ba7503ad07b90a4f2495c54e4b10bade2f1ebc975f185f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T12:11:24.647137+00:00",
+      "enrichedAt": "2026-12-07T02:34:25.244478+00:00",
       "context": null
     },
     {
@@ -371,7 +395,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "68ed6ceee922dea63d37f3bde6a17ae6fb55fc7f63eaf595f3835b5da2ad6e53",
       "detailLevel": "article",
@@ -379,54 +403,60 @@
       "context": null
     },
     {
-      "id": "rss-b3651e91b1423db57e",
+      "id": "rss-97f410766e81808c9c",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "En Slovénie, un référendum décisif sur une réforme fiscale et une libéralisation du secteur de la santé",
+      "title": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
       "bullets": [
-        "Les électeurs slovènes sont appelés à voter dimanche sur une loi controversée qui prévoit des allégements fiscaux pour les hauts revenus et une libéralisation partielle de la santé.",
-        "Une réforme présentée par le premier ministre nationaliste comme un moyen de renforcer la compétitivité du pays."
+        "Gallargues-le-Montueux, et ses 3 700 habitants dans le Gard, se situe à 2 700 km de Kiev en Ukraine.",
+        "Une mission particulière pour les 150 salariés, comme Cylian Pintard, 20 ans, fier de son travail : \"C'est important d'avoir cette conscience, de dire qu'on peut fournir des pays en guerre.",
+        "La France a dépensé près de 30 milliards en soutien à l'Ukraine depuis le début de la guerre."
       ],
-      "publishedAt": "2026-12-06T09:41:32+00:00",
-      "updatedAt": "2026-12-06T09:41:32+00:00",
-      "importance": 85,
+      "publishedAt": "2026-12-06T21:30:40+00:00",
+      "updatedAt": "2026-12-06T21:30:40+00:00",
+      "importance": 97,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/en-slovenie-un-referendum-decisif-sur-une-reforme-fiscale-et-une-liberalisation-du-secteur-de-la-sante_6818796_3210.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html",
+          "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "50dd80dabe0d4e5661b7bbea3c6c38cea7f3451cd5ff8994b7671b380c3855da",
-      "detailLevel": "preview"
+      "verifiedAt": "2026-12-07",
+      "provenance": "article-extract",
+      "summaryInput": "3144aa3d13b657d8c2e2629c149651cb130d7d60629c9f3bb5835eb753daa3b0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-07T02:34:25.244478+00:00",
+      "context": null
     },
     {
-      "id": "rss-ac44f3cd8fd378de5b",
+      "id": "rss-4538a918bb322d8719",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Soupçonné d’être impliqué dans des attaques chimiques : qui est ce général, ancien proche de Bachar el-Assad, mis en examen par la justice française ?",
+      "title": "Des villes balayées par de violentes tornades",
       "bullets": [
-        "PORTRAIT - Cet ancien général du régime syrien, a été arrêté et remis à la justice française qui avait émis un mandat d’arrêt international à son égard.",
-        "Une personnalité qui a été au cœur de l’organe sécuritaire du régime de Bachar el-Assad."
+        "Plusieurs États américains ont été frappés par des tornades, de violentes rafales de vent et des chutes de grêle.",
+        "\"C'est une situation très sérieuse\" : plusieurs villes des États-Unis balayées par de violentes tornades",
+        "Un condamné à mort fusillé par des soldats au Texas"
       ],
-      "publishedAt": "2026-12-03T18:45:36+00:00",
-      "updatedAt": "2026-12-03T18:45:36+00:00",
-      "importance": 81,
+      "publishedAt": "2026-12-06T22:10:36+00:00",
+      "updatedAt": "2026-12-06T22:10:36+00:00",
+      "importance": 79,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/soupconne-d-etre-implique-dans-des-attaques-chimiques-qui-est-ce-general-ancien-proche-de-bachar-el-assad-mis-en-examen-par-la-justice-francaise-20261203",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tornades/des-villes-balayees-par-de-violentes-tornades_8317539.html",
+          "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "926b5747f57f246d7b5af7798d66200f499af7d4141f8b2838a2a3eafb280a92",
-      "detailLevel": "preview"
+      "verifiedAt": "2026-12-07",
+      "provenance": "article-extract",
+      "summaryInput": "c8017f1cee627bff2cbb50987d1a09299468db22d7c0f853f854d43e73ad30cb",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-07T02:34:25.244478+00:00",
+      "context": null
     },
     {
       "id": "rss-14ae130feec9640ce4",
@@ -439,7 +469,7 @@
       ],
       "publishedAt": "2026-12-03T22:14:12+00:00",
       "updatedAt": "2026-12-03T22:14:12+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -447,7 +477,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "98db7ae1cf2d2500ba78e3f3482ed5c7448f662f46cc2d02ca6cef94479bc7c3",
       "detailLevel": "preview"
@@ -472,7 +502,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "737332f35a346229271e243d114ffb5a579801013669c4abbdcb98d48aae9540",
       "detailLevel": "preview"
@@ -496,7 +526,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "d2d8b0c087df5a7acf5f48efa5e6629e3b6d2914379fcfdd0dac49d215918280",
       "detailLevel": "preview"
@@ -522,7 +552,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "9f33408633912da4cc10e146fa6ba639ba8bde70689151ef994879eca5e5a2d1",
       "detailLevel": "article",
@@ -549,7 +579,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "f938583ab39f04b651ccd6b53d59664bbaa80d22ade60c7939e656ee93dff7aa",
       "detailLevel": "preview"
@@ -574,7 +604,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "93393846fb587eb6ab900bee5dc5de81b8fb493a3657e01aa382b4fad36b791e",
       "detailLevel": "preview"
@@ -592,7 +622,7 @@
       ],
       "publishedAt": "2026-12-06T12:32:01+00:00",
       "updatedAt": "2026-12-06T12:32:01+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -600,61 +630,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "f46446440635a835c851f4593a31380afc647080a48652d5385a5e8822dbc416",
       "detailLevel": "article",
       "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
-    },
-    {
-      "id": "rss-ad5409a958036f34db",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "« Nous ne voulons pas que la guerre se propage à la Baltique » : le président finlandais Alexander Stubb raconte son récent échange avec Vladimir Poutine",
-      "bullets": [
-        "ENTRETIEN EXCLUSIF - Le dirigeant finlandais, qui s’est entretenu le 27 octobre dernier avec Vladimir Poutine, refuse d’engager des discussions sur l’architecture de sécurité européenne tant que la guerre en Ukraine se prolongera."
-      ],
-      "publishedAt": "2026-12-03T21:50:19+00:00",
-      "updatedAt": "2026-12-03T21:50:19+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/nous-ne-voulons-pas-que-la-guerre-se-propage-a-la-baltique-le-president-finlandais-alexander-stubb-raconte-son-recent-echange-avec-vladimir-poutine-20261203",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "9fd59ea519316cee904492e8253599758a79d37f705c14d7e02d0344d67d9c17",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-da3b865714339e4230",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
-      "bullets": [
-        "Le 14 décembre 2025, Naveed Akram et son père Sajid avaient ouvert le feu pendant une dizaine de minutes sur une foule rassemblée sur la plage de Sydney pour célébrer la fête juive de Hanoukka.",
-        "Dimanche, des milliers de personnes ont rendu hommage aux 16 personnes qui ont été tuées."
-      ],
-      "publishedAt": "2026-12-06T12:39:36+00:00",
-      "updatedAt": "2026-12-06T12:39:36+00:00",
-      "importance": 73,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "rss-excerpt",
-      "summaryInput": "481950f57dce2ed91daa13113f936271a6d047dedf7756fb04a82852a5127109",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-839f346cb9eb68aab6",
@@ -675,9 +656,58 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "82e2b799b8c1cdce6a38f46627702222594d7b340d3680e6ca93347691b3a0ca",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ad5409a958036f34db",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "« Nous ne voulons pas que la guerre se propage à la Baltique » : le président finlandais Alexander Stubb raconte son récent échange avec Vladimir Poutine",
+      "bullets": [
+        "ENTRETIEN EXCLUSIF - Le dirigeant finlandais, qui s’est entretenu le 27 octobre dernier avec Vladimir Poutine, refuse d’engager des discussions sur l’architecture de sécurité européenne tant que la guerre en Ukraine se prolongera."
+      ],
+      "publishedAt": "2026-12-03T21:50:19+00:00",
+      "updatedAt": "2026-12-03T21:50:19+00:00",
+      "importance": 73,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/nous-ne-voulons-pas-que-la-guerre-se-propage-a-la-baltique-le-president-finlandais-alexander-stubb-raconte-son-recent-echange-avec-vladimir-poutine-20261203",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "provenance": "rss-excerpt",
+      "summaryInput": "9fd59ea519316cee904492e8253599758a79d37f705c14d7e02d0344d67d9c17",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-da3b865714339e4230",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+      "bullets": [
+        "Le 14 décembre 2025, Naveed Akram et son père Sajid avaient ouvert le feu pendant une dizaine de minutes sur une foule rassemblée sur la plage de Sydney pour célébrer la fête juive de Hanoukka.",
+        "Dimanche, des milliers de personnes ont rendu hommage aux 16 personnes qui ont été tuées."
+      ],
+      "publishedAt": "2026-12-06T12:39:36+00:00",
+      "updatedAt": "2026-12-06T12:39:36+00:00",
+      "importance": 72,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "provenance": "rss-excerpt",
+      "summaryInput": "481950f57dce2ed91daa13113f936271a6d047dedf7756fb04a82852a5127109",
       "detailLevel": "preview"
     },
     {
@@ -692,7 +722,7 @@
       ],
       "publishedAt": "2026-12-05T22:41:52+00:00",
       "updatedAt": "2026-12-05T22:41:52+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -700,37 +730,34 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "1646cde2594e7528154b57ccd950cc037e50960a5604aae8188d11678f209bec",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-fa6d689f2bf870b4e6",
+      "id": "rss-bc7591242aa735a069",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi",
+      "title": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle le député LFI Raphaël Arnault à démissionner",
       "bullets": [
-        "\"Dans cet esprit de compromis, le gouvernement soutiendra l'amendement de suppression de ce droit de veto proposé par la rapporteure\" du projet de loi, Annaïg Le Meur, députée Renaissance, explique le ministre.",
-        "Vincent Jeanbrun annonce une accélération du calendrier pour le projet de loi, qui reviendra en commission à l'Assemblée nationale mardi, \"puis le 15 décembre en séance\", dans l'objectif \"d'aboutir avant fin janvier\"."
+        "L’avocate du député a rappelé que ce dernier n’est « ni impliqué dans ces faits, ni partie à la procédure pénale », après l’enquête du « Figaro » selon laquelle il aurait été rapidement informé du lynchage du militant d’extrême droite radicale à Lyon en février, contrairement à ses affirmations."
       ],
-      "publishedAt": "2026-12-06T07:23:03+00:00",
-      "updatedAt": "2026-12-06T07:23:03+00:00",
+      "publishedAt": "2026-12-06T11:57:14+00:00",
+      "updatedAt": "2026-12-06T11:57:14+00:00",
       "importance": 64,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
+          "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "article-extract",
-      "summaryInput": "5745339319d9243db45828ada9cdc6456ebca7d88d497cd0785e9a05dc083cf9",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
-      "context": null
+      "verifiedAt": "2026-12-07",
+      "provenance": "rss-excerpt",
+      "summaryInput": "491a252bc4011090bd2086a5fa713e177bbcab6c8910665d64a7fadd3136a254",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-8ecd2b407f0ce7cbf5",
@@ -744,7 +771,7 @@
       ],
       "publishedAt": "2026-12-05T23:34:36+00:00",
       "updatedAt": "2026-12-05T23:34:36+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -752,37 +779,37 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "f426c2dd146f0be36bde139a3df947f43bc543f9032b927e2955823b0f16dc38",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-7ca440c54ee378577a",
+      "id": "rss-8be0bb00c8851dd63f",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
+      "title": "Migraine : un nouvel espoir de guérison pour les patients qui ne répondent à aucun traitement",
       "bullets": [
-        "Le diagnostic a été confirmé lors de son dépistage.",
-        "Une maladie rarissime mais potentiellement très graveLes jours de ces trois patients ne sont pas en danger, mais pour éviter tout risque épidémique, une campagne de dépistage élargie à l'école de l'un des jeunes patients a été lancée, vendredi 4 décembre.",
-        "Les autorités de santé rappellent l'importance de la vaccination et des rappelsPourtant, la diphtérie fait partie des maladies pour lesquelles la vaccination est obligatoire pour les nourrissons et tout au long de la vie, et efficace à plus de 95%."
+        "En France, 10 millions de personnes souffrent de migraine.",
+        "Un essai clinique qui va durer deux ansAu total, 2 000 impulsions qui doivent stimuler une zone du cerveau pour agir sur les neurones, précisément, dans le cortex moteur.",
+        "On va avoir 50% de répondeurs, environ un patient sur deux, mais ce sont des personnes qui ne répondaient à pas grand-chose."
       ],
-      "publishedAt": "2026-12-06T12:24:25+00:00",
-      "updatedAt": "2026-12-06T12:24:25+00:00",
+      "publishedAt": "2026-12-04T20:11:17+00:00",
+      "updatedAt": "2026-12-04T20:11:17+00:00",
       "importance": 55,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html",
+          "url": "https://www.franceinfo.fr/sante/migraine-un-nouvel-espoir-de-guerison-pour-les-patients-qui-ne-repondent-a-aucun-traitement_8315355.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
-      "summaryInput": "e240d6c3e89ce3408211c9125321cb9fa0b8553c8026d3d8a7fbd04eb691b6f0",
+      "summaryInput": "e686e350ffd7e2e7e4b73d5c349d310807acfea19b41f66f8e05388556ac1320",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
+      "enrichedAt": "2026-12-07T02:34:25.244478+00:00",
       "context": null
     },
     {
@@ -804,35 +831,35 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "4218e2ac74575374cbda73be5a0683198fd564765d5b0152fb7e6a5d98ca6abe",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0150b45fb493951073",
-      "revision": 1,
+      "id": "rss-4406fe202cf54cdbfd",
+      "revision": 2,
       "category": "france",
       "topic": "Faits divers",
-      "title": "VIDEO. \"Affaires sensibles\". \"Ma Dalton\" ou \"Mamie Trésor\" ? Autour de Marie-Thérèse Garcia, la plus vieille détenue de France, deux clans déchirés par une guerre familiale",
+      "title": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
       "bullets": [
-        "La victime, Corinne Di Dio, 37 ans, était mère d'un petit garçon de 10 ans.",
-        "Je pense qu'elle est surtout coupable d'avoir traîné dans le milieu du grand banditisme.\"Jessica Vigliano, petite-fille de Marie-Thérèse GarciaLe 3 juillet 2026, quand le verdict tombe, c'est un autre coup dur pour les soutiens de Marie-Thérèse Garcia.",
-        "Au terme de six heures de délibération, l'octogénaire est reconnue coupable du meurtre de Corinne Di Dio et condamnée à 25 ans de réclusion criminelle."
+        "Au moins son groupe parlementaire, la France Insoumise devrait-il l'exclure.",
+        "Raphaël Arnault, dont deux ex-collaborateurs ont été mis en examen dans l'enquête ouverte pour meurtre et complicité, avait affirmé le 1er avril au média Blast qu'il n'était \"pas au courant, évidemment, de ce qui allait se produire, de ce qui s'était produit\".",
+        "Mais selon Le Figaro, le député était membre de boucles sur la messagerie Signal sur lesquelles échangeaient les antifascistes proches de la Jeune Garde, le mouvement qu'il a cofondé et qui a été dissous en juin 2025."
       ],
-      "publishedAt": "2026-12-06T17:08:31+00:00",
-      "updatedAt": "2026-12-06T17:08:31+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-06T12:40:01+00:00",
+      "updatedAt": "2026-12-06T12:40:01+00:00",
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-affaires-sensibles-ma-dalton-ou-mamie-tresor-autour-de-marie-therese-garcia-la-plus-vieille-detenue-de-france-deux-clans-dechires-par-une-guerre-familiale_8314926.html",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
-      "summaryInput": "a4915e6301f0cc7ad862f84b9a15549ab7b21aba056991c0dadf16f5706754aa",
+      "summaryInput": "0a03ac303fc833edbeaff6add692473ca00a1d41031437923e86b1733074cb4b",
       "detailLevel": "article",
       "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
@@ -857,7 +884,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "ec21c5557f2c4e31ffece6cb3cae3ebd59c84183ca9371e91e97c9cae260348f",
       "detailLevel": "preview"
@@ -881,7 +908,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "b2703f561e82d25d756370c5f2c4f1fa31b7ae65d72a9893933ab750c4e7219b",
       "detailLevel": "preview"
@@ -906,7 +933,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "1618b3771702a27299de98b68863a43c640f66e2df7d9e253ef3b86cae0da947",
       "detailLevel": "preview"
@@ -930,7 +957,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "743518da20892b5f8248cf429a020d9fd2c7ae0ecfb4e530f3fad0a6185bb591",
       "detailLevel": "preview"
@@ -955,7 +982,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "0c02788b7072a274f697a46e50c6516fa0c30d95a270e0486fb5fc6353afa2f9",
       "detailLevel": "preview"
@@ -971,7 +998,7 @@
       ],
       "publishedAt": "2026-12-04T13:00:15+00:00",
       "updatedAt": "2026-12-04T13:00:15+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -979,7 +1006,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "3a49aabcbf85302eacb854e4089fffb77d34c51d15bf2478585109d2a3eb5cd1",
       "detailLevel": "preview"
@@ -1004,7 +1031,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "29a7851c9258eb2de6ab81607d38f05edffcbc42344f2015c2340d2cf7ec0c27",
       "detailLevel": "preview"
@@ -1020,7 +1047,7 @@
       ],
       "publishedAt": "2026-12-04T09:22:45+00:00",
       "updatedAt": "2026-12-04T09:22:45+00:00",
-      "importance": 69,
+      "importance": 68,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1028,38 +1055,10 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "rss-excerpt",
       "summaryInput": "5e545850d0c4be4fc92bec4fe491421116b25a571af300b192d31e0e0525f666",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-4406fe202cf54cdbfd",
-      "revision": 2,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
-      "bullets": [
-        "Au moins son groupe parlementaire, la France Insoumise devrait-il l'exclure.",
-        "Raphaël Arnault, dont deux ex-collaborateurs ont été mis en examen dans l'enquête ouverte pour meurtre et complicité, avait affirmé le 1er avril au média Blast qu'il n'était \"pas au courant, évidemment, de ce qui allait se produire, de ce qui s'était produit\".",
-        "Mais selon Le Figaro, le député était membre de boucles sur la messagerie Signal sur lesquelles échangeaient les antifascistes proches de la Jeune Garde, le mouvement qu'il a cofondé et qui a été dissous en juin 2025."
-      ],
-      "publishedAt": "2026-12-06T12:40:01+00:00",
-      "updatedAt": "2026-12-06T12:40:01+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-06",
-      "provenance": "article-extract",
-      "summaryInput": "0a03ac303fc833edbeaff6add692473ca00a1d41031437923e86b1733074cb4b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
-      "context": null
     },
     {
       "id": "rss-e8e3d2e785a58c66ab",
@@ -1074,7 +1073,7 @@
       ],
       "publishedAt": "2026-12-06T08:46:25+00:00",
       "updatedAt": "2026-12-06T08:46:25+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1082,9 +1081,36 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "provenance": "article-extract",
       "summaryInput": "a5cbd1aac4bd9bf47988899aa3086cb258997ef575b40cc57cee3baa8360231e",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-fa6d689f2bf870b4e6",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi",
+      "bullets": [
+        "\"Dans cet esprit de compromis, le gouvernement soutiendra l'amendement de suppression de ce droit de veto proposé par la rapporteure\" du projet de loi, Annaïg Le Meur, députée Renaissance, explique le ministre.",
+        "Vincent Jeanbrun annonce une accélération du calendrier pour le projet de loi, qui reviendra en commission à l'Assemblée nationale mardi, \"puis le 15 décembre en séance\", dans l'objectif \"d'aboutir avant fin janvier\"."
+      ],
+      "publishedAt": "2026-12-06T07:23:03+00:00",
+      "updatedAt": "2026-12-06T07:23:03+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "provenance": "article-extract",
+      "summaryInput": "5745339319d9243db45828ada9cdc6456ebca7d88d497cd0785e9a05dc083cf9",
       "detailLevel": "article",
       "enrichedAt": "2026-12-06T20:33:52.659788+00:00",
       "context": null
@@ -1125,7 +1151,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
