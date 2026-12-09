@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-08",
-  "preparedAt": "2026-12-08T15:31:41.665531+00:00",
+  "edition": "2026-12-09",
+  "preparedAt": "2026-12-09T01:51:35.684246+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -17,7 +17,7 @@
       ],
       "publishedAt": "2026-12-08T05:30:29+00:00",
       "updatedAt": "2026-12-08T05:30:29+00:00",
-      "importance": 99,
+      "importance": 98,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -25,89 +25,58 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "6f44f7c243d373b54b349e8f90d64dc7ac6ff9224c58efa07c54751c02dbab7c",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-cdc9135c59556e5e5f",
-      "revision": 2,
+      "id": "rss-083e97f618262c0dcf",
+      "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Budget 2027 : en cas de 49.3, les pensions de retraite seront indexées sur l’inflation «à 100%», confirme le ministre du Travail",
+      "title": "Budget de la Sécu 2027 : avec le recours au 49.3, que devrait prévoir la copie finale du gouvernement pour les retraités ?",
       "bullets": [
-        "Ligne rouge du RN Mais cette mesure, qui devait rapporter 4,1 milliards d’euros aux caisses de l’État, a suscité l’opposition de presque tous les groupes politiques, de l’ensemble de la gauche au Rassemblement National.",
-        "Le gouvernement prévoit en parallèle de réduire l’abattement de 10% dont bénéficient les retraités.",
-        "On indexe à 100% toutes les retraites, on l’accepte, mais de l’autre côté, on récupère de la maîtrise de la dépense à travers la baisse du plafond de l’abattement à 1000 euros, a expliqué Jean-Pierre Farandou mardi matin sur France Info."
+        "Après avoir écouté les discussions budgétaires pendant plusieurs mois, l’exécutif a fini par trancher sur deux points majeurs : l’abattement fiscal de 10% sur les pensions de retraite et leur indexation sur l’inflation."
       ],
-      "publishedAt": "2026-12-08T15:09:48+00:00",
-      "updatedAt": "2026-12-08T15:09:48+00:00",
+      "publishedAt": "2026-12-08T17:13:58+00:00",
+      "updatedAt": "2026-12-08T17:13:58+00:00",
       "importance": 87,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-totale-des-pensions-de-retraite-20261207",
-          "access": "public"
+          "url": "https://www.lefigaro.fr/conjoncture/budget-de-la-secu-2027-avec-le-recours-au-49-3-que-devrait-prevoir-la-copie-finale-du-gouvernement-pour-les-retraites-20261208",
+          "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "article-extract",
-      "summaryInput": "792375b341366ad340bff855ded4a6e391e5f2132a8308f62f80f146618e0b12",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-08T15:31:41.665531+00:00",
-      "context": null
+      "verifiedAt": "2026-12-09",
+      "provenance": "rss-excerpt",
+      "summaryInput": "738b9560fc8a0d228d2a5efa01019de1fc9a24df989358455a8d2f874e082a17",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-de44e3f0c14840078b",
+      "id": "rss-c7713d6f80fa29b03e",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Budget 2027 : toutes les pensions de retraite seront indexées sur l'inflation à 100%",
+      "title": "Le conseil de politique nucléaire fixe le cap pour la prochaine décennie avec le lancement de réacteurs innovants",
       "bullets": [
-        "Une bonne nouvelle pour un retraité rencontré à Lyon (Rhône), dans la matinée du mardi 8 décembre.",
-        "Avec une inflation attendue au 1er janvier à 1,8%, les pensions augmenteront donc d'autant pour tous.",
-        "En revanche, pour atténuer le coût de cette mesure pour les finances publiques, l'abattement fiscal de 10% pour les retraités sera plafonné à 1 000 euros, une contribution qui pèsera sur ceux qui paient l'impôt sur le revenu."
+        "DÉCRYPTAGE - Au terme du Conseil de politique nucléaire, le gouvernement n’a pas seulement annoncé la construction de 6 nouveaux EPR 2.",
+        "Petits réacteurs modulaires, réacteurs à neutrons rapides : les technologies nucléaires du futur sont aussi mises en avant."
       ],
-      "publishedAt": "2026-12-08T13:31:20+00:00",
-      "updatedAt": "2026-12-08T13:31:20+00:00",
-      "importance": 87,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-toutes-les-pensions-de-retraite-seront-indexees-sur-l-inflation-a-100_8320104.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "article-extract",
-      "summaryInput": "32ce7b0b650a0d4e94fd05047092b9d76bf60b2b71f2062093f61afffdb65c4f",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-08T15:31:41.665531+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-0c8e9b7ad642a05eed",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Nucléaire, solaire, éolien… Que proposent les candidats à la présidentielle en matière d’énergie ?",
-      "bullets": [
-        "Alors qu’Emmanuel Macron a annoncé la localisation de huit nouveaux réacteurs nucléaires ce mardi, Le Figaro fait le point sur la vision du futur mix énergétique français déployée par les principaux candidats à la présidentielle."
-      ],
-      "publishedAt": "2026-12-08T14:51:54+00:00",
-      "updatedAt": "2026-12-08T14:51:54+00:00",
+      "publishedAt": "2026-12-08T18:30:00+00:00",
+      "updatedAt": "2026-12-08T18:30:00+00:00",
       "importance": 85,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/nucleaire-solaire-eolien-que-proposent-les-candidats-a-la-presidentielle-en-matiere-d-energie-20261208",
+          "url": "https://www.lefigaro.fr/flash-eco/le-conseil-de-politique-nucleaire-fixe-le-cap-pour-la-prochaine-decennie-avec-le-lancement-de-reacteurs-innovants-20261208",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "f61ae694141dc82a739ef4c96256f415dc2f2ad32a005c89233ff29c4d55448b",
+      "summaryInput": "26e98ec7d2c36981293a6143b603b3809d3cf068c370119b6c4fdada1ff3bbe5",
       "detailLevel": "preview"
     },
     {
@@ -119,8 +88,8 @@
       "bullets": [
         "À l’occasion du Conseil de politique nucléaire, le gouvernement acte la construction de 8 EPR 2 en sus des 6 déjà lancés. Il s’agit de garantir l’approvisionnement en électricité de la France pour le prochain siècle, le tout en maîtrisant les coûts de construction. La France a aussi reçu le…"
       ],
-      "publishedAt": "2026-12-08T14:07:18+00:00",
-      "updatedAt": "2026-12-08T14:07:18+00:00",
+      "publishedAt": "2026-12-08T15:33:42+00:00",
+      "updatedAt": "2026-12-08T15:33:42+00:00",
       "importance": 85,
       "sources": [
         {
@@ -129,34 +98,33 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "6be466fa243e85587c84d2afd8d49ee265f68353bc840b1b86c3b43dc9e23fd9",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-613cb22c754a646c48",
+      "id": "rss-4c65348522e33b930c",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "«Chez nous, David Lisnard est élu au premier tour» : la «lisnardmania» gagne le monde des affaires",
+      "title": "Les nouveaux réacteurs nucléaires d’EDF, un jackpot à plusieurs milliards d’euros pour cinq géants français du BTP",
       "bullets": [
-        "ENQUÊTE - Longtemps réduit aux dirigeants de TPE et aux commerçants, l’engouement pour le maire de Cannes gagne ceux des ETI, de la finance, de la tech et même du CAC 40.",
-        "Seule sa candidature à la présidentielle semble pouvoir empêcher un duel Mélenchon – Le Pen au second tour."
+        "Pour la construction des six premiers EPR2, EDF s’apprête à signer un contrat avec un consortium inédit formé de Bouygues, Vinci, Eiffage, Fayat et NGE, tous réunis dans un groupement d’intérêt économique."
       ],
-      "publishedAt": "2026-12-08T10:45:38+00:00",
-      "updatedAt": "2026-12-08T10:45:38+00:00",
-      "importance": 81,
+      "publishedAt": "2026-12-08T19:25:31+00:00",
+      "updatedAt": "2026-12-08T19:25:31+00:00",
+      "importance": 79,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/chez-nous-david-lisnard-est-elu-au-premier-tour-la-lisnardmania-gagne-le-monde-des-affaires-20261208",
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/08/les-nouveaux-reacteurs-nucleaires-d-edf-un-jackpot-a-plusieurs-milliards-d-euros-pour-cinq-geants-francais-du-btp_6819551_3234.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "c755d4bcf024a1b512309b58d89aae4f1c9f22e1657e3a5a6b0b928a68d0b976",
+      "summaryInput": "e506189bb11a2a141feced5856e126cd4dd880f8e8b2a28550dea71eebf816af",
       "detailLevel": "preview"
     },
     {
@@ -171,7 +139,7 @@
       ],
       "publishedAt": "2026-12-08T10:03:29+00:00",
       "updatedAt": "2026-12-08T10:03:29+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -179,35 +147,66 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "fe954cf2114ab83082e79b84d278a9b4652ac70c1d628c1948ae361fcfe1e527",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-57c738cc9bfca8981f",
-      "revision": 2,
+      "id": "rss-da5ad8e3291939aff8",
+      "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "L’UE ouvre la voie au financement des six futurs réacteurs nucléaires d’EDF au moment où Emmanuel Macron donne le coup d’envoi du nouveau programme nucléaire français",
+      "title": "Budget de la Sécurité sociale : Sébastien Lecornu recourt au 49.3 et s'expose à deux motions de censure",
       "bullets": [
-        "Jamais Bruxelles n’aura autorisé une aide publique d’un tel montant – de l’ordre de 70 milliards d’euros – pour une entreprise.",
-        "L’Etat français est l’actionnaire unique d’EDF depuis 2023."
+        "La réaction des oppositions de gauche a été immédiate, avec l'annonce du dépôt de deux motions de censure.",
+        "Mardi matin, le gouvernement a notamment annoncé la réindexation des pensions de retraite sur l'inflation, avec une hausse de 1,8% attendue au 1er janvier 2027.",
+        "Pour Jean-René Cazeneuve, député Renaissance du Gers, les coupes devront être franches : \"Il faut aller chercher 6, 7, 8 milliards de nouvelles économies l'année prochaine.\"Reste à savoir comment faire adopter le budget sous la menace des motions de censure."
       ],
-      "publishedAt": "2026-12-08T00:10:30+00:00",
-      "updatedAt": "2026-12-08T00:10:30+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-08T20:40:43+00:00",
+      "updatedAt": "2026-12-08T20:40:43+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-sebastien-lecornu-recourt-au-49-3-et-s-expose-a-deux-motions-de-censure_8320752.html",
+          "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "rss-excerpt",
-      "summaryInput": "9ee4c9e2f6f1e016252dedc217cf35a30ba17a1f9a9730d431f7810872b29bc9",
-      "detailLevel": "preview"
+      "verifiedAt": "2026-12-09",
+      "provenance": "article-extract",
+      "summaryInput": "d749dd8b69d0a9b39cdf8844fb62a568c90e4b12b5697e750463cb912d2c1a25",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-54627cf3ecad3f1947",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget de la Sécurité sociale : \"Le gouvernement ne doit pas croire qu'il a un chèque en blanc\", prévient le député RN Gaëtan Dussausaye",
+      "bullets": [
+        "Perrine Storme : Le Parti socialiste et La France insoumise ont annoncé le dépôt de motions de censure.",
+        "Gaëtan Dussausaye : Ce que nous disons de la façon la plus claire, c'est que le gouvernement ne doit pas croire qu'il a un chèque en blanc et qu'on lui offre un blanc-seing.",
+        "Entre les aides aux lycéens et aux étudiants et l'abandon du gel des pensions de retraite, Sébastien Lecornu a fait plusieurs concessions ces dernières 24 heures."
+      ],
+      "publishedAt": "2026-12-08T19:15:34+00:00",
+      "updatedAt": "2026-12-08T19:15:34+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "article-extract",
+      "summaryInput": "80d8548b116d0b14b26c00e1d3afa25385ab311d3aabf89ced636e975b4da4d7",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
+      "context": null
     },
     {
       "id": "rss-ed45b7537096ee285e",
@@ -221,7 +220,7 @@
       ],
       "publishedAt": "2026-12-08T11:28:30+00:00",
       "updatedAt": "2026-12-08T11:28:30+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -229,37 +228,10 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "6041fcd46f567578bfcdc74e8ad0405e213826f86ebb06fb0aa243a327cfff40",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-67878a832bd0ecec5e",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Qui est Michel Bosio, l'homme qui a giflé Vincent Bolloré à son arrivée au tribunal pour l'ouverture de son procès ?",
-      "bullets": [
-        "Michel Rocard \"fasciné\" par le projetPour comprendre ses allégations, il faut remonter aux années 1990, lorsque Michel Bosio travaille sur le développement d'Africarail, une immense boucle ferroviaire d'environ 3 000 kilomètres, destinée à relier Cotonou (Bénin) à Abidjan (Côte d'Ivoire), en passant notamment par le Niger et le Burkina Faso.",
-        "Africarail disposait alors pourtant de droits contractuels sur une partie du futur tracé.\"Arnaud Montebourg a fait ça un petit peu tout seul avec Vincent Bolloré\", déplorait Michel Bosio dans le podcast \"Africa Breakdown\" du 29 novembre dernier."
-      ],
-      "publishedAt": "2026-12-08T09:46:56+00:00",
-      "updatedAt": "2026-12-08T09:46:56+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/vincent-bollore/qui-est-michel-bosio-l-homme-qui-a-gifle-vincent-bollore-a-son-arrivee-au-tribunal-pour-l-ouverture-de-son-proces_8318637.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "article-extract",
-      "summaryInput": "558f243947ec22ee706bd99b872838253b822146b168cd7200a4c724a8332d97",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-08T15:31:41.665531+00:00",
-      "context": null
     },
     {
       "id": "rss-182ce6536a7b81cec6",
@@ -281,62 +253,88 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "9610c74af985c809944a8680ce4e14955f053f18ab8967894846a92909d7c750",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-79a1dba1fc3372c61f",
+      "id": "rss-e4aaf5c1a277fc2507",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
+      "title": "Sébastien Lecornu déclenche le 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale, les groupes de gauche ont déposé deux motions de censure",
       "bullets": [
-        "Le président de la République a demandé à EDF de lancer la construction de huit réacteurs EPR2, en plus des six déjà prévus.",
-        "Les quatre sites retenus sont ceux de Chinon (Indre-et-Loire), de Nogent-sur-Seine (Aube), du Blayais (Gironde) et de Creys-Malville (Isère)."
+        "Sébastien Lecornu a engagé mardi 8 décembre, par l'article 49.3 de la Constitution, la responsabilité de son gouvernement sur la première partie du projet de budget de la Sécurité sociale (PLFSS), premier d'une longue série visant l'adoption avant Noël des deux textes budgétaires, celui de la Sécu et celui de l'Etat.",
+        "Le chef du gouvernement a également annoncé une \"nouvelle cible\" de déficit de la Sécurité sociale à 14 milliards d'euros en 2027 (au lieu de de 12,7 milliards dans la copie initiale) après 21,8 milliards d'euros en 2026."
       ],
-      "publishedAt": "2026-12-08T14:06:55+00:00",
-      "updatedAt": "2026-12-08T14:06:55+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-08T21:14:37+00:00",
+      "updatedAt": "2026-12-08T21:14:37+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3c1c1b004de8dae66cf6e7e10eb63357f5edb9a14528207d0d4bcf55011e15ce",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-2b9d9f3931c76697b7",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "CAC 40 : La Fed débute ce mardi sa réunion de politique monétaire, le CAC 40 progresse légèrement",
-      "bullets": [
-        "Sopra Steria recule de 1,6% après avoir remercié son directeur général, Rajesh Krishnamurthy, évoquant \"cohésion insuffisante\" entre la direction générale et les équipes dirigeantes du groupe.",
-        "Ipsen baisse de 0,3% après avoir annoncé des résultats contrastés dans la migraine épisodique issus de deux études de phase III évaluant la toxine botulique Dysport.",
-        "Sur les autres marchés, l’euro recule de 0,2% face au billet vert, à 1,0854 dollar."
-      ],
-      "publishedAt": "2026-12-08T11:39:07+00:00",
-      "updatedAt": "2026-12-08T11:39:07+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-la-fed-debute-ce-mardi-sa-reunion-de-politique-monetaire-le-cac-40-progresse-legerement-1175160.html",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "article-extract",
-      "summaryInput": "1d743cc5ad1dde04155edd3b6eb44793309ad3edd9e28d0578c1ba1b267a84a0",
+      "summaryInput": "31b14f829e457f83b020f5c4477f5f3357e9b897e84275de73582035fa1346a1",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-08T15:31:41.665531+00:00",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-eb6e434a59d01a9366",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget : ces coûteuses concessions qui n’ont pas suffi à amadouer le PS",
+      "bullets": [
+        "DÉCRYPTAGE - Alors que le premier ministre a enclenché l’article 49.3 sur le projet de loi de financement de la Sécurité sociale (PLFSS), pour éviter la censure, il a mis plusieurs mesures sur la table des négociations avec le Parti socialiste."
+      ],
+      "publishedAt": "2026-12-08T17:21:54+00:00",
+      "updatedAt": "2026-12-08T17:21:54+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/economie/budget-ces-couteuses-concessions-qui-n-ont-pas-suffi-a-amadouer-le-ps-20261208",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ea143d8bc747e047ab2bdb412ad2c452a87142b0708d75759029fcbb93a8301f",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-e4cf0b9053a47c334b",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "CAC 40 : Entre débats budgétaires et prudence avant la Fed, le CAC 40 manque de tonus",
+      "bullets": [
+        "Son indice phare, le CAC 40, a finalement terminé en baisse de 0,43 %, à 8.310,46 points, après avoir franchi les 8.400 points plus tôt dans la journée.",
+        "Sortie de route pour Stellantis Du côté des valeurs, Stellantis a reculé de 6% alors que Moody's a menacé de faire basculer le constructeur en catégorie spéculative.",
+        "Sopra Steria a pour sa part reculé de 2% après avoir remercié son directeur général, Rajesh Krishnamurthy, évoquant une \"cohésion insuffisante\" entre la direction générale et les équipes dirigeantes du groupe."
+      ],
+      "publishedAt": "2026-12-08T16:53:41+00:00",
+      "updatedAt": "2026-12-08T16:53:41+00:00",
+      "importance": 99,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-entre-debats-budgetaires-et-prudence-avant-la-fed-le-cac-40-manque-de-tonus-1175197.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "article-extract",
+      "summaryInput": "abaf004078e484ebea050c19db3237ad17020d37fb09748562e054565639ccdf",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
       "context": null
     },
     {
@@ -352,7 +350,7 @@
       ],
       "publishedAt": "2026-12-07T09:48:59+00:00",
       "updatedAt": "2026-12-07T09:48:59+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -360,11 +358,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "article-extract",
       "summaryInput": "ff23ce377c907e4cd91ecacb61abb5cfe5321ddce1d8518eb84ba92371898626",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-08T03:33:06.053275+00:00",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
       "context": null
     },
     {
@@ -388,11 +386,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "article-extract",
       "summaryInput": "f46adfce69b38791b1d8f29fb7bbae4b55de8b73ddb306c3419ff4ecd6cce1be",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-08T03:33:06.053275+00:00",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
       "context": null
     },
     {
@@ -408,7 +406,7 @@
       ],
       "publishedAt": "2026-12-06T06:00:00+00:00",
       "updatedAt": "2026-12-06T06:00:00+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -416,11 +414,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "article-extract",
       "summaryInput": "92944a0ee5467123d9ba7503ad07b90a4f2495c54e4b10bade2f1ebc975f185f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-08T03:33:06.053275+00:00",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
       "context": null
     },
     {
@@ -434,7 +432,7 @@
       ],
       "publishedAt": "2026-12-08T10:28:23+00:00",
       "updatedAt": "2026-12-08T10:28:23+00:00",
-      "importance": 55,
+      "importance": 54,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -442,7 +440,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "e81695d7feee06796477a97a80feb0647da9572b96c057e4ee0d53a61b40c1f8",
       "detailLevel": "preview"
@@ -460,7 +458,7 @@
       ],
       "publishedAt": "2026-12-08T08:50:36+00:00",
       "updatedAt": "2026-12-08T08:50:36+00:00",
-      "importance": 55,
+      "importance": 54,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -468,7 +466,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "article-extract",
       "summaryInput": "dee42cab82ebb8bb297a4c4a6b4dbf32e19b8a03751c9ab5899508f40942f456",
       "detailLevel": "article",
@@ -484,8 +482,8 @@
       "bullets": [
         "REPORTAGE - La Russie, qui intensifie ses frappes, somme les diplomates de quitter la capitale. Une attaque a endommagé mercredi la représentation allemande. Les ambassadeurs d’Allemagne, de France et de l’Union européenne, eux, refusent de faire le jeu de Moscou."
       ],
-      "publishedAt": "2026-12-08T13:32:21+00:00",
-      "updatedAt": "2026-12-08T13:32:21+00:00",
+      "publishedAt": "2026-12-08T16:45:44+00:00",
+      "updatedAt": "2026-12-08T16:45:44+00:00",
       "importance": 79,
       "sources": [
         {
@@ -494,63 +492,38 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "7a5182582ae1d5edfea512f6b2ef6f195deb72b6ab4b3fa020437c59db194419",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-3d9c82aa2aa42bad05",
+      "id": "rss-f52331c2a3d011019c",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Une coalition de pays européens promet 100 millions d'euros d'aide à l'Ukraine pour sa protection civile",
+      "title": "\"C'est symboliquement important\" : l'ancien général syrien Bassam al-Hassan, soupçonné d'avoir joué un rôle clé dans le massacre au gaz sarin près de Damas en 2013, poursuivi en France",
       "bullets": [
-        "Une coalition de pays européens et d'organisations internationales a promis une aide de plus de 100 millions d'euros à l'Ukraine pour renforcer la protection civile du pays, a annoncé mardi 8 décembre le Premier ministre finlandais lors d'un sommet à Helsinki.",
-        "Cette aide comprend \"la livraison d'abris mobiles et des financements de plus de 100 millions d'euros\", a précisé Petteri Orpo.",
-        "Parmi les 25 membres de la coalition figurent plusieurs pays européens, dont la Finlande ou encore l'Estonie, ainsi que des organisations internationales comme la Banque européenne d'investissement."
+        "Bassam al-Hassan a été pris par surprise l'an dernier.",
+        "Proche du dictateur déchu Bachar al-Assad, il est accusé d'avoir joué un rôle crucial dans les attaques chimiques d'août 2013, dans la Ghouta, la banlieue de Damas, avec notamment du gaz sarin utilisé par le régime, et qui a fait 1 400 morts, selon les ONG.",
+        "Bassam al-Hassan est désormais détenu à la prison de la Santé à Paris, et mis en examen pour complicité de crimes de guerre et complicité de crimes contre l'humanité."
       ],
-      "publishedAt": "2026-12-08T12:37:11+00:00",
-      "updatedAt": "2026-12-08T12:37:11+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-08T22:23:06+00:00",
+      "updatedAt": "2026-12-08T22:23:06+00:00",
+      "importance": 75,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-l-ukraine-pour-sa-protection-civile_8319996.html",
+          "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/attaque-chimique-en-syrie/c-est-symboliquement-important-l-ancien-general-syrien-bassam-al-hassan-soupconne-d-avoir-joue-un-role-cle-dans-le-massacre-au-gaz-sarin-pres-de-damas-en-2013-poursuivi-en-france_8320830.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "article-extract",
-      "summaryInput": "4f8078ad9fac405b10f6dc8dafdc280d3997f4598942c78c42d16f5cb6532727",
+      "summaryInput": "b585a23bd6870fed3289dc637b990eeed4e469f18cf33aadb8cb326d304323cd",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-08T15:31:41.665531+00:00",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
       "context": null
-    },
-    {
-      "id": "rss-921b331fd7a584fd98",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "« Quel que soit le prochain gouvernement d’Israël, le pays poursuivra vraisemblablement sa quête d’autonomie stratégique »",
-      "bullets": [
-        "A l’issue des midterms, l’administration Trump a annoncé qu’elle réduirait son aide militaire à Israël.",
-        "Pour l’Etat hébreu, cela confirme qu’il doit poursuivre son ambition de réduire sa dépendance vis-à-vis des Etats-Unis, sans couper les ponts, analyse Grace Wermenbol, spécialiste des questions de sécurité, dans une tribune au « Monde…"
-      ],
-      "publishedAt": "2026-12-08T07:00:05+00:00",
-      "updatedAt": "2026-12-08T07:00:05+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/08/quel-que-soit-le-prochain-gouvernement-d-israel-le-pays-poursuivra-vraisemblablement-sa-quete-d-autonomie-strategique_6819436_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "rss-excerpt",
-      "summaryInput": "8bb7491a1371d13c9566288f6fa45a4ea101921bad3332d0f4edb8967f70288d",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-ea9a8659787a1eb88f",
@@ -564,7 +537,7 @@
       ],
       "publishedAt": "2026-12-06T19:35:50+00:00",
       "updatedAt": "2026-12-06T19:35:50+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -572,7 +545,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "737332f35a346229271e243d114ffb5a579801013669c4abbdcb98d48aae9540",
       "detailLevel": "preview"
@@ -589,7 +562,7 @@
       ],
       "publishedAt": "2026-12-05T20:00:00+00:00",
       "updatedAt": "2026-12-05T20:00:00+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -597,48 +570,180 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "93393846fb587eb6ab900bee5dc5de81b8fb493a3657e01aa382b4fad36b791e",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-839f346cb9eb68aab6",
+      "id": "rss-eb89e62f44a751b45a",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Les manœuvres de Poutine pour discréditer les Européens",
+      "title": "Elle préparait une tuerie de masse avec ChatGPT : OpenAI accusée d’avoir ignoré les signaux d’alerte",
       "bullets": [
-        "La « fuite » d’une prétendue conversation entre le président français et le premier ministre britannique, Andy Burnham, dans laquelle ils auraient notamment souhaité que la Russie « perde la Crimée et Kaliningrad », est soupçonnée par les Européens d’avoir été montée par Moscou pour les écarter des négociations sur…"
+        "Un jeune Canadienne, auteure d’une tuerie de masse au Canada en février dernier, avait préparé son acte avec ChatGPT.",
+        "L’entreprise OpenAI est aujourd’hui accusée d’avoir eu connaissance des échanges et d’avoir ignoré les signaux d’alerte, selon le Wall Street Journal.",
+        "Frank Miller, légende des comics, s'est éteint à 69 ans"
       ],
-      "publishedAt": "2026-12-04T17:49:21+00:00",
-      "updatedAt": "2026-12-04T17:49:21+00:00",
-      "importance": 70,
+      "publishedAt": "2026-12-08T16:36:10+00:00",
+      "updatedAt": "2026-12-08T16:36:10+00:00",
+      "importance": 71,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/les-manoeuvres-de-poutine-pour-discrediter-les-europeens-20261204",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/canada/elle-preparait-une-tuerie-de-masse-avec-chatgpt-openai-accusee-d-avoir-ignore-les-signaux-d-alerte_8320431.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "article-extract",
+      "summaryInput": "b989103e6bb24e6dfe0d2d2a09f0373ea1d536baa0847325e5858913869f40e5",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-add27d4a301b47ad50",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Les houthistes ciblent la tour Kingdom Center, au cœur de Riyad, après des frappes saoudiennes meurtrières au Yémen",
+      "bullets": [
+        "Ce gratte-ciel emblématique de 99 étages a été touché, tôt mercredi, par un projectile sur sa partie basse.",
+        "Cette attaque constitue une nouvelle escalade alors que les houthistes ont fait état de six morts au Yémen dans des frappes attribuées à l’Arabie saoudite."
+      ],
+      "publishedAt": "2026-12-09T01:17:20+00:00",
+      "updatedAt": "2026-12-09T01:17:20+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "82e2b799b8c1cdce6a38f46627702222594d7b340d3680e6ca93347691b3a0ca",
+      "summaryInput": "0f1aa8b6fe48907d1670b747da779c9210bc27f46cc3412f7dcfbef36006655f",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a6d507dd979840b5e0",
+      "id": "rss-36d9b2dfe1d805fe0a",
       "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine",
+      "bullets": [
+        "Le ministère de la justice soupçonne un entrepreneur d’avoir participé à un système de contrebande utilisant la société singapourienne, par laquelle le PDG du géant des microprocesseurs, Jensen Huang, est mis en cause dans un scandale d’adultère et d’espionnage."
+      ],
+      "publishedAt": "2026-12-08T23:44:34+00:00",
+      "updatedAt": "2026-12-08T23:44:34+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "rss-excerpt",
+      "summaryInput": "35aba9fa2bdaa5fe3e4bb27c1a8fbae9af696c5fcaf58d4068b76d048092f8e6",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4a4b3e6c8225525318",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L'Afghanistan annonce avoir lancé des frappes aériennes sur le Pakistan en représailles à une attaque menée la veille sur son sol",
+      "bullets": [
+        "Au lendemain d'un bombardement pakistanais sur son sol, le ministre de la Défense afghan a annoncé, mercredi 8 décembre, avoir mené des frappes aériennes contre un site appartenant au service de renseignement pakistanais, ainsi que sur des installations militaires situées dans le district de Nushki, dans la province du Baloutchistan.",
+        "Les \"représailles\" afghanes menées mardi ont fait \"des morts et des blessés parmi, lesquels 24 officiers militaires et du renseignement pakistanais, qui avaient été impliqués à plusieurs reprises dans des conspirations et des complots contre l'Afghanistan\", a ajouté le ministre, citant des \"premiers rapports\"."
+      ],
+      "publishedAt": "2026-12-08T23:40:08+00:00",
+      "updatedAt": "2026-12-08T23:40:08+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/afghanistan/l-afghanistan-annonce-avoir-lance-des-frappes-aeriennes-sur-le-pakistan-en-represailles-a-une-attaque-menee-la-veille-sur-son-sol_8320863.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "article-extract",
+      "summaryInput": "9adb666043459ef18c49a7f3f42c52a36b3c12a3edcdaaeb2d269ea6caf7ba6c",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-becc20f3406400953e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L’Afghanistan annonce avoir mené des frappes de représailles « meurtrières » au Pakistan",
+      "bullets": [
+        "L’opération aérienne menée par Kaboul survient au lendemain d’un bombardement pakistanais sur le sol afghan."
+      ],
+      "publishedAt": "2026-12-08T23:38:18+00:00",
+      "updatedAt": "2026-12-08T23:38:18+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "rss-excerpt",
+      "summaryInput": "74aa56cba46deae1a52fc43958faebe4ed0837d9a5c8f926a6aa93155e4fddea",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c376ae0573b42b4dd9",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Chine Lives Matter\" : le meurtre d'un cuisinier chinois choque les États-Unis",
+      "bullets": [
+        "Les suspects, trois adolescents âgés de 13 à 17 ans, doivent comparaître devant la justice américaine à partir de jeudi.",
+        "Le maire de New York Zohran Mamdani propose de taxer les plus riches pour permettre à la ville de récupérer 8 milliards de dollars",
+        "Frank Miller, légende des comics, s'est éteint à 69 ans"
+      ],
+      "publishedAt": "2026-12-08T23:38:15+00:00",
+      "updatedAt": "2026-12-08T23:38:15+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/chine-lives-matter-le-meurtre-d-un-cuisinier-chinois-choque-les-etats-unis_8320866.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "article-extract",
+      "summaryInput": "ba397caf264d2fcf1eee4487660e82702844331581cf60f44d56d9151ed68c79",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-a6d507dd979840b5e0",
+      "revision": 2,
       "category": "world",
       "topic": "International",
       "title": "\"Les gens devraient se souvenir de notre passé\" : des manifestants bouleversés par la victoire régionale de l'extrême droite en Allemagne",
       "bullets": [
         "Des sifflets et des pleurs observés dans la matinée, ce mardi 8 décembre, devant le Parlement régional de Magdebourg, en Allemagne.",
-        "Les manifestants, mobilisés contre extrême droite, viennent d'apprendre à l'instant que l'AfD (l'Alternative pour l'Allemagne) l'a emporté.",
+        "Les manifestants, mobilisés contre l'extrême droite, viennent d'apprendre que l'AfD (l'Alternative pour l'Allemagne) l'a emporté.",
         "Justement, les gens devraient se souvenir de notre passé\", ajoute un troisième."
       ],
-      "publishedAt": "2026-12-08T15:05:22+00:00",
-      "updatedAt": "2026-12-08T15:05:22+00:00",
+      "publishedAt": "2026-12-08T16:41:43+00:00",
+      "updatedAt": "2026-12-08T16:41:43+00:00",
       "importance": 67,
       "sources": [
         {
@@ -647,11 +752,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "article-extract",
-      "summaryInput": "cab1d793da4146a40c1ef3e585a45bb761489508b48498cb2931aac42f5c1276",
+      "summaryInput": "8463b2b89b9fd244f2cd1c71323a3d6973cf2f32ab87708965e8f84534bc88b9",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-08T15:31:41.665531+00:00",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
       "context": null
     },
     {
@@ -675,7 +780,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "article-extract",
       "summaryInput": "567d235b5a0cf34ea387d2b810858c3ab3eb03a40b51a2d8e1c6397c573bd24b",
       "detailLevel": "article",
@@ -683,138 +788,37 @@
       "context": null
     },
     {
-      "id": "rss-7d6a57bacbe9a6cb9e",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : les frappes russes touchent les infrastructures vitales de Kiev",
-      "bullets": [
-        "En plus des réseaux électrique et de chauffage, Moscou cible désormais les points névralgiques des circuits d’eau potable et d’assainissement de la capitale ukrainienne, faisant craindre une crise sanitaire en plein hiver."
-      ],
-      "publishedAt": "2026-12-08T09:00:09+00:00",
-      "updatedAt": "2026-12-08T09:00:09+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/08/guerre-en-ukraine-les-frappes-russes-s-attaquent-aux-infrastructures-vitales-de-kiev_6819442_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "rss-excerpt",
-      "summaryInput": "cf9456106d3b456b98131c444517e949b4481c7b8cd167434fa3d36dc8ce5ed0",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-03f01f664b78e71b7b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Aux États-Unis, le meurtre d’un cuisinier immigré chinois sème l’indignation",
-      "bullets": [
-        "À New York, Jie Cai Liang a été tabassé à mort dans une station de métro.",
-        "Trois adolescents ont été interpellés."
-      ],
-      "publishedAt": "2026-12-07T20:48:58+00:00",
-      "updatedAt": "2026-12-07T20:48:58+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/aux-etats-unis-le-meurtre-d-un-cuisinier-immigre-chinois-seme-l-indignation-20261207",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7d6c8c15bac439e4bd0d1771835cce98a47450de5b013746328034b4a6ccf488",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-2d75456a5930ca7ac1",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La figure de la gauche américaine Alexandria Ocasio-Cortez candidate au Sénat en 2028",
-      "bullets": [
-        "Alexandria Ocasio-Cortez, figure majeure de la gauche américaine, a annoncé mardi 8 décembre sa candidature au Sénat en 2028, mettant ainsi fin à des rumeurs qui lui prêtaient une ambition présidentielle dès cette année-là.",
-        "La députée new-yorkaise de 37 ans a acté sa candidature dans une vidéo de quatre minutes sur les réseaux sociaux, seulement deux jours après l'annonce de la retraite prochaine de Chuck Schumer, actuel sénateur de New York et élu la semaine dernière chef de la majorité démocrate au Sénat à 76 ans.",
-        "New York, j'ai tellement hâte du chemin devant nous."
-      ],
-      "publishedAt": "2026-12-08T14:34:16+00:00",
-      "updatedAt": "2026-12-08T14:34:16+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/la-figure-de-la-gauche-americaine-alexandria-ocasio-cortez-candidate-au-senat-en-2028_8320206.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "article-extract",
-      "summaryInput": "55cae71d841b25e3cb2da2b0ea0a166f6ba36c182eb57e9cbdba925123555934",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-08T15:31:41.665531+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-bc39525fd803c17d36",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L’élection d’Ulrich Siegmund, candidat du parti d’extrême droite AfD, premier ministre-président d’un Land depuis 1945",
-      "bullets": [
-        "Au deuxième tour de vote, le candidat du parti d’extrême droite allemand a obtenu 44 votes, après avoir échoué de justesse au premier tour."
-      ],
-      "publishedAt": "2026-12-08T14:13:50+00:00",
-      "updatedAt": "2026-12-08T14:13:50+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/video/2026/12/08/l-election-d-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-premier-ministre-president-d-un-land-depuis-1945_6819492_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "rss-excerpt",
-      "summaryInput": "49386e185810cb76d73ef09853c38560dc72a45e081d430f9e05c6f3b9d3bdd9",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-11b9bc371da51a0366",
+      "id": "rss-1a4b7824e003ea4baa",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Budget de la « Sécu » : le gouvernement ajuste sa copie avant un possible 49.3",
+      "title": "En images, Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale",
       "bullets": [
-        "Alors que l’Assemblée nationale examine de nouveau, à partir de mardi, le projet de loi de financement de la Sécurité sociale pour 2027, Sébastien Lecornu a assoupli sa position sur les retraites et les cures thermales, mais maintient la pression sur les complémentaires santé."
+        "Le chef du gouvernement, qui affrontera les motions de censure du PS et de LFI, a également annoncé une « nouvelle cible » de déficit de la « Sécu » à 14 milliards d’euros en 2027 (au lieu de 12,7 dans la copie initiale)."
       ],
-      "publishedAt": "2026-12-08T08:45:46+00:00",
-      "updatedAt": "2026-12-08T08:45:46+00:00",
-      "importance": 85,
+      "publishedAt": "2026-12-08T17:00:51+00:00",
+      "updatedAt": "2026-12-08T17:00:51+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/08/budget-de-la-secu-le-gouvernement-ajuste-sa-copie-avant-un-possible-49-3_6819441_823448.html",
+          "url": "https://www.lemonde.fr/politique/video/2026/12/08/en-images-sebastien-lecornu-declenche-le-49-3-sur-le-budget-de-la-securite-sociale_6819527_823448.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "f7794b461389b98800108e321f8826f4486ed377d770f46ef3cec4a48c92b88c",
+      "summaryInput": "509ede468574e0435c3a7dff5fce2cdd5acbeb527a4f7232694afa8761ed304e",
       "detailLevel": "preview"
     },
     {
       "id": "rss-55fa2275dbdb581c60",
-      "revision": 1,
+      "revision": 2,
       "category": "france",
       "topic": "Société",
       "title": "La France compte 2 millions de seniors pauvres, selon un rapport parlementaire : « Si la famille nous invite, on dit qu’on est pris. Offrir des cadeaux, on ne peut pas »",
       "bullets": [
-        "Un rapport de l’Assemblée nationale rappelle que la moitié des seniors ayant droit à l’allocation de solidarité aux personnes âgées ne la demandent pas.",
+        "Un rapport de l’Assemblée nationale rappelle que la moitié des personnes de 65 ans et plus ayant droit à l’allocation de solidarité aux personnes âgées ne la demandent pas.",
         "Les auteurs préconisent de lever les freins à ce recours et d’augmenter son montant d’environ 300 euros par mois."
       ],
       "publishedAt": "2026-12-08T15:12:00+00:00",
@@ -827,9 +831,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "3b5570b57a17abccd193f0f92da9da7993f1f89233e0ae3fb45d2b1e17fc3223",
+      "summaryInput": "42715b1b7416e1e74716fc19549c1cde511c0c957f79a98b32b9283542f845d4",
       "detailLevel": "preview"
     },
     {
@@ -852,33 +856,33 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "5776407fd00eac0ff4826d2f80f4acd9d03a9d55f594f54af5afd3c348725ce3",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-e67ddc39828cb33261",
+      "id": "rss-9b177fcdb4db1c7557",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "« La xénotransplantation pour pallier la pénurie de greffons est un enjeu de santé publique et de souveraineté scientifique »",
+      "title": "Les parents de Morgane, morte à Grenoble après un appel au Samu, appellent à \"une réforme de la régulation médicale\"",
       "bullets": [
-        "Alors que le Comité consultatif national d’éthique a rendu public, lundi, son avis sur ce sujet dans le cadre de la révision de la loi de bioéthique, la France et l’Europe doivent se saisir sans délai de cette technologie porteuse d’espoir pour des milliers de malades, insistent quatre membres de…"
+        "Dans un communiqué transmis mardi à la presse, l'avocat des parents de la jeune femme morte en avril d'une embolie pulmonaire salue l'appel de la ministre de la Santé à mieux former les soignants à reconnaître les symptômes cardiovasculaires."
       ],
-      "publishedAt": "2026-12-08T11:30:07+00:00",
-      "updatedAt": "2026-12-08T11:30:07+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-08T08:24:05+00:00",
+      "updatedAt": "2026-12-08T08:24:05+00:00",
+      "importance": 72,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/sciences/article/2026/12/08/la-xenotransplantation-pour-pallier-la-penurie-de-greffons-est-un-enjeu-de-sante-publique-et-de-souverainete-scientifique_6819468_1650684.html",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-morgane-a-grenoble-ses-parents-appellent-a-une-reforme-de-la-regulation-medicale_8319564.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "ca4ebc6fb54337771a17a5bc1dff44bf75aef6d074fafd6f7202b4341cdf510f",
+      "summaryInput": "3cc9ce6386230686376308ea1b92192496854dfb69a94eb984ecc1f525c48ade",
       "detailLevel": "preview"
     },
     {
@@ -892,7 +896,7 @@
       ],
       "publishedAt": "2026-12-07T07:00:07+00:00",
       "updatedAt": "2026-12-07T07:00:07+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -900,38 +904,35 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "6a92f5a2d6245d63acae0c96f9d16a49caa52e04bc25d75915f32c23677c069c",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-236cab17df70dd819d",
+      "id": "rss-4e885069932dda34a5",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Mort de Quentin Deranque : \"L'Assemblée nationale, ce n'est pas un squat pour les nostalgiques de la bagarre\", affirme l'eurodéputée LR Céline Imart à propos de Raphaël Arnault",
+      "title": "Les questions que pose l’agression de l’élue socialiste de Clichy Julie Martinez, à l’origine de révélations sur une possible fraude électorale aux municipales",
       "bullets": [
-        "Perrine Storme : Les appels à la démission du député LFI Raphaël Arnault se multiplient après la révélation par Le Figaro de messages privés échangés avec les protagonistes de la rixe, trois heures après l'agression de Quentin Deranque.",
-        "On a quand même aujourd'hui, à l'Assemblée nationale, un député qui siège, mais l'Assemblée nationale, ce n'est pas un squat pour les nostalgiques de la bagarre.",
-        "Vous avez Rima Hassan qui est condamnée pour apologie du terrorisme."
+        "Enceinte de quelques mois, la candidate à la mairie aux élections en mars a été hospitalisée après avoir été attaquée devant son domicile, le 2 décembre.",
+        "Ses soutiens font le lien, encore non prouvé, avec les accusations qu’elle porte contre l’équipe du maire sortant, Rémi Muzeau (LR), soupçonné d’avoir gagné…"
       ],
-      "publishedAt": "2026-12-07T21:04:38+00:00",
-      "updatedAt": "2026-12-07T21:04:38+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "updatedAt": "2026-12-08T17:00:00+00:00",
+      "importance": 85,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-l-assemblee-nationale-ce-n-est-pas-un-squat-pour-les-nostalgiques-de-la-bagarre-affirme-l-eurodeputee-lr-celine-imart-a-propos-de-raphael-arnault_8318889.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/08/les-questions-que-pose-l-agression-de-l-elue-socialiste-de-clichy-julie-martinez-a-l-origine-de-revelations-sur-une-possible-fraude-electorale-aux-municipales_6819525_3224.html",
+          "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "article-extract",
-      "summaryInput": "326d54e58ca3c6ce8d59dfbc992b7bcd53f292856d0a35802031ba7dd32812a7",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-08T03:33:06.053275+00:00",
-      "context": null
+      "verifiedAt": "2026-12-09",
+      "provenance": "rss-excerpt",
+      "summaryInput": "98a81a2935111a5783ca825b6d300da2a869724432f88d1f2f7a1cc887ed5c4b",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-8e4cabd91b67219364",
@@ -945,7 +946,7 @@
       ],
       "publishedAt": "2026-12-08T04:30:01+00:00",
       "updatedAt": "2026-12-08T04:30:01+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -953,23 +954,47 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "86c2d08df3b6c0a77ef0924a86f66888d9df24b08c1600da1c422a6e70afdb37",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-26d31fa4638bb639df",
+      "id": "rss-3e30eece7e924a9cfc",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "« Le RN, suspecté de rester imprégné d’antisémitisme et de racisme, menacé par les affaires, est en train de se faire une virginité sur le plan budgétaire »",
+      "title": "Marine Le Pen modère son ton à l’endroit de l’Algérie et appelle à la « normalisation » des relations",
+      "bullets": [
+        "La candidate du Rassemblement national à la présidentielle, héritière d’une histoire politique et familiale nourrie des combats de l’Algérie française, veut rétablir le contact avec les autorités d’Alger tout en réaffirmant la priorité du dossier migratoire et de son tropisme pro-Maroc."
+      ],
+      "publishedAt": "2026-12-08T16:00:05+00:00",
+      "updatedAt": "2026-12-08T16:00:05+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/08/face-a-l-algerie-marine-le-pen-modere-son-ton-et-appelle-a-la-normalisation_6819512_3212.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "rss-excerpt",
+      "summaryInput": "24182d78c93db6cc19acd7816d06fd4ffd229d6e3dae61f87edb251863667011",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-26d31fa4638bb639df",
+      "revision": 2,
+      "category": "france",
+      "topic": "Politique",
+      "title": "« Le RN est en train de se faire une virginité sur le plan budgétaire »",
       "bullets": [
         "Parce que l’élection de Marine Le Pen apparaît probable en 2027, les milieux d’affaires et les marchés financiers font preuve d’indulgence à l’égard du Rassemblement national, quand le fondateur de la France insoumise, Jean-Luc Mélenchon, fait office de repoussoir, estime, dans sa chronique, Françoise Fressoz, éditorialiste au « Monde »."
       ],
-      "publishedAt": "2026-12-08T13:00:14+00:00",
-      "updatedAt": "2026-12-08T13:00:14+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-08T13:00:03+00:00",
+      "updatedAt": "2026-12-08T13:00:03+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -977,34 +1002,33 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "c7232214fc599be93adca4d4c20e7e90aaf2684fe9a8d6e99683b92b22d0cd82",
+      "summaryInput": "6b15312493b5fe763838fc30bbb84a711d750cd8ca304356718d1af0d176747d",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d37c2826c02d7e5786",
+      "id": "rss-b96a782b33c6304362",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : Raphaël Glucksmann veut instaurer la proportionnelle pour rompre avec la pratique « jupitérienne » d’Emmanuel Macron",
+      "topic": "Société",
+      "title": "A Paris, la clinique Bizet en partie paralysée après une cyberattaque",
       "bullets": [
-        "Le candidat social-démocrate à l’élection présidentielle a promis, dimanche 6 décembre, de faire voter la proportionnelle avant de dissoudre l’Assemblée nationale s’il est élu.",
-        "Une idée difficile à faire adopter dans un Hémicycle divisé."
+        "L’attaque a rendu inaccessibles les logiciels et les serveurs de cet établissement privé du groupe Hexagone Santé, situé dans le 16ᵉ arrondissement et traitant des dizaines de patients chaque jour."
       ],
-      "publishedAt": "2026-12-08T06:30:03+00:00",
-      "updatedAt": "2026-12-08T06:30:03+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-08T16:00:05+00:00",
+      "updatedAt": "2026-12-08T16:00:05+00:00",
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "e6ed26c66ffeee268e1950fe7417d3f7c4397bd6c048ccd46e6c896f5ca169cf",
+      "summaryInput": "f49ab1587ce41be434a48f26a2d6f311397df1458c33dcf0ac9439091c8bf118",
       "detailLevel": "preview"
     },
     {
@@ -1018,7 +1042,7 @@
       ],
       "publishedAt": "2026-12-08T10:30:06+00:00",
       "updatedAt": "2026-12-08T10:30:06+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1026,7 +1050,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "65ed04ea33faaa611b8373787a95be15e8605922ffd32a76463dff10abdb6d67",
       "detailLevel": "preview"
@@ -1043,7 +1067,7 @@
       ],
       "publishedAt": "2026-12-08T09:39:52+00:00",
       "updatedAt": "2026-12-08T09:39:52+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1051,58 +1075,85 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "b4c90a14d8e4df0e65e77b56900906bcf4b31e39fd430e8b429168ec21d2bd8a",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9b177fcdb4db1c7557",
+      "id": "rss-e67ddc39828cb33261",
       "revision": 1,
       "category": "france",
-      "topic": "Faits divers",
-      "title": "Les parents de Morgane, morte à Grenoble après un appel au Samu, appellent à \"une réforme de la régulation médicale\"",
+      "topic": "Santé",
+      "title": "« La xénotransplantation pour pallier la pénurie de greffons est un enjeu de santé publique et de souveraineté scientifique »",
       "bullets": [
-        "Dans un communiqué transmis mardi à la presse, l'avocat des parents de la jeune femme morte en avril d'une embolie pulmonaire salue l'appel de la ministre de la Santé à mieux former les soignants à reconnaître les symptômes cardiovasculaires."
+        "Alors que le Comité consultatif national d’éthique a rendu public, lundi, son avis sur ce sujet dans le cadre de la révision de la loi de bioéthique, la France et l’Europe doivent se saisir sans délai de cette technologie porteuse d’espoir pour des milliers de malades, insistent quatre membres de…"
       ],
-      "publishedAt": "2026-12-08T08:24:05+00:00",
-      "updatedAt": "2026-12-08T08:24:05+00:00",
-      "importance": 73,
+      "publishedAt": "2026-12-08T11:30:07+00:00",
+      "updatedAt": "2026-12-08T11:30:07+00:00",
+      "importance": 66,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/mort-de-morgane-a-grenoble-ses-parents-appellent-a-une-reforme-de-la-regulation-medicale_8319564.html",
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/sciences/article/2026/12/08/la-xenotransplantation-pour-pallier-la-penurie-de-greffons-est-un-enjeu-de-sante-publique-et-de-souverainete-scientifique_6819468_1650684.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "3cc9ce6386230686376308ea1b92192496854dfb69a94eb984ecc1f525c48ade",
+      "summaryInput": "ca4ebc6fb54337771a17a5bc1dff44bf75aef6d074fafd6f7202b4341cdf510f",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a1da10559b9ac965a2",
+      "id": "rss-4ce7aff378db43cbb0",
       "revision": 1,
       "category": "france",
-      "topic": "France",
-      "title": "Terrorisme : 15 ans après Mohammed Merah, le djihadisme demeure la menace principale",
+      "topic": "Faits divers",
+      "title": "\"Rentrez vos couteaux, prenez les mots\" : l'appel du père de Valentin, mort poignardé à 22 ans dans les rues de Nîmes",
       "bullets": [
-        "À 5 mois de l’élection présidentielle, l’antiterrorisme est aussi en alerte sur la montée en puissance de l’ultradroite et l’émergence depuis deux ans de nouvelles formes de terreur, comme les Incels.",
-        "Sans oublier les velléités insurrectionnelles de l’ultragauche."
+        "Valentin, 22 ans, a été victime de deux coups de couteau, dans la nuit du samedi 5 au dimanche 6 décembre.",
+        "Alors, s'il vous plaît, rentrez vos couteaux, prenez les mots\", a-t-il appelé, très affecté.",
+        "\"S'en sont suivis des échanges, puis une agression physique filmée, retraçant le port d'un couteau par le petit ami de la jeune femme au moment des coups mortels\", détaille la procureure de la République de Nîmes, le 7 décembre."
       ],
-      "publishedAt": "2026-12-05T18:11:01+00:00",
-      "updatedAt": "2026-12-05T18:11:01+00:00",
-      "importance": 68,
+      "publishedAt": "2026-12-08T23:20:50+00:00",
+      "updatedAt": "2026-12-08T23:20:50+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/terrorisme-15-ans-apres-mohammed-merah-le-djihadisme-demeure-la-menace-principale-20261205",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/rentrez-vos-couteaux-prenez-les-mots-l-appel-du-pere-de-valentin-mort-poignarde-a-22-ans-dans-les-rues-de-nimes_8320860.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "provenance": "article-extract",
+      "summaryInput": "27c9f27624883171d61b52daacc31f899507eb1c1d6c414f2d02530bb1c1e7bd",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-09T01:51:35.684246+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6f5d6179cf87813c47",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "La loi intégrale contre les violences sexuelles et sexistes examinée au Sénat le 18 janvier",
+      "bullets": [
+        "Le texte a été adopté à l’unanimité par les députés, le 13 octobre, et le gouvernement a promis de faire en sorte que le cheminement parlementaire s’achève avant la suspension des travaux, fin février, pour cause d’élection présidentielle."
+      ],
+      "publishedAt": "2026-12-08T20:48:47+00:00",
+      "updatedAt": "2026-12-08T20:48:47+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/08/la-loi-integrale-contre-les-violences-sexuelles-et-sexistes-examinee-au-senat-le-18-janvier_6819553_3224.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
-      "summaryInput": "29a7851c9258eb2de6ab81607d38f05edffcbc42344f2015c2340d2cf7ec0c27",
+      "summaryInput": "6f6c42e4abddf9c6815b6f4a3d9b4d4f4e6f8a2e18359133b4e11734bbb2b567",
       "detailLevel": "preview"
     },
     {
@@ -1116,7 +1167,7 @@
       ],
       "publishedAt": "2026-12-08T11:58:41+00:00",
       "updatedAt": "2026-12-08T11:58:41+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1124,58 +1175,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "provenance": "rss-excerpt",
       "summaryInput": "0dce2968ba79887af9e9b467744a074b548cb386e4b7171f290a40be820ff763",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-a507acacd16c3e6514",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Logement : vingt et une organisations du secteur exhortent les parlementaires à adopter le projet de loi du gouvernement",
-      "bullets": [
-        "Les associations de défense des consommateurs et des locataires ne figurent pas parmi signataires de cette déclaration commune et la plateforme « Logement pour tou.te.s », qui réunit associations et syndicats, a manifesté contre le texte, tout au long de son examen."
-      ],
-      "publishedAt": "2026-12-07T23:09:37+00:00",
-      "updatedAt": "2026-12-07T23:09:37+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/08/logement-une-vingtaine-d-organisations-du-secteur-exhortent-les-parlementaires-a-adopter-le-projet-de-loi-du-gouvernement_6819190_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "rss-excerpt",
-      "summaryInput": "cb7ca15ff4b13d4de7af300bd920a7207b8d8c5533a94b0bd44dcd84677ca2ec",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-a17d36386e9021fe18",
-      "revision": 1,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "Cambriolages, vols de colis, agressions dans la rue : à l’approche des fêtes de Noël, les Français n’ont jamais été aussi inquiets",
-      "bullets": [
-        "EXCLUSIF - Pas moins de 77 % de nos concitoyens assurent aujourd’hui ne pas faire confiance au gouvernement pour assurer leur sécurité.",
-        "Un record de défiance depuis cinq ans."
-      ],
-      "publishedAt": "2026-12-07T16:46:58+00:00",
-      "updatedAt": "2026-12-07T16:46:58+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/cambriolages-vols-de-colis-agressions-dans-la-rue-a-l-approche-des-fetes-de-noel-les-francais-n-ont-jamais-ete-aussi-inquiets-20261207",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-08",
-      "provenance": "rss-excerpt",
-      "summaryInput": "69102bdafea03ffbb272094842aace8ab7f8122574eefcd8cdd533db7716ee2e",
       "detailLevel": "preview"
     }
   ],
@@ -1190,7 +1192,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 10
+      "candidates": 7
     },
     {
       "publisher": "Franceinfo",
@@ -1214,19 +1216,19 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 18
     },
     {
       "publisher": "Le Figaro",
@@ -1238,7 +1240,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 7
     },
     {
       "publisher": "Le Figaro",
@@ -1256,19 +1258,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 13
+      "candidates": 12
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 17
     },
     {
       "publisher": "Le Monde",
@@ -1280,19 +1282,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 28
+      "candidates": 27
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
