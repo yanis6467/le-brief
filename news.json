@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-12",
-  "preparedAt": "2026-12-12T22:14:24.794777+00:00",
+  "edition": "2026-12-13",
+  "preparedAt": "2026-12-13T09:41:17.377048+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -18,7 +18,7 @@
       ],
       "publishedAt": "2026-12-12T19:49:38+00:00",
       "updatedAt": "2026-12-12T19:49:38+00:00",
-      "importance": 99,
+      "importance": 98,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -26,11 +26,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
-      "summaryInput": "7d19c3d6abeae3339c6067c61afcb08b9329a84407bd23f2889bb28caacd5e5c",
+      "summaryInput": "c89aa7f315546dbe7d1ca3155a76e93a2c10d18cfafc13e701393f11ea5d1ffb",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-12T22:14:24.794777+00:00",
+      "enrichedAt": "2026-12-13T09:41:17.377048+00:00",
       "context": null
     },
     {
@@ -45,7 +45,7 @@
       ],
       "publishedAt": "2026-12-11T20:28:54+00:00",
       "updatedAt": "2026-12-11T20:28:54+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -53,7 +53,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "1aa4fa1abbb27833835bf91c0ca9f84ec72dcd48dc2e7549ad83a10ede0b4ef9",
       "detailLevel": "article",
@@ -71,7 +71,7 @@
       ],
       "publishedAt": "2026-12-12T09:00:21+00:00",
       "updatedAt": "2026-12-12T09:00:21+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -79,7 +79,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "482513a4f1c760126eaa27ffd6a2bfc7a12bee851eab5296f8e73a942ae09e12",
       "detailLevel": "preview"
@@ -95,7 +95,7 @@
       ],
       "publishedAt": "2026-12-11T19:01:08+00:00",
       "updatedAt": "2026-12-11T19:01:08+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -103,7 +103,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "370ede0d222fec5f4f63404a579a778b43547ec38280d359eafd4420b4e72b0f",
       "detailLevel": "preview"
@@ -120,7 +120,7 @@
       ],
       "publishedAt": "2026-12-12T18:40:58+00:00",
       "updatedAt": "2026-12-12T18:40:58+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -128,7 +128,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "d5f69985a0c1e5e59e28a3c50a8334b9d482aa3d509c1ca0169cfa791c44f7c7",
       "detailLevel": "article",
@@ -147,7 +147,7 @@
       ],
       "publishedAt": "2026-12-12T13:00:20+00:00",
       "updatedAt": "2026-12-12T13:00:20+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -155,7 +155,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "5db170e50ecdd390c90ab0d99ecf16468e91767421f20486475a1bce33c25f31",
       "detailLevel": "preview"
@@ -173,7 +173,7 @@
       ],
       "publishedAt": "2026-12-12T16:19:08+00:00",
       "updatedAt": "2026-12-12T16:19:08+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -181,7 +181,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "1285fe7d9065a81ceb24b8d1ecc5d2c314597dea90256e48041c98228e7a386c",
       "detailLevel": "article",
@@ -200,7 +200,7 @@
       ],
       "publishedAt": "2026-12-12T15:16:13+00:00",
       "updatedAt": "2026-12-12T15:16:13+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -208,36 +208,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "5b335f7f805c709aa2935e6ea66f0e8a15f4af0a6d536a3eff06bbf143e84bf4",
       "detailLevel": "article",
       "enrichedAt": "2026-12-12T22:14:24.794777+00:00",
       "context": null
-    },
-    {
-      "id": "rss-50e8d0c3ce57b7362b",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
-      "bullets": [
-        "Les nouvelles restrictions émises le 19 novembre par l’administration Trump sur les centres de données de Malaisie, de Singapour, Thaïlande et d’Indonésie freinent un secteur en surchauffe, alors que les gouvernements peinaient à limiter les retombées négatives en termes d’environnement, de consommation d’énergie et de voisinage."
-      ],
-      "publishedAt": "2026-12-12T05:00:30+00:00",
-      "updatedAt": "2026-12-12T05:00:30+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-12",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d1dbdb9200f879946ec798f05f628237e9378147dc1dfe40e780b4f6922faec3",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-a094f03bfd9756b571",
@@ -250,7 +226,7 @@
       ],
       "publishedAt": "2026-12-11T18:20:00+00:00",
       "updatedAt": "2026-12-11T18:20:00+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -258,34 +234,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "fd8813333d2bb8109840894d3a34c445d7a552ae18ac84bdf6c5858a16fe885c",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ee71fe6356d6cde032",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
-      "bullets": [
-        "Affectée par les coupes budgétaires, l’entreprise veut moduler la subvention des agences communales en fonction de la fréquentation et réduire le droit de veto des maires.",
-        "Les élus refusent de conclure la négociation en 2026 comme il était prévu."
-      ],
-      "publishedAt": "2026-12-11T18:04:55+00:00",
-      "updatedAt": "2026-12-11T18:04:55+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-12",
-      "provenance": "rss-excerpt",
-      "summaryInput": "82218947d354c4d501eba3e1f37c8c4cd2b9e802745e6ee1a424dc260c1bd3fc",
       "detailLevel": "preview"
     },
     {
@@ -300,7 +251,7 @@
       ],
       "publishedAt": "2026-12-11T12:15:45+00:00",
       "updatedAt": "2026-12-11T12:15:45+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -308,12 +259,60 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "68b91ab0100023bfc372046a194444acd8ca44ecf67c4e71f0f70c5987520893",
       "detailLevel": "article",
       "enrichedAt": "2026-12-12T22:14:24.794777+00:00",
       "context": null
+    },
+    {
+      "id": "rss-6d622afa6d6dc50d78",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+      "bullets": [
+        "Dans une tribune au « Monde », l’économiste Daniel Gros appelle l’Europe à tirer des leçons géopolitiques de l’affaire de détournement vers la Chine des puces du géant américain et à profiter de sa maîtrise des machines nécessaires à la fabrication des microprocesseurs pour intelligence artificielle."
+      ],
+      "publishedAt": "2026-12-13T09:00:06+00:00",
+      "updatedAt": "2026-12-13T09:00:06+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "provenance": "rss-excerpt",
+      "summaryInput": "45f3cf1fefc5631c091010188f8b5de0c947bf3bb834f33484f8b96a6b214448",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f72867471e15d52354",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
+      "bullets": [
+        "Le dirigeant de cette entreprise familiale installée à Brême, dans le nord du pays, est en train de s’imposer comme l’acteur central du rattrapage national du secteur par rapport à la France."
+      ],
+      "publishedAt": "2026-12-13T07:00:06+00:00",
+      "updatedAt": "2026-12-13T07:00:06+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/13/marco-fuchs-le-pdg-du-fabricant-de-satellites-ohb-symbole-de-la-montee-en-puissance-de-l-allemagne-dans-l-industrie-spatiale_6821357_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "provenance": "rss-excerpt",
+      "summaryInput": "41fc617afab5e4bcd82658693aa2107662b53568f15b033728b842e222503230",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-8fa4bb81077c779649",
@@ -328,7 +327,7 @@
       ],
       "publishedAt": "2026-12-12T06:00:00+00:00",
       "updatedAt": "2026-12-12T06:00:00+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -336,7 +335,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "9046c5641227faf7fd3ff45818b0d402b0a442aa641aa6010287459efb5c4647",
       "detailLevel": "article",
@@ -356,7 +355,7 @@
       ],
       "publishedAt": "2026-12-10T16:19:52+00:00",
       "updatedAt": "2026-12-10T16:19:52+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -364,7 +363,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "74bf78b0ddfdb962afe942d2dcf040962f9d98d49c6e7dd05fe5555f2a63dcb7",
       "detailLevel": "article",
@@ -384,7 +383,7 @@
       ],
       "publishedAt": "2026-12-10T11:00:10+00:00",
       "updatedAt": "2026-12-10T11:00:10+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -392,7 +391,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "9c82a0cb5a989c2f493f2374a75c61a02f93ae5d77a7db529722a87840672fcf",
       "detailLevel": "article",
@@ -412,7 +411,7 @@
       ],
       "publishedAt": "2026-12-10T13:06:47+00:00",
       "updatedAt": "2026-12-10T13:06:47+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -420,7 +419,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "73e312c0f974473678296e777e78aefb8b9b533369c81008cf0d7a0a399f26b3",
       "detailLevel": "article",
@@ -440,7 +439,7 @@
       ],
       "publishedAt": "2026-12-11T16:48:52+00:00",
       "updatedAt": "2026-12-11T16:48:52+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -448,7 +447,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "f633cfb7931deb22719d6447af07d5e0fe4f29a84b58d1c7e26dc6982133d623",
       "detailLevel": "article",
@@ -468,7 +467,7 @@
       ],
       "publishedAt": "2026-12-10T18:13:38+00:00",
       "updatedAt": "2026-12-10T18:13:38+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -476,37 +475,9 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "0e3aabc79e1e2bb80a733a33af034a299e80c2df099f7226264320af3b3d0046",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-12T22:14:24.794777+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-14abdc653a2cc616c5",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Au Yémen, des frappes sur une prison font plus de 50 morts",
-      "bullets": [
-        "Des échanges de frappes quasi quotidiensCes dernières semaines, les échanges de frappes sont quasi quotidiens entre les houthis et la coalition militaire menée par Riyad, qui soutient le gouvernement yéménite reconnu par la communauté internationale.",
-        "Outre des ports et des bâtiments emblématiques de la capitale saoudienne, les houthis bombardent régulièrement des installations énergétiques et des aéroports du royaume.",
-        "La guerre au Yémen a éclaté en 2014 avec la prise de la capitale Sanaa par les houthis, déclenchant en 2015 la formation de la coalition militaire dirigée par l'Arabie saoudite."
-      ],
-      "publishedAt": "2026-12-12T15:17:49+00:00",
-      "updatedAt": "2026-12-12T15:17:49+00:00",
-      "importance": 97,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-des-frappes-sur-une-prison-font-plus-de-50-morts_8326527.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-12",
-      "provenance": "article-extract",
-      "summaryInput": "1872c425577f3e42cd06ebfd91eaef62e34a88a31b34a4a61403995b449990da",
       "detailLevel": "article",
       "enrichedAt": "2026-12-12T22:14:24.794777+00:00",
       "context": null
@@ -524,7 +495,7 @@
       ],
       "publishedAt": "2026-12-12T16:22:47+00:00",
       "updatedAt": "2026-12-12T16:22:47+00:00",
-      "importance": 87,
+      "importance": 86,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -532,37 +503,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "6775ac7a53d1f18149deefb34473d39919c3ee3a4ee68fb7d6c2b8906e09732b",
       "detailLevel": "article",
       "enrichedAt": "2026-12-12T22:14:24.794777+00:00",
       "context": null
-    },
-    {
-      "id": "rss-b584cdac0c72c5a6a7",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Dans la bande de Gaza, des bombardements israéliens font 4 morts, selon les secours",
-      "bullets": [
-        "Ces tirs surviennent deux jours après l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien.",
-        "La veille, des frappes israéliennes avaient fait 11 morts, dont une fillette, dans l’enclave, selon la défense civile."
-      ],
-      "publishedAt": "2026-12-12T11:36:10+00:00",
-      "updatedAt": "2026-12-12T11:36:10+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/dans-la-bande-de-gaza-des-bombardements-israeliens-font-4-morts-selon-les-secours_6821158_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-12",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0a0823e80888af969816e56ebf66dc0b1f266a01e835adf9513450eaf7082c08",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-bb4daa8d2f244d7ae7",
@@ -575,7 +521,7 @@
       ],
       "publishedAt": "2026-12-11T20:04:39+00:00",
       "updatedAt": "2026-12-11T20:04:39+00:00",
-      "importance": 83,
+      "importance": 82,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -583,7 +529,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "f2b64159b4dbdd0575af363a6082df80e8f4b6f58c30b4170b9edd7b65ae246b",
       "detailLevel": "preview"
@@ -601,7 +547,7 @@
       ],
       "publishedAt": "2026-12-12T20:01:10+00:00",
       "updatedAt": "2026-12-12T20:01:10+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -609,7 +555,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "bafcf6c75228d368b211994b1763a7257247d1cf9176f3110b5c118585063e47",
       "detailLevel": "article",
@@ -629,7 +575,7 @@
       ],
       "publishedAt": "2026-12-12T15:27:49+00:00",
       "updatedAt": "2026-12-12T15:27:49+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -637,7 +583,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "8b99d0dd5536abdaf7f5e3e8d50d7033671c482a76fcc00ac10192aec91cab20",
       "detailLevel": "article",
@@ -648,7 +594,7 @@
       "id": "rss-4a495f5d721f31fc09",
       "revision": 1,
       "category": "world",
-      "topic": "International",
+      "topic": "Justice",
       "title": "Ce que l’on sait de l’attaque armée près d’une mosquée de Milwaukee, aux Etats-Unis",
       "bullets": [
         "Le tireur, âgé de 19 ans, portait une croix gammée sur son gilet pare-balles.",
@@ -656,7 +602,7 @@
       ],
       "publishedAt": "2026-12-12T12:03:31+00:00",
       "updatedAt": "2026-12-12T12:03:31+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -664,7 +610,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "1761610982a617670739ed44072e9a8135fda1480e0a68a966b46dfb639e8520",
       "detailLevel": "preview"
@@ -673,7 +619,7 @@
       "id": "rss-1382dffcca9286de57",
       "revision": 1,
       "category": "world",
-      "topic": "International",
+      "topic": "Faits divers",
       "title": "Influence néonazie, écrits complotistes, victime de 21 ans : ce que l'on sait de l'attaque devant une mosquée qui a fait un mort et un blessé à Milwaukee aux Etats-Unis",
       "bullets": [
         "Un homme armé a tué une personne et blessé une autre devant une mosquée à Milwaukee, dans l'Etat du Wisconsin, vendredi 11 décembre.",
@@ -682,7 +628,7 @@
       ],
       "publishedAt": "2026-12-12T11:07:06+00:00",
       "updatedAt": "2026-12-12T11:07:06+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -690,7 +636,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "603e7dd182937ae6b53064ef36327563913980b44494fbd53c2e8d9085c8ed9d",
       "detailLevel": "article",
@@ -709,7 +655,7 @@
       ],
       "publishedAt": "2026-12-12T08:45:00+00:00",
       "updatedAt": "2026-12-12T08:45:00+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -717,7 +663,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "f150d899cd664ae7ff6efdd63018d088c988f1cd27e1d328ae562ece051355a2",
       "detailLevel": "preview"
@@ -733,7 +679,7 @@
       ],
       "publishedAt": "2026-12-11T20:28:50+00:00",
       "updatedAt": "2026-12-11T20:28:50+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -741,33 +687,33 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "646f141be7cd211da8c90fc43de30e8f33eaaa6d748368fa7523f336a3e8ce91",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ba80cbfa0c53bc8318",
+      "id": "rss-7cda31f7b03a9dba03",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "En Serbie, de puissantes déflagrations dans une usine d’explosifs font au moins 11 morts et 1 600 blessés",
+      "title": "Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
       "bullets": [
-        "« Nous n’excluons pas non plus la possibilité d’un sabotage », a déclaré aux journalistes Bratislav Gasic, ministre de la défense dans le gouvernement sortant."
+        "Dans la soirée, les partisans du nouveau premier ministre, Gadi Eisenkot, se sont réunis par milliers sur la place des Otages, tandis que ceux de son prédécesseur se rassemblaient rue Kaplan, à quelques pâtés de maisons de là."
       ],
-      "publishedAt": "2026-12-12T13:34:56+00:00",
-      "updatedAt": "2026-12-12T13:34:56+00:00",
+      "publishedAt": "2026-12-13T04:45:55+00:00",
+      "updatedAt": "2026-12-13T04:45:55+00:00",
       "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-de-puissantes-deflagrations-dans-une-usine-d-explosifs-font-au-moins-11-morts-et-1-600-blesses_6821137_3211.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
-      "summaryInput": "ff44e7146f9da10345d13866440e8f1858f13df8e5362f5c2e4b3595b713f843",
+      "summaryInput": "c2cdafc1ec6e87bc301967080986b03866edb0f84efccbd81d80960fa4ab3e0a",
       "detailLevel": "preview"
     },
     {
@@ -781,7 +727,7 @@
       ],
       "publishedAt": "2026-12-11T15:45:00+00:00",
       "updatedAt": "2026-12-11T15:45:00+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -789,33 +735,86 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "42b65a4e152798a07590b8a10153459cfb268ed4c949689dcc4a0c4aad90e3f3",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d35dde2671e442f9a9",
+      "id": "rss-3d72aaf298002aed86",
       "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Budget de la « Sécu » : Sébastien Lecornu enclenche le 49.3 sur la partie recettes et vise un déficit à 13,7 milliards d’euros en 2027",
+      "category": "world",
+      "topic": "International",
+      "title": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
       "bullets": [
-        "Le premier ministre a rétabli la contribution sur les complémentaires d’assurance-maladie et l’exonération des primes de partage de la valeur de l’impôt sur le revenu, de la contribution sociale généralisée et de la contribution au remboursement de la dette sociale."
+        "Pluie de missiles balistiques et de drones à réaction, intégration de l’IA : dans la course d’ajustement entre le glaive et le bouclier, les Russes font preuve dans les airs d’une agilité bien supérieure à ce qui est observé dans la guerre terrestre."
       ],
-      "publishedAt": "2026-12-12T09:01:57+00:00",
-      "updatedAt": "2026-12-12T09:01:57+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-13T05:00:16+00:00",
+      "updatedAt": "2026-12-13T05:00:16+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-de-la-secu-sebastien-lecornu-enclenche-le-49-3-sur-la-partie-recettes-et-vise-un-deficit-a-13-7-milliards-d-euros-en-2027_6821148_823448.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
-      "summaryInput": "114f18693e8f83134888385e5e58da840a7ae4830b8ea359cc91a6f9368d0b47",
+      "summaryInput": "b4b6b64192defe8a10fdfb2e2de1b890ab9e2d8892cba8c0b94de033f8b1868b",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-427bf3202fbeb13f2f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine",
+      "bullets": [
+        "Donald Trump s'est dit confiant samedi 12 décembre dans le fait que le président russe, Vladimir Poutine, va cesser d'intensifier la guerre contre l'Ukraine, au lendemain d'une frappe russe ayant tué 25 civils dans le sud du pays.",
+        "\"Il va arrêter\", a assuré le président américain à des journalistes.",
+        "La guerre en Ukraine devrait être au cœur des discussions du sommet du G20 qui se déroulera lundi et mardi près de Miami (Etats-Unis), dans le golf privé de Donald Trump."
+      ],
+      "publishedAt": "2026-12-12T19:07:28+00:00",
+      "updatedAt": "2026-12-12T19:07:28+00:00",
+      "importance": 66,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine_8326995.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "provenance": "article-extract",
+      "summaryInput": "8a7bc39f9ca31d6d6a3068403d1eb57fe99cccbeb9fd904d4313ceef2df4af90",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-13T09:41:17.377048+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-0aa395b16deeaf2cfa",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : le Syndicat de la magistrature, de plus en plus critiqué pour ses prises de position, se prépare au pire",
+      "bullets": [
+        "Le syndicat, historiquement à gauche, renouvelle son bureau samedi.",
+        "Bien qu’il recueille encore 25 % à 30 % des voix aux élections professionnelles, son positionnement politique assumé fait l’objet de vives critiques, y compris au sein de la justice ; plusieurs candidats à la présidentielle souhaitent son interdiction."
+      ],
+      "publishedAt": "2026-12-12T11:15:08+00:00",
+      "updatedAt": "2026-12-12T11:15:08+00:00",
+      "importance": 72,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "provenance": "rss-excerpt",
+      "summaryInput": "4a871bab26c76cc651ba5b2ff7ce3abc9d9b80b0a955c72ada6a5a2746409e05",
       "detailLevel": "preview"
     },
     {
@@ -829,7 +828,7 @@
       ],
       "publishedAt": "2026-12-12T20:05:45+00:00",
       "updatedAt": "2026-12-12T20:05:45+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -837,7 +836,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "73e231750c2f655b92b600b1ec6c77fc8574a08617ae3e168d5f340501617d33",
       "detailLevel": "preview"
@@ -854,7 +853,7 @@
       ],
       "publishedAt": "2026-12-11T18:26:31+00:00",
       "updatedAt": "2026-12-11T18:26:31+00:00",
-      "importance": 83,
+      "importance": 82,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -862,7 +861,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "31db686d19da6b6782537a1be4f39c2c913256cb073330a753fd76ac8b71ea51",
       "detailLevel": "preview"
@@ -880,7 +879,7 @@
       ],
       "publishedAt": "2026-12-12T08:30:33+00:00",
       "updatedAt": "2026-12-12T08:30:33+00:00",
-      "importance": 72,
+      "importance": 71,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -888,7 +887,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "a981a2fae3ab3cfe6cc8802b620a6d7273a000e4aed3ba1aeaf578c342fa6fba",
       "detailLevel": "article",
@@ -907,7 +906,7 @@
       ],
       "publishedAt": "2026-12-11T08:00:05+00:00",
       "updatedAt": "2026-12-11T08:00:05+00:00",
-      "importance": 70,
+      "importance": 69,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -915,7 +914,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "c4f23178bf24a85a5f7313b77bdc1814ce15270d9d65d70c19242f03d40331fc",
       "detailLevel": "preview"
@@ -933,7 +932,7 @@
       ],
       "publishedAt": "2026-12-11T16:23:31+00:00",
       "updatedAt": "2026-12-11T16:23:31+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -941,7 +940,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "article-extract",
       "summaryInput": "c8047ed88a62248edd66509bdc0e87d61b5be40b51e62668334e7c01167922ca",
       "detailLevel": "article",
@@ -949,77 +948,52 @@
       "context": null
     },
     {
-      "id": "rss-f72e1f8c00fd4b1476",
+      "id": "rss-01adf241cc2543bf48",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Sélection galerie : Jordan Casteel chez Thaddaeus Ropac",
+      "title": "« Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada, Virginie Despentes, Hervé Le Tellier, Isabelle Sorente et plus de 170 écrivains s’inquiètent des attaques contre la création et le savoir",
       "bullets": [
-        "Jusqu’au 23 décembre, les toiles de l’artiste américaine dessinent un parallèle entre la floraison de ses plantes, ses portraits de pères et sa propre expérience de la maternité."
+        "Un collectif de romanciers, de poètes, d’auteurs de romans dessinés et de traducteurs demande, dans une tribune au « Monde », que soit retiré aux contenus produits par une machine le nom de « livres ».",
+        "Ils estiment qu’à la différence de ces derniers, qui offrent un gage de permanence…"
       ],
-      "publishedAt": "2026-12-12T09:00:01+00:00",
-      "updatedAt": "2026-12-12T09:00:01+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-13T05:00:27+00:00",
+      "updatedAt": "2026-12-13T05:00:27+00:00",
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/12/selection-galerie-jordan-casteel-chez-thaddaeus-ropac_6821142_3246.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
-      "summaryInput": "f69913c5f3a47daf3492a43aa142d06cf0022acbdee399ab3517e8101d58054b",
+      "summaryInput": "7b3425f7050638d3357d225657c47411b8468f5ef035922ccd47ff0a28b684c6",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-f2cf23ab463ffedf4b",
+      "id": "rss-902e0f2f00f9911798",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
-      "title": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
+      "topic": "Éducation",
+      "title": "Suppression de la carte scolaire et instauration du chèque éducation : les propositions éducatives de David Lisnard bousculent les équilibres",
       "bullets": [
-        "La plus haute juridiction administrative a examiné, vendredi 11 décembre, des recours déposés par l’UNSA-Fonction publique contre une réforme actée en 2025 par le gouvernement de François Bayrou.",
-        "Le rapporteur public a conclu au rejet des requêtes."
+        "DÉCRYPTAGE - Troisième homme de l’élection présidentielle selon les derniers sondages, David Lisnard se démarque par des propositions promouvant la liberté de choix des familles."
       ],
-      "publishedAt": "2026-12-11T18:43:31+00:00",
-      "updatedAt": "2026-12-11T18:43:31+00:00",
-      "importance": 83,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-12",
-      "provenance": "rss-excerpt",
-      "summaryInput": "24ea810850ff4b5640d58190ffe5c9c6d1a1b4c9b169d4dd50c2a447e51b0c63",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-0aa395b16deeaf2cfa",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : le Syndicat de la magistrature, de plus en plus critiqué pour ses prises de position, se prépare au pire",
-      "bullets": [
-        "Le syndicat, historiquement à gauche, renouvelle son bureau samedi.",
-        "Bien qu’il recueille encore 25 % à 30 % des voix aux élections professionnelles, son positionnement politique assumé fait l’objet de vives critiques, y compris au sein de la justice ; plusieurs candidats à la présidentielle souhaitent son interdiction."
-      ],
-      "publishedAt": "2026-12-12T11:15:08+00:00",
-      "updatedAt": "2026-12-12T11:15:08+00:00",
+      "publishedAt": "2026-12-13T06:30:00+00:00",
+      "updatedAt": "2026-12-13T06:30:00+00:00",
       "importance": 73,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/suppression-de-la-carte-scolaire-et-instauration-du-cheque-education-les-propositions-educatives-de-david-lisnard-bousculent-les-equilibres-20261213",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
-      "summaryInput": "4a871bab26c76cc651ba5b2ff7ce3abc9d9b80b0a955c72ada6a5a2746409e05",
+      "summaryInput": "a87cbb97cb2d9871bde7782949048dd32909b8169ea58422bc98c0dad2187c38",
       "detailLevel": "preview"
     },
     {
@@ -1033,7 +1007,7 @@
       ],
       "publishedAt": "2026-12-12T04:00:22+00:00",
       "updatedAt": "2026-12-12T04:00:22+00:00",
-      "importance": 72,
+      "importance": 71,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1041,9 +1015,107 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "83110cad7530d11cd13aa571b9718c17168e85197563c7b29e452cd8db8bb7ed",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c468f9d59724cd1776",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "Six beaux livres de photographie sélectionnés par « Le Monde des livres » pour Noël : Luce Lebart, George Harrison, Guillaume Herbaut…",
+      "bullets": [
+        "Les nuages et la photographie ont une histoire, un Beatle photographe (un autre), vingt-cinq ans de photojournalisme… Des journalistes du « Monde » vous proposent, pour les fêtes, leurs choix de beaux livres de photographie."
+      ],
+      "publishedAt": "2026-12-13T08:00:10+00:00",
+      "updatedAt": "2026-12-13T08:00:10+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/livres/article/2026/12/13/six-beaux-livres-de-photographie-selectionnes-par-le-monde-des-livres-pour-noel-luce-lebart-george-harrison-guillaume-herbaut_6821361_3260.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d02ad4bfe72345ad276ce4747edad13b7b190dee61da46f5b03ebff6daeab937",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-e271a0a6677e6fba8b",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "Quels coffrets DVD et Blu-ray offrir pour Noël 2026 ? Les 12 choix du « Monde »",
+      "bullets": [
+        "De Julien Duvivier à Philip Kaufman, en passant par Jean Renoir et Akira Kurosawa, les critiques cinéma de la rédaction proposent leur sélection de coffrets pour les fêtes de fin d’année."
+      ],
+      "publishedAt": "2026-12-13T06:00:01+00:00",
+      "updatedAt": "2026-12-13T06:00:01+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/13/quels-coffrets-dvd-et-blu-ray-offrir-pour-noel-2026-les-12-choix-du-monde_6821354_3246.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d2ee44131167927c059251ead679c267df8b2bc235d92fae098720c3a6a8cc4f",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-063b810376e8d228f6",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
+      "bullets": [
+        "Figure montante de la course à l’Elysée, le président de Nouvelle Energie promet de libérer l’économie des entraves administratives.",
+        "Dans la ville dont il est maire depuis 2014, plusieurs de ses décisions ont pourtant restreint ou retardé des initiatives privées."
+      ],
+      "publishedAt": "2026-12-13T04:00:09+00:00",
+      "updatedAt": "2026-12-13T04:00:09+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ce8e8cd97da90cc9ee6c0e6b1f145dd47180774663c4a05600d5834d8b1dbb6d",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d8c2dae4a0e8dadac4",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Jean-Luc Mélenchon",
+      "bullets": [
+        "Depuis jeudi matin, quelque 12 000 adhérents étaient appelés à se prononcer sur une alliance avec LFI pour les élections à venir, y compris les législatives.",
+        "Le vote se tient sur fond de révélations de « Mediapart » relatives à six messages antisémites partagés sur les pages Facebook du chef…"
+      ],
+      "publishedAt": "2026-12-13T01:27:36+00:00",
+      "updatedAt": "2026-12-13T01:27:36+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "provenance": "rss-excerpt",
+      "summaryInput": "55f12a610e6c9cff18bb94dda1023ed85ad069fdf19dc5f983390b1c784f6933",
       "detailLevel": "preview"
     },
     {
@@ -1057,7 +1129,7 @@
       ],
       "publishedAt": "2026-12-12T08:00:11+00:00",
       "updatedAt": "2026-12-12T08:00:11+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1065,7 +1137,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "72f32f28053b740ccca4b7ba8ad8112b73fc1b8c2dc11a88533a66618fa18a13",
       "detailLevel": "preview"
@@ -1081,7 +1153,7 @@
       ],
       "publishedAt": "2026-12-12T07:00:00+00:00",
       "updatedAt": "2026-12-12T07:00:00+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1089,7 +1161,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "2f58007ef36c0b954dc7b1a865209faa284911053fa8cfa853a76a91e7a6f7b7",
       "detailLevel": "preview"
@@ -1106,7 +1178,7 @@
       ],
       "publishedAt": "2026-12-12T00:44:40+00:00",
       "updatedAt": "2026-12-12T00:44:40+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1114,85 +1186,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "provenance": "rss-excerpt",
       "summaryInput": "8fc544b83004daf335674505e277d10d46f49193d8f4a707c3d3c0d036650c3b",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-c2bb692af00040bf1c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
-      "bullets": [
-        "Le candidat Horizons a demandé samedi du « temps » pour « discuter » et « parler de fond », repoussant l’échéance du choix d’un candidat unique du centre et de la droite à « la fin du mois de février ». M. Philippe s’est aussi affiché avec ses proches…"
-      ],
-      "publishedAt": "2026-12-12T18:02:56+00:00",
-      "updatedAt": "2026-12-12T18:02:56+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-12",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e360ad9c9d655835ea1364f7860fbcbf18ed291db8bfe2dcb6bd3f1a2801648f",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-456e28ba5ab171c0e5",
-      "revision": 1,
-      "category": "france",
-      "topic": "Santé",
-      "title": "L'Union européenne va taxer davantage le vapotage au nom de la santé publique",
-      "bullets": [
-        "Les pays de l'Union européenne ont décidé, vendredi 11 décembre, de relever les taxes minimales sur le tabac et de les étendre au vapotage et aux sachets de nicotine, au nom de la santé publique.",
-        "Pour les liquides de vapotage contenant de la nicotine, ils s'élèveront à terme à 30% du prix de vente moyen, ou 36 centimes par ml.",
-        "Sa législation est moins stricte concernant les vapoteuses, et un projet de taxer les liquides dans le cadre du budget 2026 avait été abandonné."
-      ],
-      "publishedAt": "2026-12-11T14:55:00+00:00",
-      "updatedAt": "2026-12-11T14:55:00+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/l-union-europeenne-va-taxer-le-vapotage-au-nom-de-la-sante-publique_8325297.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-12",
-      "provenance": "article-extract",
-      "summaryInput": "9dc5bb6bd1ca25c0db16fb6a1a51f49731eb7cd781d1670f1aa3d597b6e66be7",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-12T22:14:24.794777+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-fa552ff22bc492a4c4",
-      "revision": 1,
-      "category": "france",
-      "topic": "Culture",
-      "title": "Les beaux livres de cinéma sélectionnés par « Le Monde des livres » pour Noël : les Champs-Elysées, le kung-fu, Marilyn Monroe, David Lynch",
-      "bullets": [
-        "Une histoire des salles de cinéma des Champs-Elysées, une encyclopédie du cinéma de kung-fu, deux points de vue sur Marilyn Monroe, tout sur David Lynch."
-      ],
-      "publishedAt": "2026-12-12T06:00:20+00:00",
-      "updatedAt": "2026-12-12T06:00:20+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/livres/article/2026/12/12/les-beaux-livres-de-cinema-selectionnes-par-le-monde-des-livres-pour-noel-les-champs-elysees-le-kung-fu-marilyn-monroe-david-lynch_6821130_3260.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-12",
-      "provenance": "rss-excerpt",
-      "summaryInput": "9f92dddd0b851d64abea7e654dc292497166a58655e286c56eaf6e64569aa081",
       "detailLevel": "preview"
     }
   ],
@@ -1231,13 +1227,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 15
     },
     {
       "publisher": "Le Figaro",
@@ -1273,7 +1269,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 12
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
@@ -1285,7 +1281,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 17
     },
     {
       "publisher": "Le Monde",
@@ -1297,19 +1293,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 29
+      "candidates": 28
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
