@@ -1,65 +1,110 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-14",
-  "preparedAt": "2026-12-14T17:28:33.069458+00:00",
+  "edition": "2026-12-15",
+  "preparedAt": "2026-12-15T13:57:59.503999+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
     {
-      "id": "rss-0783fef068fe4bd683",
+      "id": "rss-32e248b7d46be9ab7c",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Budget 2027 : \"Le gouvernement tiendra l’objectif de 5% de déficit\", assure David Amiel, ministre des Comptes publics",
+      "title": "Au Brésil, l’agro-industrie étend son influence, au détriment de l’environnement",
       "bullets": [
-        "Le gouvernement soutient la réforme de l’abattement de 10% à l’impôt sur le revenu, dit pour frais professionnels, qui s’applique aux retraités, consistant à réduire son plafond de 4 400 euros aujourd’hui à 1 000 euros.",
-        "J’avais dit que j’étais favorable à la suppression de l’abattement de 10% pour frais professionnels des retraités.",
-        "Le Sénat a plutôt retenu une baisse du plafond à 1 000 euros et c’est donc ce qui a été retenu dans la copie du gouvernement."
+        "Ce secteur, qui représente un quart du PIB national, a connu un essor spectaculaire depuis les années 1960.",
+        "Le groupe parlementaire qui défend ses intérêts a encore gagné du terrain au Congrès lors des élections législatives du 5 octobre."
       ],
-      "publishedAt": "2026-12-14T10:50:01+00:00",
-      "updatedAt": "2026-12-14T10:50:01+00:00",
+      "publishedAt": "2026-12-15T11:00:01+00:00",
+      "updatedAt": "2026-12-15T11:00:01+00:00",
       "importance": 99,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/budget-2027-le-gouvernement-tiendra-l-objectif-de-5-de-deficit-assure-david-amiel-ministre-des-comptes-publics_8328009.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/au-bresil-comment-l-agro-industrie-etend-son-influence-au-detriment-de-l-environnement_6821822_3234.html",
+          "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "article-extract",
-      "summaryInput": "0ec9c7a96d035eace64510572440089490250ce7c7d1c0447d5f15c8e51c6d92",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
-      "context": null
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "6dedb78a122c6d5925a8527a2e96a8d85661969995a84780fde9a26c76e0b7e6",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-f0f7ddac1aee093f52",
+      "id": "rss-1a3150fa534d031f9e",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "«Des fleuves et des oiseaux» : découvrez les prochains billets en euros, dévoilés ce lundi par la BCE",
+      "title": "Budget 2027 : ces impôts qui vont continuer de grimper l’année prochaine",
       "bullets": [
-        "Ce lundi, la Banque centrale européenne (BCE) a dévoilé le visage des futurs billets en euros, qui vont remplacer progressivement ceux en circulation.",
-        "Les futurs billets de 5, 10, 20, 50, 100 et 200 euros représentent donc des oiseaux et des cours d’eau, ainsi que des bâtiments européens, comme la tour de la BCE.",
-        "Ces billets vont arriver progressivement dans les portefeuilles des consommateurs européens à partir du début des années 2030, pour remplacer ceux actuels, qui représentent des ponts ou des monuments."
+        "DÉCRYPTAGE - Le taux de prélèvement obligatoire grimpera à 44,4 % du PIB l’an prochain, son plus haut niveau depuis 2022."
       ],
-      "publishedAt": "2026-12-14T17:20:59+00:00",
-      "updatedAt": "2026-12-14T17:20:59+00:00",
-      "importance": 81,
+      "publishedAt": "2026-12-14T19:00:00+00:00",
+      "updatedAt": "2026-12-14T19:00:00+00:00",
+      "importance": 86,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/des-fleuves-et-des-oiseaux-decouvrez-les-visages-des-prochains-billets-en-euros-devoiles-ce-lundi-par-la-bce-20261214",
+          "url": "https://www.lefigaro.fr/economie/budget-2027-ces-impots-qui-vont-continuer-de-grimper-l-annee-prochaine-20261214",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "7b3d253b8879ca016e7c1d60c087560dcfb538d7b20baa7e88c769ff417d0f8e",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d49c4368647aec8917",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Voici à quoi vont ressembler nos futurs billets",
+      "bullets": [
+        "La Banque centrale européenne a dévoilé, lundi 14 décembre, la nouvelle esthétique des billets en euros."
+      ],
+      "publishedAt": "2026-12-15T09:37:01+00:00",
+      "updatedAt": "2026-12-15T09:37:01+00:00",
+      "importance": 81,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/video/2026/12/15/voici-a-quoi-vont-ressembler-nos-futurs-billets_6821811_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "cf57498ea9def2597e3ec6886813041ee738fa48592c14e8ada90581bd9d626a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-60019272caebc78764",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"Nous démolirons\" ce budget \"pourri\", assure le député RN Sébastien Chenu",
+      "bullets": [
+        "Le député du Rassemblement national Sébastien Chenu dénonce mardi 15 décembre sur franceinfo un budget \"pourri\", alors que le Premier ministre Sébastien Lecornu multiplie les utilisations de l'article 49.3 pour faire passer les projets de budgets pour 2027.",
+        "Nous pensons qu'il ne fait pas les économies nécessaires, qu'il fait porter l'effort sur les Français\", affirme Sébastien Chenu, mais le RN estime avoir obtenu \"des victoires\", notamment l'indexation des retraites sur l'inflation.",
+        "\"Le seul intérêt de ce budget, c'est qu'il soit rectifiable\", souligne Sébastien Chenu."
+      ],
+      "publishedAt": "2026-12-15T08:10:50+00:00",
+      "updatedAt": "2026-12-15T08:10:50+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/nous-demolirons-ce-budget-pourri-assure-le-depute-rn-sebastien-chenu_8329911.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "e6ac8d723bc12f8d0444e58419d38a28e1ef650d674978a45219e18ca46005c8",
+      "summaryInput": "ce0508d3c3c4c63582934bbf9087b0e5d1d8b77632546561aff92713c4f025a1",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
@@ -72,9 +117,9 @@
         "Les dernières versions des projets de budget de l’État (PLF) et de la Sécurité sociale (PLFSS), qui devraient être adoptées en fin de semaine, comportent plusieurs mesures qui pourraient peser sur les finances de millions de Français.",
         "Le Figaro fait le point."
       ],
-      "publishedAt": "2026-12-14T17:09:12+00:00",
-      "updatedAt": "2026-12-14T17:09:12+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-14T20:20:57+00:00",
+      "updatedAt": "2026-12-14T20:20:57+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -82,298 +127,252 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
       "summaryInput": "d6f329ad8aad56e3f07cdbb34817cd6eb57923ccf40df7b8e416fd32149597fc",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-520d67195ccfd3659f",
+      "id": "rss-9ec6941d3d75084769",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "La première partie du budget de l'Etat pour 2027 adoptée à l'Assemblée nationale, après le rejet de deux nouvelles motions de censure",
+      "title": "Quatre motions de censure déposées contre le gouvernement après les nouveaux 49.3 sur les budgets de l'Etat et de la Sécurité sociale",
       "bullets": [
-        "Jusqu'ici, tout va bien pour le gouvernement, qui voit sa possible chute s'éloigner.",
-        "L'Assemblée nationale a repoussé, lundi 14 décembre, deux nouvelles motions de censure de la gauche sur la partie \"recettes\" du budget de l'Etat pour 2027, considérée de ce fait comme adoptée.",
-        "La gauche devrait déposer de nouvelles motions de censure sur ce volet, qui s'annoncent encore vouées à l'échec si le Rassemblement national continue à ne pas les voter."
+        "Quatre motions de censure seront soumises au vote mercredi 15 décembre à 9 heures, à l'Assemblée nationale, dans le cadre du marathon budgétaire, a appris franceinfo de sources parlementaires et gouvernementales.",
+        "La gauche devrait à nouveau s'y opposer, et les dernières motions de censure seraient alors examinées vendredi.",
+        "Le gouvernement a peu de chances d'être renverséEtant donné que le Rassemblement national ne devrait pas les soutenir, ces motions de censure n'ont que peu de chances de renverser le gouvernement de Sébastien Lecornu."
       ],
-      "publishedAt": "2026-12-14T14:48:47+00:00",
-      "updatedAt": "2026-12-14T14:48:47+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-15T12:39:28+00:00",
+      "updatedAt": "2026-12-15T12:39:28+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/la-premiere-partie-du-budget-de-l-etat-pour-2027-adoptee-a-l-assemblee-nationale-apres-le-rejet-de-deux-nouvelles-motions-de-censure_8328864.html",
+          "url": "https://www.franceinfo.fr/economie/budget/quatre-nouvelles-motions-de-censure-deposees-contre-le-gouvernement-sur-les-budgets-de-l-etat-et-de-la-securite-sociale_8330217.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "6c2441e34174784bae4ac385a4e29ff6c17093638a56f4043c836fe636231600",
+      "summaryInput": "583e17fe017a955f870df6521635d38af7ec2b5f667abbe857fffbc1f2a86d20",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
-      "id": "rss-39335bb964512d9b51",
+      "id": "rss-91a415fab44697c842",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Courses au supermarché, double plafond… Ce que la réforme des tickets-restaurants va changer pour vous",
+      "title": "Meta sanctionné à hauteur de 275 millions d’euros dans une affaire l’opposant à une petite entreprise française",
       "bullets": [
-        "Après un accord en commission mixte paritaire, un dernier vote au Sénat puis à l’Assemblée nationale doit, ce lundi 14 décembre, valider définitivement la proposition de loi «visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant», en discussions depuis plusieurs mois."
+        "En mai 2023, l’Autorité avait prononcé des mesures conservatoires à l’encontre de Meta, après avoir été saisie sept mois auparavant par Adloox.",
+        "Car dans cet univers de la publicité sur les réseaux sociaux, la part de marché de Meta était déjà supérieure à 50% en 2023 et s’approche désormais des 70%, pour un chiffre d’affaires de plus de 4 milliards d’euros en 2025.",
+        "Depuis, le géant américain est soumis au nouveau cadre réglementaire européen, le Digital Markets Act, entré en application le 6 mars 2024."
       ],
-      "publishedAt": "2026-12-14T14:20:17+00:00",
-      "updatedAt": "2026-12-14T14:20:17+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-15T11:28:31+00:00",
+      "updatedAt": "2026-12-15T11:28:31+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conso/courses-au-supermarche-double-plafond-ce-que-la-reforme-des-tickets-restaurants-va-changer-pour-vous-20261214",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "1a3e5f19a62e431b305a844f3dbc8adcf691d7279f86b73856a91f1254ff8c52",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-2f60a13edda2136675",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"L'Etat doit respecter sa parole\" : Vinci se dit prêt à batailler en justice contre l'État sur le tarif des autoroutes",
-      "bullets": [
-        "Le ton monte entre le gouvernement et les sociétés d'autoroutes.",
-        "Vinci appliquera les hausses de péages autoroutiers décidées par l'État pour les automobilistes en 2027, mais s'est déclaré lundi 14 décembre prêt à aller en justice si l'État augmente fortement, comme il le prévoit dans le budget, la taxe sur les gestionnaires d'autoroutes.",
-        "En 2026, cette taxe s'élevait à 4,6% et portait sur la fraction des revenus d'exploitation qui dépasse 120 millions d'euros chez les exploitants de grandes infrastructures (autoroutes, aéroports…) dont le niveau de rentabilité moyen dépasse 10% sur les sept derniers exercices."
-      ],
-      "publishedAt": "2026-12-14T11:16:12+00:00",
-      "updatedAt": "2026-12-14T11:16:12+00:00",
-      "importance": 73,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/l-entreprise-vinci-se-dit-pret-a-batailler-en-justice-contre-l-etat-sur-le-tarif-des-autoroutes_8328621.html",
+          "url": "https://www.lefigaro.fr/medias/meta-sanctionne-a-hauteur-de-275-millions-d-euros-dans-une-affaire-l-opposant-a-une-petite-entreprise-francaise-20261215",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "499d93fb57d272bfae2b2f9336627187f1d29ca133617b96c4201693b456bf8f",
+      "summaryInput": "f87add6ff46ad1d5fee50e521b8b49a5807207bda9e7ad1cf49e481f2f93a532",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
-      "id": "rss-536c996af6a1245a8a",
+      "id": "rss-5450c3750390e57b1b",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Tarif des autoroutes : \"C'est une provocation, c'est encore une fois Vinci qui utilise la justice pour faire peur au gouvernement\", observe un avocat",
+      "title": "La réforme de la majoration de retraite pour les familles nombreuses finalement abandonnée",
       "bullets": [
-        "Vinci s'est dit prêt à aller en justice si l'État augmente fortement, comme il le prévoit dans le budget 2027, la fiscalité pesant sur les gestionnaires d'autoroutes.",
-        "L'avocat, qui représente des usagers qui ont saisi le Conseil d’État début décembre pour dénoncer l'\"illégalité\" des tarifs des péages, rappelle que \"quand vous dépensez 100 euros au péage, il y a 35 euros qui partent directement en dividendes\".",
-        "Pour ASF (groupe Vinci), par exemple, la hausse prévue est de 2,38% en moyenne."
+        "DÉCRYPTAGE - La mesure devait corriger une inégalité entre les hommes et les femmes, mais faisait craindre un impact sur les effectifs dans l’armée."
       ],
-      "publishedAt": "2026-12-14T11:08:36+00:00",
-      "updatedAt": "2026-12-14T11:08:36+00:00",
-      "importance": 73,
+      "publishedAt": "2026-12-15T10:48:13+00:00",
+      "updatedAt": "2026-12-15T10:48:13+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/tarif-des-autoroutes-c-est-une-provocation-c-est-encore-une-fois-vinci-qui-utilise-la-justice-pour-faire-peur-au-gouvernement-observe-un-avocat_8328606.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/social/la-reforme-de-la-majoration-de-retraite-pour-les-familles-nombreuses-finalement-abandonnee-20261215",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "953c51bb7bbe7adf951a627e3a1a850c2f03315394fdaa3f96ecd30b5f3d646a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-46253c6a6a5b7fe130",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«Ça fait partie des hypothèses sur la table» : pour boucler son budget, Paris pourrait à nouveau augmenter la taxe foncière",
+      "bullets": [
+        "D'un montant de 11,5 milliards d'euros, il prévoit un effort d'investissement de 1,85 milliard d'euros dès 2027, en hausse de plus de 14 % par rapport au précédent budget de la collectivité, à la fois ville et département.",
+        "Grégory Canal, coprésident du groupe «Paris Liberté», a présenté dans Le Figaro son contre-budget pour dégager près de 400 millions d’euros d’économies, «sans augmenter les impôts».",
+        "La Ville table aussi sur l’entrée en vigueur, début 2027, de la taxe sur les logements vacants, qui devrait rapporter 65 millions d’euros."
+      ],
+      "publishedAt": "2026-12-15T06:08:36+00:00",
+      "updatedAt": "2026-12-15T06:08:36+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/ca-fait-partie-des-hypotheses-sur-la-table-pour-boucler-son-budget-paris-pourrait-a-nouveau-augmenter-la-taxe-fonciere-20261215",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "dd477854ca2486d1f9eb2758cdb11e7106a09eec34bca6200d76a49ddef2b1cc",
+      "summaryInput": "4ad0afac79e0eb5bd0451ae550a25ff91ac07e666fe2c9e6f2b594e54499273e",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
-      "id": "rss-400fe69a6b7f7ba083",
+      "id": "rss-2994a65530170ecefe",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Vinci Concessions menace d’augmenter fortement les péages, sans aucune possibilité d’y parvenir",
+      "title": "La Commission européenne ne constate pas \"d'effets négatifs graves\" sur les filières agricoles sensibles à ce stade, depuis l'accord entre l'UE et le Mercosur",
       "bullets": [
-        "Le concessionnaire autoroutier a brandi la menace de hausses de tarifs allant jusqu’à 61,8 %.",
-        "Mais l’augmentation, liée à l’inflation, est strictement encadrée."
+        "Les importations issues de l'accord de libre-échange avec le Mercosur \"ne semblent pas avoir causé ou menacer de causer des effets négatifs graves\" sur les filières agricoles sensibles à ce stade, selon un premier bilan de la Commission européenne consulté mardi 15 décembre par la rédaction internationale de Radio France.",
+        "Sur les six premiers mois d’application de l'accord, seule la moitié des quotas d’importation de bœuf frais a été atteinte : 3 038 tonnes importées sur 6 050 tonnes possibles.",
+        "Les importations ont augmenté, contribuant à compenser l'insuffisance de l'offre intérieure."
       ],
-      "publishedAt": "2026-12-14T17:09:03+00:00",
-      "updatedAt": "2026-12-14T17:09:03+00:00",
-      "importance": 69,
+      "publishedAt": "2026-12-15T12:03:43+00:00",
+      "updatedAt": "2026-12-15T12:03:43+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/mercosur/la-commission-europeenne-ne-constate-pas-d-effets-negatifs-graves-sur-les-filieres-agricoles-sensibles-a-ce-stade-depuis-l-accord-entre-l-ue-et-le-mercosur_8330223.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "article-extract",
+      "summaryInput": "65fe034655b1ca01d08fbff79830147f13413b12e29fb73dbaee4cef650babe4",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-0c03a5226694cc4972",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les pays de l’UE autorisent la conduite assistée sur les véhicules Tesla",
+      "bullets": [
+        "Connu dans le monde sous le nom de FSD («full self driving», soit conduite entièrement autonome), ce système a été rebaptisé en Europe «Tesla Conduite Assistée», pour bien montrer qu’il ne permet pas la conduite réellement autonome.",
+        "Ces derniers avaient même proposé aux conducteurs de leurs dernières berlines de luxe de quitter la route des yeux et de regarder un film dans certaines conditions de circulation, mais ont abandonné début 2026 ces options, privilégiant le développement de systèmes plus simples, requérant la surveillance permanente du conducteur."
+      ],
+      "publishedAt": "2026-12-15T11:55:13+00:00",
+      "updatedAt": "2026-12-15T11:55:13+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/les-pays-de-l-ue-autorisent-la-conduite-assistee-sur-les-vehicules-tesla-20261215",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "article-extract",
+      "summaryInput": "9b7cbf78a216556063a674f775f4565c3406ebbaf0c04c58a705a529e1f5217e",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-555f91e5b1f36ad168",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "L’UE autorise le système de conduite assistée de Tesla",
+      "bullets": [
+        "Le constructeur américain a promis que le déploiement du logiciel commencerait dès que la Commission européenne publiera son approbation."
+      ],
+      "publishedAt": "2026-12-15T11:35:53+00:00",
+      "updatedAt": "2026-12-15T11:35:53+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/14/vinci-concessions-menace-d-augmenter-fortement-les-peages-sans-aucune-possibilite-d-y-parvenir_6821608_3234.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-autorise-le-systeme-de-conduite-assistee-de-tesla_6821828_3234.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
-      "summaryInput": "c79fca6d4b8e7a74852ac6b04b762498133dabb5f5b620ba50357389dc931cdd",
+      "summaryInput": "4be56e15b35f352e73bf5b4393b831554aa5fe696fb9e0c7cd3f150347f48dc9",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-49c8b61b71b99a2c76",
+      "id": "rss-a8e75e120816f1a0d4",
       "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "En Turquie, la bataille du salaire minimum sur fond de colère sociale et de calculs électoraux",
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "NEXITY : Face à la «plus grave crise depuis la fin de la Seconde Guerre mondiale», le promoteur immobilier Nexity joue sa survie sans garantie d'éviter une recapitalisation",
       "bullets": [
-        "Alors que l’inflation annuelle culmine encore à 30 %, le salaire minimum, dont dépendent près de la moitié des salariés turcs, ne suffit plus à assurer une vie décente.",
-        "Les négociations sur sa revalorisation doivent aboutir avant fin de décembre."
+        "Nexity visait jusqu’ici une hausse du résultat opérationnel courant de \"New Nexity\", son périmètre issu du plan de réorganisation du promoteur, par rapport aux 25 millions d’euros dégagés en 2025, ainsi qu’une \"baisse continue du levier\".",
+        "Après 240 millions d’euros de placements obligataires à rembourser d’ici fin 2027, Nexity devra faire face en 2028 à l’échéance d’une ligne de crédit de 625 millions d’euros, en grande partie non tirée, et d’une obligation convertible de 240 millions d’euros.",
+        "Mardi matin, le titre Nexity recule de 1,78%, à 5,50 euros à la Bourse de Paris."
       ],
-      "publishedAt": "2026-12-14T11:00:09+00:00",
-      "updatedAt": "2026-12-14T11:00:09+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-turquie-la-bataille-du-salaire-minimum-sur-fond-de-colere-sociale-et-de-calculs-electoraux_6821555_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7998f7ca9c2e7d75d9df1f1b21249d2a54cc8c6cd8cb12310bdb6f8e2f305b8b",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bbf314b9108ef872bf",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021",
-      "bullets": [
-        "La faible hausse des salaires entre 2021 et 2026 n’a pas suffi à compenser l’inflation pour près de 40 % des salariés du privé, selon une étude publiée, lundi, par l’éditeur de logiciels de paie Silae et « Ouest-France »."
-      ],
-      "publishedAt": "2026-12-14T10:26:28+00:00",
-      "updatedAt": "2026-12-14T10:26:28+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/14/pres-de-quatre-salaries-sur-dix-ont-perdu-du-pouvoir-d-achat-depuis-2021_6821552_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "317626945ce4beddf1deb257e60b8f6f89698ffe5903e55c2418e5f9086bbf7c",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-4ae15d55c104896671",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "« Tout à une livre » : l’impossible promesse de Poundland, au Royaume-Uni, rattrapé par l’inflation et la concurrence",
-      "bullets": [
-        "Rachetée par un fonds d’investissement américain en 2025 et rattrapée par la concurrence des plateformes chinoises à bas coût, l’enseigne historique, symbole des « bonnes affaires » à une livre au Royaume-Uni, est en redressement judiciaire."
-      ],
-      "publishedAt": "2026-12-14T09:00:09+00:00",
-      "updatedAt": "2026-12-14T09:00:09+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/14/tout-a-une-livre-l-impossible-promesse-de-poundland-rattrape-par-l-inflation-et-la-concurrence_6821538_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "55ca2a1d115ea7f220bc6eb1aad15b198f00fba77d2eee5b12471ffc1789a070",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-11e99f9b11b4a973b3",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "La chaîne CNews écope de deux amendes d'un total de 650 000 euros pour des séquences sur la guerre en Ukraine et sur la Palestine",
-      "bullets": [
-        "L'Arcom a infligé à la chaîne CNews deux amendes record pour un total de 650 000 euros, lundi 14 décembre, après plusieurs séquences diffusées en 2025 et 2026 et consacrées à la guerre en Ukraine et aux habitants de la Palestine.",
-        "La principale amende, de 400 000 euros, qui constitue la plus importante jamais infligée à la chaîne, est liée à sept émissions d'actualité internationale dans lesquelles intervenait la chroniqueuse prorusse Xenia Fedorova, visée depuis juillet par un arrêté d'expulsion."
-      ],
-      "publishedAt": "2026-12-14T16:43:19+00:00",
-      "updatedAt": "2026-12-14T16:43:19+00:00",
+      "publishedAt": "2026-12-15T10:29:06+00:00",
+      "updatedAt": "2026-12-15T10:29:06+00:00",
       "importance": 67,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/medias/la-chaine-cnews-ecope-de-deux-amendes-d-un-total-de-650-000-euros-pour-des-sequences-sur-la-guerre-en-ukraine-et-sur-gaza_8328966.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "article-extract",
-      "summaryInput": "103461c38fe95ec092bd5c6e7372dfd2ec9e4a15fe6701e4b669432c53e9a1b8",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-8fa4bb81077c779649",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "La vulnérabilité aux cyberattaques doit-elle devenir un critère d'investissement à part entière dans la sélection des entreprises?",
-      "bullets": [
-        "Malgré un recul d’environ 6% depuis le début de l’année, l’action Wallix a plus que doublé depuis son introduction en Bourse en juin 2015, affichant une progression proche de 130% par rapport à son prix d’introduction de 10,50 euros.",
-        "Fin novembre, CrowdStrike a annoncé le rachat de Zscaler pour 44 milliards de dollars.",
-        "CrowdStrike estime que cette acquisition lui permettra d’accroître de plus de 185 milliards de dollars la taille de son marché potentiel."
-      ],
-      "publishedAt": "2026-12-12T06:00:00+00:00",
-      "updatedAt": "2026-12-12T06:00:00+00:00",
-      "importance": 81,
-      "sources": [
-        {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/actualites/marches-financiers/la-vulnerabilite-aux-cyberattaques-doit-elle-devenir-un-critere-d-investissement-a-part-entiere-dans-la-selection-des-entreprises-1175164.html",
+          "url": "https://www.tradingsat.com/nexity-FR0010112524/actualites/nexity-face-a-la-plus-grave-crise-depuis-la-fin-de-la-seconde-guerre-mondiale-le-promoteur-immobilier-nexity-joue-sa-survie-sans-garantie-d-eviter-une-recapitalisation-1175636.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "9046c5641227faf7fd3ff45818b0d402b0a442aa641aa6010287459efb5c4647",
+      "summaryInput": "3ac9b0258f7bb828c555ff7a8eb8568eb8d7f0798ec124b51448e76f239ccbdd",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
-      "id": "rss-8ae488027d7e6be15d",
+      "id": "rss-84388bdbe97971d9fa",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : À la veille de la rencontre Xi-Trump, le CAC 40 commence la semaine par une légère baisse",
+      "title": "CAC 40 : Entre des statistiques chinoises décevantes et des résultats mitigés d'Oracle, le CAC 40 perd du terrain",
       "bullets": [
-        "L'indice phare de la Bourse de Paris a achevé la journée de ce lundi sur un repli de 0,17% à 8.216,08 points.",
-        "Le sommet du G20 a débuté ce mardi en Floride, avec en point d'orgue la rencontre programmée mardi entre le président chinois Xi Jinping et son homologue américain Donald Trump.",
-        "Stellantis a terminé en baisse de 5,82% plombé par des informations de presse rapportant que le groupe va cesser la production plusieurs jours sur ses sites américains en début d'année."
+        "Les résultats trimestriels d'Oracle n'ont pas totalement rassuré les investisseurs, même si le titre évolue en hausse de 4,4% en préouverture à Wall Street.",
+        "Nexity (-4,7%) a annoncé une nouvelle procédure de sauvegarde de l'emploi.",
+        "Sur les autres marchés, l'euro recule de 0,1% face au dollar à 1,0733 dollar."
       ],
-      "publishedAt": "2026-12-14T16:39:30+00:00",
-      "updatedAt": "2026-12-14T16:39:30+00:00",
+      "publishedAt": "2026-12-15T13:07:19+00:00",
+      "updatedAt": "2026-12-15T13:07:19+00:00",
       "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-la-veille-de-la-rencontre-xi-trump-le-cac-40-commence-la-semaine-par-une-legere-baisse-1175588.html",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-entre-des-statistiques-chinoises-decevantes-et-des-resultats-mitiges-d-oracle-le-cac-40-perd-du-terrain-1175658.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "3512af34516c80b59e68e1e1e472177cd8ccd53fb855759adfec80d096868c10",
+      "summaryInput": "07321626f117c95511f97bd8eadc103c962a5386fb15ebfa3613deddcbe19a43",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
@@ -389,7 +388,7 @@
       ],
       "publishedAt": "2026-12-14T14:27:10+00:00",
       "updatedAt": "2026-12-14T14:27:10+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -397,11 +396,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
       "summaryInput": "ae92ef51035d7aa6b722155356e7fce2ca4fcbbbc9e7c07679fa65dc86da2886",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
@@ -417,7 +416,7 @@
       ],
       "publishedAt": "2026-12-14T11:10:30+00:00",
       "updatedAt": "2026-12-14T11:10:30+00:00",
-      "importance": 59,
+      "importance": 57,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -425,248 +424,136 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
       "summaryInput": "61597094e352dab1857afac9589d79df4e4ab857b17880c07a4591e54157e4e0",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
-      "id": "rss-0f73d0967520f8b5f9",
+      "id": "rss-fa077d0e5c6234c878",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Israël : « Un premier pas », Gadi Eisenkot approuve une commission d’enquête indépendante sur le 7-Octobre",
+      "title": "La Corée du Nord veut \"accélérer\" son programme d'armement nucléaire",
       "bullets": [
-        "Lors de son premier conseil des ministres, le nouveau premier ministre israélien a annoncé « mettre en place une commission d’enquête d’Etat indépendante et professionnelle » pour faire la lumière sur les défaillances sécuritaires liées aux attaques menées par le Hamas le 7 octobre 2023."
+        "La Corée du Nord a annoncé, mardi 15 décembre, une révision de sa stratégie de défense nucléaire, en réponse à ce qu'elle a décrit comme des menaces militaires croissantes des Etats-Unis, de la Corée du Sud et du Japon.",
+        "Les politiques militaires de ces trois pays ont amené Pyongyang à \"réviser [sa] posture d'autodéfense (...) ainsi que les objectifs des activités de toutes les composantes du bouclier nucléaire et du dispositif de dissuasion\", a déclaré Kim Jong-sik, un haut responsable du Parti des travailleurs, au pouvoir en Corée du Nord."
       ],
-      "publishedAt": "2026-12-14T12:15:19+00:00",
-      "updatedAt": "2026-12-14T12:15:19+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/video/2026/12/14/israel-un-premier-pas-gadi-eisenkot-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821559_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c007513c5067a960c693060c5a47c3ee2161340a87200191b97f6a32419e15e8",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-01645b5b1e3c99ca0f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Sommet du G20 en Floride : \"Vladimir Poutine n'est pas présent physiquement pour éviter une humiliation\", estime Frédéric Encel, essayiste",
-      "bullets": [
-        "Claire Arnoux : Le G20 se tient à Miami sans Volodymyr Zelensky, mais avec Vladimir Poutine, qui sera donc présent en visioconférence.",
-        "Est-ce que sa présence dit toute l'admiration que Donald Trump a à l'égard de son homologue russe, peut-être le seul dirigeant qu'il estime à sa hauteur ?",
-        "Frédéric Encel : En tout cas, ça traduit la fascination pour la brutalité."
-      ],
-      "publishedAt": "2026-12-14T10:42:46+00:00",
-      "updatedAt": "2026-12-14T10:42:46+00:00",
-      "importance": 85,
+      "publishedAt": "2026-12-15T07:12:47+00:00",
+      "updatedAt": "2026-12-15T07:12:47+00:00",
+      "importance": 87,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/sommet-du-g20-en-floride-vladimir-poutine-n-est-pas-present-physiquement-pour-eviter-une-humiliation-estime-frederic-encel-essayiste_8328543.html",
+          "url": "https://www.franceinfo.fr/monde/coree-du-nord/la-coree-du-nord-veut-accelerer-son-programme-d-armement-nucleaire_8329725.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "6dd868507da99f521682b43795defed4aa9b8f1282628d4494eaecd0fe3d52f6",
+      "summaryInput": "beadfd2e818909f387e984feb8eba1823dd6045bddde7edb7b54d2100ba54628",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
-      "id": "rss-89d5bfd53be0662813",
+      "id": "rss-b9c120423eec858872",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "\"Cela montre jusqu'où le Kremlin est prêt à aller\" : le Royaume-Uni accuse la Russie d'être responsable d'une cyberattaque ayant visé son secteur énergétique en juin",
+      "title": "«Mettez fin à la guerre que vous avez déclenchée» : au G20 de Miami, les Européens font front face à Vladimir Poutine",
       "bullets": [
-        "La Russie est \"presque assurément\" responsable d'une cyberattaque visant le secteur énergétique britannique, a affirmé le Premier ministre Andy Burnham lundi 14 décembre.",
-        "Cette cyberattaque contre notre secteur énergétique montre jusqu'où le Kremlin est prêt à aller\", a insisté le Premier ministre travailliste.\"Nous considérons de telles déclarations comme des accusations totalement infondées, qui ne reposent sur rien.",
-        "Londres a annoncé lundi avoir pris des sanctions contre le Centre 16."
+        "DÉCRYPTAGE - Malgré l’absence de l’Ukraine, le conflit qui déstabilise l’économie mondiale a été évoqué dès l’ouverture de la rencontre."
       ],
-      "publishedAt": "2026-12-14T10:30:30+00:00",
-      "updatedAt": "2026-12-14T10:30:30+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/royaume-uni/le-premier-ministre-britannique-andy-burnham-accuse-la-russie-d-etre-responsable-d-une-cyberattaque-ayant-vise-le-secteur-energetique-en-juin_8328357.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "article-extract",
-      "summaryInput": "7feb55d4c1d66d2b90fad489e71e8191b16912f5528eef4e54e28adc4a6fde65",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-91b79981ac8814040d",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le Premier ministre israélien Gadi Eisenkot promet que le Hamas sera \"détruit ou désarmé\" d'ici un an et demi",
-      "bullets": [
-        "Le nouveau chef du gouvernement israélien Gadi Eisenkot s'est engagé, lundi 14 décembre, à détruire les capacités du mouvement islamiste palestinien Hamas d'ici un an et demi, réitérant une de ses promesses de campagne.",
-        "\"Nous nous sommes engagés à ce que, d'ici un an et demi, le Hamas soit soit détruit, soit désarmé, et il est désormais de notre devoir de tenir cette promesse\", a-t-il déclaré lors d'un Conseil des ministres.",
-        "L'ancien chef d'état-major a accédé au pouvoir jeudi, succédant ainsi à Benyamin Nétanyahou."
-      ],
-      "publishedAt": "2026-12-14T10:00:53+00:00",
-      "updatedAt": "2026-12-14T10:00:53+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-nouveau-premier-ministre-israelien-gadi-eisenkot-promet-que-le-hamas-sera-detruit-ou-desarme-d-ici-un-an-et-demi_8328183.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "article-extract",
-      "summaryInput": "3b60b7cbf75046d82007cc67473eef859d04142d7662c0cbb1315c8341fcf71b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-5c5de9975d64f69dbd",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "EN IMAGES. Des oiseaux, des fleuves et des institutions européennes... Découvrez les futurs billets en euros qui seront mis en circulation au début des années 2030",
-      "bullets": [
-        "La Banque centrale européenne a dévoilé, lundi 14 décembre, le graphisme retenu pour la prochaine génération de billets en euros.",
-        "Le Conseil des gouverneurs de la BCE, composé de 27 membres, a fait son choix en s'appuyant notamment sur une consultation européenne organisée cet été, à laquelle plus de 10 millions de personnes ont participé.",
-        "Les nouvelles coupures remplaceront progressivement les billets actuels, ornés de ponts, portes et fenêtres imaginaires, dont les motifs datent du lancement de l'euro fiduciaire le 1er janvier 2002."
-      ],
-      "publishedAt": "2026-12-14T17:12:14+00:00",
-      "updatedAt": "2026-12-14T17:12:14+00:00",
-      "importance": 81,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/votre-argent/des-oiseaux-des-fleuves-et-des-institutions-europeennes-decouvrez-les-futurs-billets-en-euros-qui-seront-mis-en-circulation-au-debut-des-annees-2030_8329029.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "article-extract",
-      "summaryInput": "21dfe0b51199833a5fb5727285e37a9ddbd0fa1e72df28b977c249b35eb6ef24",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-bb4daa8d2f244d7ae7",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Dans la rue comme à la Knesset, Benyamin Netanyahou engage une guerre d’usure contre Gadi Eisenkot",
-      "bullets": [
-        "RÉCIT - Manifestations, délégitimation du gouvernement et pressions sur les élus : l’ancien premier ministre se bat sur tous les fronts dans l’espoir de faire tomber la coalition."
-      ],
-      "publishedAt": "2026-12-11T20:04:39+00:00",
-      "updatedAt": "2026-12-11T20:04:39+00:00",
-      "importance": 80,
+      "publishedAt": "2026-12-15T09:34:07+00:00",
+      "updatedAt": "2026-12-15T09:34:07+00:00",
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/dans-la-rue-comme-a-la-knesset-benyamin-netanyahou-engage-une-guerre-d-usure-contre-gadi-eisenkot-20261211",
+          "url": "https://www.lefigaro.fr/international/au-g20-de-miami-l-ombre-de-vladimir-poutine-plane-sur-le-sommet-malgre-son-absence-20261214",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
-      "summaryInput": "f2b64159b4dbdd0575af363a6082df80e8f4b6f58c30b4170b9edd7b65ae246b",
+      "summaryInput": "d270fbcace3558005e0f9482d1199061eb0a27543735d2a32b39c752cc94adb3",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5ce78d2c81a49159d5",
+      "id": "rss-ff9427d70ca2df1db0",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "L’UE impose des sanctions à l’Iran en réponse aux cyberattaques ayant visé des réfrigérateurs en France",
+      "title": "Au G20, les images du face-à-face entre Vladimir Poutine et les Européens",
       "bullets": [
-        "L’Union européenne a annoncé lundi avoir imposé des sanctions à trois individus et une entité en Iran.",
-        "Le ministre des affaires étrangères, Jean-Noël Barrot, s’est félicité de ces sanctions, décidées moins de deux mois après ces attaques."
+        "Les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a accusé ses voisins d’être responsables de la guerre en Ukraine.",
+        "Mais Vladimir Poutine avait éteint son écran dès la fin de son intervention, s’évitant ainsi…"
       ],
-      "publishedAt": "2026-12-14T13:24:23+00:00",
-      "updatedAt": "2026-12-14T13:24:23+00:00",
+      "publishedAt": "2026-12-15T09:22:42+00:00",
+      "updatedAt": "2026-12-15T09:22:42+00:00",
       "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/14/l-ue-impose-des-sanctions-a-l-iran-en-reponse-aux-cyberattaques-ayant-vise-des-refrigerateurs-en-france_6821568_3210.html",
+          "url": "https://www.lemonde.fr/international/video/2026/12/15/au-g20-les-images-du-face-a-face-entre-vladimir-poutine-et-les-europeens_6821807_3210.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
-      "summaryInput": "2f194156cb55543713bc5b1132b9ec134dfb672615578db89ec28ea6a5776ff5",
+      "summaryInput": "62e97e10df3afce7624149fc8fc6f1a9d342968afffa020696817c7675a31795",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-e96a18bc32f4e82feb",
+      "id": "rss-060379d22e7377d990",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "L'Union européenne sanctionne l'Iran après les cyberattaques ayant visé des réfrigérateurs en France et dans plusieurs autres pays",
+      "title": "Le nouveau gouvernement d’Israël promet d’agir contre les violences des colons en Cisjordanie occupée, « un phénomène qui nous fait honte »",
       "bullets": [
-        "L'Union européenne a annoncé, lundi 14 décembre, avoir imposé des sanctions contre l'Iran, après une vague de cyberattaques contre des systèmes de réfrigération de la grande distribution, principalement en France.",
-        "Dans la nuit du 11 au 12 octobre, une cyberattaque avait ciblé des contrôleurs de réfrigération de supermarchés d'environ 700 sites de la distribution en France, des pannes ayant contraint à jeter une grande quantité de nourriture.",
-        "Des incidents similaires ont ensuite été signalés début novembre dans au moins onze autres pays européens parmi lesquels la Belgique."
+        "Yaïr Lapid, ministre des affaires étrangères israélien, a dit sa volonté d’améliorer ses relations avec l’UE, premier partenaire commercial du pays, lors d’une visite de la cheffe de la diplomatie européenne, Kaja Kallas."
       ],
-      "publishedAt": "2026-12-14T12:43:08+00:00",
-      "updatedAt": "2026-12-14T12:43:08+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-union-europeenne-sanctionne-l-iran-apres-les-cyberattaques-ayant-vise-des-refrigerateurs-en-france-et-dans-plusieurs-autres-pays_8328717.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "article-extract",
-      "summaryInput": "8eed4ed772cfb66908ad86115faede1a259fef4f1d893813f9cfec419f4cc773",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1baecf6c0a3961f458",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "« Les dirigeants européens doivent engager un choc d’investissements verts afin de sortir du piège de la dépendance aux énergies fossiles »",
-      "bullets": [
-        "Sept chercheurs, dont les économistes Clara Léonard et Jens van’t Klooster, appellent, dans une tribune au « Monde », les chefs d’Etat de l’UE à s’entendre lors du Sommet prévu en janvier 2027 pour élaborer un budget à la hauteur des enjeux liées à la transition écologique."
-      ],
-      "publishedAt": "2026-12-14T17:00:11+00:00",
-      "updatedAt": "2026-12-14T17:00:11+00:00",
+      "publishedAt": "2026-12-15T12:22:26+00:00",
+      "updatedAt": "2026-12-15T12:22:26+00:00",
       "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/14/les-dirigeants-europeens-doivent-engager-un-choc-d-investissements-verts-afin-de-sortir-du-piege-de-la-dependance-aux-energies-fossiles_6821601_3232.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/israel-cherche-a-ameliorer-ses-relations-avec-l-ue-et-promet-d-agir-contre-les-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-affirme-yair-lapid_6821834_3210.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
-      "summaryInput": "a68fee55cd18d00a4c2576da74d70d9603954f2b209df262a56765ca4e624966",
+      "summaryInput": "d1eb5d1673091a999f2388f93cb2127b9faec09ee48e0b93165367ec4be935aa",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f39dd8d56a754ddecf",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "«Intrus», «joker», «ouragan politique» : la presse internationale s’étonne de «l’ascension fulgurante» de David Lisnard",
+      "bullets": [
+        "REVUE DE PRESSE - Ces dernières semaines, David Lisnard connaît une ascension remarquable dans les sondages pour la présidentielle.",
+        "La presse étrangère analyse l’émergence de ce «candidat inattendu» qui bouleverse le match attendu entre Marine Le Pen et Jean-Luc Mélenchon."
+      ],
+      "publishedAt": "2026-12-14T19:08:36+00:00",
+      "updatedAt": "2026-12-14T19:08:36+00:00",
+      "importance": 76,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/intrus-joker-ouragan-politique-la-presse-internationale-s-etonne-de-l-ascension-fulgurante-de-david-lisnard-20261214",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "78d228f028398a5b65a8cc24ca19b617a461def52e543b8f86f1eab4628c89cf",
       "detailLevel": "preview"
     },
     {
@@ -681,7 +568,7 @@
       ],
       "publishedAt": "2026-12-13T14:55:03+00:00",
       "updatedAt": "2026-12-13T14:55:03+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -689,7 +576,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
       "summaryInput": "6190281a46d61cdc28c739278e996170726ec58ffcf06d973670e6c482d458da",
       "detailLevel": "preview"
@@ -706,7 +593,7 @@
       ],
       "publishedAt": "2026-12-12T12:03:31+00:00",
       "updatedAt": "2026-12-12T12:03:31+00:00",
-      "importance": 75,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -714,76 +601,257 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
       "summaryInput": "1761610982a617670739ed44072e9a8135fda1480e0a68a966b46dfb639e8520",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-8842f500252e05745a",
+      "id": "rss-e248acdeda3fd59baf",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "REPORTAGE. \"Nous sommes encerclés\" : en Cisjordanie, une école vit barricadée, redoutant la menace des colons",
+      "title": "Maillots introuvables, matchs non diffusés : en Chine, Kylian Mbappé totalement effacé par la «grande muraille de la censure»",
       "bullets": [
-        "Gadi Eisenkot, le nouveau Premier israélien va-t-il sévir contre les colons violents qui terrorisent les Palestiniens en Cisjordanie occupée ?",
-        "Dans cette école du village palestinien d'Al-Mughayyir, entourée par des avant-postes illégaux, cinq élèves sont morts cette année sous les balles de colons israéliens et de soldats.",
-        "Depuis le drame du 21 avril dernier, plus personne ne s'est assis ici."
+        "RÉCIT - Après les propos tenus par le footballeur français sur Mao Tsé-Toung, le gouvernement chinois a totalement fait disparaître l’attaquant du Real Madrid du paysage.",
+        "Sur place, la jeunesse, certes résignée, n’est pas dupe."
       ],
-      "publishedAt": "2026-12-14T12:27:13+00:00",
-      "updatedAt": "2026-12-14T12:27:13+00:00",
-      "importance": 73,
+      "publishedAt": "2026-12-12T08:45:00+00:00",
+      "updatedAt": "2026-12-12T08:45:00+00:00",
+      "importance": 71,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/maillots-introuvables-matchs-non-diffuses-en-chine-kylian-mbappe-totalement-efface-par-la-grande-muraille-de-la-censure-20261212",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f150d899cd664ae7ff6efdd63018d088c988f1cd27e1d328ae562ece051355a2",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-de97662e3a08bae3d0",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le président ukrainien Volodymyr Zelensky sera à Paris mercredi pour une réunion sur la défense antiaérienne",
+      "bullets": [
+        "Volodymyr Zelensky assistera, mercredi 16 décembre, à une réunion dans la capitale française sur la coopération industrielle en matière de défense antiaérienne entre les Européens et l'Ukraine, a annoncé l'Elysée mardi.",
+        "Objectif : faire face aux frappes de missiles et de drones russes qui se sont intensifiées ces dernières semaines, a précisé cette même source.",
+        "Emmanuel Macron et son homologue ukrainien clôtureront une \"réunion de haut niveau pilotée par la ministre déléguée aux Armées Alice Rufo et côté ukrainien par Roustem Oumerov\", qui associera aussi des entreprises, a détaillé l'Elysée."
+      ],
+      "publishedAt": "2026-12-15T13:03:38+00:00",
+      "updatedAt": "2026-12-15T13:03:38+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/reportage-nous-sommes-encercles-en-cisjordanie-une-ecole-vit-barricadee-redoutant-la-menace-des-colons_8328624.html",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "ac1a1e2e4fd8d117893f2078d5c78c783e67cd0f73048ed75a75a4c65301d73b",
+      "summaryInput": "26e17fbc4e827d48a16c60da279b04cfe07e82712f8e3da78e75af74fa70f044",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
-      "id": "rss-5b3e8d294fb69f340e",
+      "id": "rss-12babb13793fab2654",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "La CPI, sous sanctions américaines, exhorte l’UE à prendre des « mesures tangibles » pour la protéger",
+      "bullets": [
+        "Donald Trump et son administration mènent une campagne de longue date contre la juridiction chargée de juger les individus responsables des pires crimes, qu’ils ont promis de démanteler « brique par brique »."
+      ],
+      "publishedAt": "2026-12-15T11:51:19+00:00",
+      "updatedAt": "2026-12-15T11:51:19+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/la-cpi-sous-sanctions-americaines-exhorte-l-ue-a-prendre-des-mesures-tangibles-pour-la-proteger_6821830_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "4c33fb3232612d84b2792937840f0815e86a65636d356debb2998ff3b35d27a0",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d874f34c81b333a5e0",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Israël mène des frappes au Liban, et dit avoir visé des infrastructures du Hezbollah",
+      "bullets": [
+        "L'armée israélienne a annoncé, lundi 14 décembre, avoir visé des sites souterrains au Liban, utilisés selon elle par le Hezbollah pro-iranien pour y stocker des armes.",
+        "Les frappes ont notamment visé \"un site qui était auparavant utilisé pour la production de missiles de l'organisation terroriste Hezbollah dans la région de la Bekaa\", ont écrit les forces israéliennes sur le réseau Telegram.",
+        "Le Hezbollah a entraîné le Liban dans la guerre au Moyen-Orient en mars, en lançant des attaques contre Israël en soutien à l'Iran."
+      ],
+      "publishedAt": "2026-12-15T09:53:12+00:00",
+      "updatedAt": "2026-12-15T09:53:12+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/israel-dit-avoir-vise-des-infrastructures-du-hezbollah-au-liban_8329701.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "article-extract",
+      "summaryInput": "a203b668dfd1aadbe47b59fcc6bfcdc3d035ab5c6b33cbf48d02234617384c7c",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-2cfc5343f3ef084bb7",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Quels sont les effets des guerres sur la crise climatique ? OnVousRépond Climat",
+      "bullets": [
+        "Idem au niveau individuel : nous, citoyens, avons appris à changer nos comportements, si bien que d'ores et déjà les Français mangent moins de viande rouge que dans les années 1980, se tournent massivement vers la voiture électrique, et pour beaucoup d'entre eux isolent mieux leur logement.",
+        "Autrement dit, les armées pollueraient un peu plus qu'un pays comme la Russie, et presque autant que l'Europe des 27…Détruire coûte cher, reconstruire aussiOn estime aussi qu'à elle seule, l'armée américaine consommerait bon an mal an un peu moins de 300 000 barils de pétrole par jour."
+      ],
+      "publishedAt": "2026-12-15T07:35:02+00:00",
+      "updatedAt": "2026-12-15T07:35:02+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/onvousrepond-climat/quels-sont-les-effets-des-guerres-sur-la-crise-climatique-onvousrepond-climat_8256877.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "article-extract",
+      "summaryInput": "6ccbf513fe08da61b7b405db99f379dea241715a3da4d39d1f1be25fe939beb1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-b4c5b92f5224f93837",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Budget : à l’Assemblée nationale, la routine du 49.3 et des motions de censure de la gauche",
+      "title": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen",
       "bullets": [
-        "Lundi, les députés ont rejeté quatre motions de censure sur les volets « recettes » du budget de l’Etat et de la Sécu, dans une chorégraphie sans surprise.",
-        "Le premier ministre a ensuite engagé la responsabilité de son gouvernement par deux fois, sur les volets « dépenses » de ces…"
+        "Sa famille, qui envisage de ne pas assister à la cérémonie si le parti d’extrême droite est présent, peut « refuser l’hommage national » si elle y voit « un inconvénient », a affirmé la candidate à l’élection présidentielle."
       ],
-      "publishedAt": "2026-12-14T15:46:36+00:00",
-      "updatedAt": "2026-12-14T15:46:36+00:00",
+      "publishedAt": "2026-12-15T08:47:33+00:00",
+      "updatedAt": "2026-12-15T08:47:33+00:00",
       "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-a-l-assemblee-nationale-la-routine-du-49-3-et-des-motions-de-censure-de-la-gauche_6821590_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
-      "summaryInput": "ae0a1d71f04d73b4f9cbd1524881f3e0322ea558ae41248a02c2eb17b8f73afa",
+      "summaryInput": "47523711e6f264ba1c2bb91234ac46a5e310f55bcaaa03e4beaf817117382a74",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-22435115bea2976c33",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Affaire Marion Wagon : le décret permettant de comparer l’ADN de la fillette, disparue en 1996 à l’âge de 10 ans, à un fichier national a été publié",
+      "bullets": [
+        "Emmanuel Macron s’était engagé à répondre favorablement à l’appel du père de l’enfant disparue à l’âge de 10 ans, en 1996.",
+        "L’inscription de l’ADN des victimes de crimes non élucidés au Fnaeg facilitera des recoupements."
+      ],
+      "publishedAt": "2026-12-15T04:41:57+00:00",
+      "updatedAt": "2026-12-15T04:41:57+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/15/affaire-marion-wagon-publication-du-decret-permettant-d-integrer-l-adn-de-l-enfant-disparue-a-une-base-de-donnees-nationale-des-empreintes-genetiques_6821772_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "50f3fe66f5f4bc0afc1cf127e507d3493ce2e60c98ecc1bfe8e8a5dd0e48693d",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ebbbfa69581c8d63db",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Mouvement lycéen : les conseils de discipline se multiplient et suscitent la controverse, entre « coups de pression » et fermeté",
+      "bullets": [
+        "Près de 2 450 sanctions, dont 1 000 exclusions définitives, ont été prononcées depuis le début de la mobilisation lycéenne.",
+        "Malgré les polémiques, au niveau local comme à l’échelle nationale, le ministère prévoit de renforcer les pouvoirs des directeurs académiques en la matière."
+      ],
+      "publishedAt": "2026-12-15T05:00:19+00:00",
+      "updatedAt": "2026-12-15T05:00:19+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/15/mouvement-lyceen-coups-de-pression-ou-fermete-les-conseils-de-discipline-se-multiplient-et-suscitent-la-controverse_6821775_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "067b441b75060088b8a74f4205029c1a9646a62e143b025614c818587267b045",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c26c1e9a2ba631cbc7",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "Le gouvernement prévoit cinq millions d'euros supplémentaires dans le budget 2027 pour la recherche sur les cancers les plus mortels",
+      "bullets": [
+        "De nouveaux essais cliniquesCet argent supplémentaire doit permettre de lancer des essais cliniques afin d'essayer de trouver des traitements contre ces cancers qui touchent de plus en plus de jeunes patients.",
+        "Cinq millions d'euros, cela représente à peine 0,1% du budget de la recherche française mais cette enveloppe est symbolique pour les patients, et aussi pour Pauline Crucis-Mouline qui, depuis la mort de son mari, en a fait son combat.",
+        "\"Cela m'apporte, à titre personnel, une forme d'apaisement\", confie-t-elle à France Inter."
+      ],
+      "publishedAt": "2026-12-15T13:41:20+00:00",
+      "updatedAt": "2026-12-15T13:41:20+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/cancer/le-gouvernement-prevoit-cinq-millions-d-euros-supplementaires-dans-le-budget-2027-pour-la-recherche-sur-les-cancers-les-plus-mortels_8330313.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "article-extract",
+      "summaryInput": "5cc7e64d260ca887202f531082f15cee9af0080a098e45345426d6733818987b",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
+      "context": null
     },
     {
       "id": "rss-a9587b80bdb3d31b35",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
+      "topic": "Justice",
       "title": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
       "bullets": [
         "Ces engins piégés, dont l’utilisation est de plus en plus fréquente, « constituent l’un des plus grands défis pour la sécurité nationale », a écrit le président Abelardo de la Espriella, ajoutant que son gouvernement allait se doter « de toute la technologie nécessaire pour contrer ces attaques »."
       ],
       "publishedAt": "2026-12-14T00:05:29+00:00",
       "updatedAt": "2026-12-14T00:05:29+00:00",
-      "importance": 96,
+      "importance": 94,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -791,115 +859,36 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
       "summaryInput": "bc13e3e4be4a7ca5f9b21f4ae97f69c98b4d431afba8664f62f4649e6b9d263f",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-cff95ad56d44a8136a",
+      "id": "rss-1763d3d49c54cb633b",
       "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Elections professionnelles dans l’éducation nationale : des positions confortées et une participation en hausse",
-      "bullets": [
-        "Publiés par le ministère vendredi 11 décembre, les résultats montrent une stabilité globale.",
-        "Toujours largement en tête, la FSU s’affaisse légèrement, tandis que l’UNSA connaît une légère progression."
-      ],
-      "publishedAt": "2026-12-11T18:26:31+00:00",
-      "updatedAt": "2026-12-11T18:26:31+00:00",
-      "importance": 80,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/11/elections-professionnelles-dans-l-education-nationale-des-positions-confortees-et-une-participation-en-hausse_6820764_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "31db686d19da6b6782537a1be4f39c2c913256cb073330a753fd76ac8b71ea51",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-a2d1c306dc768caf9d",
-      "revision": 1,
-      "category": "france",
-      "topic": "Santé",
-      "title": "Pour le budget de la Sécu, \"le gouvernement fait le choix de ponctionner le pouvoir d'achat des Français\", regrette le président de la Mutualité française",
-      "bullets": [
-        "Mutuelles santé pourquoi payons-nous toujours plus cher ?",
-        "Le président de la Mutualité française espère que \"le débat public, à l'occasion des élections à venir, permettra de faire émerger des solutions pérennes au regard des enjeux démographiques de notre pays.\"La surtaxe sur les complémentaires santé doit rapporter 1,1 milliard d'euros à l'État.",
-        "Le gouvernement veut ramener le déficit de la Sécu à 14 milliards d'euros en 2027."
-      ],
-      "publishedAt": "2026-12-12T08:30:33+00:00",
-      "updatedAt": "2026-12-12T08:30:33+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "article-extract",
-      "summaryInput": "a981a2fae3ab3cfe6cc8802b620a6d7273a000e4aed3ba1aeaf578c342fa6fba",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-0aa395b16deeaf2cfa",
-      "revision": 2,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Présidentielle 2027 : le Syndicat de la magistrature, de plus en plus critiqué pour ses prises de position, se prépare au pire",
-      "bullets": [
-        "Le syndicat, historiquement à gauche, renouvelle son bureau samedi.",
-        "Bien qu’il recueille encore 25 % à 30 % des voix aux élections professionnelles, il fait l’objet de vives critiques, y compris au sein de la justice, pour son positionnement politique assumé ; plusieurs candidats à la présidentielle souhaitent son interdiction."
-      ],
-      "publishedAt": "2026-12-12T11:15:08+00:00",
-      "updatedAt": "2026-12-12T11:15:08+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "9427e69a0d5ee9e1d11ca1844ef32f17a8a98c677e29de9ef91b644e12450785",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-211498e6ddc7e480a8",
-      "revision": 2,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage organisé par l'ultradroite interdit par la préfecture",
+      "title": "Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret \"dans les prochains jours\" pour faire avancer l'enquête",
       "bullets": [
-        "Une manifestation interdite par la préfète du Gard pour rendre hommage à Valentin, mortellement blessé au couteau dans la nuit du 5 au 6 décembre dernier, s'est tenue dimanche 13 décembre malgré tout à Nîmes, a constaté ICI Gard Lozère.",
-        "Ce rassemblement réunissait environ 500 personnes peu avant 16 heures.",
-        "Le cortège est longtemps resté entre l'esplanade Charles-de-Gaulle et les arènes avant de se diriger, peu avant 16 heures, vers la rue du Cirque-Romain, où Valentin a reçu les coups de couteau qui lui ont coûté la vie."
+        "Emmanuel Macron avait demandé dimanche un \"point\" aux ministères après l'appel que lui a lancé le père de Marion Wagon, dont la disparition à l'âge de 10 ans avait provoqué un immense retentissement national.",
+        "Selon ses explications au quotidien, alors que la loi pour la confiance dans l'institution judiciaire votée en 2021 prévoit l'enregistrement au Fnaeg des empreintes génétiques des victimes de crimes sériels ou non élucidés, le décret d'application de cette disposition n'a pas encore été pris."
       ],
-      "publishedAt": "2026-12-13T19:17:20+00:00",
-      "updatedAt": "2026-12-13T19:17:20+00:00",
-      "importance": 72,
+      "publishedAt": "2026-12-14T19:39:31+00:00",
+      "updatedAt": "2026-12-14T19:39:31+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html",
+          "url": "https://www.franceinfo.fr/faits-divers/trente-ans-apres-la-disparition-de-marion-wagon-le-gouvernement-va-prendre-un-decret-dans-les-prochains-jours-pour-faire-avancer-l-enquete_8329200.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "bbe5d2f76e6d817626bcdc0cda54b1cef8dbdba3a052e41c85e60463a75a3d91",
+      "summaryInput": "fd5d74bbee0636080e9c50495c28a9e69d4a3e103d05cf965bf386a3cd10e67f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     },
     {
@@ -914,7 +903,7 @@
       ],
       "publishedAt": "2026-12-13T05:00:27+00:00",
       "updatedAt": "2026-12-13T05:00:27+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -922,234 +911,237 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
       "summaryInput": "f8b69f92f199bd4c5fd6a9a57c97c008d64d776e8acdffe16c4249630820433b",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b66da8c4b5cb83729d",
+      "id": "rss-05af63e4f550158cd2",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : à La Réunion, le RN veut croire à un « cyclone Marine »",
+      "topic": "France",
+      "title": "Quand les agents de Téhéran téléguident des apprentis terroristes en temps réel",
       "bullets": [
-        "La candidate d’extrême droite est attendue sur l’île lundi 14 décembre, où elle avait réalisé un de ses meilleurs scores au second tour de l’élection présidentielle de 2022.",
-        "Depuis, le Rassemblement national, longtemps peu structuré à La Réunion, voit affluer de nouveaux militants."
+        "ENQUÊTE - Les justices européennes et américaine enquêtent sur la vague d’attaques fomentées par l’Iran en 2026.",
+        "Trois « cerveaux » présumés de l’opération, qui manipulaient à distance des petits délinquants, ont été inculpés à New York."
       ],
-      "publishedAt": "2026-12-14T07:30:04+00:00",
-      "updatedAt": "2026-12-14T07:30:04+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-14T19:27:48+00:00",
+      "updatedAt": "2026-12-14T19:27:48+00:00",
+      "importance": 86,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-la-reunion-le-rn-veut-croire-a-un-cyclone-marine_6821530_823448.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/quand-les-agents-de-teheran-teleguident-des-apprentis-terroristes-en-temps-reel-20261214",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
-      "summaryInput": "092909cf705b20692cab06a52ace1b724094cef18aa1763566a257d5aa17a96c",
+      "summaryInput": "b929b4d3ee88f0c478f221aadfa81a533da1c3ba52aa39bfa9ee795605e4cc69",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d0829435359f777308",
+      "id": "rss-8360faa2d768526da5",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Armes létales autonomes, nucléaire spatial… Léon XIV mène bataille pour que les États limitent l’IA dans l’armement",
+      "bullets": [
+        "DÉCRYPTAGE - Dans son Message annuel pour la paix, le pape accentue sa campagne mondiale pour fédérer gouvernements et entreprises afin d’encadrer strictement l’intelligence artificielle dans l’armement."
+      ],
+      "publishedAt": "2026-12-15T13:33:12+00:00",
+      "updatedAt": "2026-12-15T13:33:12+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/armes-letales-autonomes-nucleaire-spatial-leon-xiv-mene-bataille-pour-que-les-etats-limitent-l-ia-dans-l-armement-20261215",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e3bd21d97dca420a514c78601629a7e666e3b08bd812a510eb99c463187f8b6a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-5282b4171a04654153",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "« Malgré ses défauts, la réforme Blanquer aura peut-être permis de regarder sous un autre jour le mensonge institutionnel qu’a constitué l’orientation au lycée depuis 1965 »",
+      "bullets": [
+        "Professeur au lycée et chercheur, Yann Forestier conteste, dans une tribune au « Monde », le choix du ministre de l’éducation nationale de limiter les choix des élèves dans leurs combinaisons de spécialités au lycée."
+      ],
+      "publishedAt": "2026-12-15T04:00:03+00:00",
+      "updatedAt": "2026-12-15T04:00:03+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/education/article/2026/12/15/malgre-ses-defauts-la-reforme-blanquer-aura-peut-etre-permis-de-regarder-sous-un-autre-jour-le-mensonge-institutionnel-qu-a-constitue-l-orientation-au-lycee-depuis-1965_6821764_1473685.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c5ada71e00c5cb016255440d70b1d115bf6593fba18d20cc59a81473828cf2ab",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-cff95ad56d44a8136a",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Elections professionnelles dans l’éducation nationale : des positions confortées et une participation en hausse",
+      "bullets": [
+        "Publiés par le ministère vendredi 11 décembre, les résultats montrent une stabilité globale.",
+        "Toujours largement en tête, la FSU s’affaisse légèrement, tandis que l’UNSA connaît une légère progression."
+      ],
+      "publishedAt": "2026-12-11T18:26:31+00:00",
+      "updatedAt": "2026-12-11T18:26:31+00:00",
+      "importance": 78,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/11/elections-professionnelles-dans-l-education-nationale-des-positions-confortees-et-une-participation-en-hausse_6820764_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "31db686d19da6b6782537a1be4f39c2c913256cb073330a753fd76ac8b71ea51",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d06f2a07c7830eeeff",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement projette un examen du projet de loi le 18 janvier à l'Assemblée nationale",
+      "bullets": [
+        "Premier coup d'accélérateur, si tôt le feu vert donné.",
+        "Le gouvernement annonce, mardi 15 décembre, vouloir examiner un projet de loi interdisant l'accès aux réseaux sociaux pour les mineurs de moins de 15 ans le 18 janvier à l'Assemblée nationale.",
+        "\"Aucun report n'est requis pour la loi française\", a alors affirmé un porte-parole de la Commission, Thomas Regnier, alors que Bruxelles a décidé, en octobre, de geler pendant au moins un an l'application de tout projet de loi nationale visant à interdire les réseaux sociaux aux mineurs."
+      ],
+      "publishedAt": "2026-12-15T12:29:56+00:00",
+      "updatedAt": "2026-12-15T12:29:56+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/le-gouvernement-projette-un-examen-de-projet-de-loi-interdisant-l-acces-aux-reseaux-sociaux-pour-les-mineurs-de-moins-de-15-ans-le-18-janvier-a-l-assemblee-nationale_8330175.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "article-extract",
+      "summaryInput": "4bd049285324517b57d16430595627310d21a478335ae025046131baf670c4ac",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-9cd6433264659b27fe",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : à Mayotte, Marine Le Pen répète ses fondamentaux sur l’immigration et la sécurité en terrain conquis",
+      "title": "Budget 2027 : l’Assemblée nationale valide une forte hausse des impôts",
       "bullets": [
-        "La candidate du Rassemblement national a passé deux jours dans le département de l’océan Indien. L’immigration comorienne reste un sujet sensible dans l’archipel, où Marine Le Pen bénéficie d’un très fort soutien électoral. Au premier tour de la présidentielle de 2022, elle y avait recueilli 42,68 % des suffrages."
+        "Le budget de la France devrait être adopté vendredi par les députés, grâce au soutien de l’extrême droite. Les deux premières motions de censure ont été largement repoussées. Les prélèvements obligatoires vont monter à leur plus haut niveau depuis 2022."
       ],
-      "publishedAt": "2026-12-14T05:20:03+00:00",
-      "updatedAt": "2026-12-14T05:20:03+00:00",
+      "publishedAt": "2026-12-14T18:54:27+00:00",
+      "updatedAt": "2026-12-14T18:54:27+00:00",
       "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-mayotte-marine-le-pen-repete-ses-fondamentaux-sur-l-immigration-et-la-securite-en-terrain-conquis_6821518_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
-      "summaryInput": "6187bb6a200bd028b00ca241814a0eff3c25cb6e399736901c40a04b99b326e4",
+      "summaryInput": "75f2153498c2971c68ca36e24464ba0c032c81f3df2bedfbde8c7091327e4d97",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0ae50140faae47bea5",
-      "revision": 1,
+      "id": "rss-5b3e8d294fb69f340e",
+      "revision": 2,
       "category": "france",
-      "topic": "Société",
-      "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de la plage de Bondi, à Sydney",
+      "topic": "Politique",
+      "title": "Budget : à l’Assemblée nationale, la routine du 49.3 et des motions de censure de la gauche",
       "bullets": [
-        "Un an après la tuerie qui a fait 16 morts, le pays se recueille.",
-        "Les services de renseignements australiens avertissent que les citoyens de confession juive sont toujours confrontés à une menace persistante, notamment celle d’attaques par imitation."
+        "Lundi, les députés ont rejeté quatre motions de censure sur les volets « recettes » du budget de l’Etat et de la « Sécu », dans une chorégraphie sans surprise.",
+        "Le premier ministre a ensuite engagé la responsabilité de son gouvernement par deux fois, sur les volets « dépenses »…"
       ],
-      "publishedAt": "2026-12-14T09:29:51+00:00",
-      "updatedAt": "2026-12-14T09:29:51+00:00",
-      "importance": 75,
+      "publishedAt": "2026-12-14T15:46:32+00:00",
+      "updatedAt": "2026-12-14T15:46:32+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/14/sydney-l-australie-rend-hommage-aux-victimes-de-la-tuerie-antisemite-de-la-plage-de-bondi_6821543_3210.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-a-l-assemblee-nationale-la-routine-du-49-3-et-des-motions-de-censure-de-la-gauche_6821590_823448.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "rss-excerpt",
-      "summaryInput": "5307a7144e2e30f6842f6e1786d54ac75326978823eb293a5b30ca4d9f2178a2",
+      "summaryInput": "781c3477ac01a0cd4b3e4fb6d3987efbf4685c39c39f27ce3bd4ad505990f45d",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-902e0f2f00f9911798",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Suppression de la carte scolaire et instauration du chèque éducation : les propositions éducatives de David Lisnard bousculent les équilibres",
-      "bullets": [
-        "DÉCRYPTAGE - Troisième homme de l’élection présidentielle selon les derniers sondages, David Lisnard se démarque par des propositions promouvant la liberté de choix des familles."
-      ],
-      "publishedAt": "2026-12-13T06:30:00+00:00",
-      "updatedAt": "2026-12-13T06:30:00+00:00",
-      "importance": 71,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/suppression-de-la-carte-scolaire-et-instauration-du-cheque-education-les-propositions-educatives-de-david-lisnard-bousculent-les-equilibres-20261213",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a87cbb97cb2d9871bde7782949048dd32909b8169ea58422bc98c0dad2187c38",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-70006c6d54ab8a8287",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Présidentielle 2027 : la jeunesse lycéenne peut-elle peser sur le scrutin ?",
-      "bullets": [
-        "Dans cet épisode de podcast filmé, Sylvie Lecherbonnier, journaliste au service société en charge de l’éducation, et le sociologue Vincent Tiberj analysent les suites du mouvement des lycéens."
-      ],
-      "publishedAt": "2026-12-12T04:00:22+00:00",
-      "updatedAt": "2026-12-12T04:00:22+00:00",
-      "importance": 68,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/podcasts/article/2026/12/12/presidentielle-2027-la-jeunesse-lyceenne-peut-elle-peser-sur-le-scrutin_6821042_5463015.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "83110cad7530d11cd13aa571b9718c17168e85197563c7b29e452cd8db8bb7ed",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-6fdb1772eae7d7be0b",
-      "revision": 1,
-      "category": "france",
-      "topic": "Culture",
-      "title": "CNews : combien de sanctions l’Arcom a-t-elle prononcées contre la chaîne ?",
-      "bullets": [
-        "La chaîne d’information en continu du groupe Bolloré a reçu un nombre record de 17 sanctions et rappels à l’ordre en 2026, dont six au plus haut niveau de gravité prévu par le gendarme de l’audiovisuel."
-      ],
-      "publishedAt": "2026-12-14T17:02:34+00:00",
-      "updatedAt": "2026-12-14T17:02:34+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/cnews-combien-de-sanctions-l-arcom-a-t-elle-prononcees-contre-la-chaine_6821606_4355770.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "2a5d4f79b99d784d4ea5f813db3abfa2536c7a32556555564c12d65f30d92a07",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-c2bd0acdb8a3eefbd9",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "«Ils ont eu la vie facile !» contre «Nous aussi, on a dû se priver !» : la guerre des générations entre boomers et Gen Z",
-      "bullets": [
-        "ENQUÊTE - Alors que, pour la première fois en France, les plus de 65 ans vont dépasser en nombre les moins de 20 ans, les plus jeunes reprochent à leurs aînés de leur laisser en héritage un pays criblé de dettes et un pouvoir d’achat en berne."
-      ],
-      "publishedAt": "2026-12-14T14:48:43+00:00",
-      "updatedAt": "2026-12-14T14:48:43+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/retraite-travail-logement-ces-sujets-brulants-qui-attisent-la-guerre-de-generations-entre-gen-z-et-boomeurs-20261212",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "rss-excerpt",
-      "summaryInput": "27d9f82d1463513300c49591823c26ff802fa19e28c43e04e7ab92567276bc0a",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-8345793ffd3d36c542",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "«J’ai bien peur qu’on assiste au traditionnel bal des faux-culs» : Sébastien Lecornu fustige la classe politique et cible LFI sur le vote du budget",
-      "bullets": [
-        "Sébastien Lecornu a fustigé lundi le «bal des faux-culs» et les «chantages» à la censure de la classe politique, lors de l'examen de nouvelles motions déposées par la gauche contre le budget de la Sécurité sociale, ciblant notamment le «cynisme» de La France insoumise.",
-        "«Au regard des commentaires médiatiques du week-end, des uns et des autres, des prises de position de ce matin, j'ai bien peur qu'on assiste au traditionnel bal des faux-culs de la classe politique française», a déclaré le Premier ministre devant les députés qui venaient d'exposer leurs positions sur la censure."
-      ],
-      "publishedAt": "2026-12-14T13:46:39+00:00",
-      "updatedAt": "2026-12-14T13:46:39+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/j-ai-bien-peur-qu-on-assiste-au-traditionnel-bal-des-faux-culs-sebastien-lecornu-cible-lfi-et-la-strategie-des-oppositions-sur-le-vote-du-budget-20261214",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-14",
-      "provenance": "article-extract",
-      "summaryInput": "85492663a302c1c21f5ab3251ff41e8f0da41519ebab39afad7d7aebc1b88dc4",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-9add6616e9afddd3d4",
+      "id": "rss-7ad70a47fd225234aa",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Casse du Louvre en 2025 : près de 200 lieux culturels travaillent au renforcement de leur sécurité",
+      "title": "Les séries de la semaine : « Nourrices », « Le Meurtre de JonBenét Ramsey » et « Conte de deux cités »",
       "bullets": [
-        "Près de 200 musées et monuments ont engagé en 2026 des travaux de renforcement de leur sécurité, financés en partie par un fonds étatique de 30 millions d'euros créé après le casse du Louvre de 2025, a annoncé lundi 14 décembre un responsable du ministère de la Culture.",
-        "Au niveau de l'État, le fonds de sûreté de 30 millions d'euros a permis de lancer des travaux de modernisation dans quelque 198 établissements culturels, dont la moitié de musées.",
-        "\"On est dans une équation financière pas facile\", a déclaré le responsable."
+        "Chaque mardi, La Matinale du Monde propose une sélection de séries à découvrir sur petit écran.",
+        "Aujourd’hui, notamment, un mélodrame parisien qui aborde la condition maternelle et celle des femmes au XIXᵉ siècle."
       ],
-      "publishedAt": "2026-12-14T13:21:24+00:00",
-      "updatedAt": "2026-12-14T13:21:24+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-15T04:30:06+00:00",
+      "updatedAt": "2026-12-15T04:30:06+00:00",
+      "importance": 73,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/15/les-series-de-la-semaine-nourrices-le-meurtre-de-jonbenet-ramsey-et-conte-de-deux-cites_6821768_3246.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "provenance": "rss-excerpt",
+      "summaryInput": "6f94ec1fca210b782e33d9cc0ade1accceaaf228e70b358f3f0a8212cc499b9f",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-893875481a906c8dda",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "En quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?",
+      "bullets": [
+        "Le maire du 17e arrondissement de Paris, réélu en 2026 sous l'étiquette Les Républicains, estime que \"le bénéfice, pour les Français, est de pouvoir changer s'ils estiment être mal servis, sans perdre leur couverture de base\".",
+        "Aux Pays-Bas, il existe une franchise annuelle de 385 euros, à charge intégrale de l'assuré avant que l'assureur ne prenne en charge les remboursements au-delà de 385 euros dépensés en frais de santé.",
+        "L'Etat y subventionne encore l'Assurance maladie, par exemple en prenant en charge l'assurance santé pour les moins de 18 ans."
+      ],
+      "publishedAt": "2026-12-14T18:58:15+00:00",
+      "updatedAt": "2026-12-14T18:58:15+00:00",
+      "importance": 72,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/culture/arts-expos/louvre/casse-du-louvre-en-2025-pres-de-200-lieux-culturels-travaillent-au-renforcement-de-leur-securite_8328756.html",
+          "url": "https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "provenance": "article-extract",
-      "summaryInput": "8570389fe959bf1724ea40b2ae4ba1ef374220ca1eaee89f5f535d2d78742250",
+      "summaryInput": "c0dde34cfc203b41b4df0f84c7b9a04456ae904e0f598f4a502749b86c295380",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-14T17:28:33.069458+00:00",
+      "enrichedAt": "2026-12-15T13:57:59.503999+00:00",
       "context": null
     }
   ],
@@ -1164,7 +1156,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1176,7 +1168,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 14
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1194,13 +1186,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 12
+      "candidates": 14
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Le Figaro",
@@ -1218,7 +1210,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "Le Monde",
@@ -1230,31 +1222,31 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 14
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 12
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 16
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/police-justice/rss_full.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
@@ -1266,7 +1258,7 @@
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 28
+      "candidates": 29
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
