@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-17",
-  "preparedAt": "2026-12-17T00:07:04.060592+00:00",
+  "preparedAt": "2026-12-17T05:54:53.319438+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -41,7 +41,7 @@
       ],
       "publishedAt": "2026-12-16T16:00:19+00:00",
       "updatedAt": "2026-12-16T16:00:19+00:00",
-      "importance": 87,
+      "importance": 86,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -79,31 +79,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-f70c1b11189126f451",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Au Royaume-Uni, tous les foyers paieront une taxe pour financer la BBC",
-      "bullets": [
-        "La pérennité financière du groupe audiovisuel public, dont le déficit atteint 120 millions de livres, justifie cette réforme, selon le gouvernement travailliste.",
-        "Ce dernier a annoncé, mercredi, que la redevance s’élèverait à 150 livres par foyer en 2028."
-      ],
-      "publishedAt": "2026-12-16T18:30:02+00:00",
-      "updatedAt": "2026-12-16T18:30:02+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-financer-la-bbc_6822262_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "rss-excerpt",
-      "summaryInput": "cefaeded595e2b4c694b8889774006ed24d5d0be7d3fc9568d0f40972062a3f8",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-d4d5085844a7759334",
       "revision": 1,
       "category": "eco",
@@ -114,7 +89,7 @@
       ],
       "publishedAt": "2026-12-16T16:52:17+00:00",
       "updatedAt": "2026-12-16T16:52:17+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -140,7 +115,7 @@
       ],
       "publishedAt": "2026-12-16T14:41:27+00:00",
       "updatedAt": "2026-12-16T14:41:27+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -154,30 +129,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-16T17:58:24.549242+00:00",
       "context": null
-    },
-    {
-      "id": "rss-40e1123b6bfe449cb8",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE",
-      "bullets": [
-        "L’actuel directeur de la Banque des règlements internationaux, âgé de 55 ans, prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde."
-      ],
-      "publishedAt": "2026-12-16T23:07:42+00:00",
-      "updatedAt": "2026-12-16T23:07:42+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "rss-excerpt",
-      "summaryInput": "be5a525bba0d7c8f8d8e56ebdd8eaef98312495c603708be968ac25bfeeb128d",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-65dbed8209c780a4a7",
@@ -266,7 +217,7 @@
       ],
       "publishedAt": "2026-12-16T16:00:12+00:00",
       "updatedAt": "2026-12-16T16:00:12+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -308,6 +259,56 @@
       "context": null
     },
     {
+      "id": "rss-08ee8a919e13bee8ba",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Budget 2027 : ce que vous pourriez payer en plus sur les indemnités de licenciement et de rupture conventionnelle perçues en 2026",
+      "bullets": [
+        "DÉCRYPTAGE - Le gouvernement prévoit de plafonner drastiquement l’exonération fiscale des indemnités de rupture du contrat de travail, y compris pour celles perçues en 2026.",
+        "Une mesure rétroactive qui pourrait coûter cher à certains salariés."
+      ],
+      "publishedAt": "2026-12-16T19:05:24+00:00",
+      "updatedAt": "2026-12-16T19:05:24+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/budget-2027-ce-que-vous-pourriez-payer-en-plus-sur-les-indemnites-de-licenciement-et-de-rupture-conventionnelle-percues-en-2026-20261216",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e0ea214125d517e55a38436efefab6292ee8503de1fc9577650063bd493ece0f",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3c1998a34b1fa7b7c5",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«Si elle vise Vincent Bolloré, la hausse de la TVA rate sa cible» : le patron de Canal+ s’insurge contre le budget 2027",
+      "bullets": [
+        "ENTRETIEN EXCLUSIF - Le gouvernement porte à 20 % la TVA sur les abonnements à la chaîne.",
+        "Maxime Saada, président du directoire de Canal+, fustige une décision «dévastatrice pour la culture» qui ne peut être «que politique»."
+      ],
+      "publishedAt": "2026-12-16T18:53:57+00:00",
+      "updatedAt": "2026-12-16T18:53:57+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/medias/si-elle-vise-vincent-bollore-la-hausse-de-la-tva-rate-sa-cible-le-patron-de-canal-s-insurge-contre-le-budget-2027-20261216",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "bd26cf9b078e58fdd4b806e66d425d7f653f56b3c7d1c4f89f0f60a11fcdf4c1",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-c23e777ae39aaf32b5",
       "revision": 1,
       "category": "markets",
@@ -320,7 +321,7 @@
       ],
       "publishedAt": "2026-12-16T16:44:07+00:00",
       "updatedAt": "2026-12-16T16:44:07+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -404,7 +405,7 @@
       ],
       "publishedAt": "2026-12-15T15:51:32+00:00",
       "updatedAt": "2026-12-15T15:51:32+00:00",
-      "importance": 57,
+      "importance": 56,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -432,7 +433,7 @@
       ],
       "publishedAt": "2026-12-14T14:27:10+00:00",
       "updatedAt": "2026-12-14T14:27:10+00:00",
-      "importance": 55,
+      "importance": 54,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -476,6 +477,54 @@
       "context": null
     },
     {
+      "id": "rss-97aeed74b813c782bb",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
+      "bullets": [
+        "La France « doit payer, qu’elle le veuille ou non, et nettoyer » les sites contaminés, a déclaré Abdelmadjid Tebboune, mercredi, alors que le gouvernement français a saisi le Conseil constitutionnel après l’adoption d’une loi sur l’indemnisation des victimes des essais menés notamment en Algérie dans les années 1960."
+      ],
+      "publishedAt": "2026-12-17T01:52:10+00:00",
+      "updatedAt": "2026-12-17T01:52:10+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e9321b67f782b47a81aa62c285915f831267e9295e4d2682a6e0b73b9b94ba3e",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-38c2764943de4b19ea",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Au Soudan du Sud, des combats violents font plusieurs morts et provoquent des déplacements de population",
+      "bullets": [
+        "Des milices antigouvernementales ont attaqué, en début de semaine, des positions de l’armée fédérale et des membres de la communauté murle alliée au pouvoir, dans la région du Grand Pibor, dans l’est du pays, selon des responsables qui ne peuvent pas encore établir de bilan."
+      ],
+      "publishedAt": "2026-12-17T00:08:14+00:00",
+      "updatedAt": "2026-12-17T00:08:14+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/17/au-soudan-du-sud-des-combats-violents-font-plusieurs-morts-et-provoquent-des-deplacements-de-population_6822292_3212.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "fdc3a620f111e57b1e2af4c295f71a9666cf5c60777bf5a9da65c24ecc068884",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-bf671398cb30dce414",
       "revision": 1,
       "category": "world",
@@ -500,6 +549,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-e5917918b55af4db6d",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+      "bullets": [
+        "Au lendemain du G20 de Miami, marqué par la complaisance de Donald Trump envers Moscou, les Vingt-Sept ont réitéré leur soutien à Kiev et ont décidé, mercredi 16 décembre, de permettre à l’Ukraine d’avancer dans les négociations d’adhésion à l’Union européenne."
+      ],
+      "publishedAt": "2026-12-17T04:39:12+00:00",
+      "updatedAt": "2026-12-17T04:39:12+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "62dfdb1cf0481ec8836eb0cc2a11f1af2005340ad76a3f2f18d55cf66a754231",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-b9d98b2509e18c7f16",
       "revision": 1,
       "category": "world",
@@ -510,7 +583,7 @@
       ],
       "publishedAt": "2026-12-16T17:53:19+00:00",
       "updatedAt": "2026-12-16T17:53:19+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -524,27 +597,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-118e3103d84869eede",
+      "id": "rss-f70c1b11189126f451",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "L’Union européenne célèbre son « accord du siècle » avec l’Inde",
+      "title": "Au Royaume-Uni, tous les foyers paieront une taxe pour financer la BBC",
       "bullets": [
-        "Après vingt ans d’âpres négociations, la Commission européenne a paraphé, mercredi 16 décembre, le premier traité de libre-échange avec le gouvernement indien, en présence du premier ministre indien, Narendra Modi."
+        "La pérennité financière du groupe audiovisuel public, dont le déficit atteint 120 millions de livres, justifie cette réforme, selon le gouvernement travailliste.",
+        "Ce dernier a annoncé, mercredi, que la redevance s’élèverait à 150 livres par foyer en 2028."
       ],
-      "publishedAt": "2026-12-16T17:43:49+00:00",
-      "updatedAt": "2026-12-16T17:43:49+00:00",
+      "publishedAt": "2026-12-16T18:30:02+00:00",
+      "updatedAt": "2026-12-16T18:30:02+00:00",
       "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/l-union-europeenne-celebre-son-accord-du-siecle-avec-l-inde_6822252_3210.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-financer-la-bbc_6822262_3234.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-17",
       "provenance": "rss-excerpt",
-      "summaryInput": "adc70ba417f463dd3d181e9e63dc19dbfb11a269c1d5d674c7c6d03a7a06f1e5",
+      "summaryInput": "cefaeded595e2b4c694b8889774006ed24d5d0be7d3fc9568d0f40972062a3f8",
       "detailLevel": "preview"
     },
     {
@@ -560,7 +634,7 @@
       ],
       "publishedAt": "2026-12-16T16:53:42+00:00",
       "updatedAt": "2026-12-16T16:53:42+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -585,8 +659,8 @@
         "Alors que la guerre dure depuis près de cinq ans et que le nombre de décès augmente fatalement, les Ukrainiens prennent l’habitude de rédiger des mots, destinés à leur famille et à leurs amis, au cas où ils ne reviendraient pas du front.",
         "Des missives, souvent cachées, pour exprimer leurs…"
       ],
-      "publishedAt": "2026-12-16T19:00:11+00:00",
-      "updatedAt": "2026-12-16T19:00:11+00:00",
+      "publishedAt": "2026-12-16T19:00:05+00:00",
+      "updatedAt": "2026-12-16T19:00:05+00:00",
       "importance": 75,
       "sources": [
         {
@@ -611,7 +685,7 @@
       ],
       "publishedAt": "2026-12-15T14:11:48+00:00",
       "updatedAt": "2026-12-15T14:11:48+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -622,6 +696,30 @@
       "verifiedAt": "2026-12-17",
       "provenance": "rss-excerpt",
       "summaryInput": "2ab36b082465a91e31e2c4a284cee4a458147ac4a1373eb53e0b05bbbbd726d6",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-40e1123b6bfe449cb8",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE",
+      "bullets": [
+        "L’actuel directeur de la Banque des règlements internationaux, âgé de 55 ans, prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde."
+      ],
+      "publishedAt": "2026-12-16T23:07:42+00:00",
+      "updatedAt": "2026-12-16T23:07:42+00:00",
+      "importance": 69,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "be5a525bba0d7c8f8d8e56ebdd8eaef98312495c603708be968ac25bfeeb128d",
       "detailLevel": "preview"
     },
     {
@@ -673,157 +771,52 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-05e3eac47b7bea68e1",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Affaire Epstein : une loi sur la transparence entrera en vigueur à minuit aux Etats-Unis, sauf si Donald Trump y met son veto",
-      "bullets": [
-        "Le texte donnera aux victimes de Jeffrey Epstein, aux magistrats et aux membres du Congrès américain la possibilité de poursuivre le ministère de la justice s’il entravait la publication de tout document, en particulier sur d’éventuels liens entre le criminel sexuel et le président américain, Donald Trump."
-      ],
-      "publishedAt": "2026-12-16T17:30:30+00:00",
-      "updatedAt": "2026-12-16T17:30:30+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/affaire-epstein-une-loi-sur-la-transparence-entrera-en-vigueur-a-minuit-aux-etats-unis-sauf-si-donald-trump-y-met-son-veto_6822250_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "rss-excerpt",
-      "summaryInput": "054a0383a342cc07b280ae0785ba06b8efb537b00fcf61f18d63ca1f355e0e00",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-2105cea50a87795f45",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Durcissement des sanctions contre l’homosexualité au Ghana : le haut-commissaire de l’ONU aux droits de l’homme « consterné »",
-      "bullets": [
-        "Le Parlement ghanéen a adopté lundi une version révisée d’un projet de loi criminalisant l’homosexualité.",
-        "Le haut-commissaire de l’ONU aux droits de l’homme a exhorté le président John Mahama à « ne pas promulguer » le texte."
-      ],
-      "publishedAt": "2026-12-16T16:37:37+00:00",
-      "updatedAt": "2026-12-16T16:37:37+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/durcissement-des-sanctions-contre-l-homosexualite-au-ghana-le-haut-commissaire-de-l-onu-aux-droits-de-l-homme-consterne_6822241_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "rss-excerpt",
-      "summaryInput": "78f71dfbbbecd82df092870bd9444aa6897c92744d7d09691869c1c3e8131155",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-06d734c197e0528f5f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir \"faire le bien\" avec une partie de ses gains",
-      "bullets": [
-        "Un survivant des attentats du 7 octobre 2023 a remporté un gros lot de près de 4,5 millions d'euros en Israël, a annoncé la Loterie nationale, mercredi 16 décembre.",
-        "Cet homme d'une trentaine d'années, dont l'identité n'a pas été divulguée, s'est présenté dans la matinée au siège de la loterie à Tel-Aviv pour réclamer ses gains, qu'il entend en partie dépenser pour \"faire le bien\".",
-        "Plus de 378 personnes, pour la plupart des jeunes, avaient été tuées sur place par des assaillants du mouvement islamiste palestinien Hamas et des dizaines d'autres enlevées."
-      ],
-      "publishedAt": "2026-12-16T15:26:00+00:00",
-      "updatedAt": "2026-12-16T15:26:00+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/un-survivant-des-attaques-du-7-octobre-gagne-au-loto-en-israel-et-dit-vouloir-faire-le-bien-avec-une-partie-de-ses-gains_8331963.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "article-extract",
-      "summaryInput": "80e3b977f000437836a5c2099d62050e42add927f812236e6f5cb63ec71bafd0",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-17T00:07:04.060592+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-859ee7408772e17964",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : 3 400 prisonniers libérés dans le cadre d'une opération d'échange avec la Russie",
-      "bullets": [
-        "Ces anciens prisonniers de guerre ont été libérés dans le cadre d'un échange avec la Russie, présenté comme le plus grand depuis 2022.",
-        "Tu me manques beaucoup.\"Arrivés dans la matinée du mercredi 16 décembre sur le sol biélorusse où a lieu l'échange, les émissaires américains Steve Witkoff et Jared Kushner, qui se présentent en médiateurs de cette opération, se félicitent de l'avancée, pourtant seule percée diplomatique de ces dernières semaines.",
-        "Depuis 2022, 18 000 hommes russes et ukrainiens ont déjà été libérés dans une opération d'échange de ce type."
-      ],
-      "publishedAt": "2026-12-16T15:13:38+00:00",
-      "updatedAt": "2026-12-16T15:13:38+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-3-400-prisonniers-liberes-dans-le-cadre-d-une-operation-d-echange-avec-la-russie_8332029.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "article-extract",
-      "summaryInput": "ff9881a9744a7a525c5e02deeab850e6bb47d6d3e39be2694d7cc6951af28cdb",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-17T00:07:04.060592+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-3214f6c1083382280e",
+      "id": "rss-3615ab4ee5ce7cb27f",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+      "title": "A la Martinique, le « bout du monde » tourne le dos à l’élection présidentielle : « Rien ne marche ici et vous voulez qu’on vote ? »",
       "bullets": [
-        "La chambre criminelle a estimé, mercredi, que les 11 questions prioritaires de constitutionnalité déposées par la candidate du RN à l’élection présidentielle de 2027 et les députés européens de son parti n’étaient pas « sérieuses » et n’avaient pas à être transmises au Conseil constitutionnel.",
-        "Les pourvois sur sa condamnation…"
+        "A Grand’Rivière, commune la plus isolée et la moins peuplée de l’île, la défaillance des services publics, le chômage et le dépeuplement nourrissent une forte abstention.",
+        "A quelques mois du scrutin, les habitants ne croient aux promesses des candidats."
       ],
-      "publishedAt": "2026-12-16T20:34:42+00:00",
-      "updatedAt": "2026-12-16T20:34:42+00:00",
+      "publishedAt": "2026-12-17T04:00:20+00:00",
+      "updatedAt": "2026-12-17T04:00:20+00:00",
+      "importance": 81,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voulez-qu-on-vote_6822492_1840826.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "002ee1087d19092740c2d6684cb4d88593ac2da16071fba5052f70d7f8ceb732",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-169222d6e1f3b21f0b",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Les députés adoptent le projet de loi logement, en assouplissant l’interdiction de louer les passoires thermiques",
+      "bullets": [
+        "L’Assemblée nationale a voté en nouvelle lecture le texte du gouvernement visant « la relance et la décentralisation du logement », sans que le RN parvienne cette fois à supprimer l’obligation de rénover les biens les plus énergivores mis en location."
+      ],
+      "publishedAt": "2026-12-17T04:00:25+00:00",
+      "updatedAt": "2026-12-17T04:00:25+00:00",
       "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/17/les-deputes-adoptent-le-projet-de-loi-logement-en-assouplissant-l-interdiction-de-louer-les-passoires-thermiques_6822493_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-17",
       "provenance": "rss-excerpt",
-      "summaryInput": "82b96d721177dfdb2999155207955319f4251c2bdc454fe8b7d20c59c0a40e54",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-98b6042014b4f73616",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Le nombre de journalistes emprisonnés dans le monde s’élève à 341, en grande partie pour des accusations d’atteinte à la sûreté de l’Etat",
-      "bullets": [
-        "Le Comité pour la protection des journalistes alerte sur une dérive dans des pays dits « démocratiques », comme la France, les Etats-Unis ou l’Argentine, où « des journalistes ont été présentés comme des menaces pour la sécurité nationale »."
-      ],
-      "publishedAt": "2026-12-16T10:23:49+00:00",
-      "updatedAt": "2026-12-16T10:23:49+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/16/le-nombre-de-journalistes-emprisonnes-dans-le-monde-s-eleve-a-341-en-grande-partie-pour-des-accusations-d-atteinte-a-la-surete-de-l-etat_6822181_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ffedfa6eec5688be85b0b34892f6142e1e3fa268ccb94d3a7ba88295edc61705",
+      "summaryInput": "3bc40f8d710fb418ccfceb076dfc41150b16a62b137855f0f97b6f2242ec2b5b",
       "detailLevel": "preview"
     },
     {
@@ -837,7 +830,7 @@
       ],
       "publishedAt": "2026-12-15T04:00:03+00:00",
       "updatedAt": "2026-12-15T04:00:03+00:00",
-      "importance": 82,
+      "importance": 81,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -863,7 +856,7 @@
       ],
       "publishedAt": "2026-12-15T13:41:20+00:00",
       "updatedAt": "2026-12-15T13:41:20+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -889,7 +882,7 @@
       ],
       "publishedAt": "2026-12-16T04:00:08+00:00",
       "updatedAt": "2026-12-16T04:00:08+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -915,7 +908,7 @@
       ],
       "publishedAt": "2026-12-16T16:53:16+00:00",
       "updatedAt": "2026-12-16T16:53:16+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -942,7 +935,7 @@
       ],
       "publishedAt": "2026-12-16T13:00:16+00:00",
       "updatedAt": "2026-12-16T13:00:16+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -984,30 +977,6 @@
       "context": null
     },
     {
-      "id": "rss-8360faa2d768526da5",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Armes létales autonomes, nucléaire spatial… Léon XIV mène bataille pour que les États limitent l’IA dans l’armement",
-      "bullets": [
-        "DÉCRYPTAGE - Dans son Message annuel pour la paix, le pape accentue sa campagne mondiale pour fédérer gouvernements et entreprises afin d’encadrer strictement l’intelligence artificielle dans l’armement."
-      ],
-      "publishedAt": "2026-12-15T13:33:12+00:00",
-      "updatedAt": "2026-12-15T13:33:12+00:00",
-      "importance": 83,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/armes-letales-autonomes-nucleaire-spatial-leon-xiv-mene-bataille-pour-que-les-etats-limitent-l-ia-dans-l-armement-20261215",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e3bd21d97dca420a514c78601629a7e666e3b08bd812a510eb99c463187f8b6a",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-05af63e4f550158cd2",
       "revision": 1,
       "category": "france",
@@ -1030,6 +999,55 @@
       "verifiedAt": "2026-12-17",
       "provenance": "rss-excerpt",
       "summaryInput": "b929b4d3ee88f0c478f221aadfa81a533da1c3ba52aa39bfa9ee795605e4cc69",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-8360faa2d768526da5",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Armes létales autonomes, nucléaire spatial… Léon XIV mène bataille pour que les États limitent l’IA dans l’armement",
+      "bullets": [
+        "DÉCRYPTAGE - Dans son Message annuel pour la paix, le pape accentue sa campagne mondiale pour fédérer gouvernements et entreprises afin d’encadrer strictement l’intelligence artificielle dans l’armement."
+      ],
+      "publishedAt": "2026-12-15T13:33:12+00:00",
+      "updatedAt": "2026-12-15T13:33:12+00:00",
+      "importance": 82,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/armes-letales-autonomes-nucleaire-spatial-leon-xiv-mene-bataille-pour-que-les-etats-limitent-l-ia-dans-l-armement-20261215",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e3bd21d97dca420a514c78601629a7e666e3b08bd812a510eb99c463187f8b6a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3214f6c1083382280e",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+      "bullets": [
+        "La chambre criminelle a estimé, mercredi, que les 11 questions prioritaires de constitutionnalité déposées par la candidate du RN à l’élection présidentielle de 2027 et les députés européens de son parti n’étaient pas « sérieuses » et n’avaient pas à être transmises au Conseil constitutionnel.",
+        "Les pourvois sur sa condamnation…"
+      ],
+      "publishedAt": "2026-12-16T20:34:42+00:00",
+      "updatedAt": "2026-12-16T20:34:42+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "provenance": "rss-excerpt",
+      "summaryInput": "82b96d721177dfdb2999155207955319f4251c2bdc454fe8b7d20c59c0a40e54",
       "detailLevel": "preview"
     },
     {
@@ -1067,7 +1085,7 @@
       ],
       "publishedAt": "2026-12-16T16:25:16+00:00",
       "updatedAt": "2026-12-16T16:25:16+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1106,30 +1124,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9e44fda04d4a04505a",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Magasins pillés le 17 octobre : « Nous allons attaquer l’État devant la justice »",
-      "bullets": [
-        "ENTRETIEN - Pour Me Séverine Manna, qui défend plusieurs commerçants dévalisés pendant cette journée d’émeutes, ce recours permettra à ces chefs d’entreprise d’être indemnisés, qu’ils soient assurés ou non."
-      ],
-      "publishedAt": "2026-12-16T15:15:00+00:00",
-      "updatedAt": "2026-12-16T15:15:00+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/magasins-pilles-le-17-octobre-nous-allons-attaquer-l-etat-devant-la-justice-20261216",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-17",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4c66326408599b2ad46bdc6e685eee4815947e9559a3bf33ac7ca475e5f6a60d",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-b99e042c5837736e41",
       "revision": 1,
       "category": "france",
@@ -1155,32 +1149,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d06f2a07c7830eeeff",
+      "id": "rss-9e44fda04d4a04505a",
       "revision": 1,
       "category": "france",
-      "topic": "Santé",
-      "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement projette un examen du projet de loi le 18 janvier à l'Assemblée nationale",
+      "topic": "Justice",
+      "title": "Magasins pillés le 17 octobre : « Nous allons attaquer l’État devant la justice »",
       "bullets": [
-        "Premier coup d'accélérateur, si tôt le feu vert donné.",
-        "Le gouvernement annonce, mardi 15 décembre, vouloir examiner un projet de loi interdisant l'accès aux réseaux sociaux pour les mineurs de moins de 15 ans le 18 janvier à l'Assemblée nationale.",
-        "\"Aucun report n'est requis pour la loi française\", a alors affirmé un porte-parole de la Commission, Thomas Regnier, alors que Bruxelles a décidé, en octobre, de geler pendant au moins un an l'application de tout projet de loi nationale visant à interdire les réseaux sociaux aux mineurs."
+        "ENTRETIEN - Pour Me Séverine Manna, qui défend plusieurs commerçants dévalisés pendant cette journée d’émeutes, ce recours permettra à ces chefs d’entreprise d’être indemnisés, qu’ils soient assurés ou non."
       ],
-      "publishedAt": "2026-12-15T12:29:56+00:00",
-      "updatedAt": "2026-12-15T12:29:56+00:00",
-      "importance": 75,
+      "publishedAt": "2026-12-16T15:15:00+00:00",
+      "updatedAt": "2026-12-16T15:15:00+00:00",
+      "importance": 74,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/le-gouvernement-projette-un-examen-de-projet-de-loi-interdisant-l-acces-aux-reseaux-sociaux-pour-les-mineurs-de-moins-de-15-ans-le-18-janvier-a-l-assemblee-nationale_8330175.html",
-          "access": "public"
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/magasins-pilles-le-17-octobre-nous-allons-attaquer-l-etat-devant-la-justice-20261216",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-17",
-      "provenance": "article-extract",
-      "summaryInput": "4bd049285324517b57d16430595627310d21a478335ae025046131baf670c4ac",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-17T00:07:04.060592+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "4c66326408599b2ad46bdc6e685eee4815947e9559a3bf33ac7ca475e5f6a60d",
+      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1218,7 +1208,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 16
     },
     {
       "publisher": "Franceinfo",
@@ -1260,7 +1250,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
@@ -1284,7 +1274,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
