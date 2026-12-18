@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-18",
-  "preparedAt": "2026-12-18T09:39:32.079605+00:00",
+  "preparedAt": "2026-12-18T16:15:47.851989+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -29,6 +29,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "75f1c6ac306ebf9cd328f4cbfc8b63c4a6510cb053f3b4537b83e034fc254295",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ed80376f3d1643312e",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027",
+      "bullets": [
+        "Le budget comporte aussi plusieurs mesures annoncées par le gouvernement pour répondre au mouvement des lycéens et des étudiants, comme le recrutement de près de 1 000 professeurs et la création de 30 000 places supplémentaires dans l'enseignement supérieur.",
+        "L'abattement fiscal de 10% dont disposent les retraités sur leurs pensions a été réduit de 4 439 euros à 1 000 euros maximum par foyer, alors que le gouvernement avait proposé de l'abaisser à 3 000 euros dans sa copie initiale.",
+        "L'exécutif financera aussi 400 000 heures supplémentaires pour rattraper les heures perdues lors des blocages."
+      ],
+      "publishedAt": "2026-12-18T16:03:06+00:00",
+      "updatedAt": "2026-12-18T16:03:06+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "article-extract",
+      "summaryInput": "b6af67004ca758063455f0dcdd284bcfa449a052850ee23a644dd848d288e5b2",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
+      "context": null
     },
     {
       "id": "rss-1e884c6ae1fee4cf82",
@@ -65,7 +93,7 @@
       ],
       "publishedAt": "2026-12-17T22:50:13+00:00",
       "updatedAt": "2026-12-17T22:50:13+00:00",
-      "importance": 81,
+      "importance": 80,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -77,34 +105,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "7949cecc669a1032b84cae56c75b1cec618e9740d956cbaaa4cb6a687f537962",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-faf9ea433e4ff5bc27",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Avec la hausse des taux de la BCE votre crédit immobilier pourrait vous coûter 50 euros de plus par mois",
-      "bullets": [
-        "Une mauvaise nouvelle dans un contexte économique déjà difficile.\"Pour un ménage, un emprunt immobilier autour de 1 000 euros par mois, on pourrait avoir une augmentation de l'ordre de 50 euros par mois\", a expliqué à France Inter Baptiste Capron, directeur général du groupe SeLoger.",
-        "Selon Baptiste Capron, le taux d'intérêt d'un emprunt immobilier est aujourd'hui en moyenne entre 3,5% et 4% pour les ménages.",
-        "\"Il pourrait atteindre 4,25%, voire un peu plus au premier trimestre\"."
-      ],
-      "publishedAt": "2026-12-17T19:32:25+00:00",
-      "updatedAt": "2026-12-17T19:32:25+00:00",
-      "importance": 80,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/inflation/avec-la-hausse-des-taux-de-la-bce-votre-credit-immobilier-pourrait-vous-couter-50-euros-de-plus-par-mois_8334006.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "36c608d46b3d143124fd9b54f190bd4b02c7ea0e6ce35fab0ce4fa736e3c2df5",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-17T22:49:20.678285+00:00",
-      "context": null
     },
     {
       "id": "rss-4c45286280c4268776",
@@ -132,44 +132,16 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0d4fc0c7f48ce11974",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "REPORTAGE. \"Je me sens trahi\" : l'État veut supprimer les tarifs préférentiels de rachat solaire aux agriculteurs dès 2027",
-      "bullets": [
-        "À partir des années 2010, il a investi près d'un million d'euros pour installer tous ses panneaux solaires, ce qui lui a aussi permis de financer la réfection des toitures.",
-        "S'il s'est lancé, c'est parce que l'État garantissait un tarif de rachat par EDF pendant une durée de 20 ans à la hauteur de l'effort.",
-        "Le ministère de l'Agriculture estime que 20 000 exploitants sont dans ce cas-là en France."
-      ],
-      "publishedAt": "2026-12-18T07:13:47+00:00",
-      "updatedAt": "2026-12-18T07:13:47+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/energie/reportage-je-me-sens-trahi-l-etat-veut-supprimer-les-tarifs-preferentiels-de-rachat-solaire-aux-agriculteurs-des-2027_8334156.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "246803da79c7167ef84662defece31f9c6cae5a133bd1c4e543880a3f7d89f10",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
-      "context": null
-    },
-    {
       "id": "rss-cb25d58c82a13c786a",
-      "revision": 1,
+      "revision": 2,
       "category": "eco",
       "topic": "Économie",
-      "title": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
+      "title": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
       "bullets": [
-        "Les sites français de Sochaux et Mulhouse ferment vendredi pour trois semaines. Les salariés seront placés au chômage technique. Les usines italiennes de Fiat sont aussi durement touchées."
+        "Les sites français de Sochaux et de Mulhouse ferment vendredi pour trois semaines. Les salariés seront placés au chômage technique. Les usines italiennes de Fiat sont aussi durement touchées."
       ],
-      "publishedAt": "2026-12-18T09:30:11+00:00",
-      "updatedAt": "2026-12-18T09:30:11+00:00",
+      "publishedAt": "2026-12-18T09:30:09+00:00",
+      "updatedAt": "2026-12-18T09:30:09+00:00",
       "importance": 75,
       "sources": [
         {
@@ -180,7 +152,7 @@
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "rss-excerpt",
-      "summaryInput": "b4629987d1f5bf95c22169231f9ff78a57db0a0c80462bc871ae2c3eed9c9e78",
+      "summaryInput": "3f6ecb36955212f70468adddfc74759346f7fae4beeff7e4aae4b1b2a89a6ad6",
       "detailLevel": "preview"
     },
     {
@@ -208,31 +180,59 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-8a191dd6bb76885873",
+      "id": "rss-4ea64061c529be8fce",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "La Banque de France révise à la baisse sa prévision de croissance pour 2027 et estime que le déficit dérapera encore",
+      "title": "La dette publique a atteint à 119,6% du PIB à la fin du troisième trimestre, un nouveau record",
       "bullets": [
-        "Cette fin d’année 2026 est celle des ajustements.",
-        "Les prix du pétrole et du gaz ayant été revus nettement à la hausse et se montrant plus persistants par rapport à la prévision de septembre, l’institution estime que la croissance du PIB « marquerait un coup d’arrêt en 2026, à 0,2 %, après 0,9 % en 2025.",
-        "Ce scénario est le même que celui présenté le 9 décembre par le gouvernement, contraint de revoir sa copie budgétaire après l’annonce par l’Insee d’un troisième trimestre en recul de 0,2 %."
+        "La dette publique française a atteint à 119,6% du produit intérieur brut (PIB) à la fin du troisième trimestre, a annoncé l'Insee vendredi 18 décembre.",
+        "Cette progression est essentiellement du fait de l'Etat, dont la contribution à la dette publique a augmenté de 45,2 milliards d'euros au troisième trimestre, après une hausse de 53 milliards au deuxième trimestre.",
+        "L'écart entre les taux d'emprunt français et allemand, le \"spread\", très regardé par les marchés, a aussi atteint fin octobre son plus haut niveau depuis la crise de la dette de la zone euro en 2011."
       ],
-      "publishedAt": "2026-12-18T07:34:42+00:00",
-      "updatedAt": "2026-12-18T07:34:42+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-18T10:20:20+00:00",
+      "updatedAt": "2026-12-18T10:20:20+00:00",
+      "importance": 69,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/la-dette-publique-a-atteint-a-119-6-du-pib-a-la-fin-du-troisieme-trimestre-un-nouveau-record_8334813.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "article-extract",
-      "summaryInput": "8a3695142ae83f313fc475ff67e0b18ad6ab57dc6b393a30263a03d262a5d332",
+      "summaryInput": "006a390205ab7f99f05cdb19435a0c797bf83fe06ffb2ad354ed4c1ba13d2436",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-4182c5b11d137e2b68",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, une association interpelle le Premier ministre dans un courrier \"pour l'instant sans réponse\"",
+      "bullets": [
+        "L'association \"Urgence Ligne POLT\", qui défend les usagers de la ligne Intercités Paris-Orléans-Limoges-Toulouse, a interpellé dans un courrier le Premier ministre sur la \"situation plus que préoccupante\" de cet axe, après le déraillement d'une rame d'essai Oxygène qui a provoqué des dégâts importants sur 200 km de voies le 10 décembre.",
+        "La lettre envoyée à Sébastien Lecornu le 11 décembre est \"pour l'instant sans réponse\", explique vendredi 18 décembre sur franceinfo, Jean-Marc Vayssouze-Faure, président de l'association.",
+        "\"Les rames d'aujourd'hui sont hors d'âge et cela nous inquiète\", ajoute-t-il."
+      ],
+      "publishedAt": "2026-12-18T10:24:52+00:00",
+      "updatedAt": "2026-12-18T10:24:52+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-une-association-interpelle-le-premier-ministre-dans-un-courrier-pour-l-instant-sans-reponse_8334858.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "article-extract",
+      "summaryInput": "2ea0144a01e0abeffa5fc2405da39b6c1966bff68450c6dbb14de0b281881fa9",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
       "context": null
     },
     {
@@ -287,31 +287,56 @@
       "context": null
     },
     {
-      "id": "rss-8dd32cce0aec6e455c",
+      "id": "rss-3efb5f3ab961dd8ad5",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Budget 2027 : le gouvernement veut taxer les indemnités de licenciement au-delà de 48 060 euros",
+      "title": "«L’étau se resserre autour des plateformes» : la course contre la montre du gouvernement pour interdire les réseaux sociaux aux moins de 15 ans",
       "bullets": [
-        "Selon mes simulations, j'aurais 42 000 euros d'impôt.",
-        "Le gouvernement veut désormais imposer les sommes au-delà de 48 060 euros et de façon rétroactive, cela veut dire toutes les indemnités perçues dès le 1er janvier 2026.",
-        "Selon le gouvernement, la mesure ne concerne que 5% des salariés."
+        "DÉCRYPTAGE - Après avoir été censuré fin août par le Conseil Constitutionnel, un texte révisé a été présenté ce jeudi en Conseil des ministres.",
+        "L’exécutif souhaite une entrée en vigueur au 1er avril."
       ],
-      "publishedAt": "2026-12-17T20:22:37+00:00",
-      "updatedAt": "2026-12-17T20:22:37+00:00",
+      "publishedAt": "2026-12-17T18:00:00+00:00",
+      "updatedAt": "2026-12-17T18:00:00+00:00",
       "importance": 64,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-gouvernement-veut-taxer-les-indemnites-de-licenciement-au-dela-de-48-060-euros_8334123.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/l-etau-se-resserre-autour-des-plateformes-la-course-contre-la-montre-du-gouvernement-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261217",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "rss-excerpt",
+      "summaryInput": "3cf6570acb0079d0a303a3b42c333d26b2c68eb54ed425d5987a93b478757cc3",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f753c949d56bac14e0",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "CAC 40 : La Banque du Japon relève ses taux directeurs, le CAC 40 gagne du terrain",
+      "bullets": [
+        "Les investisseurs accueillent notamment l'annonce de la Banque du Japon (BoJ), qui a choisi de relever son principal directeur à 1,5% contre 1,25% précédemment.",
+        "Nanobiotix plonge de 30% après avoir annoncé le report de l'échéance son plus important essai clinique.",
+        "Sur les autres marchés, l'euro recule de 0,1% face au dollar, à 1,0714 dollar."
+      ],
+      "publishedAt": "2026-12-18T12:15:57+00:00",
+      "updatedAt": "2026-12-18T12:15:57+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-la-banque-du-japon-releve-ses-taux-directeurs-le-cac-40-gagne-du-terrain-1175954.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "article-extract",
-      "summaryInput": "8c0f2f06d0c1cba76b0e515a549b69401db7e6ca3bb3c7212aeac00fd256d089",
+      "summaryInput": "82ff32eea9b440688cde781f3bbe24644cbe0605fb48bdbb5389e26395999af6",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-17T22:49:20.678285+00:00",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
       "context": null
     },
     {
@@ -343,30 +368,6 @@
       "context": null
     },
     {
-      "id": "rss-05bfe6ca23fa207cca",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "CAC 40 : L’indice parisien a ouvert la séance en baisse de -0.03%",
-      "bullets": [
-        "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-baisse-de-003-1175921.html"
-      ],
-      "publishedAt": "2026-12-18T08:00:00+00:00",
-      "updatedAt": "2026-12-18T08:00:00+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-baisse-de-003-1175921.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "01ae1457a9d72a5e64fb68f44113590abdc312a44262cdc81a86d4d543b6de44",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-665e16cc20f40e4bfc",
       "revision": 1,
       "category": "markets",
@@ -379,7 +380,7 @@
       ],
       "publishedAt": "2026-12-17T14:17:31+00:00",
       "updatedAt": "2026-12-17T14:17:31+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -392,34 +393,6 @@
       "summaryInput": "7a1526b2ef36f2027e07b058afca6f70b44f07ffc0a8628668fe44747881763c",
       "detailLevel": "article",
       "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-a8e75e120816f1a0d4",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "NEXITY : Face à la «plus grave crise depuis la fin de la Seconde Guerre mondiale», le promoteur immobilier Nexity joue sa survie sans garantie d'éviter une recapitalisation",
-      "bullets": [
-        "Nexity visait jusqu’ici une hausse du résultat opérationnel courant de \"New Nexity\", son périmètre issu du plan de réorganisation du promoteur, par rapport aux 25 millions d’euros dégagés en 2025, ainsi qu’une \"baisse continue du levier\".",
-        "Après 240 millions d’euros de placements obligataires à rembourser d’ici fin 2027, Nexity devra faire face en 2028 à l’échéance d’une ligne de crédit de 625 millions d’euros, en grande partie non tirée, et d’une obligation convertible de 240 millions d’euros.",
-        "Mardi matin, le titre Nexity recule de 1,78%, à 5,50 euros à la Bourse de Paris."
-      ],
-      "publishedAt": "2026-12-15T10:29:06+00:00",
-      "updatedAt": "2026-12-15T10:29:06+00:00",
-      "importance": 62,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/nexity-FR0010112524/actualites/nexity-face-a-la-plus-grave-crise-depuis-la-fin-de-la-seconde-guerre-mondiale-le-promoteur-immobilier-nexity-joue-sa-survie-sans-garantie-d-eviter-une-recapitalisation-1175636.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "3ac9b0258f7bb828c555ff7a8eb8568eb8d7f0798ec124b51448e76f239ccbdd",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T02:21:31.510948+00:00",
       "context": null
     },
     {
@@ -447,35 +420,7 @@
       "provenance": "article-extract",
       "summaryInput": "013a296517f49941738b175785692ba34c2093c06d4cd492bc8f0193dd8d05a9",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T02:21:31.510948+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-79a3c39e012d808d04",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "SOCIETE GENERALE : Après avoir pris 117% en trois ans, les banques européennes sont proches d'avoir achevé leur «bull run», prévient Citi, qui voit toutefois Société Générale bondir de 55%",
-      "bullets": [
-        "Le Stoxx Europe 600 Banks, l'indice sectoriel du Vieux Continent, s'adjuge ainsi 117% sur trois ans.",
-        "La banque américaine voit les bénéfices par action des banques européennes progresser de 13% en 2027 avec notamment une hausse de 8% des revenus nets d'intérêt (les revenus que les banques dégagent sur les crédits diminués de la rémunération de certains livrets et dépôts, comme le Livret A en France).",
-        "La banque américaine estime également que le groupe dirigé par Slawomir Krupa rendra entre 4 et 4,4 milliards d'euros sous forme de rachats d'actions et de dividendes."
-      ],
-      "publishedAt": "2026-12-15T15:51:32+00:00",
-      "updatedAt": "2026-12-15T15:51:32+00:00",
-      "importance": 54,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/societe-generale-FR0000130809/actualites/societe-generale-apres-avoir-pris-117-en-trois-ans-les-banques-europeennes-sont-proches-d-avoir-acheve-leur-bull-run-previent-citi-qui-voit-toutefois-societe-generale-bondir-de-55-1175678.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "92c9e29ff01f258a6213e60d7480ee541c1d6150330dbbb8efadb05796d3d614",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T02:21:31.510948+00:00",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
       "context": null
     },
     {
@@ -503,31 +448,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-48ac69c2d84f4c33f1",
+      "id": "rss-ca17c9a4ff411bc358",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Liban : bras de fer entre l'État et le Hezbollah",
+      "title": "Des voyages scolaires pour “aider l’armée israélienne” ? Le ministre de l’Éducation nationale ouvre une enquête",
       "bullets": [
-        "Le gouvernement attaque le Hezbollah en justice, une première dans ce pays.",
-        "Israël mène des frappes au Liban, et dit avoir visé des infrastructures du Hezbollah",
-        "Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars"
+        "Le média d’investigation Disclose affirme que des lycées privés juifs sous contrat envoient leurs élèves sur des bases de l’armée israélienne dans le cadre de voyages scolaires.",
+        "Le ministre de l’Éducation nationale, Édouard Geffray, annonce l’ouverture d’une enquête de l’inspection générale et assure que des sanctions seront prises si elles s’imposent.",
+        "\"Faites-moi rêver, donnez-moi de l'espoir\" : le message poignant de l'athlète Julia Chérot, atteinte d'un cancer"
       ],
-      "publishedAt": "2026-12-17T21:00:01+00:00",
-      "updatedAt": "2026-12-17T21:00:01+00:00",
-      "importance": 92,
+      "publishedAt": "2026-12-18T12:53:14+00:00",
+      "updatedAt": "2026-12-18T12:53:14+00:00",
+      "importance": 87,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/liban-bras-de-fer-entre-l-etat-et-le-hezbollah_8333496.html",
+          "url": "https://www.franceinfo.fr/monde/israel/des-voyages-scolaires-pour-aider-l-armee-israelienne-le-ministre-de-l-education-nationale-ouvre-une-enquete_8335104.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "article-extract",
-      "summaryInput": "80f4c4879fde4e6bb8edcaa7bf94cc53080dcc4736fcea235631765dd723b550",
+      "summaryInput": "27fcc29bbfd732e510c8a2cbd36e585bdcab91dab3858d153b965d6714989a1e",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-17T22:49:20.678285+00:00",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
       "context": null
     },
     {
@@ -557,6 +502,105 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
       "context": null
+    },
+    {
+      "id": "rss-cf36ec152d4354a63c",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Au Venezuela, la drôle de campagne de l’opposante rentrée d’exil, Maria Corina Machado",
+      "bullets": [
+        "La principale figure de l’opposition vénézuélienne, incarnation d’une droite radicale, bénéficie d’un large soutien populaire.",
+        "Alors qu’elle réclame la tenue d’une élection présidentielle en 2027, sa posture irrite les Etats-Unis et une partie de l’opposition."
+      ],
+      "publishedAt": "2026-12-18T14:00:12+00:00",
+      "updatedAt": "2026-12-18T14:00:12+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/au-venezuela-la-drole-de-campagne-de-l-opposante-rentree-d-exil-maria-corina-machado_6822835_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "rss-excerpt",
+      "summaryInput": "a0ef191d3df94461d824854e5a47da70468d710ff865d6617c55bafcf6bf599d",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-e41c8742ad85a09e2e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
+      "bullets": [
+        "Si l’Union européenne a fermé le robinet des importations de pétrole et de gaz russes après l’invasion à grande échelle de l’Ukraine, la coopération dans le domaine du nucléaire a été maintenue.",
+        "Faute d’alternative, l’Europe peine à se départir de sa dépendance au combustible produit en Russie."
+      ],
+      "publishedAt": "2026-12-18T15:00:08+00:00",
+      "updatedAt": "2026-12-18T15:00:08+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "rss-excerpt",
+      "summaryInput": "3568aa6e927d5b922cfc7142bf811844de79dc8bbbdecd29867f036ba8848bc0",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ac0cb3576f0b053c02",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive »",
+      "bullets": [
+        "Dans un contexte géopolitique troublé par la guerre en Ukraine et par la coopération renforcée entre la Chine, la Russie et la Corée du Nord, le Japon va investir massivement dans ses forces armées et dans l’adaptation aux nouvelles formes de conflit."
+      ],
+      "publishedAt": "2026-12-18T14:30:01+00:00",
+      "updatedAt": "2026-12-18T14:30:01+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-japon-devoile-une-refonte-de-sa-politique-securitaire-qu-il-presente-comme-defensive_6822838_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ee39d119e347b61eb4ed4ba849e2cd45a0c81b268c3f194d4e1ac8d23b7356b1",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-9bd3c2eca180c4afd9",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "En Espagne, la droite et l’extrême droite rattrapées par les scandales avant même d’avoir formé un gouvernement",
+      "bullets": [
+        "Le parti d’extrême droite Vox a été perquisitionné, jeudi, dans le cadre d’une enquête pour détournement de fonds publics au Parlement européen.",
+        "Mardi, le Parti populaire a vu l’ancien ministre de l’intérieur du gouvernement Rajoy condamné pour financement illégal du parti conservateur."
+      ],
+      "publishedAt": "2026-12-18T16:00:10+00:00",
+      "updatedAt": "2026-12-18T16:00:10+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/en-espagne-la-droite-et-l-extreme-droite-rattrapees-par-les-scandales-avant-meme-d-avoir-forme-un-gouvernement_6822853_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "rss-excerpt",
+      "summaryInput": "86b0c8536e3f155fdb3d783a257f40fb459542328950950563001e26a942eff6",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-a055ed512509d6aae1",
@@ -632,155 +676,57 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-67ae0e972126f80dab",
+      "id": "rss-a8fc26e0129e83e04d",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "En Israël, flambée de violences contre les citoyens arabes depuis l’arrivée au pouvoir de Gadi Eisenkot",
+      "title": "Au Bangladesh, de mystérieuses morts en série parmi les employés d’une centrale nucléaire du géant russe Rosatom",
       "bullets": [
-        "Une semaine après l’investiture du nouveau gouvernement, les agressions racistes, les expéditions punitives et les appels au meurtre de la part de militants d’extrême droite se multiplient en Israël et en Cisjordanie occupée.",
-        "Le successeur de Benyamin Nétanyahou impute ces actes à des années d’incitation à la haine sous le…"
+        "Selon la police bangladaise, 51 ressortissants russes sont décédés depuis 2017, dont neuf en 2026.",
+        "La Russie privilégie la thèse des « affections cardiovasculaires aiguës » dues aux « spécificités climatiques »."
       ],
-      "publishedAt": "2026-12-18T07:57:49+00:00",
-      "updatedAt": "2026-12-18T07:57:49+00:00",
-      "importance": 73,
+      "publishedAt": "2026-12-18T12:00:08+00:00",
+      "updatedAt": "2026-12-18T12:00:08+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/en-israel-flambee-de-violences-contre-les-citoyens-arabes-depuis-l-arrivee-au-pouvoir-de-gadi-eisenkot_6822785_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/au-bangladesh-de-mysterieuses-morts-en-serie-frappent-des-employes-d-une-centrale-nucleaire-du-geant-russe-rosatom_6822819_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "rss-excerpt",
-      "summaryInput": "f8f8aedc7ac561fa966b866fdec1d5218806e6a85859a3079dd30b31e1167846",
+      "summaryInput": "4a7c1e5b9b01f82acb09ddb189ac5558676a403398b149556a51af8a09980329",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-e14664554effc500a7",
+      "id": "rss-b1e633f05957b73000",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Une frappe ukrainienne a fait trois morts en territoire occupé par la Russie, affirment les autorités prorusses de Lougansk",
+      "title": "Le président algérien Abdelmadjid Tebboune relance la France sur l'indemnisation des victimes des essais nucléaires dans le Sahara",
       "bullets": [
-        "Trois personnes ont été tuées et huit autres ont été blessées, vendredi 18 décembre, dans une frappe ukrainienne dans la région de Lougansk, ont déclaré les autorités prorusses de cette zone contrôlée par la Russie dans l'est de l'Ukraine.",
-        "L'attaque a visé un minibus \"ce matin, aux heures de pointe\", a affirmé le dirigeant Léonid Passetchnik sur Telegram.",
-        "La Russie, qui mène depuis près de cinq ans une offensive à grande échelle contre l'Ukraine, revendique depuis septembre 2022 l'annexion de quatre régions ukrainiennes, dont celle de Lougansk."
+        "Le président algérien Abdelmadjid Tebboune a réaffirmé, mercredi 16 décembre, que la France devait indemniser les victimes des essais nucléaires menés dans son pays.",
+        "Abdelmadjid Tebboune était interrogé sur la décision du gouvernement français de saisir le Conseil constitutionnel après l'adoption définitive, début décembre, d'une loi facilitant l'indemnisation des victimes des essais nucléaires menés par la France en Algérie et en Polynésie française entre 1960 et 1996.",
+        "Des documents déclassifiés en 2013 ont révélé l'ampleur des retombées radioactives, qui avaient atteint l'Afrique de l'Ouest et le sud de l'Europe."
       ],
-      "publishedAt": "2026-12-18T07:54:17+00:00",
-      "updatedAt": "2026-12-18T07:54:17+00:00",
+      "publishedAt": "2026-12-18T10:26:28+00:00",
+      "updatedAt": "2026-12-18T10:26:28+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html",
+          "url": "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-abdelmadjid-tebboune-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires-dans-le-sahara_8334852.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "article-extract",
-      "summaryInput": "391dc5bf1f65a6fb774484f2864e10e4597e0de94e863508a2d82a11689c6b01",
+      "summaryInput": "c44d951e5302c4643520e9b5e0d7367900dc4296393a8e02d5e32f0f2c3b48ec",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
       "context": null
-    },
-    {
-      "id": "rss-4ebd961519a3e6ec12",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Veronika, Igor, Karolina… Ils ont entre 15 et 20 ans dans la Russie en guerre de Vladimir Poutine, Le Figaro est allé à leur rencontre",
-      "bullets": [
-        "EXCLUSIF - Entre loyauté et indifférence envers le seul président qu’ils aient jamais connu, les jeunes Russes se disent « patriotes » même s’ils se détournent de la politique.",
-        "Ils se disent opposés à la guerre par principe, mais sans sympathie pour l’Ukraine, et se cherchent un avenir dans une…"
-      ],
-      "publishedAt": "2026-12-18T06:59:13+00:00",
-      "updatedAt": "2026-12-18T06:59:13+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/veronika-igor-karolina-ils-ont-entre-15-et-20-ans-dans-la-russie-en-guerre-de-vladimir-poutine-le-figaro-est-alle-a-leur-rencontre-20261217",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "95df76ea2e572feab17474d10fe1b9c3db76df40981b47ea1eebe83b788bd3e1",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-42710faa49aa2de957",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce, face aux questions pressantes des sénateurs américains",
-      "bullets": [
-        "Ce proche de Donald Trump est sur la sellette depuis que son administration a tardé à placer Megaspeed sur la liste rouge des entreprises étrangères.",
-        "La société est soupçonnée d’avoir été au cœur d’une vaste contrebande de puces dernier cri vers la Chine, impliquant la maîtresse du PDG de Nvidia."
-      ],
-      "publishedAt": "2026-12-18T05:00:10+00:00",
-      "updatedAt": "2026-12-18T05:00:10+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "6147d568e854734fe8fe19d3edfbe89dbb120f9954dcb4f8a8e33e9cc6d03694",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-6b00c0a81f01628140",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le sénat philippin destitue et rend inéligible la vice-présidente Sara Duterte",
-      "bullets": [
-        "La destitution de l’ex-alliée devenue l’ennemie jurée du président Bongbong Marcos rebat les cartes de la présidentielle de 2028."
-      ],
-      "publishedAt": "2026-12-18T08:48:41+00:00",
-      "updatedAt": "2026-12-18T08:48:41+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "88f44ee1ca6093cbde4336d5784346f805cc87d87f44a85790997cace1800a0b",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ebfe326ee05a45e6a6",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Allemagne, le Bundesrat engage les prémices d’une procédure d’interdiction de l’AfD",
-      "bullets": [
-        "Dix des seize Länder allemands demandent la création d’un groupe de travail avec le gouvernement fédéral afin d’examiner la possibilité d’une interdiction du parti d’extrême droite."
-      ],
-      "publishedAt": "2026-12-18T07:04:31+00:00",
-      "updatedAt": "2026-12-18T07:04:31+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/en-allemagne-le-bundesrat-engage-les-premices-d-une-procedure-d-interdiction-de-l-afd_6822781_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "2cb131d9626cd5507d51f654c2b6a27d6e58f42281c7e61ab8c7531820dd18e5",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-15785b55ea6a76eb6e",
@@ -846,7 +792,7 @@
       ],
       "publishedAt": "2026-12-15T04:00:03+00:00",
       "updatedAt": "2026-12-15T04:00:03+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -884,55 +830,59 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-1f3a25fe8030942cf9",
+      "id": "rss-801896f5c07f1a2a6b",
       "revision": 1,
       "category": "france",
       "topic": "Justice",
-      "title": "Tsiganes internés de 1940 à 1946 : la responsabilité de l’Etat français reconnue par la justice",
+      "title": "La mère de Cyane, tuée dans l'incendie de Crans-Montana, \"n'attend plus rien\" des gérants du Constellation, mais souhaite une \"sanction exemplaire\" de la justice",
       "bullets": [
-        "En octobre 2016, François Hollande avait reconnu la responsabilité de la France dans l’internement de milliers de Tsiganes durant la seconde guerre mondiale."
+        "Le 31 décembre, un hommage sera rendu en Suisse aux victimes.",
+        "\"Elle les a attaqués aux prud’hommes et elle est revenue à chaque fois, comme un aimant\".",
+        "Cette réparation passe par l'opération papillon qui a commencé le 18 avril, date anniversaire de Cyane, qui aurait dû avoir 25 ans."
       ],
-      "publishedAt": "2026-12-17T17:05:52+00:00",
-      "updatedAt": "2026-12-17T17:05:52+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/histoire/article/2026/12/17/tsiganes-internes-de-1940-a-1946-la-responsabilite-de-l-etat-francais-reconnue-par-la-justice_6822598_4655323.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a5b41cb46caf29b0787b17ed26426f747fdf279d9479b4b1eecbd3784d2a2b74",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bc043a067382602bb6",
-      "revision": 1,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "\"Le calendrier judiciaire va heurter de plein fouet le calendrier électoral\" : Marine Le Pen toujours sous pression après le rejet de sa QPC",
-      "bullets": [
-        "Ce n'est absolument pas un coup d'arrêt à la candidature de Mme Le Pen.",
-        "La seule chose qu'on peut regretter, c'est le calendrier judiciaire, qui va heurter de plein fouet le calendrier électoral.",
-        "En cas de rejet, Marine Le Pen sera définitivement condamnée à trois ans de prison, dont un ferme, pour détournement de fonds publics dans l'affaire des eurodéputés."
-      ],
-      "publishedAt": "2026-12-17T14:49:17+00:00",
-      "updatedAt": "2026-12-17T14:49:17+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-18T10:04:18+00:00",
+      "updatedAt": "2026-12-18T10:04:18+00:00",
+      "importance": 75,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html",
+          "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/la-mere-de-cyane-tuee-dans-l-incendie-de-crans-montana-n-attend-plus-rien-des-gerants-du-constellation-mais-souhaite-une-sanction-exemplaire-de-la-justice_8334831.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "article-extract",
-      "summaryInput": "bcd14e36499ae23021bb2954af86d7297be10f4c18cad93717c882ca65caf9dd",
+      "summaryInput": "df2a038f30e0cc452e5382524d445b2c20d42e5282b3f882806dd4abda6712dc",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-fda6f9b81be764b5db",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "Attentat de la basilique de Nice : la perpétuité réelle requise en appel contre Brahim Aouissaoui",
+      "bullets": [
+        "L'interdiction définitive du territoire français a également été requise par l'avocate générale.",
+        "\"Cette peine est justifiée ici, avec les égorgements dans l'église, la volonté jusqu'au-boutiste de mener la tuerie jusqu'à l'intervention des policiers, la gravité des faits (...), la personnalité de Brahim Aouissaoui, sa dangerosité attestée par plusieurs psychiatres et l'exigence de protéger la société française\", a-t-elle déclaré.",
+        "Le 26 février 2025, en première instance, Brahim Aouissaoui avait été condamné à la réclusion criminelle à perpétuité, assortie d'une période de sûreté incompressible, appelée \"perpétuité réelle\"."
+      ],
+      "publishedAt": "2026-12-18T10:54:13+00:00",
+      "updatedAt": "2026-12-18T10:54:13+00:00",
+      "importance": 55,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-a-la-basilique-notre-dame-a-nice/attentat-de-la-basilique-de-nice-la-perpetuite-reelle-requise-en-appel-contre-brahim-aouissaoui_8334891.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "article-extract",
+      "summaryInput": "3b0b0b14f9107e36ca3467d127959d0000a10d04502a471c5e67266d18c3ccae",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
       "context": null
     },
     {
@@ -961,6 +911,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-bf11a82298deccdac2",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
+      "bullets": [
+        "Plusieurs patrons voient dans l’ancien commissaire européen un homme capable de canaliser une présidence de Marine Le Pen.",
+        "Malgré plusieurs rencontres entre Thierry Breton et des cadres du Rassemblement national, toute collaboration semble pour l’heure exclue."
+      ],
+      "publishedAt": "2026-12-18T14:42:49+00:00",
+      "updatedAt": "2026-12-18T14:42:49+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f05079d7cc875ccf528a56e3f317582c2791860a66e2cb0b2a2c576123b434fe",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-0c7637e310e54c4b5c",
       "revision": 1,
       "category": "france",
@@ -983,34 +958,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "bddcd9840464f20824f94450c9c23cc265973cb45274deaeb89633a5f1ec8fdb",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bbb46c2657cada85d6",
-      "revision": 1,
-      "category": "france",
-      "topic": "Santé",
-      "title": "Le gouvernement veut renforcer la lutte contre l'usage détourné du protoxyde d'azote et en faire une \"grande cause nationale en 2027\"",
-      "bullets": [
-        "Le gouvernement veut mener \"une action 360\" et souhaite faire de la lutte contre l'usage détourné du protoxyde d'azote une \"grande cause nationale en 2027\", affirme sur ICI jeudi 17 décembre Marie-Pierre Vedrenne, ministre déléguée chargée de la Citoyenneté, et de l'action gouvernementale de lutte contre l'insécurité routière.",
-        "Une étude de la société Vinci Autoroutes publiée mercredi souligne l'ampleur du phénomène : 2,5 tonnes de bonbonnes et de capsules ont été ramassées sur son réseau en 2026.",
-        "Selon elle, \"il est essentiel d'amplifier la mobilisation, parce qu'on le voit, les chiffres continuent d'augmenter."
-      ],
-      "publishedAt": "2026-12-17T14:25:14+00:00",
-      "updatedAt": "2026-12-17T14:25:14+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/drogue-addictions/le-gouvernement-veut-renforcer-la-lutte-contre-l-usage-detourne-du-protoxyde-d-azote-et-en-faire-une-grande-cause-nationale-en-2027_8333691.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "2d919db43904bf0e2662df24ff59bc6545f2ec6b47856a971eba959bd9664459",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
-      "context": null
     },
     {
       "id": "rss-cff95ad56d44a8136a",
@@ -1038,128 +985,79 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-cd5b56c495bc593c92",
+      "id": "rss-bbb46c2657cada85d6",
       "revision": 1,
       "category": "france",
-      "topic": "France",
-      "title": "Manifestations du 17 octobre : les directeurs de la police et de la gendarmerie défendent leurs institutions face à des violences «totalement inédites»",
+      "topic": "Santé",
+      "title": "Le gouvernement veut renforcer la lutte contre l'usage détourné du protoxyde d'azote et en faire une \"grande cause nationale en 2027\"",
       "bullets": [
-        "Auditionnés mardi 15 décembre par la commission d’enquête de l’Assemblée nationale, Louis Laugier, DGPN, et le Général d’armée Hubert Bonneau, DGGN, ont contesté l’idée d’une défaillance générale, soulignant le caractère exceptionnel du chaos de cet automne."
+        "Le gouvernement veut mener \"une action 360\" et souhaite faire de la lutte contre l'usage détourné du protoxyde d'azote une \"grande cause nationale en 2027\", affirme sur ICI jeudi 17 décembre Marie-Pierre Vedrenne, ministre déléguée chargée de la Citoyenneté, et de l'action gouvernementale de lutte contre l'insécurité routière.",
+        "Une étude de la société Vinci Autoroutes publiée mercredi souligne l'ampleur du phénomène : 2,5 tonnes de bonbonnes et de capsules ont été ramassées sur son réseau en 2026.",
+        "Selon elle, \"il est essentiel d'amplifier la mobilisation, parce qu'on le voit, les chiffres continuent d'augmenter."
       ],
-      "publishedAt": "2026-12-17T08:45:08+00:00",
-      "updatedAt": "2026-12-17T08:45:08+00:00",
+      "publishedAt": "2026-12-17T14:25:14+00:00",
+      "updatedAt": "2026-12-17T14:25:14+00:00",
       "importance": 75,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-17-octobre-les-directeurs-de-la-police-et-de-la-gendarmerie-defendent-leurs-institutions-face-a-des-violences-totalement-inedites-20261216",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d99649ce62851bd86ed9d33fc15c398f2e02ecd4e2773ce3feade1c492b3c326",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-9e44fda04d4a04505a",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Magasins pillés le 17 octobre : « Nous allons attaquer l’État devant la justice »",
-      "bullets": [
-        "ENTRETIEN - Pour Me Séverine Manna, qui défend plusieurs commerçants dévalisés pendant cette journée d’émeutes, ce recours permettra à ces chefs d’entreprise d’être indemnisés, qu’ils soient assurés ou non."
-      ],
-      "publishedAt": "2026-12-16T15:15:00+00:00",
-      "updatedAt": "2026-12-16T15:15:00+00:00",
-      "importance": 72,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/magasins-pilles-le-17-octobre-nous-allons-attaquer-l-etat-devant-la-justice-20261216",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4c66326408599b2ad46bdc6e685eee4815947e9559a3bf33ac7ca475e5f6a60d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-368b9e6cc8a18cb0a0",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable",
-      "bullets": [
-        "La France a \"manqué à ses obligations\", et elle a été condamnée par la Cour de justice de l'Union européenne (CJUE), en raison de concentrations trop élevées de nitrates dans l'eau potable, a fait savoir l'institution, jeudi 17 décembre.",
-        "Or, l'institution estime que la France n'a pas assuré la conformité des eaux destinées à la consommation humaine dans 102 unités de distribution d'eau potable (UDI) sur les 107 concernées par les poursuites engagées par Bruxelles en 2024.",
-        "Outre ses propres frais judiciaires, la France devra payer deux tiers de ceux de la Commission européenne."
-      ],
-      "publishedAt": "2026-12-17T16:13:35+00:00",
-      "updatedAt": "2026-12-17T16:13:35+00:00",
-      "importance": 66,
-      "sources": [
-        {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html",
+          "url": "https://www.franceinfo.fr/sante/drogue-addictions/le-gouvernement-veut-renforcer-la-lutte-contre-l-usage-detourne-du-protoxyde-d-azote-et-en-faire-une-grande-cause-nationale-en-2027_8333691.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "article-extract",
-      "summaryInput": "de305e676fe5a5ebfd76a2d6abbec6393e4f114e8653b843cbfdb56989f04d08",
+      "summaryInput": "2d919db43904bf0e2662df24ff59bc6545f2ec6b47856a971eba959bd9664459",
       "detailLevel": "article",
       "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
       "context": null
     },
     {
-      "id": "rss-b1c8f40558660efba6",
+      "id": "rss-1f3a25fe8030942cf9",
       "revision": 1,
       "category": "france",
-      "topic": "Éducation",
-      "title": "Gérald Darmanin veut modifier les textes de l’Ecole nationale de la magistrature pour y installer son directeur de cabinet adjoint",
+      "topic": "Justice",
+      "title": "Tsiganes internés de 1940 à 1946 : la responsabilité de l’Etat français reconnue par la justice",
       "bullets": [
-        "Le ministre de la justice cherche à faire nommer Clément Bergère au poste de directeur adjoint du prestigieux établissement.",
-        "Pour y parvenir, il doit changer les textes, ce qui fait grincer des dents parmi les magistrats."
+        "En octobre 2016, François Hollande avait reconnu la responsabilité de la France dans l’internement de milliers de Tsiganes durant la seconde guerre mondiale."
       ],
-      "publishedAt": "2026-12-17T14:36:03+00:00",
-      "updatedAt": "2026-12-17T14:36:03+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-17T17:05:52+00:00",
+      "updatedAt": "2026-12-17T17:05:52+00:00",
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/17/gerald-darmanin-veut-modifier-les-textes-de-l-ecole-nationale-de-la-magistrature-pour-y-installer-son-directeur-de-cabinet-adjoint_6822555_3224.html",
+          "url": "https://www.lemonde.fr/histoire/article/2026/12/17/tsiganes-internes-de-1940-a-1946-la-responsabilite-de-l-etat-francais-reconnue-par-la-justice_6822598_4655323.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "rss-excerpt",
-      "summaryInput": "18ac246e20f8cb0f025fd32762bb7cf4280927bf1ed9c431b332ee7eecdf18d2",
+      "summaryInput": "a5b41cb46caf29b0787b17ed26426f747fdf279d9479b4b1eecbd3784d2a2b74",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-43a1946be27a246497",
+      "id": "rss-44505f033645aeb500",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "Budget 2027 : l’avis en demi-teinte du Haut Conseil des finances publiques sur la crédibilité de la copie du gouvernement",
+      "topic": "Éducation",
+      "title": "Parcoursup : « En France, les représentations collectives de ce qu’est une orientation réussie restent largement genrées »",
       "bullets": [
-        "L’instance rattachée à la Cour des comptes a publié, vendredi 18 décembre, son avis : la cible de 5 % de déficit en 2027 « pourrait être atteinte mais est affectée de risques qui sont surtout défavorables », écrivent ses experts."
+        "Le professeur de mathématiques et d’économie Elyès Jouini estime, dans une tribune au « Monde », qu’il ne suffira pas d’afficher les critères de sélection et leur pondération dans Parcoursup pour que les filles se tournent davantage vers les formations scientifiques."
       ],
-      "publishedAt": "2026-12-18T09:00:07+00:00",
-      "updatedAt": "2026-12-18T09:00:07+00:00",
+      "publishedAt": "2026-12-18T15:00:11+00:00",
+      "updatedAt": "2026-12-18T15:00:11+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/18/budget-2027-l-avis-en-demi-teinte-du-haut-conseil-des-finances-publiques-sur-la-credibilite-de-la-copie-du-gouvernement_6822790_823448.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/18/parcoursup-en-france-les-representations-collectives-de-ce-qu-est-une-orientation-reussie-restent-largement-genrees_6822844_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-18",
       "provenance": "rss-excerpt",
-      "summaryInput": "36594decdd0c0679058ec0823ada81c97753b1249362586024266b52ab238230",
+      "summaryInput": "f62a37a65528d243d267d0e127b2d85b2e00372489cb3d6b0dab7f72fdaad9b3",
       "detailLevel": "preview"
     },
     {
@@ -1185,6 +1083,61 @@
       "provenance": "rss-excerpt",
       "summaryInput": "fa18db75472bb18572923e9f36854eb1f5dd1c7eed42412d7e08b52bd184936f",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-368b9e6cc8a18cb0a0",
+      "revision": 1,
+      "category": "france",
+      "topic": "Justice",
+      "title": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable",
+      "bullets": [
+        "La France a \"manqué à ses obligations\", et elle a été condamnée par la Cour de justice de l'Union européenne (CJUE), en raison de concentrations trop élevées de nitrates dans l'eau potable, a fait savoir l'institution, jeudi 17 décembre.",
+        "Or, l'institution estime que la France n'a pas assuré la conformité des eaux destinées à la consommation humaine dans 102 unités de distribution d'eau potable (UDI) sur les 107 concernées par les poursuites engagées par Bruxelles en 2024.",
+        "Outre ses propres frais judiciaires, la France devra payer deux tiers de ceux de la Commission européenne."
+      ],
+      "publishedAt": "2026-12-17T16:13:35+00:00",
+      "updatedAt": "2026-12-17T16:13:35+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "article-extract",
+      "summaryInput": "de305e676fe5a5ebfd76a2d6abbec6393e4f114e8653b843cbfdb56989f04d08",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-bd300ffce4e9949eaf",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "Les hôpitaux français se préparent à l'arrivée de patients en cas de conflit à l'Est de l'Europe",
+      "bullets": [
+        "Une simulation de l'arrivée de patients sur le territoire français en cas de conflit à l'Est de l'Europe s'est tenue début décembre dernier dans la plus grande discrétion à côté de Paris, indiquent des documents révélés par France Inter jeudi 17 décembre.",
+        "L'exercice prévoyait une moyenne de 100 patients, des soldats et des civils, à accueillir par jour sur le territoire national en cas de conflit avec des pics pouvant monter jusqu’à 250 patients toutes les 24h pendant 3 jours consécutifs."
+      ],
+      "publishedAt": "2026-12-17T07:23:51+00:00",
+      "updatedAt": "2026-12-17T07:23:51+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/hopital/les-hopitaux-francais-se-preparent-a-l-arrivee-de-patients-en-cas-de-conflit-a-l-est-de-l-europe_8333085.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "provenance": "article-extract",
+      "summaryInput": "d5e47a7be1a03fc98cbd1e00b44d9355e6dace1b6f55c0ccb87cc6f127ebeac3",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1198,7 +1151,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "publisher": "Franceinfo",
@@ -1222,19 +1175,19 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 16
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 16
     },
     {
       "publisher": "Le Figaro",
@@ -1246,7 +1199,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Le Figaro",
@@ -1264,13 +1217,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 13
     },
     {
       "publisher": "Le Monde",
@@ -1288,7 +1241,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
