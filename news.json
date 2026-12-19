@@ -1,34 +1,38 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-18",
-  "preparedAt": "2026-12-18T20:36:50.887373+00:00",
+  "edition": "2026-12-19",
+  "preparedAt": "2026-12-19T00:31:03.179062+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
     {
-      "id": "rss-8901d595eb7472b7a4",
-      "revision": 1,
+      "id": "rss-ed80376f3d1643312e",
+      "revision": 2,
       "category": "eco",
       "topic": "Économie",
-      "title": "À 3631 milliards d’euros, la dette française continue d'exploser tandis que le gouvernement peine à réduire le déficit",
+      "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
       "bullets": [
-        "La dette publique, à la fin du troisième trimestre, représente désormais 119,6% du PIB. Un record. La France doit de toute urgence reprendre en main ses finances."
+        "Le budget comporte aussi plusieurs mesures annoncées par le gouvernement pour répondre au mouvement des lycéens et des étudiants, comme le recrutement de près de 1 000 professeurs et la création de 30 000 places supplémentaires dans l'enseignement supérieur.",
+        "L'abattement fiscal de 10% dont disposent les retraités sur leurs pensions a été réduit de 4 439 euros à 1 000 euros maximum par foyer, alors que le gouvernement avait proposé de l'abaisser à 3 000 euros dans sa copie initiale.",
+        "L'exécutif financera aussi 400 000 heures supplémentaires pour rattraper les heures perdues lors des blocages."
       ],
-      "publishedAt": "2026-12-18T16:31:07+00:00",
-      "updatedAt": "2026-12-18T16:31:07+00:00",
-      "importance": 99,
+      "publishedAt": "2026-12-18T23:04:54+00:00",
+      "updatedAt": "2026-12-18T23:04:54+00:00",
+      "importance": 85,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/a-3631-milliards-d-euros-la-dette-francaise-continue-d-exploser-tandis-que-le-gouvernement-peine-a-reduire-le-deficit-20261218",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
+          "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "75f1c6ac306ebf9cd328f4cbfc8b63c4a6510cb053f3b4537b83e034fc254295",
-      "detailLevel": "preview"
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "23e8b1862f1464561951f1895b2dc381794990abad4d6c6fdad2a22bb51d76a0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "context": null
     },
     {
       "id": "rss-b985aebb7beae24b8b",
@@ -51,64 +55,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "cae621fdb7ed225719f2f48b3b5af6dc8d42905d6a6eab79fd4978c4ec0bd93c",
       "detailLevel": "article",
       "enrichedAt": "2026-12-18T20:36:50.887373+00:00",
       "context": null
-    },
-    {
-      "id": "rss-ed80376f3d1643312e",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027",
-      "bullets": [
-        "Le budget comporte aussi plusieurs mesures annoncées par le gouvernement pour répondre au mouvement des lycéens et des étudiants, comme le recrutement de près de 1 000 professeurs et la création de 30 000 places supplémentaires dans l'enseignement supérieur.",
-        "L'abattement fiscal de 10% dont disposent les retraités sur leurs pensions a été réduit de 4 439 euros à 1 000 euros maximum par foyer, alors que le gouvernement avait proposé de l'abaisser à 3 000 euros dans sa copie initiale.",
-        "L'exécutif financera aussi 400 000 heures supplémentaires pour rattraper les heures perdues lors des blocages."
-      ],
-      "publishedAt": "2026-12-18T16:03:06+00:00",
-      "updatedAt": "2026-12-18T16:03:06+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "b6af67004ca758063455f0dcdd284bcfa449a052850ee23a644dd848d288e5b2",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1e884c6ae1fee4cf82",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "À Cadarache, le réacteur Jules-Horowitz, le chantier oublié du nucléaire français, reprend vie",
-      "bullets": [
-        "REPORTAGE - En construction depuis 2007, ce réacteur de recherche a accumulé les retards, les délais et les dépassements de budgets… jusqu’à ce que la relance du nucléaire lui donne une nouvelle impulsion."
-      ],
-      "publishedAt": "2026-12-17T19:15:00+00:00",
-      "updatedAt": "2026-12-17T19:15:00+00:00",
-      "importance": 83,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/a-cadarache-le-reacteur-jules-horowitz-le-chantier-oublie-du-nucleaire-francais-reprend-vie-20261217",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "70ca3765b27807d47983782ed3bb773a48a92adc6024cdb188c51175162fd4f9",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-e9464c2f0dbd0d3b83",
@@ -121,7 +73,7 @@
       ],
       "publishedAt": "2026-12-17T22:50:13+00:00",
       "updatedAt": "2026-12-17T22:50:13+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -129,7 +81,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "7949cecc669a1032b84cae56c75b1cec618e9740d956cbaaa4cb6a687f537962",
       "detailLevel": "preview"
@@ -145,7 +97,7 @@
       ],
       "publishedAt": "2026-12-18T09:30:09+00:00",
       "updatedAt": "2026-12-18T09:30:09+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -153,33 +105,58 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "3f6ecb36955212f70468adddfc74759346f7fae4beeff7e4aae4b1b2a89a6ad6",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-be43209b0a5dd90833",
+      "id": "rss-6289093510ddd5a5e6",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le régime des intermittents du spectacle coûte de plus en plus cher, alerte la Cour des comptes",
+      "title": "« Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027",
       "bullets": [
-        "DÉCRYPTAGE - La juridiction, vigie des finances publiques, pointe dans un rapport les fragilités de l’assurance-chômage des intermittents du spectacle."
+        "DÉCRYPTAGE - La loi de finances de l’État et celle de la Sécurité sociale se traduiront par des prélèvements obligatoires en progression dès le 1er janvier."
       ],
-      "publishedAt": "2026-12-17T19:00:00+00:00",
-      "updatedAt": "2026-12-17T19:00:00+00:00",
-      "importance": 69,
+      "publishedAt": "2026-12-18T19:19:29+00:00",
+      "updatedAt": "2026-12-18T19:19:29+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/social/le-regime-des-intermittents-du-spectacle-coute-de-plus-en-plus-cher-alerte-la-cour-des-comptes-20261217",
+          "url": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "2d7aff14173d3cd7877391e5912398363583b195bbb36b2268e059022e6ceeb5",
+      "summaryInput": "2cd51c6ff71385e2ec76c5c2bcc98f1d822cdcf4611bb4f2ea78c9ad2ae1ff12",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4c771a35436ad907f4",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Présidentielle 2027 : jusqu’où les candidats peuvent-ils dompter leur visibilité sur les réseaux sociaux ?",
+      "bullets": [
+        "DÉCRYPTAGE - Les équipes des candidats redoublent d’ingéniosité pour exister sur les réseaux sociaux.",
+        "Si la stratégie du clivage continue de payer, elle s’accompagne désormais de la production en pagaille de contenus générés par IA, souvent viraux."
+      ],
+      "publishedAt": "2026-12-18T19:15:00+00:00",
+      "updatedAt": "2026-12-18T19:15:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jusqu-ou-les-candidats-peuvent-ils-dompter-leur-visibilite-sur-les-reseaux-sociaux-20261218",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d04edefc605637991f1197f8b5bf9913c626b3d4290a97b134a4b13eacc722a8",
       "detailLevel": "preview"
     },
     {
@@ -203,7 +180,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "eaf5b58c39bbdb57f862dd15970caf7aebe589d6269eb4c787e77575e95d414a",
       "detailLevel": "article",
@@ -211,109 +188,136 @@
       "context": null
     },
     {
-      "id": "rss-4182c5b11d137e2b68",
+      "id": "rss-43a1bf4759feabc7dc",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, une association interpelle le Premier ministre dans un courrier \"pour l'instant sans réponse\"",
+      "title": "Au cœur du scandale Nvidia, Megaspeed Indonésie placée sur liste noire par les États-Unis",
       "bullets": [
-        "L'association \"Urgence Ligne POLT\", qui défend les usagers de la ligne Intercités Paris-Orléans-Limoges-Toulouse, a interpellé dans un courrier le Premier ministre sur la \"situation plus que préoccupante\" de cet axe, après le déraillement d'une rame d'essai Oxygène qui a provoqué des dégâts importants sur 200 km de voies le 10 décembre.",
-        "La lettre envoyée à Sébastien Lecornu le 11 décembre est \"pour l'instant sans réponse\", explique vendredi 18 décembre sur franceinfo, Jean-Marc Vayssouze-Faure, président de l'association.",
-        "\"Les rames d'aujourd'hui sont hors d'âge et cela nous inquiète\", ajoute-t-il."
+        "Le gouvernement américain a placé sur liste noire vendredi une série de nouvelles entreprises, dont la filiale indonésienne de Megaspeed International, la société singapourienne accusée d’avoir détourné des puces Nvidia vers la Chine, malgré un embargo.",
+        "Alice Huang «bientôt» inculpée Les États-Unis restreignent les exportations de puces haut de gamme vers la Chine, invoquant des raisons de sécurité nationale pour justifier cette mesure, qui permet également aux entreprises américaines spécialisées dans l’IA de conserver leur avance mondiale.",
+        "Howard Lutnick a dit anticiper que la femme d’affaires serait «très très bientôt» inculpée par les autorités américaines."
       ],
-      "publishedAt": "2026-12-18T10:24:52+00:00",
-      "updatedAt": "2026-12-18T10:24:52+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-une-association-interpelle-le-premier-ministre-dans-un-courrier-pour-l-instant-sans-reponse_8334858.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "2ea0144a01e0abeffa5fc2405da39b6c1966bff68450c6dbb14de0b281881fa9",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-4c3396f51cc19a2e8a",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Emmanuel Moulin au Figaro : « L’ajustement budgétaire passe très largement par des hausses d’impôts, il faut rééquilibrer »",
-      "bullets": [
-        "ENTRETIEN EXCLUSIF - Le gouverneur de la Banque de France dévoile ses dernières prévisions économiques, en baisse."
-      ],
-      "publishedAt": "2026-12-18T07:29:36+00:00",
-      "updatedAt": "2026-12-18T07:29:36+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/emmanuel-moulin-au-figaro-l-ajustement-budgetaire-passe-tres-largement-par-des-hausses-d-impots-il-faut-reequilibrer-20261218",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e0cbd718cbf560d6973155b30eb32695e14f3c39e3ac5a0ced81c12bae9c7f0c",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-3efb5f3ab961dd8ad5",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "«L’étau se resserre autour des plateformes» : la course contre la montre du gouvernement pour interdire les réseaux sociaux aux moins de 15 ans",
-      "bullets": [
-        "DÉCRYPTAGE - Après avoir été censuré fin août par le Conseil Constitutionnel, un texte révisé a été présenté ce jeudi en Conseil des ministres.",
-        "L’exécutif souhaite une entrée en vigueur au 1er avril."
-      ],
-      "publishedAt": "2026-12-17T18:00:00+00:00",
-      "updatedAt": "2026-12-17T18:00:00+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/l-etau-se-resserre-autour-des-plateformes-la-course-contre-la-montre-du-gouvernement-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261217",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3cf6570acb0079d0a303a3b42c333d26b2c68eb54ed425d5987a93b478757cc3",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-95a837574dcca2fcfb",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "De 7,80 à 7500 euros : quels sont les calendriers de l’Avent les plus vendus cette année ?",
-      "bullets": [
-        "Après une année 2025 encore en hausse, les calendriers en chocolat reculent en 2026 de 3,5% en volume et de 2,7% en valeur.",
-        "Le chocolat reste le grand favori, avec plus de 10 millions de boîtes encore écoulées en grandes surfaces et 12% des foyers qui en ont acheté, contre seulement 3% des foyers qui en ont acheté un en ligne.",
-        "Sur les 845 calendriers référencés cette année par le site calendrierdelavent.com, le prix médian atteint 49,90 euros, contre 34,66 euros en 2018."
-      ],
-      "publishedAt": "2026-12-18T15:55:19+00:00",
-      "updatedAt": "2026-12-18T15:55:19+00:00",
+      "publishedAt": "2026-12-18T21:05:28+00:00",
+      "updatedAt": "2026-12-18T21:05:28+00:00",
       "importance": 59,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conso/de-7-80-a-7500-euros-quels-sont-les-calendriers-de-l-avent-les-plus-vendus-cette-annee-20261218",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/au-coeur-du-scandale-nvidia-megaspeed-indonesie-placee-sur-liste-noire-par-les-etats-unis-20261218",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
-      "summaryInput": "a4de1dbe3d33b5b67960b20e01e5f542b756fa976fbee2ad8c5d1b1283498208",
+      "summaryInput": "e82ce1955247c44241dba2b094f97bb38cc1f9bc3c33807c8f81c137d9b1019b",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T20:36:50.887373+00:00",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
       "context": null
+    },
+    {
+      "id": "rss-c3331a29f27690ec94",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le chantier à plusieurs milliards d’euros de la RATP pour améliorer la ponctualité des métros",
+      "bullets": [
+        "DÉCRYPTAGE - Île-de-France Mobilités consacre trois milliards à l’achat de 350 à 410 rames de nouvelle génération, et quatre milliards pour adapter les stations, l’infrastructure ferroviaire et les ateliers de maintenance à ce matériel roulant neuf."
+      ],
+      "publishedAt": "2026-12-18T20:08:31+00:00",
+      "updatedAt": "2026-12-18T20:08:31+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/le-chantier-a-plusieurs-milliards-d-euros-de-la-ratp-pour-ameliorer-la-ponctualite-des-metros-20261218",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "b7cda09cb58499859fabdd298290096c5472feaf83ddca2f593fafcf445a514a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-4c8956ed2d7dfacbaf",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les colis de Noël seront-ils livrés à temps ?",
+      "bullets": [
+        "60 000 colis sont livrés chaque jour, soit deux fois plus que d’habitude.",
+        "Pour honorer les délais, 25 personnes supplémentaires ont été embauchées, parmi elles, Gabriel Rousseau.",
+        "Vous disposez également de 14 jours après la réception pour retourner vos commandes."
+      ],
+      "publishedAt": "2026-12-18T15:34:18+00:00",
+      "updatedAt": "2026-12-18T15:34:18+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-colis-de-noel-seront-ils-livres-a-temps_8335308.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "2054002acd02dde216c216f3c06347a551a7a99f60fc31a6e5e840f732fd06e5",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-642d2add1940894647",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Voiture, réparation à domicile… Les fraudes à la consommation ont coûté 12 milliards d'euros aux Français en un an",
+      "bullets": [
+        "Les préjudices liés à la consommation, qui ont touché 35 % des Français sur les 12 derniers mois, leur ont fait perdre 12 milliards d'euros, selon la Répression des Fraudes (DGCCRF) qui s'appuie sur une étude publiée ce vendredi 18 décembre.",
+        "Selon ce rapport, il s'agit de 11 milliards d'euros de pertes financières et d'1 milliard d'euros pour le temps perdu (calculé à partir du montant du Smic).",
+        "En 2023, il s'élevait à environ 40 millions d'euros, contre 140 millions d'euros en 2025."
+      ],
+      "publishedAt": "2026-12-18T11:22:01+00:00",
+      "updatedAt": "2026-12-18T11:22:01+00:00",
+      "importance": 58,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conso/voiture-reparation-a-domicile-les-fraudes-a-la-consommation-ont-coute-12-milliards-d-euros-aux-francais-en-un-an-20261218",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "c7698cf0fd14bc26e0f06955a5936f987506ae41c7468d1a8ab61aaf0e29e914",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-a9aed7a32b3d938cd3",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le grossiste Metro, témoin des turbulences dans la restauration depuis le 17 octobre",
+      "bullets": [
+        "Poste d’observation du secteur de la restauration, le grossiste Metro, qui a réalisé un chiffre d’affaires annuel de 5,328 milliards d’euros en France, a constaté un « à-coup sur les ventes » depuis cet automne."
+      ],
+      "publishedAt": "2026-12-18T10:28:07+00:00",
+      "updatedAt": "2026-12-18T10:28:07+00:00",
+      "importance": 58,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0ae78376c85e86b22dfb025600b0bf0214ef0496ed6e1a538c9b8e19234d2227",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-68f7da7e29d67f76e2",
@@ -336,11 +340,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "48424ee9b77ffca7811b7b9525eed0732b9325ac5d4ef29eeb89dcd45bc8389f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
       "context": null
     },
     {
@@ -364,7 +368,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "aea25b90a1fddc2ae59edd6923efe83ac99a8851161ee6639e3af6492792424a",
       "detailLevel": "article",
@@ -392,11 +396,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "7a1526b2ef36f2027e07b058afca6f70b44f07ffc0a8628668fe44747881763c",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
       "context": null
     },
     {
@@ -420,7 +424,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "013a296517f49941738b175785692ba34c2093c06d4cd492bc8f0193dd8d05a9",
       "detailLevel": "article",
@@ -446,7 +450,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "2b1a23b43b7e69172bafb5a48dd820ed62eaf3b76566b4bcd442b71c98da088a",
       "detailLevel": "preview"
@@ -472,65 +476,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "27fcc29bbfd732e510c8a2cbd36e585bdcab91dab3858d153b965d6714989a1e",
       "detailLevel": "article",
       "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
       "context": null
-    },
-    {
-      "id": "rss-15e00deccd9e1db918",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "VIDEO. Le ministre Edouard Geffray ouvre une enquête après des révélations sur la participation de lycéens français à des activités de l'armée israélienne",
-      "bullets": [
-        "Je l'ai découvert à l'occasion de cette enquête journalistique, a admis le ministre.",
-        "Edouard Geffray compte désormais sur ses inspecteurs généraux pour faire la lumière sur les faits : \"Est-ce qu'il y a eu quelque chose de ponctuel ou de durable ?",
-        "\"Je ne vois pas quel programme d'enseignement peut se rattacher à une journée de soutien logistique à une armée étrangère, qui plus est lorsqu'elle est engagée dans une série de crimes de guerre et un génocide\", s'indigne l'élu dans sa lettre."
-      ],
-      "publishedAt": "2026-12-18T08:19:05+00:00",
-      "updatedAt": "2026-12-18T08:19:05+00:00",
-      "importance": 86,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/video-edouard-geffray-annonce-l-ouverture-d-une-enquete-apres-des-revelations-sur-la-participation-de-lyceens-francais-a-des-activites-de-l-armee-israelienne_8334639.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "2268d8ee4fdcca06a2623ad2dd359eff3241f65e6dd9ab9b152175191b0c04fb",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-cf36ec152d4354a63c",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Au Venezuela, la drôle de campagne de l’opposante rentrée d’exil, Maria Corina Machado",
-      "bullets": [
-        "La principale figure de l’opposition vénézuélienne, incarnation d’une droite radicale, bénéficie d’un large soutien populaire.",
-        "Alors qu’elle réclame la tenue d’une élection présidentielle en 2027, sa posture irrite les Etats-Unis et une partie de l’opposition."
-      ],
-      "publishedAt": "2026-12-18T14:00:09+00:00",
-      "updatedAt": "2026-12-18T14:00:09+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/au-venezuela-la-drole-de-campagne-de-l-opposante-rentree-d-exil-maria-corina-machado_6822835_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a0ef191d3df94461d824854e5a47da70468d710ff865d6617c55bafcf6bf599d",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-f4680baaf105240074",
@@ -543,8 +494,8 @@
         "Les liens de Gerhard Schröder, chancelier allemand de 1998 à 2005, avec Vladimir Poutine suscitent le malaise dans son pays, qui est l’un des principaux soutiens de l’Ukraine.",
         "Les relations entre la Russie et les pays de l’Union européenne sont au plus bas en raison de l’offensive à grande échelle lancée par Moscou en Ukraine en 2022."
       ],
-      "publishedAt": "2026-12-18T18:26:25+00:00",
-      "updatedAt": "2026-12-18T18:26:25+00:00",
+      "publishedAt": "2026-12-18T21:01:56+00:00",
+      "updatedAt": "2026-12-18T21:01:56+00:00",
       "importance": 79,
       "sources": [
         {
@@ -553,7 +504,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "ac1fadbde4934118766f00ce03aea2ddd9669a0cd9e29c624d49d1d50cff54d5",
       "detailLevel": "article",
@@ -580,33 +531,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "039b6d2edb6f846c9259980175e85f5a0410df329b2166637fa3166f232e3b60",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ac0cb3576f0b053c02",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive »",
-      "bullets": [
-        "Dans un contexte géopolitique troublé par la guerre en Ukraine et par la coopération renforcée entre la Chine, la Russie et la Corée du Nord, le Japon va investir massivement dans ses forces armées et dans l’adaptation aux nouvelles formes de conflit."
-      ],
-      "publishedAt": "2026-12-18T14:30:01+00:00",
-      "updatedAt": "2026-12-18T14:30:01+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-japon-devoile-une-refonte-de-sa-politique-securitaire-qu-il-presente-comme-defensive_6822838_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ee39d119e347b61eb4ed4ba849e2cd45a0c81b268c3f194d4e1ac8d23b7356b1",
       "detailLevel": "preview"
     },
     {
@@ -630,7 +557,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "29a47e3d50d338d4ae47ef9c8a92cb58960ae538bc22d38ffeb3bd10278de87c",
       "detailLevel": "article",
@@ -657,7 +584,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "3cfd6fac6862209d2250bc130c509c4ece8f5e1406b2a47e3df174427a4a972e",
       "detailLevel": "preview"
@@ -682,7 +609,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "86b0c8536e3f155fdb3d783a257f40fb459542328950950563001e26a942eff6",
       "detailLevel": "preview"
@@ -706,58 +633,142 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "67d68ec46ffa2021e8ee89b8085aad53d1e92d66a3d2cca05c006fd9836a8595",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-dcfce0976bb86af307",
+      "id": "rss-ad10f2f36aeb4281df",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
+      "title": "Les États-Unis pourraient renforcer leur présence au Groenland «même sous une nouvelle administration», alerte le renseignement danois",
       "bullets": [
-        "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février."
+        "Donald Trump a d’ailleurs déclaré mardi 15 décembre en clôture du G20 à Miami que le Groenland appartenait aux États-Unis «pour toujours».",
+        "Selon une étude publiée en 2024 par le Service géologique du Danemark et du Groenland (GEUS), le sous-sol de l’île abrite sept gisements majeurs de terres rares, pour un total estimé à plus de 36 millions de tonnes.",
+        "À l’horizon 2035-2050, selon les projections climatiques, la période navigable sans glace devrait s’allonger pour atteindre 4 à 6 mois par an (de juin à novembre)."
       ],
-      "publishedAt": "2026-12-18T19:25:58+00:00",
-      "updatedAt": "2026-12-18T19:25:58+00:00",
+      "publishedAt": "2026-12-18T22:58:24+00:00",
+      "updatedAt": "2026-12-18T22:58:24+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/les-etats-unis-pourraient-renforcer-leur-presence-au-groenland-meme-sous-une-nouvelle-administration-alerte-le-renseignement-danois-20261218",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "279b7105c95918c6349e7fe406510a46ec061db477d72ffefca48c1653cbad54",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-e765b83237255eb8a4",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
+      "bullets": [
+        "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan pour la traque criminelle qui l’a conduit à assassiner, en pleine rue, le dirigeant d’une entreprise d’assurance santé américaine, Brian Thompson."
+      ],
+      "publishedAt": "2026-12-18T21:55:26+00:00",
+      "updatedAt": "2026-12-18T21:55:26+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "f2956bcb5c14ef0724089ad933153deb8996522f6636f9c72c82f314890f2189",
+      "summaryInput": "7fe525ed5fa11e6dbc1b4146ab6dd1dbfe0064dda3fb44bba2f132b181eb555f",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-15785b55ea6a76eb6e",
+      "id": "rss-6118f8d1fef5e0db2e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Accusé du meurtre d’un patron d’assurance santé, Luigi Mangione divise l’Amérique",
+      "bullets": [
+        "Des camions publicitaires ont défilé pour dénoncer les dysfonctionnements du système de santé américain.",
+        "\"Un handicap mal pris en compte ou le refus de soins peut conduire à être très en colère vis-à-vis des assurances santé alors qu'on paye pour ça\", partage une femme.",
+        "Durant son procès, Luigi Mangione plaide finalement coupable et présente ses excuses à la famille de la victime : \"Je ne suis certainement pas un héros et l'admiration dont les gens ont fait preuve vis-à-vis de moi est injustifiée et déplacée.\" Prise de conscience sincère ou simple stratégie de défense ?"
+      ],
+      "publishedAt": "2026-12-18T21:19:25+00:00",
+      "updatedAt": "2026-12-18T21:19:25+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "9ba6c7c5af15c70f47dd117c6a04e094e112b20c523d7cebd08d19a163fcefaf",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-15bd75d72e83164380",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le président algérien relance la France sur l'indemnisation des victimes des essais nucléaires",
+      "bullets": [
+        "La France “doit payer [des indemnisations] qu’elle le veuille ou non”, a estimé le président algérien Abdelmadjid Tebboune, le 16 décembre, au sujet des 17 essais nucléaires français menés dans les années 1960 dans le Sahara algérien.",
+        "Le président algérien Abdelmadjid Tebboune relance la France sur l'indemnisation des victimes des essais nucléaires dans le Sahara",
+        "L'UE inflige une amende de près de 2 milliards d'euros à TikTok"
+      ],
+      "publishedAt": "2026-12-18T21:00:02+00:00",
+      "updatedAt": "2026-12-18T21:00:02+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_8335791.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "7b9af2c32c512c437bc651de8d59bd79234e139b82522ba67e40ff6ab6027101",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-bf11a82298deccdac2",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "La dette française frôle 120 % du PIB, un nouveau record historique",
+      "title": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
       "bullets": [
-        "La dette publique est montée à 3 631 milliards d’euros fin septembre, soit 119,6 % du produit intérieur brut, du jamais-vu depuis 1946.",
-        "Avec la baisse des taux auxquels l’Etat emprunte et l’adoption d’un budget, la menace d’une crise de la dette s’éloigne néanmoins."
+        "Plusieurs patrons voient dans l’ancien commissaire européen un homme capable de canaliser une présidence de Marine Le Pen.",
+        "Malgré plusieurs rencontres entre Thierry Breton et des cadres du Rassemblement national, toute collaboration semble pour l’heure exclue."
       ],
-      "publishedAt": "2026-12-18T07:57:23+00:00",
-      "updatedAt": "2026-12-18T07:57:23+00:00",
-      "importance": 98,
+      "publishedAt": "2026-12-18T14:42:49+00:00",
+      "updatedAt": "2026-12-18T14:42:49+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "191fbf3c131691a0ed49de5c191b5f006fd272890f5688a0fb0a3c7b4f56a6c3",
+      "summaryInput": "f05079d7cc875ccf528a56e3f317582c2791860a66e2cb0b2a2c576123b434fe",
       "detailLevel": "preview"
     },
     {
@@ -780,7 +791,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "c70d31d6aae68270a0a6c55121fba60658446c582813a46ecc7cea64126f5537",
       "detailLevel": "preview"
@@ -804,7 +815,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "c5ada71e00c5cb016255440d70b1d115bf6593fba18d20cc59a81473828cf2ab",
       "detailLevel": "preview"
@@ -828,7 +839,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "ca120e14e8cc0b99cbd00a733fca96988e89dea232f21e81e8437b7997a9113e",
       "detailLevel": "preview"
@@ -846,7 +857,7 @@
       ],
       "publishedAt": "2026-12-18T10:04:18+00:00",
       "updatedAt": "2026-12-18T10:04:18+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -854,7 +865,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "df2a038f30e0cc452e5382524d445b2c20d42e5282b3f882806dd4abda6712dc",
       "detailLevel": "article",
@@ -862,29 +873,29 @@
       "context": null
     },
     {
-      "id": "rss-fda6f9b81be764b5db",
+      "id": "rss-4182c5b11d137e2b68",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Attentat de la basilique de Nice : la perpétuité réelle requise en appel contre Brahim Aouissaoui",
+      "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, une association interpelle le Premier ministre dans un courrier \"pour l'instant sans réponse\"",
       "bullets": [
-        "L'interdiction définitive du territoire français a également été requise par l'avocate générale.",
-        "\"Cette peine est justifiée ici, avec les égorgements dans l'église, la volonté jusqu'au-boutiste de mener la tuerie jusqu'à l'intervention des policiers, la gravité des faits (...), la personnalité de Brahim Aouissaoui, sa dangerosité attestée par plusieurs psychiatres et l'exigence de protéger la société française\", a-t-elle déclaré.",
-        "Le 26 février 2025, en première instance, Brahim Aouissaoui avait été condamné à la réclusion criminelle à perpétuité, assortie d'une période de sûreté incompressible, appelée \"perpétuité réelle\"."
+        "L'association \"Urgence Ligne POLT\", qui défend les usagers de la ligne Intercités Paris-Orléans-Limoges-Toulouse, a interpellé dans un courrier le Premier ministre sur la \"situation plus que préoccupante\" de cet axe, après le déraillement d'une rame d'essai Oxygène qui a provoqué des dégâts importants sur 200 km de voies le 10 décembre.",
+        "La lettre envoyée à Sébastien Lecornu le 11 décembre est \"pour l'instant sans réponse\", explique vendredi 18 décembre sur franceinfo, Jean-Marc Vayssouze-Faure, président de l'association.",
+        "\"Les rames d'aujourd'hui sont hors d'âge et cela nous inquiète\", ajoute-t-il."
       ],
-      "publishedAt": "2026-12-18T10:54:13+00:00",
-      "updatedAt": "2026-12-18T10:54:13+00:00",
-      "importance": 55,
+      "publishedAt": "2026-12-18T10:24:52+00:00",
+      "updatedAt": "2026-12-18T10:24:52+00:00",
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-a-la-basilique-notre-dame-a-nice/attentat-de-la-basilique-de-nice-la-perpetuite-reelle-requise-en-appel-contre-brahim-aouissaoui_8334891.html",
+          "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-une-association-interpelle-le-premier-ministre-dans-un-courrier-pour-l-instant-sans-reponse_8334858.html",
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
-      "summaryInput": "3b0b0b14f9107e36ca3467d127959d0000a10d04502a471c5e67266d18c3ccae",
+      "summaryInput": "2ea0144a01e0abeffa5fc2405da39b6c1966bff68450c6dbb14de0b281881fa9",
       "detailLevel": "article",
       "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
       "context": null
@@ -909,34 +920,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "9132d26488becff1128722dfdcde96a68ea88f25df88d825d17439c8fea33462",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bf11a82298deccdac2",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
-      "bullets": [
-        "Plusieurs patrons voient dans l’ancien commissaire européen un homme capable de canaliser une présidence de Marine Le Pen.",
-        "Malgré plusieurs rencontres entre Thierry Breton et des cadres du Rassemblement national, toute collaboration semble pour l’heure exclue."
-      ],
-      "publishedAt": "2026-12-18T14:42:49+00:00",
-      "updatedAt": "2026-12-18T14:42:49+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f05079d7cc875ccf528a56e3f317582c2791860a66e2cb0b2a2c576123b434fe",
       "detailLevel": "preview"
     },
     {
@@ -960,11 +946,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
       "summaryInput": "2d919db43904bf0e2662df24ff59bc6545f2ec6b47856a971eba959bd9664459",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T09:39:32.079605+00:00",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
       "context": null
     },
     {
@@ -986,22 +972,49 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "a5b41cb46caf29b0787b17ed26426f747fdf279d9479b4b1eecbd3784d2a2b74",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-e586eaf0aa40bc9db9",
+      "id": "rss-342affd0f2c9c9d2b8",
       "revision": 1,
       "category": "france",
+      "topic": "Santé",
+      "title": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance santé américain en pleine rue à New York en 2024",
+      "bullets": [
+        "Luigi Mangione, accusé du meurtre du patron d'une entreprise d'assurance santé américaine à New York en 2024, a été condamné à un peu plus de 35 ans de prison par une juge fédérale de New York, annoncent plusieurs médias américains, dont le New York Times et NBC News, vendredi 18 décembre.",
+        "La magistrate, Margaret Garnett, l'a condamné à exactement 425 mois de prison, à l'issue d'une audience au cours de laquelle chaque partie a pu s'exprimer, ainsi que l'homme de 28 ans."
+      ],
+      "publishedAt": "2026-12-18T21:51:19+00:00",
+      "updatedAt": "2026-12-18T21:51:19+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "fd249ede785d5ff7a90f82766fd9b70c5ac8f827f23b04956e4cd090ef1d25c1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-e586eaf0aa40bc9db9",
+      "revision": 2,
+      "category": "france",
       "topic": "Justice",
-      "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris",
+      "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension",
       "bullets": [
         "La préfecture de police avait interdit jeudi le parcours déclaré par la coordination nationale des gilets jaunes, l’Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat CGT-Paris, proposant un rassemblement statique au cours de Vincennes."
       ],
-      "publishedAt": "2026-12-18T19:53:20+00:00",
-      "updatedAt": "2026-12-18T19:53:20+00:00",
+      "publishedAt": "2026-12-18T19:53:17+00:00",
+      "updatedAt": "2026-12-18T19:53:17+00:00",
       "importance": 67,
       "sources": [
         {
@@ -1010,9 +1023,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "af788fe79bf7e9592eaa6657e294991013c8ad8870cb485ebcb54b1df8c3091b",
+      "summaryInput": "7dd3998e80e46ae7e5573228f79e34fdd2cfe024aeb73afc7a9a14b0cfaebc76",
       "detailLevel": "preview"
     },
     {
@@ -1034,33 +1047,58 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-4631dccb8fd64d1b34",
+      "id": "rss-ceaf04ac8e6768bc77",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Budget 2027 : le détail mesure par mesure des textes adoptés définitivement par le Parlement",
+      "title": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
       "bullets": [
-        "Abattement des retraités, arrêts de travail, donations, taxe lapins, prêt à taux zéro… Après l’adoption définitive du projet de loi de finances et du projet de loi de financement de la Sécurité sociale, Les Décodeurs vous résument les principaux changements qui interviendront en 2027."
+        "Dans un programme baptisé « Devine qui vient dîner », le journaliste propose à des particuliers de recevoir chez eux un candidat à la présidentielle dont ils ignorent l’identité jusqu’au dernier moment, à l’instar de Valéry Giscard d’Estaing, qui s’invitait chez les Français."
       ],
-      "publishedAt": "2026-12-18T20:23:34+00:00",
-      "updatedAt": "2026-12-18T20:23:34+00:00",
+      "publishedAt": "2026-12-18T23:48:55+00:00",
+      "updatedAt": "2026-12-18T23:48:55+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/18/budget-2027-le-detail-mesure-par-mesure-des-textes-adoptes-definitivement-par-le-parlement_6822890_4355770.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "e2919b3135814de9e01fdb2496602e12acb046af19e88273521cfa6dd4cc3222",
+      "summaryInput": "966487530aa02cf7afe028661712130f7736fe2f54f521c4bca7efc69b55854e",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c302af505a7078a411",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale, retrouvez l’actualité politique du vendredi 18 décembre",
+      "bullets": [
+        "Les ultimes motions de censure ont été rejetées.",
+        "Sébastien Lecornu a annoncé qu’il saisira le Conseil constitutionnel « sur un certain nombre » de mesures du projet de loi de financement de la Sécurité social (PLFSS), notamment quand elles sont rétroactives."
+      ],
+      "publishedAt": "2026-12-18T20:26:39+00:00",
+      "updatedAt": "2026-12-18T20:26:39+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d4c86320563203595a23c80d3266a4deac6fcf753b84a9aa85e57d484dd1d3ed",
       "detailLevel": "preview"
     },
     {
@@ -1082,7 +1120,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "f62a37a65528d243d267d0e127b2d85b2e00372489cb3d6b0dab7f72fdaad9b3",
       "detailLevel": "preview"
@@ -1106,37 +1144,10 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "fa18db75472bb18572923e9f36854eb1f5dd1c7eed42412d7e08b52bd184936f",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-bd300ffce4e9949eaf",
-      "revision": 1,
-      "category": "france",
-      "topic": "Santé",
-      "title": "Les hôpitaux français se préparent à l'arrivée de patients en cas de conflit à l'Est de l'Europe",
-      "bullets": [
-        "Une simulation de l'arrivée de patients sur le territoire français en cas de conflit à l'Est de l'Europe s'est tenue début décembre dernier dans la plus grande discrétion à côté de Paris, indiquent des documents révélés par France Inter jeudi 17 décembre.",
-        "L'exercice prévoyait une moyenne de 100 patients, des soldats et des civils, à accueillir par jour sur le territoire national en cas de conflit avec des pics pouvant monter jusqu’à 250 patients toutes les 24h pendant 3 jours consécutifs."
-      ],
-      "publishedAt": "2026-12-17T07:23:51+00:00",
-      "updatedAt": "2026-12-17T07:23:51+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/hopital/les-hopitaux-francais-se-preparent-a-l-arrivee-de-patients-en-cas-de-conflit-a-l-est-de-l-europe_8333085.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-18",
-      "provenance": "article-extract",
-      "summaryInput": "d5e47a7be1a03fc98cbd1e00b44d9355e6dace1b6f55c0ccb87cc6f127ebeac3",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T16:15:47.851989+00:00",
-      "context": null
     }
   ],
   "feedHealth": [
@@ -1174,7 +1185,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1198,13 +1209,13 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 5
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
@@ -1240,7 +1251,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
