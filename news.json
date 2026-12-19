@@ -1,67 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-19",
-  "preparedAt": "2026-12-19T06:14:14.460365+00:00",
+  "preparedAt": "2026-12-19T12:22:29.304112+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
-    {
-      "id": "rss-ed80376f3d1643312e",
-      "revision": 2,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
-      "bullets": [
-        "Le budget comporte aussi plusieurs mesures annoncées par le gouvernement pour répondre au mouvement des lycéens et des étudiants, comme le recrutement de près de 1 000 professeurs et la création de 30 000 places supplémentaires dans l'enseignement supérieur.",
-        "L'abattement fiscal de 10% dont disposent les retraités sur leurs pensions a été réduit de 4 439 euros à 1 000 euros maximum par foyer, alors que le gouvernement avait proposé de l'abaisser à 3 000 euros dans sa copie initiale.",
-        "L'exécutif financera aussi 400 000 heures supplémentaires pour rattraper les heures perdues lors des blocages."
-      ],
-      "publishedAt": "2026-12-18T23:04:54+00:00",
-      "updatedAt": "2026-12-18T23:04:54+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "23e8b1862f1464561951f1895b2dc381794990abad4d6c6fdad2a22bb51d76a0",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-b985aebb7beae24b8b",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Budget 2027 : 155 000 propriétaires de panneaux solaires affectés par la résiliation des contrats avec l'Etat",
-      "bullets": [
-        "Pour atteindre une réduction de 47 milliards d'euros dans le nouveau budget 2027, le gouvernement résilie les contrats passés avec des propriétaires de panneaux solaires qui revendaient leur électricité à l'Etat depuis les années 2000.",
-        "Depuis les années 2000, l'Etat achetait l'électricité aux particuliers français 10 à 15 fois plus que leur prix actuel du marché, soit entre 0,55 euro et 0,60 euro le kilowattheure, contre 0,01 euro au prix du marché actuel.",
-        "\"Rien ne justifie cette mesure de l'Etat\", ajoute la présidente de la Fédération nationale de l’énergie solaire."
-      ],
-      "publishedAt": "2026-12-18T19:23:15+00:00",
-      "updatedAt": "2026-12-18T19:23:15+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-155-000-proprietaires-de-panneaux-solaires-affectes-par-la-resiliation-des-contrats-avec-l-etat_8335749.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "cae621fdb7ed225719f2f48b3b5af6dc8d42905d6a6eab79fd4978c4ec0bd93c",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T20:36:50.887373+00:00",
-      "context": null
-    },
     {
       "id": "rss-0c6e26778343672a3b",
       "revision": 1,
@@ -91,6 +35,31 @@
       "context": null
     },
     {
+      "id": "rss-fc161b6b349cd6cc88",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+      "bullets": [
+        "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux biocarburants comme l’exige la cheffe du gouvernement italien.",
+        "Un « projet fou » pour l’ONG Transport & Environnement."
+      ],
+      "publishedAt": "2026-12-19T07:34:46+00:00",
+      "updatedAt": "2026-12-19T07:34:46+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f82a482eaa497777a98db441659b30eca03f13286b14c5617e806ac187b48316",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-cb25d58c82a13c786a",
       "revision": 2,
       "category": "eco",
@@ -101,7 +70,7 @@
       ],
       "publishedAt": "2026-12-18T09:30:09+00:00",
       "updatedAt": "2026-12-18T09:30:09+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -115,6 +84,62 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-aa2eedbcc3f83b1c0f",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Autoroutes : en plein bras de fer avec Vinci, le gouvernement refuse de prolonger les concessions du groupe",
+      "bullets": [
+        "«C’est nous qui tranchons» Le différend entre l'État et Vinci concerne l'alourdissement, prévu dans le projet de loi de finances 2027, de la taxe sur l'exploitation des infrastructures de transport de longue distance (TEITLD).",
+        "Le Parisien a révélé la grille tarifaire 2027 proposée par Vinci Autoroutes : le groupe souhaitait augmenter un Lyon-Marseille à 36,80 euros (contre 28,10 euros actuellement), Paris-Bordeaux à 79,50 euros (contre 60,90 euros), ou Aix-Nice à 34,70 euros (contre 21,20 euros), par exemple.",
+        "Les augmentations devaient ainsi atteindre 30 voire 60 %."
+      ],
+      "publishedAt": "2026-12-19T10:18:28+00:00",
+      "updatedAt": "2026-12-19T10:18:28+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/autoroutes-en-plein-bras-de-fer-avec-vinci-le-gouvernement-refuse-de-prolonger-les-concessions-du-groupe-20261218",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "6ee16acce5b4a6981162c948400db761bb1ca3903d2a4dd7db28b549230465a9",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-783f708a0e9cebfdda",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les budgets de l'État et de la Sécurité sociale pour 2027 définitivement adoptés",
+      "bullets": [
+        "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés, vendredi 18 décembre, après l'examen des dernières motions de censure déposées par la gauche.",
+        "Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
+        "L'UE inflige une amende de près de 2 milliards d'euros à TikTok"
+      ],
+      "publishedAt": "2026-12-19T09:49:13+00:00",
+      "updatedAt": "2026-12-19T09:49:13+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "f15461831a8669a1b0d6876e3856929a61678ed06a2b5abe1dfce61090a0e5ed",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
+      "context": null
+    },
+    {
       "id": "rss-6289093510ddd5a5e6",
       "revision": 1,
       "category": "eco",
@@ -123,8 +148,8 @@
       "bullets": [
         "DÉCRYPTAGE - La loi de finances de l’État et celle de la Sécurité sociale se traduiront par des prélèvements obligatoires en progression dès le 1er janvier."
       ],
-      "publishedAt": "2026-12-18T19:19:29+00:00",
-      "updatedAt": "2026-12-18T19:19:29+00:00",
+      "publishedAt": "2026-12-19T09:03:43+00:00",
+      "updatedAt": "2026-12-19T09:03:43+00:00",
       "importance": 65,
       "sources": [
         {
@@ -139,6 +164,90 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-1ec9ada5af15054696",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
+      "bullets": [
+        "Antoine Comte : Ce samedi 19 décembre marque la dixième journée de mobilisation dans les rues du pays.",
+        "Le gouvernement a-t-il apporté des réponses à la hauteur des attentes étant donné que les Français se mobilisent encore contre la vie chère ?",
+        "À quatre mois et demi du premier tour, Gabriel Attal ne recueille que 3 % dans les sondages."
+      ],
+      "publishedAt": "2026-12-19T08:36:04+00:00",
+      "updatedAt": "2026-12-19T08:36:04+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "fd60c62a687e9f2928c5fad3210dfce715ed8a55ff04d7c9c7d5b0a4d7154f82",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-fcd92c41f328dd9c2d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "VIDÉO. Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
+      "bullets": [
+        "Le ministre de l'Économie Roland Lescure fait part de son soulagement après l'adoption définitive, vendredi 18 décembre, des budgets de l'État et de la Sécurité sociale.",
+        "Les budgets de l'État et de la Sécurité sociale prévoient un effort budgétaire de 58 milliards d'euros pour ramener le déficit public de la France à 5% du PIB en 2027.",
+        "On est aujourd'hui aux alentours de 4,5 %."
+      ],
+      "publishedAt": "2026-12-19T08:27:42+00:00",
+      "updatedAt": "2026-12-19T08:27:42+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "e67d230b4fc8cf6847d6d6c0397ed43b4177814ba3490461cf0739f7d73e90ca",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-3aa7590bdf2e038d6a",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Ce qui change pour les entreprises dans le budget 2027",
+      "bullets": [
+        "58 milliards d'euros d'économies figurent dans les deux textes budgétaires pour l'Etat et la sécurité sociale.",
+        "En 2027 elle doit rapporter près de six milliards d'euros pour boucler son budget et atteindre un déficit à 5%.",
+        "Ce sont environ 3,5 milliards d'euros en moins pour les entreprises."
+      ],
+      "publishedAt": "2026-12-19T07:07:59+00:00",
+      "updatedAt": "2026-12-19T07:07:59+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "c2506fb04f0f21dbce23f603f8568aa2f76ddea76f27269aedfe6025166b08b4",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
+      "context": null
+    },
+    {
       "id": "rss-4c771a35436ad907f4",
       "revision": 1,
       "category": "eco",
@@ -150,7 +259,7 @@
       ],
       "publishedAt": "2026-12-18T19:15:00+00:00",
       "updatedAt": "2026-12-18T19:15:00+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -164,164 +273,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d8e8f8fee63baa7363",
+      "id": "rss-7eba93ab74faf386a7",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Budget 2027 : \"On est inquiets\" du doublement de la TVA pour Canal+, réagit la Société des réalisatrices et réalisateurs de films",
+      "title": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine",
       "bullets": [
-        "\"On est inquiets\", réagit vendredi 18 décembre sur France Inter Sylvain Desclous, coprésident de la Société des réalisatrices et réalisateurs de films (SRF), alors que le budget 2027 prévoit le doublement de la TVA sur les abonnements de télévision payante, et notamment pour Canal+.",
-        "Un manque à gagner de 200 millions d'eurosLa taxe dite \"Canal+\" passera de 10 à 20%.",
-        "Cette hausse de la TVA pour les chaînes de télévision payantes est fortement contestée par le Parlement et le groupe Canal qui estime son manque à gagner à 200 millions d'euros."
+        "Le géant de l’aéronautique européen, qui doit construire 9 436 avions dans les dix prochaines années, étend ses capacités et veut bâtir une nouvelle usine à Cornebarrieu, baptisée « Saint-Eloi du futur »."
       ],
-      "publishedAt": "2026-12-18T17:40:57+00:00",
-      "updatedAt": "2026-12-18T17:40:57+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-on-est-inquiets-du-doublement-de-la-tva-pour-canal-reagit-la-societe-des-realisatrices-et-realisateurs-de-films_8335650.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "eaf5b58c39bbdb57f862dd15970caf7aebe589d6269eb4c787e77575e95d414a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-18T20:36:50.887373+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-b41eba54a2c098cf94",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
-      "bullets": [
-        "« La France sous dépendances » (3/8).",
-        "Si les grands opérateurs que sont Orange, SFR, Bouygues Telecom et Free restent contrôlés par l’Etat ou des milliardaires français, le pays dépend de plus en plus d’intérêts étrangers, en particulier américains."
-      ],
-      "publishedAt": "2026-12-19T05:00:13+00:00",
-      "updatedAt": "2026-12-19T05:00:13+00:00",
+      "publishedAt": "2026-12-19T12:00:02+00:00",
+      "updatedAt": "2026-12-19T12:00:02+00:00",
       "importance": 59,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "fa124540388cf87adb962e3ea6ceb3e4f6d94c1170b0da1d237a46b242dee6a4",
+      "summaryInput": "5a6939b6e5810632a20b047506776dfe9e7786d0ba209807323e337645928d99",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-43a1bf4759feabc7dc",
+      "id": "rss-af36e792ee6ffd3f6e",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Au cœur du scandale Nvidia, Megaspeed Indonésie placée sur liste noire par les États-Unis",
+      "title": "Bouygues Telecom, Iliad, Orange et Altice signent un \"accord engageant\" en vue de la vente de SFR, toujours soumise à autorisation",
       "bullets": [
-        "Le gouvernement américain a placé sur liste noire vendredi une série de nouvelles entreprises, dont la filiale indonésienne de Megaspeed International, la société singapourienne accusée d’avoir détourné des puces Nvidia vers la Chine, malgré un embargo.",
-        "Alice Huang «bientôt» inculpée Les États-Unis restreignent les exportations de puces haut de gamme vers la Chine, invoquant des raisons de sécurité nationale pour justifier cette mesure, qui permet également aux entreprises américaines spécialisées dans l’IA de conserver leur avance mondiale.",
-        "Howard Lutnick a dit anticiper que la femme d’affaires serait «très très bientôt» inculpée par les autorités américaines."
+        "\"750 millions d'euros seront versés dans le cadre de la signature de l'accord engageant, constituant une avance sur le prix total de l'opération\", ont précisé les opérateurs samedi.",
+        "Les trois acheteurs avaient esquissé dès juin un plan de partage des actifs de SFR, un périmètre dont le chiffre d'affaires total a atteint 8 milliards d'euros en 2025.",
+        "Selon cet accord, Bouygues Telecom doit prendre à sa charge 42% du prix de vente, Free-Groupe Iliad 31% et Orange 27%, à travers l'acquisition de titres de la société SFR, qui compte quelque 25 millions d'abonnés."
       ],
-      "publishedAt": "2026-12-18T21:05:28+00:00",
-      "updatedAt": "2026-12-18T21:05:28+00:00",
+      "publishedAt": "2026-12-19T09:14:55+00:00",
+      "updatedAt": "2026-12-19T09:14:55+00:00",
       "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/au-coeur-du-scandale-nvidia-megaspeed-indonesie-placee-sur-liste-noire-par-les-etats-unis-20261218",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "e82ce1955247c44241dba2b094f97bb38cc1f9bc3c33807c8f81c137d9b1019b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-c3331a29f27690ec94",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Le chantier à plusieurs milliards d’euros de la RATP pour améliorer la ponctualité des métros",
-      "bullets": [
-        "DÉCRYPTAGE - Île-de-France Mobilités consacre trois milliards à l’achat de 350 à 410 rames de nouvelle génération, et quatre milliards pour adapter les stations, l’infrastructure ferroviaire et les ateliers de maintenance à ce matériel roulant neuf."
-      ],
-      "publishedAt": "2026-12-18T20:08:31+00:00",
-      "updatedAt": "2026-12-18T20:08:31+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/le-chantier-a-plusieurs-milliards-d-euros-de-la-ratp-pour-ameliorer-la-ponctualite-des-metros-20261218",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b7cda09cb58499859fabdd298290096c5472feaf83ddca2f593fafcf445a514a",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-4c8956ed2d7dfacbaf",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Les colis de Noël seront-ils livrés à temps ?",
-      "bullets": [
-        "60 000 colis sont livrés chaque jour, soit deux fois plus que d’habitude.",
-        "Pour honorer les délais, 25 personnes supplémentaires ont été embauchées, parmi elles, Gabriel Rousseau.",
-        "Vous disposez également de 14 jours après la réception pour retourner vos commandes."
-      ],
-      "publishedAt": "2026-12-18T15:34:18+00:00",
-      "updatedAt": "2026-12-18T15:34:18+00:00",
-      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-colis-de-noel-seront-ils-livres-a-temps_8335308.html",
+          "url": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
-      "summaryInput": "2054002acd02dde216c216f3c06347a551a7a99f60fc31a6e5e840f732fd06e5",
+      "summaryInput": "817edf3e27dcf1425fc3fe857a865782da191e7b00e2e29245beecb30eb1c659",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-642d2add1940894647",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Voiture, réparation à domicile… Les fraudes à la consommation ont coûté 12 milliards d'euros aux Français en un an",
-      "bullets": [
-        "Les préjudices liés à la consommation, qui ont touché 35 % des Français sur les 12 derniers mois, leur ont fait perdre 12 milliards d'euros, selon la Répression des Fraudes (DGCCRF) qui s'appuie sur une étude publiée ce vendredi 18 décembre.",
-        "Selon ce rapport, il s'agit de 11 milliards d'euros de pertes financières et d'1 milliard d'euros pour le temps perdu (calculé à partir du montant du Smic).",
-        "En 2023, il s'élevait à environ 40 millions d'euros, contre 140 millions d'euros en 2025."
-      ],
-      "publishedAt": "2026-12-18T11:22:01+00:00",
-      "updatedAt": "2026-12-18T11:22:01+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conso/voiture-reparation-a-domicile-les-fraudes-a-la-consommation-ont-coute-12-milliards-d-euros-aux-francais-en-un-an-20261218",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "c7698cf0fd14bc26e0f06955a5936f987506ae41c7468d1a8ab61aaf0e29e914",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
       "context": null
     },
     {
@@ -377,7 +377,7 @@
       "provenance": "article-extract",
       "summaryInput": "aea25b90a1fddc2ae59edd6923efe83ac99a8851161ee6639e3af6492792424a",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T20:36:50.887373+00:00",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
       "context": null
     },
     {
@@ -461,32 +461,57 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ca17c9a4ff411bc358",
-      "revision": 2,
+      "id": "rss-879d3cdbf238bb40b8",
+      "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Des voyages scolaires pour “aider l’armée israélienne” ? Le ministre de l’Éducation nationale ouvre une enquête",
+      "title": "Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza",
       "bullets": [
-        "Le média d’investigation Disclose affirme que des lycées privés juifs sous contrat envoient leurs élèves sur des bases de l’armée israélienne dans le cadre de voyages scolaires.",
-        "Le ministre de l’Éducation nationale, Édouard Geffray, annonce l’ouverture d’une enquête de l’inspection générale et assure que des sanctions seront prises si elles s’imposent.",
-        "L'UE inflige une amende de près de 2 milliards d'euros à TikTok"
+        "Un Palestinien, son épouse et leur fille ont été tués, samedi 19 décembre, par une frappe aérienne dans le centre de la bande de Gaza.",
+        "Mohamed Adnan Abdoul Rahman, 46 ans, son épouse de 43 ans et leur fille de 14 ans sont morts dans \"une frappe israélienne ayant visé le camp de réfugiés d'Al-Maghazi\", a rapporté l'hôpital Al-Aqsa de Deir al-Balah, faisant également état de quatre blessés, dont leur fils de 12 ans.",
+        "L'armée israélienne a, de son côté, déclaré avoir \"frappé un terroriste du Hamas dans ce secteur\"."
       ],
-      "publishedAt": "2026-12-18T12:53:14+00:00",
-      "updatedAt": "2026-12-18T12:53:14+00:00",
-      "importance": 86,
+      "publishedAt": "2026-12-19T10:27:15+00:00",
+      "updatedAt": "2026-12-19T10:27:15+00:00",
+      "importance": 85,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/des-voyages-scolaires-pour-aider-l-armee-israelienne-le-ministre-de-l-education-nationale-ouvre-une-enquete_8335104.html",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
-      "summaryInput": "27fcc29bbfd732e510c8a2cbd36e585bdcab91dab3858d153b965d6714989a1e",
+      "summaryInput": "74d622078b844523ca111828b4c87d1c4f919de7cef9a8848342e05949c26ae8",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T06:14:14.460365+00:00",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
       "context": null
+    },
+    {
+      "id": "rss-d562f99747fff7496f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
+      "bullets": [
+        "Originaire d’Odessa, la photographe Daria Svertilova, 30 ans, documente depuis 2024 les stigmates de la guerre sur le parc national des limans de Touzly, dans le sud-ouest de l’Ukraine.",
+        "Ses images donnent à voir les dégâts écologiques causés par le conflit dans cet espace naturel exceptionnel, symbole d’un pays dont…"
+      ],
+      "publishedAt": "2026-12-19T07:00:15+00:00",
+      "updatedAt": "2026-12-19T07:00:15+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "a97784ede90687659631ea1b4a3083cc2cd3d587edcafb499f506faaae1a18fe",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-f4680baaf105240074",
@@ -501,7 +526,7 @@
       ],
       "publishedAt": "2026-12-18T21:01:56+00:00",
       "updatedAt": "2026-12-18T21:01:56+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -513,7 +538,7 @@
       "provenance": "article-extract",
       "summaryInput": "ac1fadbde4934118766f00ce03aea2ddd9669a0cd9e29c624d49d1d50cff54d5",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T20:36:50.887373+00:00",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
       "context": null
     },
     {
@@ -529,7 +554,7 @@
       ],
       "publishedAt": "2026-12-18T18:52:13+00:00",
       "updatedAt": "2026-12-18T18:52:13+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -541,7 +566,7 @@
       "provenance": "article-extract",
       "summaryInput": "29a47e3d50d338d4ae47ef9c8a92cb58960ae538bc22d38ffeb3bd10278de87c",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-18T20:36:50.887373+00:00",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
       "context": null
     },
     {
@@ -556,7 +581,7 @@
       ],
       "publishedAt": "2026-12-18T18:30:37+00:00",
       "updatedAt": "2026-12-18T18:30:37+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -570,6 +595,35 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-ce30d803a4db8f5944",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes",
+      "bullets": [
+        "Une cérémonie commémorative avec le maire de Berlin et le président allemand est prévue samedi dans la soirée à l’emplacement de l’attaque à la voiture-bélier qui avait fait 12 morts et des dizaines de blessés, au centre de la capitale."
+      ],
+      "publishedAt": "2026-12-19T11:28:54+00:00",
+      "updatedAt": "2026-12-19T11:28:54+00:00",
+      "importance": 75,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/a-berlin-dix-ans-apres-l-attentat-contre-un-marche-de-noel-friedrich-merz-rend-hommage-aux-victimes_6823414_3210.html",
+          "access": "extrait"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "cb241fd6ef39df96db7932ed5db03a4ea6aa67948e96dd986c079b0f769e6453",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-d85958278819a2de8a",
       "revision": 1,
       "category": "world",
@@ -580,7 +634,7 @@
       ],
       "publishedAt": "2026-12-17T19:45:00+00:00",
       "updatedAt": "2026-12-17T19:45:00+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -592,6 +646,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "67d68ec46ffa2021e8ee89b8085aad53d1e92d66a3d2cca05c006fd9836a8595",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f457a3b950b21b0ae5",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Wikipédia fait face à de grands défis pour les années à venir\" explique le directeur exécutif de Wikimédia France.",
+      "bullets": [
+        "Alors que Wikipédia a fêté ses 25 ans en 2026, comment se porte l'encyclopédie en ligne ?",
+        "L'Union européenne inflige une amende de près de 2 milliards à TikTok pour atteinte au bien-être des utilisateurs",
+        "Les réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ?"
+      ],
+      "publishedAt": "2026-12-19T09:00:02+00:00",
+      "updatedAt": "2026-12-19T09:00:02+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/wikipedia-fait-face-a-de-grands-defis-pour-les-annees-a-venir-explique-le-directeur-executif-de-wikimedia-france_8334834.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "f6c6aec9b383d9fb4f30ef65b87ba2702df83c0a0b019e14f87271d647aec19b",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
+      "context": null
     },
     {
       "id": "rss-ad10f2f36aeb4281df",
@@ -606,7 +688,7 @@
       ],
       "publishedAt": "2026-12-18T22:58:24+00:00",
       "updatedAt": "2026-12-18T22:58:24+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -623,16 +705,16 @@
     },
     {
       "id": "rss-e765b83237255eb8a4",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
       "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
       "bullets": [
-        "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan pour la traque criminelle qui l’a conduit à assassiner, en pleine rue, le dirigeant d’une entreprise d’assurance santé américaine, Brian Thompson."
+        "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan, pour la traque criminelle qui l’a conduit à assassiner, en pleine rue, le dirigeant d’une entreprise d’assurance santé américaine, Brian Thompson."
       ],
       "publishedAt": "2026-12-18T21:55:26+00:00",
       "updatedAt": "2026-12-18T21:55:26+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -642,7 +724,7 @@
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "7fe525ed5fa11e6dbc1b4146ab6dd1dbfe0064dda3fb44bba2f132b181eb555f",
+      "summaryInput": "9f0bb3bda0b25d5aa26d0f49ade67ad6bc7ed7d207d4fd38d73eca7adcadb85b",
       "detailLevel": "preview"
     },
     {
@@ -658,7 +740,7 @@
       ],
       "publishedAt": "2026-12-18T21:19:25+00:00",
       "updatedAt": "2026-12-18T21:19:25+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -674,83 +756,6 @@
       "context": null
     },
     {
-      "id": "rss-15bd75d72e83164380",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le président algérien relance la France sur l'indemnisation des victimes des essais nucléaires",
-      "bullets": [
-        "La France “doit payer [des indemnisations] qu’elle le veuille ou non”, a estimé le président algérien Abdelmadjid Tebboune, le 16 décembre, au sujet des 17 essais nucléaires français menés dans les années 1960 dans le Sahara algérien.",
-        "Le président algérien Abdelmadjid Tebboune relance la France sur l'indemnisation des victimes des essais nucléaires dans le Sahara",
-        "L'UE inflige une amende de près de 2 milliards d'euros à TikTok"
-      ],
-      "publishedAt": "2026-12-18T21:00:02+00:00",
-      "updatedAt": "2026-12-18T21:00:02+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_8335791.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "7b9af2c32c512c437bc651de8d59bd79234e139b82522ba67e40ff6ab6027101",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-dcfce0976bb86af307",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
-      "bullets": [
-        "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février."
-      ],
-      "publishedAt": "2026-12-18T19:25:58+00:00",
-      "updatedAt": "2026-12-18T19:25:58+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f2956bcb5c14ef0724089ad933153deb8996522f6636f9c72c82f314890f2189",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-3fedee99dcdbde6fa6",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine »",
-      "bullets": [
-        "Dans un entretien au « Monde », l’opposant au président russe dépeint le régime comme la dictature d’« un seul homme », qui ne pourrait être ébranlée que par une scission de l’élite.",
-        "Dans l’optique d’aider l’Ukraine « au maximum », il s’oppose à toute levée des sanctions et plaide…"
-      ],
-      "publishedAt": "2026-12-18T17:00:01+00:00",
-      "updatedAt": "2026-12-18T17:00:01+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/oleg-orlov-dissident-en-exil-bien-qu-opposant-a-poutine-en-tant-que-citoyen-russe-j-ai-ma-part-de-responsabilite-dans-la-guerre-atroce-contre-l-ukraine_6822865_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "5a732ffb9df406d665c4a0c2a49bc677213d38ca7a19a27658ee3f6b54b69279",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-a83bb30b52cdeda22d",
       "revision": 1,
       "category": "france",
@@ -760,8 +765,8 @@
         "Les dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été rejetées vendredi soir.",
         "L’Assemblée nationale a ainsi adopté définitivement les textes budgétaires pour 2027 avant les fêtes de fin d’année, une première depuis 2024."
       ],
-      "publishedAt": "2026-12-19T04:00:20+00:00",
-      "updatedAt": "2026-12-19T04:00:20+00:00",
+      "publishedAt": "2026-12-19T04:00:13+00:00",
+      "updatedAt": "2026-12-19T04:00:13+00:00",
       "importance": 77,
       "sources": [
         {
@@ -776,27 +781,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-01d427304b12b7709e",
+      "id": "rss-eee8e60dc805837ecf",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Y aura-t-il de la haine à Noël ? Quand la présidentielle met en péril nos relations familiales et amicales",
+      "title": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
       "bullets": [
-        "A quatre mois de la présidentielle, la polarisation des débats s’immisce comme jamais dans nos sphères intimes. Entre amis, en famille ou entre collègues, l’ambiance s’échauffe, les échanges tournent parfois au clash. Plongée dans une France à cran."
+        "Les budgets de l’Etat et de la Sécurité sociale, qui ont été définitivement adoptés vendredi 18 décembre, prévoient une réduction importante des effectifs au ministère du travail mais aussi à France Travail.",
+        "Les allocations-chômage, tout comme les indemnités de rupture conventionnelle, de licenciement, et les indemnités journalières pour les arrêts…"
       ],
-      "publishedAt": "2026-12-19T04:00:17+00:00",
-      "updatedAt": "2026-12-19T04:00:17+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-19T11:30:10+00:00",
+      "updatedAt": "2026-12-19T11:30:10+00:00",
+      "importance": 81,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/y-aura-t-il-de-la-haine-a-noel-quand-la-presidentielle-met-en-peril-nos-relations-familiales-et-amicales_6823251_4500055.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "910734fbf897ea48131032f00a9f7b73be54e83f4ceb1af2cb10e550dd3311c9",
+      "summaryInput": "a9058b899cc071f8185927d3e488678eaa6f68350fdefc63dfda01be2a68c82a",
       "detailLevel": "preview"
     },
     {
@@ -834,7 +840,7 @@
       ],
       "publishedAt": "2026-12-17T19:11:06+00:00",
       "updatedAt": "2026-12-17T19:11:06+00:00",
-      "importance": 83,
+      "importance": 82,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -848,59 +854,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-801896f5c07f1a2a6b",
-      "revision": 1,
+      "id": "rss-e586eaf0aa40bc9db9",
+      "revision": 2,
       "category": "france",
       "topic": "Justice",
-      "title": "La mère de Cyane, tuée dans l'incendie de Crans-Montana, \"n'attend plus rien\" des gérants du Constellation, mais souhaite une \"sanction exemplaire\" de la justice",
+      "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension",
       "bullets": [
-        "Le 31 décembre, un hommage sera rendu en Suisse aux victimes.",
-        "\"Elle les a attaqués aux prud’hommes et elle est revenue à chaque fois, comme un aimant\".",
-        "Cette réparation passe par l'opération papillon qui a commencé le 18 avril, date anniversaire de Cyane, qui aurait dû avoir 25 ans."
+        "La préfecture de police avait interdit jeudi le parcours déclaré par la coordination nationale des gilets jaunes, l’Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat CGT-Paris, proposant un rassemblement statique au cours de Vincennes."
       ],
-      "publishedAt": "2026-12-18T10:04:18+00:00",
-      "updatedAt": "2026-12-18T10:04:18+00:00",
-      "importance": 74,
+      "publishedAt": "2026-12-18T19:53:17+00:00",
+      "updatedAt": "2026-12-18T19:53:17+00:00",
+      "importance": 66,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/la-mere-de-cyane-tuee-dans-l-incendie-de-crans-montana-n-attend-plus-rien-des-gerants-du-constellation-mais-souhaite-une-sanction-exemplaire-de-la-justice_8334831.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "df2a038f30e0cc452e5382524d445b2c20d42e5282b3f882806dd4abda6712dc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T06:14:14.460365+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "7dd3998e80e46ae7e5573228f79e34fdd2cfe024aeb73afc7a9a14b0cfaebc76",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-4182c5b11d137e2b68",
+      "id": "rss-99891698c555773d50",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, une association interpelle le Premier ministre dans un courrier \"pour l'instant sans réponse\"",
+      "title": "VIDÉO. Lors de la mobilisation du 19 décembre, les forces de l'ordre misent sur un dispositif \"massif\" et \"mobile\" pour éviter les violences, indique la porte-parole de la police nationale",
       "bullets": [
-        "L'association \"Urgence Ligne POLT\", qui défend les usagers de la ligne Intercités Paris-Orléans-Limoges-Toulouse, a interpellé dans un courrier le Premier ministre sur la \"situation plus que préoccupante\" de cet axe, après le déraillement d'une rame d'essai Oxygène qui a provoqué des dégâts importants sur 200 km de voies le 10 décembre.",
-        "La lettre envoyée à Sébastien Lecornu le 11 décembre est \"pour l'instant sans réponse\", explique vendredi 18 décembre sur franceinfo, Jean-Marc Vayssouze-Faure, président de l'association.",
-        "\"Les rames d'aujourd'hui sont hors d'âge et cela nous inquiète\", ajoute-t-il."
+        "Pour la nouvelle journée de mobilisation contre la vie chère samedi 19 décembre, les forces de l'ordre misent sur un dispositif \"massif\" et \"mobile\" afin d'éviter les violences comme celles survenues le 17 octobre, indique sur franceinfo Agathe Foucault, porte-parole de la police nationale.",
+        "\"Ce qu'on ne souhaite pas, c'est qu'il y ait à nouveau de la casse, des infractions, des dégradations, des violences contre les personnes et contre les biens\", explique Agathe Foucault.",
+        "De nombreux contrôles sont prévus, notamment dans les gares et sur les axes routiers en amont des manifestations."
       ],
-      "publishedAt": "2026-12-18T10:24:52+00:00",
-      "updatedAt": "2026-12-18T10:24:52+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-19T06:53:00+00:00",
+      "updatedAt": "2026-12-19T06:53:00+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-une-association-interpelle-le-premier-ministre-dans-un-courrier-pour-l-instant-sans-reponse_8334858.html",
+          "url": "https://www.franceinfo.fr/societe/manifestations/video-lors-de-la-mobilisation-du-19-decembre-les-forces-de-l-ordre-misent-sur-un-dispositif-massif-et-mobile-pour-eviter-les-violences-indique-la-porte-parole-de-la-police-nationale_8336229.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
-      "summaryInput": "2ea0144a01e0abeffa5fc2405da39b6c1966bff68450c6dbb14de0b281881fa9",
+      "summaryInput": "afa1ccb3a4766a0ddb7a47c9b7ea29fefaaa6f76a4337f0d7af6a443fb95c3c2",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T06:14:14.460365+00:00",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
       "context": null
     },
     {
@@ -954,30 +956,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5261bea5c1e85c19ad",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
-      "bullets": [
-        "D’après l’analyse menée par Luc Rouban, chercheur au Cevipof, sur la base de la dernière enquête électorale réalisée pour « Le Monde » par Ipsos BVA-CESI Ecole d’ingénieurs, le candidat libéral « pourrait devenir un concurrent sérieux » du Rassemblement national chez les fonctionnaires."
-      ],
-      "publishedAt": "2026-12-19T01:30:09+00:00",
-      "updatedAt": "2026-12-19T01:30:09+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-la-candidature-de-david-lisnard-rebat-les-cartes-dans-la-fonction-publique_6823051_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "6b7613b9ac133f67bfaf65a1be1744d98ee39080cf8b80c7477eac2a90f1412b",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-bbb46c2657cada85d6",
       "revision": 1,
       "category": "france",
@@ -1006,30 +984,6 @@
       "context": null
     },
     {
-      "id": "rss-1f3a25fe8030942cf9",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Tsiganes internés de 1940 à 1946 : la responsabilité de l’Etat français reconnue par la justice",
-      "bullets": [
-        "En octobre 2016, François Hollande avait reconnu la responsabilité de la France dans l’internement de milliers de Tsiganes durant la seconde guerre mondiale."
-      ],
-      "publishedAt": "2026-12-17T17:05:52+00:00",
-      "updatedAt": "2026-12-17T17:05:52+00:00",
-      "importance": 72,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/histoire/article/2026/12/17/tsiganes-internes-de-1940-a-1946-la-responsabilite-de-l-etat-francais-reconnue-par-la-justice_6822598_4655323.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a5b41cb46caf29b0787b17ed26426f747fdf279d9479b4b1eecbd3784d2a2b74",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-342affd0f2c9c9d2b8",
       "revision": 1,
       "category": "france",
@@ -1041,7 +995,7 @@
       ],
       "publishedAt": "2026-12-18T21:51:19+00:00",
       "updatedAt": "2026-12-18T21:51:19+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1051,34 +1005,10 @@
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "article-extract",
-      "summaryInput": "fd249ede785d5ff7a90f82766fd9b70c5ac8f827f23b04956e4cd090ef1d25c1",
+      "summaryInput": "25da1264f83211b038f14dabb00cc0df9a847575c498f0b0006689c8e78aa7f0",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T00:31:03.179062+00:00",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
       "context": null
-    },
-    {
-      "id": "rss-e586eaf0aa40bc9db9",
-      "revision": 2,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension",
-      "bullets": [
-        "La préfecture de police avait interdit jeudi le parcours déclaré par la coordination nationale des gilets jaunes, l’Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat CGT-Paris, proposant un rassemblement statique au cours de Vincennes."
-      ],
-      "publishedAt": "2026-12-18T19:53:17+00:00",
-      "updatedAt": "2026-12-18T19:53:17+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7dd3998e80e46ae7e5573228f79e34fdd2cfe024aeb73afc7a9a14b0cfaebc76",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-aad451bcaff0f75401",
@@ -1091,7 +1021,7 @@
       ],
       "publishedAt": "2026-12-18T18:15:00+00:00",
       "updatedAt": "2026-12-18T18:15:00+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1105,6 +1035,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-683458af17b03b27df",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Un budget 2027 adopté, mais un compromis introuvable",
+      "bullets": [
+        "La France est parvenue vendredi, non sans mal, à se doter d’un budget en l’absence de majorité.",
+        "Mais celui-ci doit son adoption à l’épuisement des procédures plus qu’à un accord sur les efforts à fournir pour tenir la trajectoire des finances publiques."
+      ],
+      "publishedAt": "2026-12-19T10:30:10+00:00",
+      "updatedAt": "2026-12-19T10:30:10+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/19/un-budget-2027-adopte-mais-un-compromis-introuvable_6823407_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "7b0f2249cd90d2f8282bdcf9f433683556f01330b5ee3b75322fcbdb4425ffaf",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-44505f033645aeb500",
       "revision": 1,
       "category": "france",
@@ -1113,8 +1068,8 @@
       "bullets": [
         "Le professeur de mathématiques et d’économie Elyès Jouini estime, dans une tribune au « Monde », qu’il ne suffira pas d’afficher les critères de sélection et leur pondération dans Parcoursup pour que les filles se tournent davantage vers les formations scientifiques."
       ],
-      "publishedAt": "2026-12-18T15:00:11+00:00",
-      "updatedAt": "2026-12-18T15:00:11+00:00",
+      "publishedAt": "2026-12-18T15:00:06+00:00",
+      "updatedAt": "2026-12-18T15:00:06+00:00",
       "importance": 64,
       "sources": [
         {
@@ -1127,6 +1082,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "f62a37a65528d243d267d0e127b2d85b2e00372489cb3d6b0dab7f72fdaad9b3",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-368b9e6cc8a18cb0a0",
+      "revision": 1,
+      "category": "france",
+      "topic": "Justice",
+      "title": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable",
+      "bullets": [
+        "La France a \"manqué à ses obligations\", et elle a été condamnée par la Cour de justice de l'Union européenne (CJUE), en raison de concentrations trop élevées de nitrates dans l'eau potable, a fait savoir l'institution, jeudi 17 décembre.",
+        "Or, l'institution estime que la France n'a pas assuré la conformité des eaux destinées à la consommation humaine dans 102 unités de distribution d'eau potable (UDI) sur les 107 concernées par les poursuites engagées par Bruxelles en 2024.",
+        "Outre ses propres frais judiciaires, la France devra payer deux tiers de ceux de la Commission européenne."
+      ],
+      "publishedAt": "2026-12-17T16:13:35+00:00",
+      "updatedAt": "2026-12-17T16:13:35+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "de305e676fe5a5ebfd76a2d6abbec6393e4f114e8653b843cbfdb56989f04d08",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T12:22:29.304112+00:00",
+      "context": null
     },
     {
       "id": "rss-d300c29aab8bf4a9b4",
@@ -1152,6 +1135,31 @@
       "provenance": "rss-excerpt",
       "summaryInput": "9132d26488becff1128722dfdcde96a68ea88f25df88d825d17439c8fea33462",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-fed92907e44d653283",
+      "revision": 1,
+      "category": "france",
+      "topic": "Justice",
+      "title": "Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes",
+      "bullets": [
+        "Députés et sénateurs de gauche avaient saisi l’institution de la rue de Montpensier après l’adoption, le 20 novembre, du texte porté par un député Les Républicains et soutenu par le gouvernement.",
+        "Jeudi, le Conseil constitutionnel leur a donné tort."
+      ],
+      "publishedAt": "2026-12-17T18:15:03+00:00",
+      "updatedAt": "2026-12-17T18:15:03+00:00",
+      "importance": 62,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/17/le-conseil-constitutionnel-valide-la-loi-pour-une-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-avec-des-reserves-minimes_6822611_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "3544a4159cf3bf224650ed4260378036405f7e21fd08302185c204d57c24968d",
+      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1165,7 +1173,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 7
+      "candidates": 10
     },
     {
       "publisher": "Franceinfo",
@@ -1177,7 +1185,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1189,13 +1197,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 15
     },
     {
       "publisher": "Le Figaro",
@@ -1213,7 +1221,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 5
+      "candidates": 8
     },
     {
       "publisher": "Le Figaro",
@@ -1231,13 +1239,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 12
     },
     {
       "publisher": "Le Monde",
@@ -1255,7 +1263,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Le Monde",
