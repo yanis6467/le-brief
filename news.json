@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-19",
-  "preparedAt": "2026-12-19T17:39:05.440069+00:00",
+  "preparedAt": "2026-12-19T21:21:24.210961+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -73,7 +73,7 @@
       ],
       "publishedAt": "2026-12-19T09:03:43+00:00",
       "updatedAt": "2026-12-19T09:03:43+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -99,7 +99,7 @@
       ],
       "publishedAt": "2026-12-19T08:36:04+00:00",
       "updatedAt": "2026-12-19T08:36:04+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -127,7 +127,7 @@
       ],
       "publishedAt": "2026-12-19T08:27:42+00:00",
       "updatedAt": "2026-12-19T08:27:42+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -207,7 +207,7 @@
       ],
       "publishedAt": "2026-12-19T09:14:55+00:00",
       "updatedAt": "2026-12-19T09:14:55+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -235,7 +235,7 @@
       ],
       "publishedAt": "2026-12-19T08:32:34+00:00",
       "updatedAt": "2026-12-19T08:32:34+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -416,34 +416,6 @@
       "context": null
     },
     {
-      "id": "rss-4b111f2403ec13fa65",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "LOREAL : L'Oréal va acquérir 10% du capital d'Armani (qui lui rapporte plus d'un milliard d'euros de revenus via les parfums et les soins) et Essilorluxottica 2%",
-      "bullets": [
-        "Ce mercredi 16 décembre, la fondation Giorgio Armani, qui détient en nue-propriété (en gros la propriété sans la perception des dividendes) 100% du capital du groupe italien a annoncé une cession de 15% des titres de l'entreprise.",
-        "Le groupe de cosmétiques L'Oréal prendra 10% du capital, le spécialiste de l'optique Essilorluxottica 2% et les héritiers de Giorgio Armani, le fondateur de la griffe décédé en 2025 à l'âge de 91 ans, 3%.",
-        "La réalisation de l'opération ne requiert aucune autorisation réglementaire et devrait intervenir au début du premier trimestre 2027."
-      ],
-      "publishedAt": "2026-12-16T17:56:34+00:00",
-      "updatedAt": "2026-12-16T17:56:34+00:00",
-      "importance": 54,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/loreal-FR0000120321/actualites/loreal-l-oreal-va-acquerir-10-du-capital-d-armani-qui-lui-rapporte-plus-d-un-milliard-d-euros-de-revenus-via-les-parfums-et-les-soins-et-essilorluxottica-2-1175799.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "013a296517f49941738b175785692ba34c2093c06d4cd492bc8f0193dd8d05a9",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T06:14:14.460365+00:00",
-      "context": null
-    },
-    {
       "id": "rss-c0a7a238f5437b418f",
       "revision": 1,
       "category": "world",
@@ -524,6 +496,34 @@
       "context": null
     },
     {
+      "id": "rss-cd94a539fd62216629",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise",
+      "bullets": [
+        "En six mois, le pays enregistre une baisse de 60% de la fréquentation.",
+        "Au total, 70% des établissements sont fermés, et les nouveaux projets hôteliers sur lesquels misait le gouvernement communiste sont à l'arrêt.",
+        "Le guide de France Télévisions, Miguel, est bien content de faire monter les membres de l'équipe dans sa Ford Fairlane de 1957."
+      ],
+      "publishedAt": "2026-12-19T19:56:56+00:00",
+      "updatedAt": "2026-12-19T19:56:56+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "article-extract",
+      "summaryInput": "2dccc9429151a20f5ae896376961595a700075cb27bc027fa5bdb083ab265bd2",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T21:21:24.210961+00:00",
+      "context": null
+    },
+    {
       "id": "rss-a80aa317c3b75e1eca",
       "revision": 1,
       "category": "world",
@@ -563,7 +563,7 @@
       ],
       "publishedAt": "2026-12-19T07:00:15+00:00",
       "updatedAt": "2026-12-19T07:00:15+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -574,6 +574,30 @@
       "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "a97784ede90687659631ea1b4a3083cc2cd3d587edcafb499f506faaae1a18fe",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-31491ad89360e78115",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
+      "bullets": [
+        "Le président serbe par intérim, Aleksandar Cupic, a annoncé, samedi, à l’issue d’une réunion des plus hauts responsables gouvernementaux et des services de sécurité du pays, que Belgrade allait solliciter une assistance internationale, a rapporté Associated Press (AP)."
+      ],
+      "publishedAt": "2026-12-19T19:50:50+00:00",
+      "updatedAt": "2026-12-19T19:50:50+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f6c51a788885a8a274c99b23cea2b45143f9fd86174e2d4c240063219cca5178",
       "detailLevel": "preview"
     },
     {
@@ -589,7 +613,7 @@
       ],
       "publishedAt": "2026-12-18T21:01:56+00:00",
       "updatedAt": "2026-12-18T21:01:56+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -616,7 +640,7 @@
       ],
       "publishedAt": "2026-12-19T07:34:46+00:00",
       "updatedAt": "2026-12-19T07:34:46+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -630,41 +654,44 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a055ed512509d6aae1",
-      "revision": 2,
+      "id": "rss-cf457925f10110733b",
+      "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Face à la presse diplomatique, les candidats à la présidentielle exposent leurs fractures sur la politique internationale",
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
       "bullets": [
-        "DÉCRYPTAGE - L’Association de la presse diplomatique a reçu les principaux prétendants à l’Élysée pour les interroger sur leur programme de politique étrangère.",
-        "Après Le Pen, Glucksmann, Retailleau et Philippe, elle accueillera Mélenchon en janvier."
+        "Sur une nuit le week-end, l'alcool peut représenter 8 000 zl (2 000 euros) de nos bénéfices.",
+        "Marta Zin-Sedek, du Centre national de lutte contre les addictions, assure qu'il s'agit d'une question de santé publique pour le pays, où l'alcool reste très bon marché et plus accessible que dans d'autres Etats européens.",
+        "Mais la nouveauté, c'est l'interdiction de la publicité qui concerne maintenant aussi la bière, et même les bières sans alcool si leur emballage rappelle celui d'une bière classique."
       ],
-      "publishedAt": "2026-12-18T18:30:37+00:00",
-      "updatedAt": "2026-12-18T18:30:37+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-19T14:03:22+00:00",
+      "updatedAt": "2026-12-19T14:03:22+00:00",
+      "importance": 75,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/face-a-la-presse-diplomatique-les-candidats-a-la-presidentielle-exposent-leurs-fractures-sur-la-politique-internationale-20261217",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3cfd6fac6862209d2250bc130c509c4ece8f5e1406b2a47e3df174427a4a972e",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
+      "context": null
     },
     {
       "id": "rss-ce30d803a4db8f5944",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
       "title": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes",
       "bullets": [
-        "Une cérémonie commémorative avec le maire de Berlin et le président allemand est prévue samedi dans la soirée à l’emplacement de l’attaque à la voiture-bélier qui avait fait 12 morts et des dizaines de blessés, au centre de la capitale."
+        "Une cérémonie commémorative avec le maire de Berlin et le président allemand s’est déroulée samedi soir à l’emplacement de l’attaque à la voiture-bélier qui avait fait 12 morts et des dizaines de blessés, au centre de la capitale."
       ],
-      "publishedAt": "2026-12-19T11:28:54+00:00",
-      "updatedAt": "2026-12-19T11:28:54+00:00",
+      "publishedAt": "2026-12-19T11:28:52+00:00",
+      "updatedAt": "2026-12-19T11:28:52+00:00",
       "importance": 75,
       "sources": [
         {
@@ -680,108 +707,56 @@
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "cb241fd6ef39df96db7932ed5db03a4ea6aa67948e96dd986c079b0f769e6453",
+      "summaryInput": "bc167a01883308237456a893673fc822aee673bd19aa3008561ec97e66575bb0",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-d85958278819a2de8a",
-      "revision": 1,
+      "id": "rss-a055ed512509d6aae1",
+      "revision": 2,
       "category": "world",
       "topic": "International",
-      "title": "« L’armée russe a enclenché ses préparatifs en vue d’une possible attaque contre l’Otan » : l’alerte de Martin Herem, ministre estonien de la Défense",
+      "title": "Face à la presse diplomatique, les candidats à la présidentielle exposent leurs fractures sur la politique internationale",
       "bullets": [
-        "ENTRETIEN - En multipliant les actes hostiles envers les pays d’Europe, Moscou entend en « fracturer » les sociétés et surcharger leurs services de sécurité et de renseignements, avance le ministre chargé de la Défense de l’Estonie."
+        "DÉCRYPTAGE - L’Association de la presse diplomatique a reçu les principaux prétendants à l’Élysée pour les interroger sur leur programme de politique étrangère.",
+        "Après Le Pen, Glucksmann, Retailleau et Philippe, elle accueillera Mélenchon en janvier."
       ],
-      "publishedAt": "2026-12-17T19:45:00+00:00",
-      "updatedAt": "2026-12-17T19:45:00+00:00",
-      "importance": 72,
+      "publishedAt": "2026-12-18T18:30:37+00:00",
+      "updatedAt": "2026-12-18T18:30:37+00:00",
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/l-armee-russe-a-enclenche-ses-preparatifs-en-vue-d-une-possible-attaque-contre-l-otan-l-alerte-de-martin-herem-ministre-estonien-de-la-defense-20261217",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/face-a-la-presse-diplomatique-les-candidats-a-la-presidentielle-exposent-leurs-fractures-sur-la-politique-internationale-20261217",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "67d68ec46ffa2021e8ee89b8085aad53d1e92d66a3d2cca05c006fd9836a8595",
+      "summaryInput": "3cfd6fac6862209d2250bc130c509c4ece8f5e1406b2a47e3df174427a4a972e",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9e4661032ffd110b07",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
-      "bullets": [
-        "Trois navires marchands ont été frappés, vendredi, par des drones en mer Noire, près des côtes roumaines, provoquant un incendie à bord de l’un d’eux et la disparition de son capitaine."
-      ],
-      "publishedAt": "2026-12-19T16:39:46+00:00",
-      "updatedAt": "2026-12-19T16:39:46+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3064928045dfa55a76cf2e816791b9f5e0d6b3eb30db85fd8a8b6687e7e4cc58",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-1401dd0c572fcb19b5",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "La compagnie ferroviaire publique espagnole annonce avoir été la cible d'une cyberattaque",
-      "bullets": [
-        "La compagnie ferroviaire publique espagnole, la Renfe, a annoncé samedi 19 décembre avoir été la cible d'une cyberattaque.",
-        "La compagnie n'a pas précisé le nombre de personnes concernées.",
-        "La compagnie assure avoir pris des mesures dès la découverte des faits pour limiter \"l'accès détecté\" et elle continue de travailler \"pour déterminer avec précision l'ampleur de l'incident\"."
-      ],
-      "publishedAt": "2026-12-19T13:03:21+00:00",
-      "updatedAt": "2026-12-19T13:03:21+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-publique-espagnole-annonce-avoir-ete-la-cible-d-une-cyberattaque_8336514.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "87ecd0c46fe7c6a2ec871e2f6c4e06bf60d389ac17acc5ce3f688202afb3419c",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-a83bb30b52cdeda22d",
+      "id": "rss-ed43e84cc37ab757df",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
+      "title": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
       "bullets": [
-        "Les dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été rejetées vendredi soir.",
-        "L’Assemblée nationale a ainsi adopté définitivement les textes budgétaires pour 2027 avant les fêtes de fin d’année, une première depuis 2024."
+        "En protégeant à grands frais l’électorat retraité qui vote assez peu pour elle, la gauche risque d’affaiblir sa capacité à porter les politiques publiques dont dépendent l’amélioration des conditions d’existence de son propre électorat, soulignent les chercheurs Cyril Benoît et Tim Vlandas dans une tribune au « Monde »."
       ],
-      "publishedAt": "2026-12-19T04:00:13+00:00",
-      "updatedAt": "2026-12-19T04:00:13+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-19T16:00:06+00:00",
+      "updatedAt": "2026-12-19T16:00:06+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
-      "summaryInput": "aa20dbbe406dc592eaa44a59e93c0c83b836bbd70225feb70fb82817a2f8c80e",
+      "summaryInput": "8497a3a56df3ba4dec2e61c62c734ee8cb92a3a928246f457e1bca7cb6b48353",
       "detailLevel": "preview"
     },
     {
@@ -844,7 +819,7 @@
       ],
       "publishedAt": "2026-12-17T19:11:06+00:00",
       "updatedAt": "2026-12-17T19:11:06+00:00",
-      "importance": 82,
+      "importance": 81,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -868,7 +843,7 @@
       ],
       "publishedAt": "2026-12-18T19:53:17+00:00",
       "updatedAt": "2026-12-18T19:53:17+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -894,7 +869,7 @@
       ],
       "publishedAt": "2026-12-19T06:53:00+00:00",
       "updatedAt": "2026-12-19T06:53:00+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -935,34 +910,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-cf457925f10110733b",
-      "revision": 1,
-      "category": "france",
-      "topic": "Santé",
-      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
-      "bullets": [
-        "Sur une nuit le week-end, l'alcool peut représenter 8 000 zl (2 000 euros) de nos bénéfices.",
-        "Marta Zin-Sedek, du Centre national de lutte contre les addictions, assure qu'il s'agit d'une question de santé publique pour le pays, où l'alcool reste très bon marché et plus accessible que dans d'autres Etats européens.",
-        "Mais la nouveauté, c'est l'interdiction de la publicité qui concerne maintenant aussi la bière, et même les bières sans alcool si leur emballage rappelle celui d'une bière classique."
-      ],
-      "publishedAt": "2026-12-19T14:03:22+00:00",
-      "updatedAt": "2026-12-19T14:03:22+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "article-extract",
-      "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
-      "context": null
-    },
-    {
       "id": "rss-bbb46c2657cada85d6",
       "revision": 1,
       "category": "france",
@@ -991,52 +938,31 @@
       "context": null
     },
     {
-      "id": "rss-aad451bcaff0f75401",
+      "id": "rss-342affd0f2c9c9d2b8",
       "revision": 1,
       "category": "france",
-      "topic": "France",
-      "title": "Face à la surpopulation carcérale, le dernier plan de Gérald Darmanin pour sauver les prisons du naufrage",
+      "topic": "Santé",
+      "title": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance santé américain en pleine rue à New York en 2024",
       "bullets": [
-        "DÉCRYPTAGE - Le ministre de la Justice a annoncé la construction de 6 409 nouvelles places d’ici à 2029 pour un coût de 2,5 milliards d’euros."
+        "Luigi Mangione, accusé du meurtre du patron d'une entreprise d'assurance santé américaine à New York en 2024, a été condamné à un peu plus de 35 ans de prison par une juge fédérale de New York, annoncent plusieurs médias américains, dont le New York Times et NBC News, vendredi 18 décembre.",
+        "La magistrate, Margaret Garnett, l'a condamné à exactement 425 mois de prison, à l'issue d'une audience au cours de laquelle chaque partie a pu s'exprimer, ainsi que l'homme de 28 ans."
       ],
-      "publishedAt": "2026-12-18T18:15:00+00:00",
-      "updatedAt": "2026-12-18T18:15:00+00:00",
+      "publishedAt": "2026-12-18T21:51:19+00:00",
+      "updatedAt": "2026-12-18T21:51:19+00:00",
       "importance": 66,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/face-a-la-surpopulation-carcerale-le-dernier-plan-de-gerald-darmanin-pour-sauver-les-prisons-du-naufrage-20261218",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ed43e84cc37ab757df",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
-      "bullets": [
-        "En protégeant à grands frais l’électorat retraité qui vote assez peu pour elle, la gauche risque d’affaiblir sa capacité à porter les politiques publiques dont dépendent l’amélioration des conditions d’existence de son propre électorat, soulignent les chercheurs Cyril Benoît et Tim Vlandas dans une tribune au « Monde »."
-      ],
-      "publishedAt": "2026-12-19T16:00:06+00:00",
-      "updatedAt": "2026-12-19T16:00:06+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-19",
-      "provenance": "rss-excerpt",
-      "summaryInput": "8497a3a56df3ba4dec2e61c62c734ee8cb92a3a928246f457e1bca7cb6b48353",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "25da1264f83211b038f14dabb00cc0df9a847575c498f0b0006689c8e78aa7f0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-19T21:21:24.210961+00:00",
+      "context": null
     },
     {
       "id": "rss-a171343c4f5f9099ba",
@@ -1086,6 +1012,54 @@
       "verifiedAt": "2026-12-19",
       "provenance": "rss-excerpt",
       "summaryInput": "7b0f2249cd90d2f8282bdcf9f433683556f01330b5ee3b75322fcbdb4425ffaf",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-9e75e749a896ffc1c2",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : à la Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
+      "bullets": [
+        "Durant son séjour de quarante-huit heures sur l’île, vendredi et samedi, l’ancien premier ministre multiplie les rencontres avec les élus locaux afin d’obtenir les 500 signatures dont il a besoin pour se qualifier pour la course à l’Elysée."
+      ],
+      "publishedAt": "2026-12-19T10:30:06+00:00",
+      "updatedAt": "2026-12-19T10:30:06+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ed9eaa9418bfccabdc57a515a8bd5cdb2da6f510a9909d90e39e5afced35af6f",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-aad451bcaff0f75401",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Face à la surpopulation carcérale, le dernier plan de Gérald Darmanin pour sauver les prisons du naufrage",
+      "bullets": [
+        "DÉCRYPTAGE - Le ministre de la Justice a annoncé la construction de 6 409 nouvelles places d’ici à 2029 pour un coût de 2,5 milliards d’euros."
+      ],
+      "publishedAt": "2026-12-18T18:15:00+00:00",
+      "updatedAt": "2026-12-18T18:15:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/face-a-la-surpopulation-carcerale-le-dernier-plan-de-gerald-darmanin-pour-sauver-les-prisons-du-naufrage-20261218",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
       "detailLevel": "preview"
     },
     {
@@ -1152,7 +1126,7 @@
       ],
       "publishedAt": "2026-12-17T18:15:03+00:00",
       "updatedAt": "2026-12-17T18:15:03+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1177,7 +1151,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "publisher": "Franceinfo",
