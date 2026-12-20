@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-20",
-  "preparedAt": "2026-12-20T18:25:24.222758+00:00",
+  "preparedAt": "2026-12-20T22:25:42.238291+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -19,7 +19,7 @@
       ],
       "publishedAt": "2026-12-20T07:10:30+00:00",
       "updatedAt": "2026-12-20T07:10:30+00:00",
-      "importance": 87,
+      "importance": 86,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -47,7 +47,7 @@
       ],
       "publishedAt": "2026-12-19T21:43:22+00:00",
       "updatedAt": "2026-12-19T21:43:22+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -87,6 +87,34 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-4bd3cb72f81bf71a35",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?",
+      "bullets": [
+        "Cette taxe pourrait aller de 5 euros à la totalité de la consultation.",
+        "Des modalités à préciserSelon l'Ordre des médecins, 27 millions de rendez-vous, soit environ 10% du temps médical, sont manqués chaque année.",
+        "On a une chose importante en médecine, c'est la relation de confiance.\"Pour échapper à cette taxe, le patient devra justifier d'un motif sérieux."
+      ],
+      "publishedAt": "2026-12-20T15:19:00+00:00",
+      "updatedAt": "2026-12-20T15:19:00+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "95bc58c8215f5e0420f1d8faf53584407ac65310add4106cad0b2986cc208989",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
+      "context": null
+    },
+    {
       "id": "rss-a7bfb02d37f4309b3a",
       "revision": 1,
       "category": "eco",
@@ -98,7 +126,7 @@
       ],
       "publishedAt": "2026-12-20T06:59:55+00:00",
       "updatedAt": "2026-12-20T06:59:55+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -114,6 +142,34 @@
       "context": null
     },
     {
+      "id": "rss-f8a1e4f09bd7de573d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"Il a commencé à attaquer avec la visseuse\" : attention aux arnaques avec les serruriers",
+      "bullets": [
+        "J'ai eu un choc : 2 618 euros.",
+        "En moyenne, une prestation de ce type ne doit pas excéder 1 200 euros.",
+        "Jamais de la vie je facture une ouverture 800 euros."
+      ],
+      "publishedAt": "2026-12-20T19:47:41+00:00",
+      "updatedAt": "2026-12-20T19:47:41+00:00",
+      "importance": 75,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "d9bc5716994d2a33ecfcdb29a50169b2202ea535c5afb2046b9ef3d93f379383",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T22:25:42.238291+00:00",
+      "context": null
+    },
+    {
       "id": "rss-fc161b6b349cd6cc88",
       "revision": 1,
       "category": "eco",
@@ -125,7 +181,7 @@
       ],
       "publishedAt": "2026-12-19T07:34:46+00:00",
       "updatedAt": "2026-12-19T07:34:46+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -149,8 +205,8 @@
         "Sont concernés les noms, prénoms, dates de naissance, adresses postales, numéros de téléphone, adresses e-mail et numéros de cartes de fidélité.",
         "Leclerc, 18 millions de cartes de fidélité de l’enseigne sont en circulation."
       ],
-      "publishedAt": "2026-12-20T16:42:36+00:00",
-      "updatedAt": "2026-12-20T16:42:36+00:00",
+      "publishedAt": "2026-12-20T21:32:46+00:00",
+      "updatedAt": "2026-12-20T21:32:46+00:00",
       "importance": 67,
       "sources": [
         {
@@ -167,31 +223,59 @@
       "context": null
     },
     {
-      "id": "rss-b10ac7653b409eccdb",
+      "id": "rss-3721ed177ac67a23b9",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le Journal du Dimanche a été victime d’une cyberattaque",
+      "title": "Cyberattaque visant Crédit Mutuel Arkéa: neuf personnes mises en examen",
       "bullets": [
-        "«Ces derniers jours, le site Internet du Journal du Dimanche a été victime d’une cyberattaque, perturbant votre accès à nos articles», a révélé la rédaction de l’hebdomadaire dans une lettre publiée sur son site internet.",
-        "Dans la nuit du 25 novembre, l’Agence France-Presse avait également été victime d’une cyberattaque.",
-        "La rédaction du Journal du Dimanche, dans son courrier, a tenu à «remercier [ses] équipes techniques pour leur mobilisation et, surtout, vous, chers lecteurs, pour votre patience, votre fidélité et vos nombreux témoignages de soutien»."
+        "Après le piratage, le président de Crédit Mutuel Arkéa, Julien Carmona avait décrit dans un entretien à l’AFP une attaque «inédite en termes de sophistication» et de «technicité».",
+        "Soit «1 % des fonds propres» de l’entreprise, ou «l’équivalent d’un trimestre de résultats», «donc la solidité de l’établissement n’est absolument pas affectée», assurait-il.",
+        "Une somme de 220 millions d’euros avait été évoquée samedi, mais le parquet a ensuite reçu des informations complémentaires, puis expliqué que ce montant n’était «pas certain à ce stade» et que le préjudice définitif ne pouvait pas être déterminé «en l’état»."
       ],
-      "publishedAt": "2026-12-19T20:53:42+00:00",
-      "updatedAt": "2026-12-19T20:53:42+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-20T21:32:44+00:00",
+      "updatedAt": "2026-12-20T21:32:44+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/le-journal-du-dimanche-a-ete-victime-d-une-cyberattaque-20261219",
+          "url": "https://www.lefigaro.fr/societes/un-braquage-d-un-genre-nouveau-le-prejudice-du-piratage-de-credit-mutuel-arkea-estime-a-220-millions-d-euros-plus-du-double-de-l-estimation-initiale-20261220",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "article-extract",
-      "summaryInput": "b7e9109e39d41871b49fed9df2ad4ff610cf3dbf815ebdd364f9554a1a6e943e",
+      "summaryInput": "60712b015146c6cfd7854e6e09278cd02f20c13157b0592c03a9d58340633863",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
+      "enrichedAt": "2026-12-20T22:25:42.238291+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-96a53fcf5ee49fc391",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"C'est du temps qu'on ne récupère jamais\" : que pensent les Français des 35 heures ?",
+      "bullets": [
+        "Ce que j'ai pu voir entre mes anciens salariés à 39 heures et les nouveaux, c'est que généralement, le lundi matin, ils arrivent plus en forme\", observe Sébastien Paul, le dirigeant de Magic Feet.",
+        "À 28 ans, il ne serait pas contre travailler plus si les heures supplémentaires étaient exonérées de cotisations sociales et patronales.",
+        "L'importance du temps associatifÀ l'inverse, Jean-Luc Mélenchon veut réduire la durée de travail à 32 heures pour certaines professions, laissant plus de temps libre."
+      ],
+      "publishedAt": "2026-12-20T21:00:10+00:00",
+      "updatedAt": "2026-12-20T21:00:10+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/emploi/c-est-du-temps-qu-on-ne-recupere-jamais-que-pensent-les-francais-des-35-heures_8337882.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "05d7a30915aedda6f36cab104389eaf2e5389ef17b0966a923733f369ebc0a65",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T22:25:42.238291+00:00",
       "context": null
     },
     {
@@ -244,83 +328,6 @@
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
       "summaryInput": "04faf5f2b487a1100c0ba5ca28eec82c389650f74263ffa068dfad36d2fe42b1",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-612b1ff37685f2e822",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
-      "bullets": [
-        "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la rigueur en espérant se donner un gage de sérieux budgétaire."
-      ],
-      "publishedAt": "2026-12-20T09:00:09+00:00",
-      "updatedAt": "2026-12-20T09:00:09+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "577e0d1fda6dcad7b28e716e5a49bca5227924eed57ef32529528cbd446d75ce",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-54a77fda14390ca743",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "En raison de la mobilisation du 19 décembre, \"les centres-villes ont été désertés par les consommateurs\", regrette la Confédération des commerçants de France",
-      "bullets": [
-        "\"Les centres-villes ont été désertés par les consommateurs\" samedi, regrette dimanche 20 décembre sur franceinfo Pierre Bosche, président de la Confédération des commerçants de France, au lendemain de la nouvelle journée de mobilisation contre la vie chère.",
-        "\"Les premiers retours tablent sur une baisse de 50% de la fréquentation dans les centres-villes.\"Samedi, le ministère de l'Intérieur a fait état de 73 000 manifestants dans toute la France, sans incidents de même ampleur que ceux du 17 octobre.",
-        "Aujourd'hui, ça n'a pas de sens d'accueillir la collection d'été à partir de janvier-février."
-      ],
-      "publishedAt": "2026-12-20T07:35:23+00:00",
-      "updatedAt": "2026-12-20T07:35:23+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "8778ccc0d1d93713010a78f239064c7f82eec522aaacc1b3b8fcea5d054ee320",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-8280ab371279a56422",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Le marché américain, îlot de prospérité pour les géants du luxe",
-      "bullets": [
-        "DÉCRYPTAGE - Les géants européens y voient leurs ventes progresser sensiblement.",
-        "Ils affrontent toutefois la montée de certaines marques locales qui ont le vent en poupe."
-      ],
-      "publishedAt": "2026-12-20T07:15:00+00:00",
-      "updatedAt": "2026-12-20T07:15:00+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/le-marche-americain-ilot-de-prosperite-pour-les-geants-du-luxe-20261220",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "96923750df90e49e6a782fe3b29b43aa2d4ba4fd5a24fd1cd7d05d0d12a245b5",
       "detailLevel": "preview"
     },
     {
@@ -416,7 +423,7 @@
       ],
       "publishedAt": "2026-12-20T09:56:00+00:00",
       "updatedAt": "2026-12-20T09:56:00+00:00",
-      "importance": 87,
+      "importance": 86,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -480,34 +487,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b0bbfe4142f3b02547",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Andy Burnham a un plan révolutionnaire pour le Royaume-Uni",
-      "bullets": [
-        "Jeudi 17 décembre 2026, devant les députés, le Premier ministre britannique Andy Burnham jette un pavé dans la mare avec l'annonce la plus spectaculaire de son programme.",
-        "Sa suppression s'inscrit dans un programme sur dix ans présenté par Andy Burnham, et nommé Hope for Britain, l'Espoir pour la Grande-Bretagne.",
-        "Sans plan de financement, ce qui n'arrivera pas avant novembre prochain, ce document n'est qu'une farce.\" L'opposition craint une augmentation des impôts pour financer ce programme alors qu'elle est déjà vent debout contre la mise en place d'une redevance pour financer l'audiovisuel public."
-      ],
-      "publishedAt": "2026-12-20T08:05:38+00:00",
-      "updatedAt": "2026-12-20T08:05:38+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/andy-burnham-a-un-plan-revolutionnaire-pour-le-royaume-uni_8337291.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "fada429c82b28bfd87d4dd1a23db072ef47adf54729d6a7981cf073024f70ab4",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
-      "context": null
-    },
-    {
       "id": "rss-f4680baaf105240074",
       "revision": 1,
       "category": "world",
@@ -520,7 +499,7 @@
       ],
       "publishedAt": "2026-12-18T21:01:56+00:00",
       "updatedAt": "2026-12-18T21:01:56+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -534,6 +513,58 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
+    },
+    {
+      "id": "rss-27982594816d305931",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
+      "bullets": [
+        "La coalition dirigée par l'Arabie saoudite qui combat les houthis au Yémen a annoncé dimanche 20 décembre que ces combattants pro-iraniens avaient frappé un site gazier à Djeddah, sur la mer Rouge, en Arabie saoudite.",
+        "La compagnie de gaz et pétrole liquéfié Khazzen \"a été attaquée par un drone de la milice terroriste houthie\", selon le porte-parole de la coalition, Turki al-Malki, qui annonce une \"réponse immédiate à l'incident\".",
+        "Vendredi, les rebelles avaient affirmé que 10 personnes avaient été tuées dans des frappes saoudiennes sur Sanaa, qu'ils contrôlent depuis plus de dix ans."
+      ],
+      "publishedAt": "2026-12-20T18:47:46+00:00",
+      "updatedAt": "2026-12-20T18:47:46+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "14ad56fdd69dced850400f2056c9dc7d2098609188c13d09a24705483f0cc708",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-5b3e036d2f8c23f3ef",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "À Jérusalem, Jean-Noël Barrot et Yaïr Lapid tentent d’enterrer la hache de guerre",
+      "bullets": [
+        "Le ministre français des Affaires étrangères espère renouer avec Israël malgré les divergences qui continuent d’opposer les deux pays."
+      ],
+      "publishedAt": "2026-12-20T18:16:49+00:00",
+      "updatedAt": "2026-12-20T18:16:49+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/a-jerusalem-jean-noel-barrot-et-yair-lapid-tentent-d-enterrer-la-hache-de-guerre-20261220",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ac9272db6538648f9fd9dc3f205283ca5c2b5c3a36c92d83c315bf6f1a2c2745",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-a61f7c30e02dbf3dc8",
@@ -561,34 +592,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-27982594816d305931",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
-      "bullets": [
-        "La coalition dirigée par l'Arabie saoudite qui combat les houthis au Yémen a annoncé dimanche 20 décembre que ces combattants pro-iraniens avaient frappé un site gazier à Djeddah, sur la mer Rouge, en Arabie saoudite.",
-        "La compagnie de gaz et pétrole liquéfié Khazzen \"a été attaquée par un drone de la milice terroriste houthie\", selon le porte-parole de la coalition, Turki al-Malki, qui annonce une \"réponse immédiate à l'incident\".",
-        "Vendredi, les rebelles avaient affirmé que 10 personnes avaient été tuées dans des frappes saoudiennes sur Sanaa, qu'ils contrôlent depuis plus de dix ans."
-      ],
-      "publishedAt": "2026-12-20T15:36:15+00:00",
-      "updatedAt": "2026-12-20T15:36:15+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "14ad56fdd69dced850400f2056c9dc7d2098609188c13d09a24705483f0cc708",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
-      "context": null
-    },
-    {
       "id": "rss-8115e88f117c8ddacc",
       "revision": 1,
       "category": "world",
@@ -614,60 +617,54 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-719b405d81b779d0de",
+      "id": "rss-4406964c2f43aa43cc",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque contre une église",
+      "title": "En Israël, l’espoir d’une nouvelle ère politique ne va pas jusqu’au rêve de paix : le récit de l’envoyé spécial du Figaro",
       "bullets": [
-        "La Jordanie a exécuté neuf personnes condamnées pour \"terrorisme\", dimanche 20 décembre dans une prison à 70 kilomètres au sud de la capitale, Amman, a annoncé le gouvernement.",
-        "Parmi elles, figurent trois hommes condamnés à mort pour l'attaque d'une église grecque orthodoxe le 23 octobre à Karak, dans le sud du pays.",
-        "Les assaillants, deux frères et un membre de leur famille, avaient fait irruption durant des obsèques avant d'ouvrir le feu, faisant 10 morts et 25 blessés, une attaque sans précédent contre la communauté chrétienne en Jordanie, nombreuse dans le gouvernorat de Karak."
+        "Le remplacement de Benyamin Netanyahou par Gadi Eisenkot au poste de premier ministre nourrit les attentes de la société israélienne sur un retour à l’état de droit.",
+        "Mais les défis sécuritaires restent les mêmes et le pays n’est pas prêt à baisser la garde."
       ],
-      "publishedAt": "2026-12-20T10:49:42+00:00",
-      "updatedAt": "2026-12-20T10:49:42+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-20T20:15:40+00:00",
+      "updatedAt": "2026-12-20T20:15:40+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html",
-          "access": "public"
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-israel-l-espoir-d-une-nouvelle-ere-politique-ne-va-pas-jusqu-au-reve-de-paix-le-recit-de-l-envoye-special-du-figaro-20261220",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "fa863245152e9c45b4085c488a32c8c8a50b25c42de34ca9c07915f2320ab040",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "040388be56bc538cdc490d76ffd4e830732b4d92a42395895bcc1e7f7082052f",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-027396eff17852b33f",
+      "id": "rss-55ce1b4f77c48da200",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+      "title": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
       "bullets": [
-        "Deux jours plus tôt, une précédente attaque ciblait déjà cette infrastructure hautement symbolique pour Moscou.",
-        "L'Ukraine a de nouveau visé le pont reliant la Russie à la Crimée annexée avec des drones et missiles, a rapporté un responsable russe, dimanche 20 décembre.",
-        "Vladimir Poutine avait alors dénoncé ces frappes contre une infrastructure \"exclusivement civile\" et promis des représailles \"encore plus douloureuses que ce que le régime de Kiev a infligé au pont\"."
+        "Des dizaines de milliers de partisans du mouvement chiite ont manifesté dans la capitale libanaise, dimanche, pour exiger le retrait de deux décisions gouvernementales visant ses activités militaires.",
+        "Deux personnes ont été tuées par des tirs en marge du rassemblement."
       ],
-      "publishedAt": "2026-12-20T07:08:38+00:00",
-      "updatedAt": "2026-12-20T07:08:38+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-20T18:30:47+00:00",
+      "updatedAt": "2026-12-20T18:30:47+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "3c5d3a729c2130e70d2d92cce5cdacd14b4a258d0058639189f4bb5595c77c8d",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "69bbff7a84793c04d743b2dedfb46f163ae638b5ea98c1dc570f6da45d8ee97c",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-f4a52fc1964bb9f36e",
@@ -694,27 +691,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-78a7c263c93afbaf0d",
+      "id": "rss-221a659929c0d267d3",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
+      "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
       "bullets": [
-        "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre."
+        "Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ».",
+        "Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonnés d’avoir planifié une action violente aux ressorts idéologiques confus, entre marqueurs de l’ultradroite radicale et…"
       ],
-      "publishedAt": "2026-12-19T23:30:56+00:00",
-      "updatedAt": "2026-12-19T23:30:56+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-20T11:27:20+00:00",
+      "updatedAt": "2026-12-20T11:27:20+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
+      "summaryInput": "d3d4c97261e1b55ddb1e1996e7b4f2be2f222415dd42ae8b8e5ed0ad012b0505",
       "detailLevel": "preview"
     },
     {
@@ -767,29 +765,29 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-4bd3cb72f81bf71a35",
+      "id": "rss-cf457925f10110733b",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?",
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
       "bullets": [
-        "Cette taxe pourrait aller de 5 euros à la totalité de la consultation.",
-        "Des modalités à préciserSelon l'Ordre des médecins, 27 millions de rendez-vous, soit environ 10% du temps médical, sont manqués chaque année.",
-        "On a une chose importante en médecine, c'est la relation de confiance.\"Pour échapper à cette taxe, le patient devra justifier d'un motif sérieux."
+        "Sur une nuit le week-end, l'alcool peut représenter 8 000 zl (2 000 euros) de nos bénéfices.",
+        "Marta Zin-Sedek, du Centre national de lutte contre les addictions, assure qu'il s'agit d'une question de santé publique pour le pays, où l'alcool reste très bon marché et plus accessible que dans d'autres Etats européens.",
+        "Mais la nouveauté, c'est l'interdiction de la publicité qui concerne maintenant aussi la bière, et même les bières sans alcool si leur emballage rappelle celui d'une bière classique."
       ],
-      "publishedAt": "2026-12-20T15:19:00+00:00",
-      "updatedAt": "2026-12-20T15:19:00+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-19T14:03:22+00:00",
+      "updatedAt": "2026-12-19T14:03:22+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html",
+          "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "article-extract",
-      "summaryInput": "95bc58c8215f5e0420f1d8faf53584407ac65310add4106cad0b2986cc208989",
+      "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
       "detailLevel": "article",
       "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
       "context": null
@@ -805,7 +803,7 @@
       ],
       "publishedAt": "2026-12-18T19:53:17+00:00",
       "updatedAt": "2026-12-18T19:53:17+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -831,7 +829,7 @@
       ],
       "publishedAt": "2026-12-20T08:41:11+00:00",
       "updatedAt": "2026-12-20T08:41:11+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -872,57 +870,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-cf457925f10110733b",
+      "id": "rss-78a7c263c93afbaf0d",
       "revision": 1,
       "category": "france",
-      "topic": "Santé",
-      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "topic": "Société",
+      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
       "bullets": [
-        "Sur une nuit le week-end, l'alcool peut représenter 8 000 zl (2 000 euros) de nos bénéfices.",
-        "Marta Zin-Sedek, du Centre national de lutte contre les addictions, assure qu'il s'agit d'une question de santé publique pour le pays, où l'alcool reste très bon marché et plus accessible que dans d'autres Etats européens.",
-        "Mais la nouveauté, c'est l'interdiction de la publicité qui concerne maintenant aussi la bière, et même les bières sans alcool si leur emballage rappelle celui d'une bière classique."
+        "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre."
       ],
-      "publishedAt": "2026-12-19T14:03:22+00:00",
-      "updatedAt": "2026-12-19T14:03:22+00:00",
-      "importance": 73,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-221a659929c0d267d3",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
-      "bullets": [
-        "Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ».",
-        "Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonnés d’avoir planifié une action violente aux ressorts idéologiques confus, entre marqueurs de l’ultradroite radicale et…"
-      ],
-      "publishedAt": "2026-12-20T11:27:20+00:00",
-      "updatedAt": "2026-12-20T11:27:20+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-19T23:30:56+00:00",
+      "updatedAt": "2026-12-19T23:30:56+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "d3d4c97261e1b55ddb1e1996e7b4f2be2f222415dd42ae8b8e5ed0ad012b0505",
+      "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-225ef94b07ac240fcf",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "Projet d'attaque terroriste : \"Certains jeunes n'ont plus besoin de justification idéologique pour recourir à la violence\", explique une psychologue",
+      "bullets": [
+        "\"Ce sont des jeunes qui s'isolent sur les réseaux sociaux, qui communiquent entre eux et décident de passer à l'action violente\", poursuit-il.\"Un désir de revanche et de détruire sans justification\"Dans cette mouvance de \"nihilisme violent\", certains jeunes font face à \"des failles personnelles\".",
+        "Dans le nihilisme violent, il y a aussi souvent des pratiques d'humiliation, soit des femmes, soit des plus vulnérables, avec une incitation à l'auto mutilation.\"Les deux jeunes sont âgés de 17 et de 18 ans, mais parfois ils sont plus \"jeunes que ça, ça peut aller jusqu'à 14, 15 ans."
+      ],
+      "publishedAt": "2026-12-20T19:24:29+00:00",
+      "updatedAt": "2026-12-20T19:24:29+00:00",
+      "importance": 75,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "a7d3ff844a731ca0ae0464e3816988ba32c5daa97c563f58c12f24bea483828e",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T22:25:42.238291+00:00",
+      "context": null
     },
     {
       "id": "rss-02d7a7f536ccbe337e",
@@ -946,6 +942,31 @@
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
       "summaryInput": "ff922c1e875fd5efd459501c6becf61e91b64249f6e7624a587008fcc1078bda",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-7c1cb8d70b71f0279c",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
+      "bullets": [
+        "Le ministre de l’intérieur a reçu les formations politiques, mardi, pour discuter du calendrier de l’élection présidentielle de 2027.",
+        "Plusieurs candidats souhaitent avancer les dates du scrutin aux 11 et 25 avril, pour éviter un deuxième tour au lendemain du 1ᵉʳ-Mai."
+      ],
+      "publishedAt": "2026-12-20T14:07:55+00:00",
+      "updatedAt": "2026-12-20T14:07:55+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "55346818fad667c56406c26d8dffff0aba0132209935e91db6986f5fdce24417",
       "detailLevel": "preview"
     },
     {
@@ -974,31 +995,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-89fc0bf13dcb71d9b8",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Handicap : le cumul entre les allocations AAH et ASS autorisé pour un an de plus par le gouvernement",
-      "bullets": [
-        "Plus de 8 000 personnes en situation de handicap s’apprêtaient à perdre 600 euros par mois, car un dispositif dérogatoire devait s’arrêter à la fin de l’année.",
-        "Il vient d’être prolongé."
-      ],
-      "publishedAt": "2026-12-19T09:30:04+00:00",
-      "updatedAt": "2026-12-19T09:30:04+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/19/handicap-le-cumul-entre-les-allocations-aah-et-ass-autorise-pour-un-an-de-plus-par-le-gouvernement_6823403_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c35274e1df85c375d815d616dbe6d0d57d129fd636a549f160ee23c248cd112b",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-aad451bcaff0f75401",
       "revision": 1,
       "category": "france",
@@ -1020,6 +1016,31 @@
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
       "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-89fc0bf13dcb71d9b8",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Handicap : le cumul entre les allocations AAH et ASS autorisé pour un an de plus par le gouvernement",
+      "bullets": [
+        "Plus de 8 000 personnes en situation de handicap s’apprêtaient à perdre 600 euros par mois, car un dispositif dérogatoire devait s’arrêter à la fin de l’année.",
+        "Il vient d’être prolongé."
+      ],
+      "publishedAt": "2026-12-19T09:30:04+00:00",
+      "updatedAt": "2026-12-19T09:30:04+00:00",
+      "importance": 62,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/19/handicap-le-cumul-entre-les-allocations-aah-et-ass-autorise-pour-un-an-de-plus-par-le-gouvernement_6823403_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c35274e1df85c375d815d616dbe6d0d57d129fd636a549f160ee23c248cd112b",
       "detailLevel": "preview"
     },
     {
@@ -1069,34 +1090,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "f62a37a65528d243d267d0e127b2d85b2e00372489cb3d6b0dab7f72fdaad9b3",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-368b9e6cc8a18cb0a0",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable",
-      "bullets": [
-        "La France a \"manqué à ses obligations\", et elle a été condamnée par la Cour de justice de l'Union européenne (CJUE), en raison de concentrations trop élevées de nitrates dans l'eau potable, a fait savoir l'institution, jeudi 17 décembre.",
-        "Or, l'institution estime que la France n'a pas assuré la conformité des eaux destinées à la consommation humaine dans 102 unités de distribution d'eau potable (UDI) sur les 107 concernées par les poursuites engagées par Bruxelles en 2024.",
-        "Outre ses propres frais judiciaires, la France devra payer deux tiers de ceux de la Commission européenne."
-      ],
-      "publishedAt": "2026-12-17T16:13:35+00:00",
-      "updatedAt": "2026-12-17T16:13:35+00:00",
-      "importance": 61,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "de305e676fe5a5ebfd76a2d6abbec6393e4f114e8653b843cbfdb56989f04d08",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
-      "context": null
     }
   ],
   "feedHealth": [
@@ -1110,7 +1103,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 8
+      "candidates": 10
     },
     {
       "publisher": "Franceinfo",
@@ -1122,7 +1115,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "Franceinfo",
@@ -1134,7 +1127,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1158,7 +1151,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "publisher": "Le Figaro",
@@ -1182,7 +1175,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 14
+      "candidates": 13
     },
     {
       "publisher": "Le Monde",
