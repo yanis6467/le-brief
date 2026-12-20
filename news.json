@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-20",
-  "preparedAt": "2026-12-20T00:59:45.865969+00:00",
+  "preparedAt": "2026-12-20T06:22:53.665541+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -33,6 +33,30 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
       "context": null
+    },
+    {
+      "id": "rss-e0f2c8f5e019aee99b",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+      "bullets": [
+        "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de David Lisnard."
+      ],
+      "publishedAt": "2026-12-20T05:00:26+00:00",
+      "updatedAt": "2026-12-20T05:00:26+00:00",
+      "importance": 81,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "be9d38bbd4bb70c7d78b0a1767b26da1465998d9d4509c93a97300f8beec1889",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-fc161b6b349cd6cc88",
@@ -244,7 +268,7 @@
       "provenance": "article-extract",
       "summaryInput": "0973065b2e4299a3150d2b0ca376e6ca33f86d114f0996e0585dadf51ec92a78",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
       "context": null
     },
     {
@@ -300,33 +324,8 @@
       "provenance": "article-extract",
       "summaryInput": "70441ce1178fc78aeed02470035f50e57574608cd1fc0331219f734b09881798",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
       "context": null
-    },
-    {
-      "id": "rss-b41eba54a2c098cf94",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
-      "bullets": [
-        "« La France sous dépendances » (3/8).",
-        "Si les grands opérateurs que sont Orange, SFR, Bouygues Telecom et Free restent contrôlés par l’Etat ou des milliardaires français, le pays dépend de plus en plus d’intérêts étrangers, en particulier américains."
-      ],
-      "publishedAt": "2026-12-19T05:00:08+00:00",
-      "updatedAt": "2026-12-19T05:00:08+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "fa124540388cf87adb962e3ea6ceb3e4f6d94c1170b0da1d237a46b242dee6a4",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-68f7da7e29d67f76e2",
@@ -341,7 +340,7 @@
       ],
       "publishedAt": "2026-12-17T17:23:18+00:00",
       "updatedAt": "2026-12-17T17:23:18+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -353,7 +352,7 @@
       "provenance": "article-extract",
       "summaryInput": "48424ee9b77ffca7811b7b9525eed0732b9325ac5d4ef29eeb89dcd45bc8389f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
       "context": null
     },
     {
@@ -369,7 +368,7 @@
       ],
       "publishedAt": "2026-12-18T16:59:00+00:00",
       "updatedAt": "2026-12-18T16:59:00+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -385,6 +384,34 @@
       "context": null
     },
     {
+      "id": "rss-bc8240401ac171d651",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "Du jouet audio aux jeux de société, les incontournables de Noël Tonies et Asmodee garnissent la cote européenne mais la hotte s'est vidée à Paris",
+      "bullets": [
+        "En France, une boîte est commercialisée autour d’une centaine d’euros et les figurines coûtent généralement moins de 15 euros.",
+        "Le titre a progressé de 20% en 2025 et de près de 40% sur un an, permettant à l’entreprise de dépasser le milliard d’euros de capitalisation boursière.",
+        "Les analystes de Kepler Cheuvreux anticipent même 800 millions d’euros de revenus."
+      ],
+      "publishedAt": "2026-12-20T06:00:00+00:00",
+      "updatedAt": "2026-12-20T06:00:00+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/actualites/informations-societes/du-jouet-audio-aux-jeux-de-societe-les-incontournables-de-noel-tonies-et-asmodee-garnissent-la-cote-europeenne-mais-la-hotte-s-est-videe-a-paris-1175471.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "e94a6541bbdad526874356d054355be3fefd31dee25cf40f9ea845c8b78106d4",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
+      "context": null
+    },
+    {
       "id": "rss-665e16cc20f40e4bfc",
       "revision": 1,
       "category": "markets",
@@ -397,7 +424,7 @@
       ],
       "publishedAt": "2026-12-17T14:17:31+00:00",
       "updatedAt": "2026-12-17T14:17:31+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -409,7 +436,7 @@
       "provenance": "article-extract",
       "summaryInput": "7a1526b2ef36f2027e07b058afca6f70b44f07ffc0a8628668fe44747881763c",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
       "context": null
     },
     {
@@ -423,7 +450,7 @@
       ],
       "publishedAt": "2026-12-18T05:00:00+00:00",
       "updatedAt": "2026-12-18T05:00:00+00:00",
-      "importance": 90,
+      "importance": 89,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -449,7 +476,7 @@
       ],
       "publishedAt": "2026-12-19T14:08:43+00:00",
       "updatedAt": "2026-12-19T14:08:43+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -461,35 +488,7 @@
       "provenance": "article-extract",
       "summaryInput": "b3bebd746d54a27b4b8afe8418ba4a1cbcf6eb847fc142abe8d3a3f1709d7fb7",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-879d3cdbf238bb40b8",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza",
-      "bullets": [
-        "Un Palestinien, son épouse et leur nièce ont été tués, samedi 19 décembre, par une frappe aérienne dans le centre de la bande de Gaza.",
-        "Mohamed Adnan Abdoul Rahman, 46 ans, son épouse de 43 ans et leur nièce de 14 ans sont morts dans \"une frappe israélienne ayant visé le camp de réfugiés d'Al-Maghazi\", a rapporté l'hôpital Al-Aqsa de Deir al-Balah, faisant également état de quatre blessés, dont un garçon de 12 ans.",
-        "L'armée israélienne a, de son côté, déclaré avoir \"frappé un terroriste du Hamas dans ce secteur\"."
-      ],
-      "publishedAt": "2026-12-19T12:42:45+00:00",
-      "updatedAt": "2026-12-19T12:42:45+00:00",
-      "importance": 84,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "74d622078b844523ca111828b4c87d1c4f919de7cef9a8848342e05949c26ae8",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
       "context": null
     },
     {
@@ -521,6 +520,31 @@
       "context": null
     },
     {
+      "id": "rss-d23edf00a3aea26a1a",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence ». Retrouvez les informations du 13 au 19 décembre.",
+      "bullets": [
+        "« Nous élaborons actuellement un protocole d’urgence de l’UE visant à coordonner les interventions afin d’apporter un soutien rapide aux Etats membres confrontés à des actes hostiles ne constituant pas pour autant une attaque armée.",
+        "Nous allons également accélérer la mise en place du pôle de sécurité maritime de la…"
+      ],
+      "publishedAt": "2026-12-19T18:48:05+00:00",
+      "updatedAt": "2026-12-19T18:48:05+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "78e848b4435d392ad023b85abe7a007db226f1003e72307909a39cf339e60599",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-a80aa317c3b75e1eca",
       "revision": 1,
       "category": "world",
@@ -533,7 +557,7 @@
       ],
       "publishedAt": "2026-12-19T14:46:43+00:00",
       "updatedAt": "2026-12-19T14:46:43+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -545,33 +569,8 @@
       "provenance": "article-extract",
       "summaryInput": "3c68031e492203d4183338e7d3a4c40d328c0596418621dbfdb3703180dc77c8",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
       "context": null
-    },
-    {
-      "id": "rss-d562f99747fff7496f",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
-      "bullets": [
-        "Originaire d’Odessa, la photographe Daria Svertilova, 30 ans, documente depuis 2024 les stigmates de la guerre sur le parc national des limans de Touzly, dans le sud-ouest de l’Ukraine.",
-        "Ses images donnent à voir les dégâts écologiques causés par le conflit dans cet espace naturel exceptionnel, symbole d’un pays dont…"
-      ],
-      "publishedAt": "2026-12-19T07:00:15+00:00",
-      "updatedAt": "2026-12-19T07:00:15+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a97784ede90687659631ea1b4a3083cc2cd3d587edcafb499f506faaae1a18fe",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-31491ad89360e78115",
@@ -626,34 +625,6 @@
       "context": null
     },
     {
-      "id": "rss-cf457925f10110733b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
-      "bullets": [
-        "Sur une nuit le week-end, l'alcool peut représenter 8 000 zl (2 000 euros) de nos bénéfices.",
-        "Marta Zin-Sedek, du Centre national de lutte contre les addictions, assure qu'il s'agit d'une question de santé publique pour le pays, où l'alcool reste très bon marché et plus accessible que dans d'autres Etats européens.",
-        "Mais la nouveauté, c'est l'interdiction de la publicité qui concerne maintenant aussi la bière, et même les bières sans alcool si leur emballage rappelle celui d'une bière classique."
-      ],
-      "publishedAt": "2026-12-19T14:03:22+00:00",
-      "updatedAt": "2026-12-19T14:03:22+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
-      "context": null
-    },
-    {
       "id": "rss-a055ed512509d6aae1",
       "revision": 2,
       "category": "world",
@@ -677,6 +648,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "3cfd6fac6862209d2250bc130c509c4ece8f5e1406b2a47e3df174427a4a972e",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-cf457925f10110733b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "bullets": [
+        "Sur une nuit le week-end, l'alcool peut représenter 8 000 zl (2 000 euros) de nos bénéfices.",
+        "Marta Zin-Sedek, du Centre national de lutte contre les addictions, assure qu'il s'agit d'une question de santé publique pour le pays, où l'alcool reste très bon marché et plus accessible que dans d'autres Etats européens.",
+        "Mais la nouveauté, c'est l'interdiction de la publicité qui concerne maintenant aussi la bière, et même les bières sans alcool si leur emballage rappelle celui d'une bière classique."
+      ],
+      "publishedAt": "2026-12-19T14:03:22+00:00",
+      "updatedAt": "2026-12-19T14:03:22+00:00",
+      "importance": 74,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
+      "context": null
     },
     {
       "id": "rss-ce30d803a4db8f5944",
@@ -732,27 +731,53 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-78a7c263c93afbaf0d",
+      "id": "rss-f4f9de38902a9f5a8a",
       "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
+      "category": "world",
+      "topic": "International",
+      "title": "La Jordanie exécute neuf condamnés à mort pour « terrorisme »",
       "bullets": [
-        "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre."
+        "Parmi les personnes mises à mort par pendaison, figurent trois hommes condamnés pour l’attaque d’une église grecque orthodoxe, en octobre, dans le sud du pays.",
+        "Il s’agit de la plus importante vague d’exécutions dans le royaume depuis près de dix ans."
       ],
-      "publishedAt": "2026-12-19T23:30:56+00:00",
-      "updatedAt": "2026-12-19T23:30:56+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-20T05:32:17+00:00",
+      "updatedAt": "2026-12-20T05:32:17+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
+      "summaryInput": "a55d4bcf9ee55224fa644320be1fae301d44adece1b96007a78ef4474709e609",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3ab75ae1feae3362aa",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "L’exercice du pouvoir, selon Emmanuel Macron : le documentaire du « Monde » dans les coulisses de l’Elysée",
+      "bullets": [
+        "Depuis son élection en 2017, le président de la République, qui promettait une ascension de la société civile au pouvoir, a surtout incarné une verticalisation du rapport entre l’Elysée et le reste du pays.",
+        "Dans ce documentaire inédit, nos journalistes racontent les coulisses de dix ans de macronisme."
+      ],
+      "publishedAt": "2026-12-20T05:00:34+00:00",
+      "updatedAt": "2026-12-20T05:00:34+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f741df34271c9458cba02a0a67c7e95fb685bf84e6e61ae6d762af2edb3a5115",
       "detailLevel": "preview"
     },
     {
@@ -881,28 +906,52 @@
       "context": null
     },
     {
-      "id": "rss-a4e6365288575cd6e9",
+      "id": "rss-51cdb28882c63157d9",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "« L’allergie au goût esthétique des autres se répand comme un virus sans remède chez les politiques et militants de tout poil »",
+      "title": "Nos choix de documentaires à voir en replay : Pierre Arditi, Catherine Leroy, maxi-rongeurs et mini-photos",
       "bullets": [
-        "Des artistes, des expositions, des associations sont ciblés par des élus de tous bords, officiellement pour des questions de budget.",
-        "Mais c’est par désir de revanche que des responsables politiques affirment leurs goûts esthétiques et saquent les œuvres qui y échappent, estime Michel Guerrin, rédacteur en chef au « Monde…"
+        "La Matinale du Monde vous propose une sélection de programmes à (re)voir en différé.",
+        "Aujourd’hui, notamment, le comédien Pierre Arditi évoque sa vie à travers quelques lieux emblématiques."
       ],
-      "publishedAt": "2026-12-18T12:30:09+00:00",
-      "updatedAt": "2026-12-18T12:30:09+00:00",
-      "importance": 62,
+      "publishedAt": "2026-12-20T04:00:24+00:00",
+      "updatedAt": "2026-12-20T04:00:24+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/18/l-allergie-au-gout-esthetique-des-autres-se-repand-comme-un-virus-sans-remede-chez-les-politiques-et-militants-de-tout-poil_6822824_3232.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/20/nos-choix-de-documentaires-a-voir-en-replay-pierre-arditi-catherine-leroy-maxi-rongeurs-et-mini-photos_6823613_3246.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "abccf426b40aabe6d1223f01f02a66dbda2077c4e601ee1312c701a49a2795a4",
+      "summaryInput": "c6171be7091f2d53089a784cdce16bc208566fdefe652f9bc5b31ea33458a006",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-78a7c263c93afbaf0d",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
+      "bullets": [
+        "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre."
+      ],
+      "publishedAt": "2026-12-19T23:30:56+00:00",
+      "updatedAt": "2026-12-19T23:30:56+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
       "detailLevel": "preview"
     },
     {
@@ -918,7 +967,7 @@
       ],
       "publishedAt": "2026-12-17T14:25:14+00:00",
       "updatedAt": "2026-12-17T14:25:14+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -930,31 +979,56 @@
       "provenance": "article-extract",
       "summaryInput": "2d919db43904bf0e2662df24ff59bc6545f2ec6b47856a971eba959bd9664459",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T17:39:05.440069+00:00",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
       "context": null
     },
     {
-      "id": "rss-ed43e84cc37ab757df",
+      "id": "rss-8efca8f1706450be7b",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
+      "title": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
       "bullets": [
-        "En protégeant à grands frais l’électorat retraité qui vote assez peu pour elle, la gauche risque d’affaiblir sa capacité à porter les politiques publiques dont dépendent l’amélioration des conditions d’existence de son propre électorat, soulignent les chercheurs Cyril Benoît et Tim Vlandas dans une tribune au « Monde »."
+        "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde »."
       ],
-      "publishedAt": "2026-12-19T16:00:06+00:00",
-      "updatedAt": "2026-12-19T16:00:06+00:00",
+      "publishedAt": "2026-12-20T05:00:30+00:00",
+      "updatedAt": "2026-12-20T05:00:30+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "8497a3a56df3ba4dec2e61c62c734ee8cb92a3a928246f457e1bca7cb6b48353",
+      "summaryInput": "0e34f70ce438382b4576bab754e76a5b5beff7451471c4adbff2023ef326ba33",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-348db5c2a2e6700349",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
+      "bullets": [
+        "Sans être encore officiellement candidat, l’ex-président socialiste intensifie sa campagne, et continue de défendre l’idée qu’il faut cibler les 30 % à 35 % d’électeurs situés au centre.",
+        "Très apprécié de nombreux élus dans cette partie de l’échiquier politique, il est vu par certains, comme François Bayrou, comme un possible…"
+      ],
+      "publishedAt": "2026-12-20T04:30:10+00:00",
+      "updatedAt": "2026-12-20T04:30:10+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d7f25dbffe11e93172cfa64664f1c88f23f1bfec348e3aa7512cd59aef1b90f4",
       "detailLevel": "preview"
     },
     {
@@ -985,30 +1059,6 @@
       "context": null
     },
     {
-      "id": "rss-aad451bcaff0f75401",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Face à la surpopulation carcérale, le dernier plan de Gérald Darmanin pour sauver les prisons du naufrage",
-      "bullets": [
-        "DÉCRYPTAGE - Le ministre de la Justice a annoncé la construction de 6 409 nouvelles places d’ici à 2029 pour un coût de 2,5 milliards d’euros."
-      ],
-      "publishedAt": "2026-12-18T18:15:00+00:00",
-      "updatedAt": "2026-12-18T18:15:00+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/face-a-la-surpopulation-carcerale-le-dernier-plan-de-gerald-darmanin-pour-sauver-les-prisons-du-naufrage-20261218",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-a171343c4f5f9099ba",
       "revision": 1,
       "category": "france",
@@ -1034,52 +1084,52 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-683458af17b03b27df",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Un budget 2027 adopté, mais un compromis introuvable",
-      "bullets": [
-        "La France est parvenue vendredi, non sans mal, à se doter d’un budget en l’absence de majorité.",
-        "Mais celui-ci doit son adoption à l’épuisement des procédures plus qu’à un accord sur les efforts à fournir pour tenir la trajectoire des finances publiques."
-      ],
-      "publishedAt": "2026-12-19T10:30:10+00:00",
-      "updatedAt": "2026-12-19T10:30:10+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/19/un-budget-2027-adopte-mais-un-compromis-introuvable_6823407_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7b0f2249cd90d2f8282bdcf9f433683556f01330b5ee3b75322fcbdb4425ffaf",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-01d427304b12b7709e",
+      "id": "rss-89fc0bf13dcb71d9b8",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Y aura-t-il de la haine à Noël ? Quand la présidentielle met en péril nos relations familiales et amicales",
+      "title": "Handicap : le cumul entre les allocations AAH et ASS autorisé pour un an de plus par le gouvernement",
       "bullets": [
-        "A quatre mois de la présidentielle, la polarisation des débats s’immisce comme jamais dans nos sphères intimes. Entre amis, en famille ou entre collègues, l’ambiance s’échauffe, les échanges tournent parfois au clash. Plongée dans une France à cran."
+        "Plus de 8 000 personnes en situation de handicap s’apprêtaient à perdre 600 euros par mois, car un dispositif dérogatoire devait s’arrêter à la fin de l’année.",
+        "Il vient d’être prolongé."
       ],
-      "publishedAt": "2026-12-19T04:00:13+00:00",
-      "updatedAt": "2026-12-19T04:00:13+00:00",
+      "publishedAt": "2026-12-19T09:30:04+00:00",
+      "updatedAt": "2026-12-19T09:30:04+00:00",
       "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/y-aura-t-il-de-la-haine-a-noel-quand-la-presidentielle-met-en-peril-nos-relations-familiales-et-amicales_6823251_4500055.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/19/handicap-le-cumul-entre-les-allocations-aah-et-ass-autorise-pour-un-an-de-plus-par-le-gouvernement_6823403_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "910734fbf897ea48131032f00a9f7b73be54e83f4ceb1af2cb10e550dd3311c9",
+      "summaryInput": "c35274e1df85c375d815d616dbe6d0d57d129fd636a549f160ee23c248cd112b",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-aad451bcaff0f75401",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Face à la surpopulation carcérale, le dernier plan de Gérald Darmanin pour sauver les prisons du naufrage",
+      "bullets": [
+        "DÉCRYPTAGE - Le ministre de la Justice a annoncé la construction de 6 409 nouvelles places d’ici à 2029 pour un coût de 2,5 milliards d’euros."
+      ],
+      "publishedAt": "2026-12-18T18:15:00+00:00",
+      "updatedAt": "2026-12-18T18:15:00+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/face-a-la-surpopulation-carcerale-le-dernier-plan-de-gerald-darmanin-pour-sauver-les-prisons-du-naufrage-20261218",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
       "detailLevel": "preview"
     },
     {
@@ -1093,7 +1143,7 @@
       ],
       "publishedAt": "2026-12-18T15:00:06+00:00",
       "updatedAt": "2026-12-18T15:00:06+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1105,34 +1155,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "f62a37a65528d243d267d0e127b2d85b2e00372489cb3d6b0dab7f72fdaad9b3",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-368b9e6cc8a18cb0a0",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable",
-      "bullets": [
-        "La France a \"manqué à ses obligations\", et elle a été condamnée par la Cour de justice de l'Union européenne (CJUE), en raison de concentrations trop élevées de nitrates dans l'eau potable, a fait savoir l'institution, jeudi 17 décembre.",
-        "Or, l'institution estime que la France n'a pas assuré la conformité des eaux destinées à la consommation humaine dans 102 unités de distribution d'eau potable (UDI) sur les 107 concernées par les poursuites engagées par Bruxelles en 2024.",
-        "Outre ses propres frais judiciaires, la France devra payer deux tiers de ceux de la Commission européenne."
-      ],
-      "publishedAt": "2026-12-17T16:13:35+00:00",
-      "updatedAt": "2026-12-17T16:13:35+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "de305e676fe5a5ebfd76a2d6abbec6393e4f114e8653b843cbfdb56989f04d08",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
-      "context": null
     }
   ],
   "feedHealth": [
@@ -1170,7 +1192,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1206,13 +1228,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/culture/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
@@ -1236,19 +1258,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 28
+      "candidates": 29
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
