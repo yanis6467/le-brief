@@ -1,11 +1,39 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-20",
-  "preparedAt": "2026-12-20T06:22:53.665541+00:00",
+  "preparedAt": "2026-12-20T13:22:15.469195+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
+    {
+      "id": "rss-f0d56a07f5db4c2023",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Repas de Noël : un panier moyen plus cher",
+      "bullets": [
+        "Dans ce supermarché, les courses pour le repas de Noël ont commencé avec des prix un peu plus élevés que l'année dernière.",
+        "Un menu des fêtes qui coûte 132 euros en moyenneEn moyenne, cette année, les Français dépenseront 132 euros pour le menu des fêtes avec une augmentation des prix variable selon le type de produit.",
+        "Vous paierez 19 % plus cher pour les fruits, 9 % pour les légumes, 8 % pour les poissons et 6 % pour les viandes."
+      ],
+      "publishedAt": "2026-12-20T07:10:30+00:00",
+      "updatedAt": "2026-12-20T07:10:30+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/repas-de-noel-un-panier-moyen-plus-cher_8337249.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "0bc0165bc0984f4686660ef573edc540950df3ee7b7245c72c23d6485196920a",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
+      "context": null
+    },
     {
       "id": "rss-2670206373e5e5e9c0",
       "revision": 1,
@@ -19,7 +47,7 @@
       ],
       "publishedAt": "2026-12-19T21:43:22+00:00",
       "updatedAt": "2026-12-19T21:43:22+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -31,7 +59,7 @@
       "provenance": "article-extract",
       "summaryInput": "eea4f4cdfe643812d59cfcbc8d575baf23c03d6a9b17839d834c0ed6e919e0c7",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
     },
     {
@@ -43,8 +71,8 @@
       "bullets": [
         "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de David Lisnard."
       ],
-      "publishedAt": "2026-12-20T05:00:26+00:00",
-      "updatedAt": "2026-12-20T05:00:26+00:00",
+      "publishedAt": "2026-12-20T05:00:21+00:00",
+      "updatedAt": "2026-12-20T05:00:21+00:00",
       "importance": 81,
       "sources": [
         {
@@ -59,6 +87,33 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-a7bfb02d37f4309b3a",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, affirme le ministre des Comptes publics",
+      "bullets": [
+        "Interrogé sur une éventuelle \"mansuétude\" du Rassemblement national, qui n'a pas appelé à la censure du gouvernement, David Amiel a estimé que ce budget avait été adopté par \"ceux qui se projettent dans l'exercice du pouvoir\" et estimé que peu de mesures seraient remises en cause in fine après l'élection présidentielle.",
+        "Les principaux candidats à l'élection présidentielle, qu'ils soient de gauche, du centre, de droite ou qu'il s'agisse de Marine Le Pen, ont refusé d'appeler à la censure, a-t-il déclaré."
+      ],
+      "publishedAt": "2026-12-20T06:59:55+00:00",
+      "updatedAt": "2026-12-20T06:59:55+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-affirme-le-ministre-des-comptes-publics_8337216.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "92c78ed7b49614df91d59a7ca339d9300192bf5498453f6c1202c5bcc27c012f",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
+      "context": null
+    },
+    {
       "id": "rss-fc161b6b349cd6cc88",
       "revision": 1,
       "category": "eco",
@@ -70,7 +125,7 @@
       ],
       "publishedAt": "2026-12-19T07:34:46+00:00",
       "updatedAt": "2026-12-19T07:34:46+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -84,140 +139,109 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-aa2eedbcc3f83b1c0f",
+      "id": "rss-b10ac7653b409eccdb",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Autoroutes : en plein bras de fer avec Vinci, le gouvernement refuse de prolonger les concessions du groupe",
+      "title": "Le Journal du Dimanche a été victime d’une cyberattaque",
       "bullets": [
-        "«C’est nous qui tranchons» Le différend entre l'État et Vinci concerne l'alourdissement, prévu dans le projet de loi de finances 2027, de la taxe sur l'exploitation des infrastructures de transport de longue distance (TEITLD).",
-        "Le Parisien a révélé la grille tarifaire 2027 proposée par Vinci Autoroutes : le groupe souhaitait augmenter un Lyon-Marseille à 36,80 euros (contre 28,10 euros actuellement), Paris-Bordeaux à 79,50 euros (contre 60,90 euros), ou Aix-Nice à 34,70 euros (contre 21,20 euros), par exemple.",
-        "Les augmentations devaient ainsi atteindre 30 voire 60 %."
+        "«Ces derniers jours, le site Internet du Journal du Dimanche a été victime d’une cyberattaque, perturbant votre accès à nos articles», a révélé la rédaction de l’hebdomadaire dans une lettre publiée sur son site internet.",
+        "Dans la nuit du 25 novembre, l’Agence France-Presse avait également été victime d’une cyberattaque.",
+        "La rédaction du Journal du Dimanche, dans son courrier, a tenu à «remercier [ses] équipes techniques pour leur mobilisation et, surtout, vous, chers lecteurs, pour votre patience, votre fidélité et vos nombreux témoignages de soutien»."
       ],
-      "publishedAt": "2026-12-19T10:18:28+00:00",
-      "updatedAt": "2026-12-19T10:18:28+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-19T20:53:42+00:00",
+      "updatedAt": "2026-12-19T20:53:42+00:00",
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/autoroutes-en-plein-bras-de-fer-avec-vinci-le-gouvernement-refuse-de-prolonger-les-concessions-du-groupe-20261218",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/le-journal-du-dimanche-a-ete-victime-d-une-cyberattaque-20261219",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "article-extract",
-      "summaryInput": "6ee16acce5b4a6981162c948400db761bb1ca3903d2a4dd7db28b549230465a9",
+      "summaryInput": "b7e9109e39d41871b49fed9df2ad4ff610cf3dbf815ebdd364f9554a1a6e943e",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
     },
     {
-      "id": "rss-783f708a0e9cebfdda",
+      "id": "rss-612b1ff37685f2e822",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Les budgets de l'État et de la Sécurité sociale pour 2027 définitivement adoptés",
+      "title": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
       "bullets": [
-        "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés, vendredi 18 décembre, après l'examen des dernières motions de censure déposées par la gauche.",
-        "Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
-        "L'UE inflige une amende de près de 2 milliards d'euros à TikTok"
+        "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la rigueur en espérant se donner un gage de sérieux budgétaire."
       ],
-      "publishedAt": "2026-12-19T09:49:13+00:00",
-      "updatedAt": "2026-12-19T09:49:13+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-20T09:00:09+00:00",
+      "updatedAt": "2026-12-20T09:00:09+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "f15461831a8669a1b0d6876e3856929a61678ed06a2b5abe1dfce61090a0e5ed",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-6289093510ddd5a5e6",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "« Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027",
-      "bullets": [
-        "DÉCRYPTAGE - La loi de finances de l’État et celle de la Sécurité sociale se traduiront par des prélèvements obligatoires en progression dès le 1er janvier."
-      ],
-      "publishedAt": "2026-12-19T09:03:43+00:00",
-      "updatedAt": "2026-12-19T09:03:43+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218",
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "2cd51c6ff71385e2ec76c5c2bcc98f1d822cdcf4611bb4f2ea78c9ad2ae1ff12",
+      "summaryInput": "577e0d1fda6dcad7b28e716e5a49bca5227924eed57ef32529528cbd446d75ce",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-1ec9ada5af15054696",
+      "id": "rss-54a77fda14390ca743",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
+      "title": "En raison de la mobilisation du 19 décembre, \"les centres-villes ont été désertés par les consommateurs\", regrette la Confédération des commerçants de France",
       "bullets": [
-        "Antoine Comte : Ce samedi 19 décembre marque la dixième journée de mobilisation dans les rues du pays.",
-        "Le gouvernement a-t-il apporté des réponses à la hauteur des attentes étant donné que les Français se mobilisent encore contre la vie chère ?",
-        "À quatre mois et demi du premier tour, Gabriel Attal ne recueille que 3 % dans les sondages."
+        "\"Les centres-villes ont été désertés par les consommateurs\" samedi, regrette dimanche 20 décembre sur franceinfo Pierre Bosche, président de la Confédération des commerçants de France, au lendemain de la nouvelle journée de mobilisation contre la vie chère.",
+        "\"Les premiers retours tablent sur une baisse de 50% de la fréquentation dans les centres-villes.\"Samedi, le ministère de l'Intérieur a fait état de 73 000 manifestants dans toute la France, sans incidents de même ampleur que ceux du 17 octobre.",
+        "Aujourd'hui, ça n'a pas de sens d'accueillir la collection d'été à partir de janvier-février."
       ],
-      "publishedAt": "2026-12-19T08:36:04+00:00",
-      "updatedAt": "2026-12-19T08:36:04+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-20T07:35:23+00:00",
+      "updatedAt": "2026-12-20T07:35:23+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html",
+          "url": "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "article-extract",
-      "summaryInput": "fd60c62a687e9f2928c5fad3210dfce715ed8a55ff04d7c9c7d5b0a4d7154f82",
+      "summaryInput": "8778ccc0d1d93713010a78f239064c7f82eec522aaacc1b3b8fcea5d054ee320",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
     },
     {
-      "id": "rss-fcd92c41f328dd9c2d",
+      "id": "rss-8280ab371279a56422",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "VIDÉO. Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
+      "title": "Le marché américain, îlot de prospérité pour les géants du luxe",
       "bullets": [
-        "Le ministre de l'Économie Roland Lescure fait part de son soulagement après l'adoption définitive, vendredi 18 décembre, des budgets de l'État et de la Sécurité sociale.",
-        "Les budgets de l'État et de la Sécurité sociale prévoient un effort budgétaire de 58 milliards d'euros pour ramener le déficit public de la France à 5% du PIB en 2027.",
-        "On est aujourd'hui aux alentours de 4,5 %."
+        "DÉCRYPTAGE - Les géants européens y voient leurs ventes progresser sensiblement.",
+        "Ils affrontent toutefois la montée de certaines marques locales qui ont le vent en poupe."
       ],
-      "publishedAt": "2026-12-19T08:27:42+00:00",
-      "updatedAt": "2026-12-19T08:27:42+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-20T07:15:00+00:00",
+      "updatedAt": "2026-12-20T07:15:00+00:00",
+      "importance": 59,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html",
-          "access": "public"
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/le-marche-americain-ilot-de-prosperite-pour-les-geants-du-luxe-20261220",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "e67d230b4fc8cf6847d6d6c0397ed43b4177814ba3490461cf0739f7d73e90ca",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "96923750df90e49e6a782fe3b29b43aa2d4ba4fd5a24fd1cd7d05d0d12a245b5",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-7eba93ab74faf386a7",
@@ -230,7 +254,7 @@
       ],
       "publishedAt": "2026-12-19T12:00:00+00:00",
       "updatedAt": "2026-12-19T12:00:00+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -256,7 +280,7 @@
       ],
       "publishedAt": "2026-12-19T10:38:36+00:00",
       "updatedAt": "2026-12-19T10:38:36+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -272,60 +296,29 @@
       "context": null
     },
     {
-      "id": "rss-af36e792ee6ffd3f6e",
+      "id": "rss-b41eba54a2c098cf94",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Bouygues Telecom, Iliad, Orange et Altice signent un \"accord engageant\" en vue de la vente de SFR, toujours soumise à autorisation",
+      "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
       "bullets": [
-        "\"750 millions d'euros seront versés dans le cadre de la signature de l'accord engageant, constituant une avance sur le prix total de l'opération\", ont précisé les opérateurs samedi.",
-        "Les trois acheteurs avaient esquissé dès juin un plan de partage des actifs de SFR, un périmètre dont le chiffre d'affaires total a atteint 8 milliards d'euros en 2025.",
-        "Selon cet accord, Bouygues Telecom doit prendre à sa charge 42% du prix de vente, Free-Groupe Iliad 31% et Orange 27%, à travers l'acquisition de titres de la société SFR, qui compte quelque 25 millions d'abonnés."
+        "« La France sous dépendances » (3/8).",
+        "Si les grands opérateurs que sont Orange, SFR, Bouygues Telecom et Free restent contrôlés par l’Etat ou des milliardaires français, le pays dépend de plus en plus d’intérêts étrangers, en particulier américains."
       ],
-      "publishedAt": "2026-12-19T09:14:55+00:00",
-      "updatedAt": "2026-12-19T09:14:55+00:00",
-      "importance": 58,
+      "publishedAt": "2026-12-19T05:00:08+00:00",
+      "updatedAt": "2026-12-19T05:00:08+00:00",
+      "importance": 57,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "817edf3e27dcf1425fc3fe857a865782da191e7b00e2e29245beecb30eb1c659",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-80c3bf2140ca8ae117",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Donald Trump affirme à tort que les puces informatiques produites à Taïwan sont «fabriquées en Chine»",
-      "bullets": [
-        "Les puces sont fabriquées dans le pays dont tout le monde parle.",
-        "Washington a donné son feu vert en décembre à des ventes d'armes pour un montant de 11,1 milliards de dollars à Taïwan.",
-        "En revanche, une autre livraison massive à hauteur de 14 milliards de dollars, souhaitée par Taipei, a été mise en suspens au printemps peu après une visite de Donald Trump en Chine."
-      ],
-      "publishedAt": "2026-12-19T08:32:34+00:00",
-      "updatedAt": "2026-12-19T08:32:34+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/donald-trump-affirme-a-tort-que-les-puces-informatiques-produites-a-taiwan-sont-fabriquees-en-chine-20261219",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "70441ce1178fc78aeed02470035f50e57574608cd1fc0331219f734b09881798",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "fa124540388cf87adb962e3ea6ceb3e4f6d94c1170b0da1d237a46b242dee6a4",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-68f7da7e29d67f76e2",
@@ -380,7 +373,7 @@
       "provenance": "article-extract",
       "summaryInput": "aea25b90a1fddc2ae59edd6923efe83ac99a8851161ee6639e3af6492792424a",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
     },
     {
@@ -441,16 +434,16 @@
     },
     {
       "id": "rss-c0a7a238f5437b418f",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
-      "title": "Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis : le récit des envoyées spéciales du Figaro Magazine",
+      "title": "Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis",
       "bullets": [
         "EXCLUSIF - Dans ce pays en proie à la guerre civile, des combattants gouvernementaux aux unités disparates affrontent des rebelles armés de drones, et dont les cellules dormantes commettent de plus en plus d’attentats et d’actions de déstabilisation au cœur d’Aden, la capitale provisoire."
       ],
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "updatedAt": "2026-12-18T05:00:00+00:00",
-      "importance": 89,
+      "publishedAt": "2026-12-20T11:05:01+00:00",
+      "updatedAt": "2026-12-20T11:05:01+00:00",
+      "importance": 93,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -460,36 +453,60 @@
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "2b1a23b43b7e69172bafb5a48dd820ed62eaf3b76566b4bcd442b71c98da088a",
+      "summaryInput": "35aae5d056586a5ab44c3bc1705ac060248e3be23e1b7655024e934d3c6151b7",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9e69e8d76cfe18e06d",
+      "id": "rss-2f5f4896b3c389cb28",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un \"avenir proche\"",
+      "title": "INTERVIEW. \"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël",
       "bullets": [
-        "Le Hamas a jugé, samedi 19 décembre, que les propos du nouveau Premier ministre israélien constituaient une violation des engagements pris dans le cadre du cessez-le-feu.",
-        "\"Les déclarations du nouveau chef du gouvernement sioniste [Gadi] Eisenkot, concernant Gaza, traduisent un mépris flagrant pour tout ce qui a été convenu avec le 'Conseil de paix'\", a réagi Bassem Naïm, membre du bureau politique du mouvement islamiste palestinien.",
-        "L'accord de cessez-le-feu, conclu en octobre 2025 sous l'égide des Etats-Unis, prévoit notamment le désarmement du Hamas et la démilitarisation de la bande de Gaza."
+        "Après la spectaculaire cyberattaque qui a frappé les réfrigérateurs de supermarchés dans plusieurs pays européens, dont la France, en octobre et en novembre, les appareils électroménagers connectés équipant les logements pourraient être la prochaine cible, prévient Dimitra Liveri, cheffe du département \"Résilience des systèmes critiques\" à l'Agence européenne de cybersécurité (Enisa).",
+        "franceinfo : Quels systèmes ou technologies critiques sont aujourd'hui menacés en Europe ?",
+        "Face à un e-mail d'hameçonnage conçu pour les piéger, ce sont eux qui décident de cliquer ou non sur une pièce jointe ou un lien envoyé par un expéditeur inconnu."
       ],
-      "publishedAt": "2026-12-19T14:08:43+00:00",
-      "updatedAt": "2026-12-19T14:08:43+00:00",
-      "importance": 84,
+      "publishedAt": "2026-12-20T09:56:00+00:00",
+      "updatedAt": "2026-12-20T09:56:00+00:00",
+      "importance": 87,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "article-extract",
-      "summaryInput": "b3bebd746d54a27b4b8afe8418ba4a1cbcf6eb847fc142abe8d3a3f1709d7fb7",
+      "summaryInput": "129ca2ee091aa900b24b02270229af69185f0d0d0ab4296d08f9d5c276750721",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
+    },
+    {
+      "id": "rss-19dcbbb65fe1cf85a4",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
+      "bullets": [
+        "Les éventuelles concessions territoriales de l’Ukraine à la Russie, au cœur des négociations de paix, constitueraient un précédent qui détruirait les fondements de l’ordre international, estime, dans une tribune au « Monde », l’économiste russe Vladislav Inozemtsev."
+      ],
+      "publishedAt": "2026-12-20T13:00:12+00:00",
+      "updatedAt": "2026-12-20T13:00:12+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "4ed612865ad35e648a5cda4401b7aecacc124c086656265caef84932454cd9e1",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-cd94a539fd62216629",
@@ -504,7 +521,7 @@
       ],
       "publishedAt": "2026-12-19T21:35:52+00:00",
       "updatedAt": "2026-12-19T21:35:52+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -516,7 +533,7 @@
       "provenance": "article-extract",
       "summaryInput": "2dccc9429151a20f5ae896376961595a700075cb27bc027fa5bdb083ab265bd2",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-19T21:21:24.210961+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
     },
     {
@@ -531,7 +548,7 @@
       ],
       "publishedAt": "2026-12-19T18:48:05+00:00",
       "updatedAt": "2026-12-19T18:48:05+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -545,31 +562,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a80aa317c3b75e1eca",
+      "id": "rss-b0bbfe4142f3b02547",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+      "title": "Andy Burnham a un plan révolutionnaire pour le Royaume-Uni",
       "bullets": [
-        "Le président roumain, Nicusor Dan, a accusé samedi 19 décembre la Russie d'être responsable des attaques de drones contre trois navires marchands vendredi en mer Noire, près de la frontière ukrainienne.",
-        "\"Je condamne fermement les attaques de drones russes signalées contre des navires commerciaux dans les eaux territoriales de la Roumanie\", a réagi Antonio Costa.",
-        "La France condamne les nouvelles attaques de drones qui ont visé hier plusieurs navires commerciaux à proximité des côtes roumaines."
+        "Jeudi 17 décembre 2026, devant les députés, le Premier ministre britannique Andy Burnham jette un pavé dans la mare avec l'annonce la plus spectaculaire de son programme.",
+        "Sa suppression s'inscrit dans un programme sur dix ans présenté par Andy Burnham, et nommé Hope for Britain, l'Espoir pour la Grande-Bretagne.",
+        "Sans plan de financement, ce qui n'arrivera pas avant novembre prochain, ce document n'est qu'une farce.\" L'opposition craint une augmentation des impôts pour financer ce programme alors qu'elle est déjà vent debout contre la mise en place d'une redevance pour financer l'audiovisuel public."
       ],
-      "publishedAt": "2026-12-19T14:46:43+00:00",
-      "updatedAt": "2026-12-19T14:46:43+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-20T08:05:38+00:00",
+      "updatedAt": "2026-12-20T08:05:38+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html",
+          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/andy-burnham-a-un-plan-revolutionnaire-pour-le-royaume-uni_8337291.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "article-extract",
-      "summaryInput": "3c68031e492203d4183338e7d3a4c40d328c0596418621dbfdb3703180dc77c8",
+      "summaryInput": "fada429c82b28bfd87d4dd1a23db072ef47adf54729d6a7981cf073024f70ab4",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
     },
     {
@@ -581,9 +598,9 @@
       "bullets": [
         "Le président serbe par intérim, Aleksandar Cupic, a annoncé, samedi, à l’issue d’une réunion des plus hauts responsables gouvernementaux et des services de sécurité du pays, que Belgrade allait solliciter une assistance internationale, a rapporté Associated Press (AP)."
       ],
-      "publishedAt": "2026-12-19T19:50:50+00:00",
-      "updatedAt": "2026-12-19T19:50:50+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-19T19:50:47+00:00",
+      "updatedAt": "2026-12-19T19:50:47+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -609,7 +626,7 @@
       ],
       "publishedAt": "2026-12-18T21:01:56+00:00",
       "updatedAt": "2026-12-18T21:01:56+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -621,90 +638,8 @@
       "provenance": "article-extract",
       "summaryInput": "ac1fadbde4934118766f00ce03aea2ddd9669a0cd9e29c624d49d1d50cff54d5",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
-    },
-    {
-      "id": "rss-a055ed512509d6aae1",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Face à la presse diplomatique, les candidats à la présidentielle exposent leurs fractures sur la politique internationale",
-      "bullets": [
-        "DÉCRYPTAGE - L’Association de la presse diplomatique a reçu les principaux prétendants à l’Élysée pour les interroger sur leur programme de politique étrangère.",
-        "Après Le Pen, Glucksmann, Retailleau et Philippe, elle accueillera Mélenchon en janvier."
-      ],
-      "publishedAt": "2026-12-18T18:30:37+00:00",
-      "updatedAt": "2026-12-18T18:30:37+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/face-a-la-presse-diplomatique-les-candidats-a-la-presidentielle-exposent-leurs-fractures-sur-la-politique-internationale-20261217",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3cfd6fac6862209d2250bc130c509c4ece8f5e1406b2a47e3df174427a4a972e",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-cf457925f10110733b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
-      "bullets": [
-        "Sur une nuit le week-end, l'alcool peut représenter 8 000 zl (2 000 euros) de nos bénéfices.",
-        "Marta Zin-Sedek, du Centre national de lutte contre les addictions, assure qu'il s'agit d'une question de santé publique pour le pays, où l'alcool reste très bon marché et plus accessible que dans d'autres Etats européens.",
-        "Mais la nouveauté, c'est l'interdiction de la publicité qui concerne maintenant aussi la bière, et même les bières sans alcool si leur emballage rappelle celui d'une bière classique."
-      ],
-      "publishedAt": "2026-12-19T14:03:22+00:00",
-      "updatedAt": "2026-12-19T14:03:22+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-ce30d803a4db8f5944",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes",
-      "bullets": [
-        "Une cérémonie commémorative avec le maire de Berlin et le président allemand s’est déroulée samedi soir à l’emplacement de l’attaque à la voiture-bélier qui avait fait 12 morts et des dizaines de blessés, au centre de la capitale."
-      ],
-      "publishedAt": "2026-12-19T11:28:52+00:00",
-      "updatedAt": "2026-12-19T11:28:52+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/a-berlin-dix-ans-apres-l-attentat-contre-un-marche-de-noel-friedrich-merz-rend-hommage-aux-victimes_6823414_3210.html",
-          "access": "extrait"
-        },
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "bc167a01883308237456a893673fc822aee673bd19aa3008561ec97e66575bb0",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-d85958278819a2de8a",
@@ -717,7 +652,7 @@
       ],
       "publishedAt": "2026-12-17T19:45:00+00:00",
       "updatedAt": "2026-12-17T19:45:00+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -731,53 +666,108 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-f4f9de38902a9f5a8a",
+      "id": "rss-8115e88f117c8ddacc",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "La Jordanie exécute neuf condamnés à mort pour « terrorisme »",
+      "title": "L’UE déplore les exécutions par la Jordanie de neuf condamnés à mort pour terrorisme et réclame un moratoire",
       "bullets": [
-        "Parmi les personnes mises à mort par pendaison, figurent trois hommes condamnés pour l’attaque d’une église grecque orthodoxe, en octobre, dans le sud du pays.",
+        "Parmi les personnes mises à mort par pendaison figurent trois hommes condamnés pour l’attaque d’une église grecque orthodoxe, en octobre, dans le sud du pays.",
         "Il s’agit de la plus importante vague d’exécutions dans le royaume depuis près de dix ans."
       ],
-      "publishedAt": "2026-12-20T05:32:17+00:00",
-      "updatedAt": "2026-12-20T05:32:17+00:00",
+      "publishedAt": "2026-12-20T10:59:13+00:00",
+      "updatedAt": "2026-12-20T10:59:13+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/l-ue-deplore-les-executions-par-la-jordanie-de-neuf-condamnes-a-mort-pour-terrorisme-et-reclame-un-moratoire_6823714_3211.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "a55d4bcf9ee55224fa644320be1fae301d44adece1b96007a78ef4474709e609",
+      "summaryInput": "ebc02ca3c4d12052e373c18d09081f023b34d8198debfabb0e2634b97b6d81bd",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-3ab75ae1feae3362aa",
+      "id": "rss-719b405d81b779d0de",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque contre une église",
+      "bullets": [
+        "La Jordanie a exécuté neuf personnes condamnées pour \"terrorisme\", dimanche 20 décembre dans une prison à 70 kilomètres au sud de la capitale, Amman, a annoncé le gouvernement.",
+        "Parmi elles, figurent trois hommes condamnés à mort pour l'attaque d'une église grecque orthodoxe le 23 octobre à Karak, dans le sud du pays.",
+        "Les assaillants, deux frères et un membre de leur famille, avaient fait irruption durant des obsèques avant d'ouvrir le feu, faisant 10 morts et 25 blessés, une attaque sans précédent contre la communauté chrétienne en Jordanie, nombreuse dans le gouvernorat de Karak."
+      ],
+      "publishedAt": "2026-12-20T10:49:42+00:00",
+      "updatedAt": "2026-12-20T10:49:42+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "fa863245152e9c45b4085c488a32c8c8a50b25c42de34ca9c07915f2320ab040",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-027396eff17852b33f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+      "bullets": [
+        "Deux jours plus tôt, une précédente attaque ciblait déjà cette infrastructure hautement symbolique pour Moscou.",
+        "L'Ukraine a de nouveau visé le pont reliant la Russie à la Crimée annexée avec des drones et missiles, a rapporté un responsable russe, dimanche 20 décembre.",
+        "Vladimir Poutine avait alors dénoncé ces frappes contre une infrastructure \"exclusivement civile\" et promis des représailles \"encore plus douloureuses que ce que le régime de Kiev a infligé au pont\"."
+      ],
+      "publishedAt": "2026-12-20T07:08:38+00:00",
+      "updatedAt": "2026-12-20T07:08:38+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "3c5d3a729c2130e70d2d92cce5cdacd14b4a258d0058639189f4bb5595c77c8d",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-78a7c263c93afbaf0d",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "L’exercice du pouvoir, selon Emmanuel Macron : le documentaire du « Monde » dans les coulisses de l’Elysée",
+      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
       "bullets": [
-        "Depuis son élection en 2017, le président de la République, qui promettait une ascension de la société civile au pouvoir, a surtout incarné une verticalisation du rapport entre l’Elysée et le reste du pays.",
-        "Dans ce documentaire inédit, nos journalistes racontent les coulisses de dix ans de macronisme."
+        "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre."
       ],
-      "publishedAt": "2026-12-20T05:00:34+00:00",
-      "updatedAt": "2026-12-20T05:00:34+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-19T23:30:56+00:00",
+      "updatedAt": "2026-12-19T23:30:56+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "f741df34271c9458cba02a0a67c7e95fb685bf84e6e61ae6d762af2edb3a5115",
+      "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
       "detailLevel": "preview"
     },
     {
@@ -792,7 +782,7 @@
       ],
       "publishedAt": "2026-12-19T11:30:10+00:00",
       "updatedAt": "2026-12-19T11:30:10+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -830,28 +820,32 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-69cf01f694f9ef5daa",
-      "revision": 2,
+      "id": "rss-cf457925f10110733b",
+      "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »",
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
       "bullets": [
-        "Dans un arrêt de 210 pages, la cour d’appel de Paris a estimé, jeudi, que le parti centriste, présidé par l’ancien premier ministre d’Emmanuel Macron, n’avait pas mis en place un « système » de détournement de fonds."
+        "Sur une nuit le week-end, l'alcool peut représenter 8 000 zl (2 000 euros) de nos bénéfices.",
+        "Marta Zin-Sedek, du Centre national de lutte contre les addictions, assure qu'il s'agit d'une question de santé publique pour le pays, où l'alcool reste très bon marché et plus accessible que dans d'autres Etats européens.",
+        "Mais la nouveauté, c'est l'interdiction de la publicité qui concerne maintenant aussi la bière, et même les bières sans alcool si leur emballage rappelle celui d'une bière classique."
       ],
-      "publishedAt": "2026-12-17T19:11:06+00:00",
-      "updatedAt": "2026-12-17T19:11:06+00:00",
-      "importance": 81,
+      "publishedAt": "2026-12-19T14:03:22+00:00",
+      "updatedAt": "2026-12-19T14:03:22+00:00",
+      "importance": 74,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ca120e14e8cc0b99cbd00a733fca96988e89dea232f21e81e8437b7997a9113e",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T06:22:53.665541+00:00",
+      "context": null
     },
     {
       "id": "rss-e586eaf0aa40bc9db9",
@@ -864,7 +858,7 @@
       ],
       "publishedAt": "2026-12-18T19:53:17+00:00",
       "updatedAt": "2026-12-18T19:53:17+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -878,31 +872,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-99891698c555773d50",
+      "id": "rss-fc6571a15bf5628eb6",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "VIDÉO. Lors de la mobilisation du 19 décembre, les forces de l'ordre misent sur un dispositif \"massif\" et \"mobile\" pour éviter les violences, indique la porte-parole de la police nationale",
+      "title": "\"Les violences policières, un terme de l'extrême gauche\", lance Matthieu Valet, député européen et porte-parole du Rassemblement national, au lendemain de la manifestation du 19 décembre contre la vie chère",
       "bullets": [
-        "Pour la nouvelle journée de mobilisation contre la vie chère samedi 19 décembre, les forces de l'ordre misent sur un dispositif \"massif\" et \"mobile\" afin d'éviter les violences comme celles survenues le 17 octobre, indique sur franceinfo Agathe Foucault, porte-parole de la police nationale.",
-        "\"Ce qu'on ne souhaite pas, c'est qu'il y ait à nouveau de la casse, des infractions, des dégradations, des violences contre les personnes et contre les biens\", explique Agathe Foucault.",
-        "De nombreux contrôles sont prévus, notamment dans les gares et sur les axes routiers en amont des manifestations."
+        "Pour certains, on était loin de la lutte contre la vie chère.",
+        "Je pense que vous n'adoptez pas le jargon de l'extrême gauche sur Franceinfo ?",
+        "Ces agents, rémunérés environ 2 000 euros par mois, demandent simplement à pouvoir protéger la population sans être victimes de telles violences."
       ],
-      "publishedAt": "2026-12-19T06:53:00+00:00",
-      "updatedAt": "2026-12-19T06:53:00+00:00",
-      "importance": 58,
+      "publishedAt": "2026-12-20T08:41:11+00:00",
+      "updatedAt": "2026-12-20T08:41:11+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/manifestations/video-lors-de-la-mobilisation-du-19-decembre-les-forces-de-l-ordre-misent-sur-un-dispositif-massif-et-mobile-pour-eviter-les-violences-indique-la-porte-parole-de-la-police-nationale_8336229.html",
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/les-violences-policieres-un-terme-de-l-extreme-gauche-lance-matthieu-valet-depute-europeen-et-porte-parole-du-rassemblement-national-au-lendemain-de-la-manifestation-du-19-decembre-contre-la-vie-chere_8307837.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "article-extract",
-      "summaryInput": "afa1ccb3a4766a0ddb7a47c9b7ea29fefaaa6f76a4337f0d7af6a443fb95c3c2",
+      "summaryInput": "93165fb1118ee4725763fcb86aae6918d5cc8d512fbd5a458067ad7a6db3ef76",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T00:59:45.865969+00:00",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
       "context": null
     },
     {
@@ -928,30 +922,6 @@
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
       "summaryInput": "c6171be7091f2d53089a784cdce16bc208566fdefe652f9bc5b31ea33458a006",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-78a7c263c93afbaf0d",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
-      "bullets": [
-        "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre."
-      ],
-      "publishedAt": "2026-12-19T23:30:56+00:00",
-      "updatedAt": "2026-12-19T23:30:56+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
       "detailLevel": "preview"
     },
     {
@@ -983,129 +953,52 @@
       "context": null
     },
     {
-      "id": "rss-8efca8f1706450be7b",
+      "id": "rss-221a659929c0d267d3",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
+      "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
       "bullets": [
-        "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde »."
+        "Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ».",
+        "Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonnés d’avoir planifié une action violente aux ressorts idéologiques confus, entre marqueurs de l’ultradroite radicale et…"
       ],
-      "publishedAt": "2026-12-20T05:00:30+00:00",
-      "updatedAt": "2026-12-20T05:00:30+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-20T11:27:20+00:00",
+      "updatedAt": "2026-12-20T11:27:20+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "0e34f70ce438382b4576bab754e76a5b5beff7451471c4adbff2023ef326ba33",
+      "summaryInput": "d3d4c97261e1b55ddb1e1996e7b4f2be2f222415dd42ae8b8e5ed0ad012b0505",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-348db5c2a2e6700349",
+      "id": "rss-fa91f0c0227f251e6b",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
+      "title": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
       "bullets": [
-        "Sans être encore officiellement candidat, l’ex-président socialiste intensifie sa campagne, et continue de défendre l’idée qu’il faut cibler les 30 % à 35 % d’électeurs situés au centre.",
-        "Très apprécié de nombreux élus dans cette partie de l’échiquier politique, il est vu par certains, comme François Bayrou, comme un possible…"
+        "Le banquier d’affaires, qui prône l’union de la gauche, a déclaré ne pas vouloir ajouter « une candidature à des candidatures », mais a proposé d’être un « trait d’union » entre la gauche et « les milieux économiques »."
       ],
-      "publishedAt": "2026-12-20T04:30:10+00:00",
-      "updatedAt": "2026-12-20T04:30:10+00:00",
+      "publishedAt": "2026-12-20T10:18:40+00:00",
+      "updatedAt": "2026-12-20T10:18:40+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-20",
       "provenance": "rss-excerpt",
-      "summaryInput": "d7f25dbffe11e93172cfa64664f1c88f23f1bfec348e3aa7512cd59aef1b90f4",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-342affd0f2c9c9d2b8",
-      "revision": 1,
-      "category": "france",
-      "topic": "Santé",
-      "title": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance santé américain en pleine rue à New York en 2024",
-      "bullets": [
-        "Luigi Mangione, accusé du meurtre du patron d'une entreprise d'assurance santé américaine à New York en 2024, a été condamné à un peu plus de 35 ans de prison par une juge fédérale de New York, annoncent plusieurs médias américains, dont le New York Times et NBC News, vendredi 18 décembre.",
-        "La magistrate, Margaret Garnett, l'a condamné à exactement 425 mois de prison, à l'issue d'une audience au cours de laquelle chaque partie a pu s'exprimer, ainsi que l'homme de 28 ans."
-      ],
-      "publishedAt": "2026-12-18T21:51:19+00:00",
-      "updatedAt": "2026-12-18T21:51:19+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "article-extract",
-      "summaryInput": "25da1264f83211b038f14dabb00cc0df9a847575c498f0b0006689c8e78aa7f0",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-19T21:21:24.210961+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-a171343c4f5f9099ba",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Rythmes scolaires à Paris : les conseils d’école appelés à voter au début de 2027 sur la semaine de quatre ou cinq jours",
-      "bullets": [
-        "Cette réforme, qui doit avoir lieu à la rentrée de 2027, fait suite aux recommandations de la convention citoyenne sur la protection et les temps de l’enfant, mise en place par Emmanuel Grégoire, maire (Parti socialiste) de Paris.",
-        "A la fin de juin, la convention s’était majoritairement prononcée pour un…"
-      ],
-      "publishedAt": "2026-12-19T12:42:27+00:00",
-      "updatedAt": "2026-12-19T12:42:27+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/19/rythmes-scolaires-a-paris-les-conseils-d-ecole-appeles-a-voter-au-debut-de-2027-sur-la-semaine-de-quatre-ou-cinq-jours_6823419_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "8d93103769c105ada3f9a752626b920da1992f678cf39354f9cd44ac9e7f4489",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-89fc0bf13dcb71d9b8",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Handicap : le cumul entre les allocations AAH et ASS autorisé pour un an de plus par le gouvernement",
-      "bullets": [
-        "Plus de 8 000 personnes en situation de handicap s’apprêtaient à perdre 600 euros par mois, car un dispositif dérogatoire devait s’arrêter à la fin de l’année.",
-        "Il vient d’être prolongé."
-      ],
-      "publishedAt": "2026-12-19T09:30:04+00:00",
-      "updatedAt": "2026-12-19T09:30:04+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/19/handicap-le-cumul-entre-les-allocations-aah-et-ass-autorise-pour-un-an-de-plus-par-le-gouvernement_6823403_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-20",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c35274e1df85c375d815d616dbe6d0d57d129fd636a549f160ee23c248cd112b",
+      "summaryInput": "58309e0201cecef4090bee9059265af9511358f81c64142397f3c69e0c265448",
       "detailLevel": "preview"
     },
     {
@@ -1133,6 +1026,80 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-a171343c4f5f9099ba",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Rythmes scolaires à Paris : les conseils d’école appelés à voter au début de 2027 sur la semaine de quatre ou cinq jours",
+      "bullets": [
+        "Cette réforme, qui doit avoir lieu à la rentrée de 2027, fait suite aux recommandations de la convention citoyenne sur la protection et les temps de l’enfant, mise en place par Emmanuel Grégoire, maire (Parti socialiste) de Paris.",
+        "A la fin de juin, la convention s’était majoritairement prononcée pour un…"
+      ],
+      "publishedAt": "2026-12-19T12:42:27+00:00",
+      "updatedAt": "2026-12-19T12:42:27+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/19/rythmes-scolaires-a-paris-les-conseils-d-ecole-appeles-a-voter-au-debut-de-2027-sur-la-semaine-de-quatre-ou-cinq-jours_6823419_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "8d93103769c105ada3f9a752626b920da1992f678cf39354f9cd44ac9e7f4489",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-89fc0bf13dcb71d9b8",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Handicap : le cumul entre les allocations AAH et ASS autorisé pour un an de plus par le gouvernement",
+      "bullets": [
+        "Plus de 8 000 personnes en situation de handicap s’apprêtaient à perdre 600 euros par mois, car un dispositif dérogatoire devait s’arrêter à la fin de l’année.",
+        "Il vient d’être prolongé."
+      ],
+      "publishedAt": "2026-12-19T09:30:04+00:00",
+      "updatedAt": "2026-12-19T09:30:04+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/19/handicap-le-cumul-entre-les-allocations-aah-et-ass-autorise-pour-un-an-de-plus-par-le-gouvernement_6823403_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c35274e1df85c375d815d616dbe6d0d57d129fd636a549f160ee23c248cd112b",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-01d427304b12b7709e",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Présidentielle 2027 : y aura-t-il de la haine à Noël ?",
+      "bullets": [
+        "A quatre mois de la présidentielle, la polarisation des débats s’immisce comme jamais dans nos sphères intimes. Entre amis, en famille ou entre collègues, l’ambiance s’échauffe, les échanges tournent parfois au clash. Plongée dans une France à cran."
+      ],
+      "publishedAt": "2026-12-19T04:00:13+00:00",
+      "updatedAt": "2026-12-19T04:00:13+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/y-aura-t-il-de-la-haine-a-noel-quand-la-presidentielle-met-en-peril-nos-relations-familiales-et-amicales_6823251_4500055.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "rss-excerpt",
+      "summaryInput": "8e8472ff1b99f0114acb8a3b8f320359b1154b55d05397df8b2cd6d3bf26b983",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-44505f033645aeb500",
       "revision": 1,
       "category": "france",
@@ -1155,6 +1122,34 @@
       "provenance": "rss-excerpt",
       "summaryInput": "f62a37a65528d243d267d0e127b2d85b2e00372489cb3d6b0dab7f72fdaad9b3",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-368b9e6cc8a18cb0a0",
+      "revision": 1,
+      "category": "france",
+      "topic": "Justice",
+      "title": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable",
+      "bullets": [
+        "La France a \"manqué à ses obligations\", et elle a été condamnée par la Cour de justice de l'Union européenne (CJUE), en raison de concentrations trop élevées de nitrates dans l'eau potable, a fait savoir l'institution, jeudi 17 décembre.",
+        "Or, l'institution estime que la France n'a pas assuré la conformité des eaux destinées à la consommation humaine dans 102 unités de distribution d'eau potable (UDI) sur les 107 concernées par les poursuites engagées par Bruxelles en 2024.",
+        "Outre ses propres frais judiciaires, la France devra payer deux tiers de ceux de la Commission européenne."
+      ],
+      "publishedAt": "2026-12-17T16:13:35+00:00",
+      "updatedAt": "2026-12-17T16:13:35+00:00",
+      "importance": 62,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-20",
+      "provenance": "article-extract",
+      "summaryInput": "de305e676fe5a5ebfd76a2d6abbec6393e4f114e8653b843cbfdb56989f04d08",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-20T13:22:15.469195+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1192,19 +1187,19 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Le Figaro",
@@ -1216,7 +1211,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 7
+      "candidates": 4
     },
     {
       "publisher": "Le Figaro",
@@ -1234,19 +1229,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 13
+      "candidates": 14
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
@@ -1258,7 +1253,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "Le Monde",
