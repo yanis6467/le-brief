@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-21",
-  "preparedAt": "2026-12-21T02:09:00.429913+00:00",
+  "preparedAt": "2026-12-21T08:57:30.512951+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -19,7 +19,7 @@
       ],
       "publishedAt": "2026-12-20T07:10:30+00:00",
       "updatedAt": "2026-12-20T07:10:30+00:00",
-      "importance": 86,
+      "importance": 85,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -73,7 +73,7 @@
       ],
       "publishedAt": "2026-12-20T05:00:21+00:00",
       "updatedAt": "2026-12-20T05:00:21+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -99,7 +99,7 @@
       ],
       "publishedAt": "2026-12-20T15:19:00+00:00",
       "updatedAt": "2026-12-20T15:19:00+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -111,7 +111,7 @@
       "provenance": "article-extract",
       "summaryInput": "95bc58c8215f5e0420f1d8faf53584407ac65310add4106cad0b2986cc208989",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
+      "enrichedAt": "2026-12-21T08:57:30.512951+00:00",
       "context": null
     },
     {
@@ -126,7 +126,7 @@
       ],
       "publishedAt": "2026-12-20T06:59:55+00:00",
       "updatedAt": "2026-12-20T06:59:55+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -154,7 +154,7 @@
       ],
       "publishedAt": "2026-12-20T19:47:41+00:00",
       "updatedAt": "2026-12-20T19:47:41+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -168,31 +168,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-20T22:25:42.238291+00:00",
       "context": null
-    },
-    {
-      "id": "rss-fc161b6b349cd6cc88",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
-      "bullets": [
-        "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux biocarburants comme l’exige la cheffe du gouvernement italien.",
-        "Un « projet fou » pour l’ONG Transport & Environnement."
-      ],
-      "publishedAt": "2026-12-19T07:34:46+00:00",
-      "updatedAt": "2026-12-19T07:34:46+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-21",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f82a482eaa497777a98db441659b30eca03f13286b14c5617e806ac187b48316",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-38a276e7d2a3c13b71",
@@ -219,7 +194,7 @@
       "provenance": "article-extract",
       "summaryInput": "1fef3430e7f2deb92d48ab3bf41dfcfe83389a07948f51a6329453ce95438d91",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
+      "enrichedAt": "2026-12-21T08:57:30.512951+00:00",
       "context": null
     },
     {
@@ -291,7 +266,7 @@
       ],
       "publishedAt": "2026-12-20T14:10:01+00:00",
       "updatedAt": "2026-12-20T14:10:01+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -303,64 +278,80 @@
       "provenance": "article-extract",
       "summaryInput": "8399a23c51cfb51925b259a31cc2c727b42c9bf5dcbd7b0b73cbb2964cc499f0",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
+      "enrichedAt": "2026-12-21T08:57:30.512951+00:00",
       "context": null
     },
     {
-      "id": "rss-b10ac7653b409eccdb",
+      "id": "rss-7343a09cc0aba68074",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le Journal du Dimanche a été victime d’une cyberattaque",
+      "title": "GTA VI, montre connectée, enceinte Bluetooth… Les cadeaux high-tech de dernière minute à moins de 100 euros",
       "bullets": [
-        "«Ces derniers jours, le site Internet du Journal du Dimanche a été victime d’une cyberattaque, perturbant votre accès à nos articles», a révélé la rédaction de l’hebdomadaire dans une lettre publiée sur son site internet.",
-        "Dans la nuit du 25 novembre, l’Agence France-Presse avait également été victime d’une cyberattaque.",
-        "La rédaction du Journal du Dimanche, dans son courrier, a tenu à «remercier [ses] équipes techniques pour leur mobilisation et, surtout, vous, chers lecteurs, pour votre patience, votre fidélité et vos nombreux témoignages de soutien»."
+        "LA SÉLECTION DU FIGARO - Pour les retardataires, les étourdis, les indécis ou les moins inspirés, la technologie regorge de merveilleux choix pour faire plaisir sans se ruiner."
       ],
-      "publishedAt": "2026-12-19T20:53:42+00:00",
-      "updatedAt": "2026-12-19T20:53:42+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-20T13:00:00+00:00",
+      "updatedAt": "2026-12-20T13:00:00+00:00",
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/le-journal-du-dimanche-a-ete-victime-d-une-cyberattaque-20261219",
-          "access": "public"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/gta-vi-montre-connectee-enceinte-bluetooth-les-cadeaux-high-tech-de-derniere-minute-a-moins-de-100-euros-20261220",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-21",
-      "provenance": "article-extract",
-      "summaryInput": "b7e9109e39d41871b49fed9df2ad4ff610cf3dbf815ebdd364f9554a1a6e943e",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-21T02:09:00.429913+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "04faf5f2b487a1100c0ba5ca28eec82c389650f74263ffa068dfad36d2fe42b1",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-735debdfc3b08c091d",
+      "id": "rss-612b1ff37685f2e822",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
+      "bullets": [
+        "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la rigueur en espérant se donner un gage de sérieux budgétaire."
+      ],
+      "publishedAt": "2026-12-20T09:00:09+00:00",
+      "updatedAt": "2026-12-20T09:00:09+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-21",
+      "provenance": "rss-excerpt",
+      "summaryInput": "577e0d1fda6dcad7b28e716e5a49bca5227924eed57ef32529528cbd446d75ce",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-2f3304926fbf6c8dc4",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : Fin de semaine positive pour le CAC 40 qui repasse au-dessus des 8.100 points",
+      "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.22%",
       "bullets": [
-        "Malgré ce coup de collier, l’indice vedette parisien cède toutefois 0,92% sur l’ensemble de la semaine, pénalisé par deux séances de forte baisse mardi et mercredi.",
-        "\"La porte reste ouverte à une hausse des taux en janvier\" Les investisseurs ont notamment accueilli favorablement l’annonce de la Banque du Japon (BoJ), qui a choisi de relever son principal taux directeur à 1,5% contre 1,25% précédemment.",
-        "Au total, nous anticipons deux relèvements de 25 points de base, qui porteraient le taux terminal à 2% d’ici juin 2027\", prévoit Thuy Van Hebinck-Pham, économiste chez Groupama AM."
+        "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-022-1176015.html"
       ],
-      "publishedAt": "2026-12-18T16:59:00+00:00",
-      "updatedAt": "2026-12-18T16:59:00+00:00",
-      "importance": 59,
+      "publishedAt": "2026-12-21T08:00:00+00:00",
+      "updatedAt": "2026-12-21T08:00:00+00:00",
+      "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html",
-          "access": "public"
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-022-1176015.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-21",
-      "provenance": "article-extract",
-      "summaryInput": "aea25b90a1fddc2ae59edd6923efe83ac99a8851161ee6639e3af6492792424a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-21T02:09:00.429913+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "95e87bcdce6118c1483c51fdeefb8b6722a498f0b33b2768252ce79e311a6b83",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-bc8240401ac171d651",
@@ -375,7 +366,7 @@
       ],
       "publishedAt": "2026-12-20T06:00:00+00:00",
       "updatedAt": "2026-12-20T06:00:00+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -387,7 +378,7 @@
       "provenance": "article-extract",
       "summaryInput": "e94a6541bbdad526874356d054355be3fefd31dee25cf40f9ea845c8b78106d4",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
+      "enrichedAt": "2026-12-21T08:57:30.512951+00:00",
       "context": null
     },
     {
@@ -412,82 +403,6 @@
       "verifiedAt": "2026-12-21",
       "provenance": "rss-excerpt",
       "summaryInput": "35aae5d056586a5ab44c3bc1705ac060248e3be23e1b7655024e934d3c6151b7",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-2f5f4896b3c389cb28",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "INTERVIEW. \"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël",
-      "bullets": [
-        "Après la spectaculaire cyberattaque qui a frappé les réfrigérateurs de supermarchés dans plusieurs pays européens, dont la France, en octobre et en novembre, les appareils électroménagers connectés équipant les logements pourraient être la prochaine cible, prévient Dimitra Liveri, cheffe du département \"Résilience des systèmes critiques\" à l'Agence européenne de cybersécurité (Enisa).",
-        "franceinfo : Quels systèmes ou technologies critiques sont aujourd'hui menacés en Europe ?",
-        "Face à un e-mail d'hameçonnage conçu pour les piéger, ce sont eux qui décident de cliquer ou non sur une pièce jointe ou un lien envoyé par un expéditeur inconnu."
-      ],
-      "publishedAt": "2026-12-20T09:56:00+00:00",
-      "updatedAt": "2026-12-20T09:56:00+00:00",
-      "importance": 86,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-21",
-      "provenance": "article-extract",
-      "summaryInput": "129ca2ee091aa900b24b02270229af69185f0d0d0ab4296d08f9d5c276750721",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-21T02:09:00.429913+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-914b47fe462cccae19",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Au Mexique, les zapatistes marchent aux côtés des familles de disparus",
-      "bullets": [
-        "Une manifestation a réuni à Mexico, samedi, des délégués de l’Armée zapatiste de libération nationale et des collectifs engagés dans la recherche des 130 000 personnes disparues dans le pays depuis le début de la guerre lancée contre les cartels de la drogue, en 2006."
-      ],
-      "publishedAt": "2026-12-20T14:36:56+00:00",
-      "updatedAt": "2026-12-20T14:36:56+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/au-mexique-les-zapatistes-marchent-aux-cotes-des-familles-de-disparus_6823753_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-21",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e48c2b2bcad256c00b1ecef011c2099b5170afcb93bc1655f4673c58530fc620",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-19dcbbb65fe1cf85a4",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
-      "bullets": [
-        "Les éventuelles concessions territoriales de l’Ukraine à la Russie, au cœur des négociations de paix, constitueraient un précédent qui détruirait les fondements de l’ordre international, estime, dans une tribune au « Monde », l’économiste russe Vladislav Inozemtsev."
-      ],
-      "publishedAt": "2026-12-20T13:00:12+00:00",
-      "updatedAt": "2026-12-20T13:00:12+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-21",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4ed612865ad35e648a5cda4401b7aecacc124c086656265caef84932454cd9e1",
       "detailLevel": "preview"
     },
     {
@@ -519,32 +434,57 @@
       "context": null
     },
     {
-      "id": "rss-27982594816d305931",
+      "id": "rss-ac64ea9ba077afd1fc",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
+      "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
       "bullets": [
-        "La coalition dirigée par l'Arabie saoudite qui combat les houthis au Yémen a annoncé dimanche 20 décembre que ces combattants pro-iraniens avaient frappé un site gazier à Djeddah, sur la mer Rouge, en Arabie saoudite.",
-        "La compagnie de gaz et pétrole liquéfié Khazzen \"a été attaquée par un drone de la milice terroriste houthie\", selon le porte-parole de la coalition, Turki al-Malki, qui annonce une \"réponse immédiate à l'incident\".",
-        "Vendredi, les rebelles avaient affirmé que 10 personnes avaient été tuées dans des frappes saoudiennes sur Sanaa, qu'ils contrôlent depuis plus de dix ans."
+        "\"Aujourd’hui la porte de Gaza s'est entrouverte et elle ne doit plus jamais se refermer ni a l'aide humanitaire, ni aux journalistes, ni aux diplomates.\" Le ministre des Affaires étrangères français, Jean-Noël Barrot est entré brièvement dans la bande de Gaza, lundi 21 décembre.",
+        "J'ai fait passer ce matin un convoi humanitaire de sept camions emportant des tentes à destination des familles palestiniennes.",
+        "D'autres convois, dont certains étaient bloqués depuis deux ans par les autorités israéliennes, achemineront près de 90 tonnes d'aide humanitaire française ainsi que des ambulances dans Gaza dans les prochains jours."
       ],
-      "publishedAt": "2026-12-20T18:47:46+00:00",
-      "updatedAt": "2026-12-20T18:47:46+00:00",
+      "publishedAt": "2026-12-21T08:19:48+00:00",
+      "updatedAt": "2026-12-21T08:19:48+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html",
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-21",
       "provenance": "article-extract",
-      "summaryInput": "14ad56fdd69dced850400f2056c9dc7d2098609188c13d09a24705483f0cc708",
+      "summaryInput": "7dc000bcdb880b9a32bdb320a831f6af61b18efb7342fb1b3823700400ae574d",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
+      "enrichedAt": "2026-12-21T08:57:30.512951+00:00",
       "context": null
+    },
+    {
+      "id": "rss-c1b84aa914d7aefe27",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
+      "bullets": [
+        "L’ancien ministre a créé une entreprise de défense financée par la société américaine Palantir, et demande à l’Europe de le rejoindre « dans cette aventure ».",
+        "Il explique que « se déroulent de concert, au cœur du Vieux Continent, le conflit le plus technologique de l’histoire de l’humanité et la…"
+      ],
+      "publishedAt": "2026-12-21T05:00:14+00:00",
+      "updatedAt": "2026-12-21T05:00:14+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-21",
+      "provenance": "rss-excerpt",
+      "summaryInput": "9ed3939540c5696c7b145efdb7c25a6f4563e9e7922c6ea7ef40571aae64fe85",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-5b3e036d2f8c23f3ef",
@@ -557,7 +497,7 @@
       ],
       "publishedAt": "2026-12-20T18:16:49+00:00",
       "updatedAt": "2026-12-20T18:16:49+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -582,7 +522,7 @@
       ],
       "publishedAt": "2026-12-20T15:48:01+00:00",
       "updatedAt": "2026-12-20T15:48:01+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -593,31 +533,6 @@
       "verifiedAt": "2026-12-21",
       "provenance": "rss-excerpt",
       "summaryInput": "b39aabcb97712cacd52727433962f88e3acbce7abba2c5d67581aaa561f2db2d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-8115e88f117c8ddacc",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L’UE déplore les exécutions par la Jordanie de neuf condamnés à mort pour terrorisme et réclame un moratoire",
-      "bullets": [
-        "Parmi les personnes mises à mort par pendaison figurent trois hommes condamnés pour l’attaque d’une église grecque orthodoxe, en octobre, dans le sud du pays.",
-        "Il s’agit de la plus importante vague d’exécutions dans le royaume depuis près de dix ans."
-      ],
-      "publishedAt": "2026-12-20T10:59:13+00:00",
-      "updatedAt": "2026-12-20T10:59:13+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/l-ue-deplore-les-executions-par-la-jordanie-de-neuf-condamnes-a-mort-pour-terrorisme-et-reclame-un-moratoire_6823714_3211.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-21",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ebc02ca3c4d12052e373c18d09081f023b34d8198debfabb0e2634b97b6d81bd",
       "detailLevel": "preview"
     },
     {
@@ -656,7 +571,7 @@
       ],
       "publishedAt": "2026-12-20T20:15:40+00:00",
       "updatedAt": "2026-12-20T20:15:40+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -671,17 +586,17 @@
     },
     {
       "id": "rss-55ce1b4f77c48da200",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
-      "title": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
+      "title": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance dans l’Etat »",
       "bullets": [
         "Des dizaines de milliers de partisans du mouvement chiite ont manifesté dans la capitale libanaise, dimanche, pour exiger le retrait de deux décisions gouvernementales visant ses activités militaires.",
         "Deux personnes ont été tuées par des tirs en marge du rassemblement."
       ],
       "publishedAt": "2026-12-20T18:30:47+00:00",
       "updatedAt": "2026-12-20T18:30:47+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -691,8 +606,84 @@
       ],
       "verifiedAt": "2026-12-21",
       "provenance": "rss-excerpt",
-      "summaryInput": "69bbff7a84793c04d743b2dedfb46f163ae638b5ea98c1dc570f6da45d8ee97c",
+      "summaryInput": "d6477aec01b4be139d98010f71e87bc74cab2fb2f1fbd130a1df279bfeb2c46b",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f4a52fc1964bb9f36e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Gaza : des drones israéliens font trois morts, selon les secours palestiniens",
+      "bullets": [
+        "Depuis l’investiture du gouvernement de Gadi Eisenkot, il y a dix jours, les opérations militaires israéliennes à Gaza ont fait plusieurs dizaines de morts, dont des enfants."
+      ],
+      "publishedAt": "2026-12-20T17:11:48+00:00",
+      "updatedAt": "2026-12-20T17:11:48+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/gaza-des-drones-israeliens-font-trois-morts-selon-les-secours-palestiniens_6823774_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-21",
+      "provenance": "rss-excerpt",
+      "summaryInput": "6957b11c5af03ac5dc54c1012e76d6f18c5fae2116208436341dd49c5aef67e8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-da61c75e8178138689",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Slogans anti-Arabes, policiers blessés : à Tel Aviv, les manifestations des partisans de Benyamin Netanyahou dégénèrent",
+      "bullets": [
+        "Un rassemblement organisé par l’opposition de droite contre le nouveau gouvernement de Gadi Eisenkot, à l’appel de l’ex-premier ministre, a été émaillé de violences samedi soir."
+      ],
+      "publishedAt": "2026-12-20T12:39:12+00:00",
+      "updatedAt": "2026-12-20T12:39:12+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/slogans-anti-arabes-policiers-blesses-a-tel-aviv-les-manifestations-des-partisans-de-benyamin-netanyahou-degenerent-20261220",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-21",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d35d8f12c7cc91040f076dbd0443daf5720a578aede392a71843d81ad20dae1e",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-2631476336cfd8064b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Les renseignements américains attribuent à la Russie les explosions dans une usine d’armement en Serbie, qui ont fait 16 morts et 1700 blessés",
+      "bullets": [
+        "Samedi 12 décembre, l’usine Prva Iskra, située à Barić à une vingtaine de kilomètres de la capitale serbe, a subi plusieurs explosions en chaîne, entraînant la mort de seize personnes.",
+        "Moscou avait soutenu Belgrade lors des campagnes de bombardements de l’Otan dans les années 1990, et lors de la déclaration d’indépendance du Kosovo en 2008.",
+        "La Serbie n’est ni membre de l’Otan ni de l’Union européenne, et n’a pas imposé de sanctions à la Russie, à la suite de l’invasion à grande échelle russe en Ukraine en 2022."
+      ],
+      "publishedAt": "2026-12-19T21:10:42+00:00",
+      "updatedAt": "2026-12-19T21:10:42+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-21",
+      "provenance": "article-extract",
+      "summaryInput": "15321ca483141d0327a45ff2a211d96cde5663f686b46758566f1c28939f0e6e",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-21T08:57:30.512951+00:00",
+      "context": null
     },
     {
       "id": "rss-221a659929c0d267d3",
@@ -720,28 +711,27 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-eee8e60dc805837ecf",
+      "id": "rss-78a7c263c93afbaf0d",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
+      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
       "bullets": [
-        "Les budgets de l’Etat et de la Sécurité sociale, qui ont été définitivement adoptés vendredi 18 décembre, prévoient une réduction importante des effectifs au ministère du travail mais aussi à France Travail.",
-        "Les allocations-chômage, tout comme les indemnités de rupture conventionnelle, de licenciement, et les indemnités journalières pour les arrêts…"
+        "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre."
       ],
-      "publishedAt": "2026-12-19T11:30:10+00:00",
-      "updatedAt": "2026-12-19T11:30:10+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-19T23:30:56+00:00",
+      "updatedAt": "2026-12-19T23:30:56+00:00",
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-21",
       "provenance": "rss-excerpt",
-      "summaryInput": "a9058b899cc071f8185927d3e488678eaa6f68350fdefc63dfda01be2a68c82a",
+      "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
       "detailLevel": "preview"
     },
     {
@@ -793,7 +783,7 @@
       "provenance": "article-extract",
       "summaryInput": "bdbeed0cd46508bdff26f834bc91fcadf4f441e6b5f92e89354047dc5f8f2a41",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-20T18:25:24.222758+00:00",
+      "enrichedAt": "2026-12-21T08:57:30.512951+00:00",
       "context": null
     },
     {
@@ -807,7 +797,7 @@
       ],
       "publishedAt": "2026-12-18T19:53:17+00:00",
       "updatedAt": "2026-12-18T19:53:17+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -818,6 +808,59 @@
       "verifiedAt": "2026-12-21",
       "provenance": "rss-excerpt",
       "summaryInput": "7dd3998e80e46ae7e5573228f79e34fdd2cfe024aeb73afc7a9a14b0cfaebc76",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f501f3b6391da3dc46",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "Deux jeunes mis en examen pour un projet d'attentat visant notamment des personnalités de LFI",
+      "bullets": [
+        "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à 92 ans",
+        "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+        "L'impressionnante victoire des Françaises en finale de l'Euro, un titre qui les qualifie pour les JO 2028"
+      ],
+      "publishedAt": "2026-12-21T08:39:34+00:00",
+      "updatedAt": "2026-12-21T08:39:34+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-21",
+      "provenance": "article-extract",
+      "summaryInput": "ea187d4f196deea313d5700b822d454f9c9da4dec0cfa7fbd037ccce70558400",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-21T08:57:30.512951+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-51cdb28882c63157d9",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "Nos choix de documentaires à voir en replay : Pierre Arditi, Catherine Leroy, maxi-rongeurs et mini-photos",
+      "bullets": [
+        "La Matinale du Monde vous propose une sélection de programmes à (re)voir en différé.",
+        "Aujourd’hui, notamment, le comédien Pierre Arditi évoque sa vie à travers quelques lieux emblématiques."
+      ],
+      "publishedAt": "2026-12-20T04:00:24+00:00",
+      "updatedAt": "2026-12-20T04:00:24+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/20/nos-choix-de-documentaires-a-voir-en-replay-pierre-arditi-catherine-leroy-maxi-rongeurs-et-mini-photos_6823613_3246.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-21",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c6171be7091f2d53089a784cdce16bc208566fdefe652f9bc5b31ea33458a006",
       "detailLevel": "preview"
     },
     {
@@ -833,7 +876,7 @@
       ],
       "publishedAt": "2026-12-20T08:41:11+00:00",
       "updatedAt": "2026-12-20T08:41:11+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -849,31 +892,6 @@
       "context": null
     },
     {
-      "id": "rss-51cdb28882c63157d9",
-      "revision": 1,
-      "category": "france",
-      "topic": "Culture",
-      "title": "Nos choix de documentaires à voir en replay : Pierre Arditi, Catherine Leroy, maxi-rongeurs et mini-photos",
-      "bullets": [
-        "La Matinale du Monde vous propose une sélection de programmes à (re)voir en différé.",
-        "Aujourd’hui, notamment, le comédien Pierre Arditi évoque sa vie à travers quelques lieux emblématiques."
-      ],
-      "publishedAt": "2026-12-20T04:00:24+00:00",
-      "updatedAt": "2026-12-20T04:00:24+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/20/nos-choix-de-documentaires-a-voir-en-replay-pierre-arditi-catherine-leroy-maxi-rongeurs-et-mini-photos_6823613_3246.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-21",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c6171be7091f2d53089a784cdce16bc208566fdefe652f9bc5b31ea33458a006",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-225ef94b07ac240fcf",
       "revision": 1,
       "category": "france",
@@ -885,7 +903,7 @@
       ],
       "publishedAt": "2026-12-20T19:24:29+00:00",
       "updatedAt": "2026-12-20T19:24:29+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -901,41 +919,42 @@
       "context": null
     },
     {
-      "id": "rss-78a7c263c93afbaf0d",
+      "id": "rss-b60cde32b77c132e92",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
-      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
+      "topic": "Éducation",
+      "title": "« Mettre à poil » les syndicats et « virer le Planning familial » : lorsque le député RN Roger Chudeau parlait sans filtre de ce qu’il ferait s’il était ministre de l’éducation",
       "bullets": [
-        "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre."
+        "Dans une rencontre privée avec des spécialistes de l’éducation, le 11 juin 2024, que dévoile « Le Monde », l’ex-référent dans ce domaine pour le Rassemblement national déroulait le programme qu’il entendait mener une fois nommé Rue de Grenelle, comme il l’espérait alors.",
+        "Au menu, « une cascade de mesures…"
       ],
-      "publishedAt": "2026-12-19T23:30:56+00:00",
-      "updatedAt": "2026-12-19T23:30:56+00:00",
-      "importance": 75,
+      "publishedAt": "2026-12-21T05:00:02+00:00",
+      "updatedAt": "2026-12-21T05:00:02+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-21",
       "provenance": "rss-excerpt",
-      "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
+      "summaryInput": "21003bc39cf58735d92e4d7801265f6ea2cc5181405c24331f07475476d41eda",
       "detailLevel": "preview"
     },
     {
       "id": "rss-6a0fff1f934006ab48",
-      "revision": 1,
+      "revision": 2,
       "category": "france",
       "topic": "Société",
       "title": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
       "bullets": [
-        "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1er juillet et le 15 décembre, selon le parquet de Paris.",
+        "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris.",
         "Cinq des neuf suspects ont été placés en détention provisoire."
       ],
-      "publishedAt": "2026-12-21T02:07:33+00:00",
-      "updatedAt": "2026-12-21T02:07:33+00:00",
+      "publishedAt": "2026-12-21T02:07:30+00:00",
+      "updatedAt": "2026-12-21T02:07:30+00:00",
       "importance": 67,
       "sources": [
         {
@@ -946,7 +965,7 @@
       ],
       "verifiedAt": "2026-12-21",
       "provenance": "rss-excerpt",
-      "summaryInput": "a757cb68eeda3c4a664506377fc104cf869978252fdd89bf4a933ad4a22c529d",
+      "summaryInput": "0d43ae8baf70374e0459e2acc4da2b8a69a0949088e0d4b4333db5d25b30982b",
       "detailLevel": "preview"
     },
     {
@@ -960,7 +979,7 @@
       ],
       "publishedAt": "2026-12-20T17:00:22+00:00",
       "updatedAt": "2026-12-20T17:00:22+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -999,30 +1018,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-aad451bcaff0f75401",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Face à la surpopulation carcérale, le dernier plan de Gérald Darmanin pour sauver les prisons du naufrage",
-      "bullets": [
-        "DÉCRYPTAGE - Le ministre de la Justice a annoncé la construction de 6 409 nouvelles places d’ici à 2029 pour un coût de 2,5 milliards d’euros."
-      ],
-      "publishedAt": "2026-12-18T18:15:00+00:00",
-      "updatedAt": "2026-12-18T18:15:00+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/face-a-la-surpopulation-carcerale-le-dernier-plan-de-gerald-darmanin-pour-sauver-les-prisons-du-naufrage-20261218",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-21",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-a171343c4f5f9099ba",
       "revision": 1,
       "category": "france",
@@ -1048,6 +1043,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-aad451bcaff0f75401",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Face à la surpopulation carcérale, le dernier plan de Gérald Darmanin pour sauver les prisons du naufrage",
+      "bullets": [
+        "DÉCRYPTAGE - Le ministre de la Justice a annoncé la construction de 6 409 nouvelles places d’ici à 2029 pour un coût de 2,5 milliards d’euros."
+      ],
+      "publishedAt": "2026-12-18T18:15:00+00:00",
+      "updatedAt": "2026-12-18T18:15:00+00:00",
+      "importance": 62,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/face-a-la-surpopulation-carcerale-le-dernier-plan-de-gerald-darmanin-pour-sauver-les-prisons-du-naufrage-20261218",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-21",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-01d427304b12b7709e",
       "revision": 1,
       "category": "france",
@@ -1058,7 +1077,7 @@
       ],
       "publishedAt": "2026-12-19T04:00:13+00:00",
       "updatedAt": "2026-12-19T04:00:13+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1069,30 +1088,6 @@
       "verifiedAt": "2026-12-21",
       "provenance": "rss-excerpt",
       "summaryInput": "8e8472ff1b99f0114acb8a3b8f320359b1154b55d05397df8b2cd6d3bf26b983",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-44505f033645aeb500",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Parcoursup : « En France, les représentations collectives de ce qu’est une orientation réussie restent largement genrées »",
-      "bullets": [
-        "Le professeur de mathématiques et d’économie Elyès Jouini estime, dans une tribune au « Monde », qu’il ne suffira pas d’afficher les critères de sélection et leur pondération dans Parcoursup pour que les filles se tournent davantage vers les formations scientifiques."
-      ],
-      "publishedAt": "2026-12-18T15:00:06+00:00",
-      "updatedAt": "2026-12-18T15:00:06+00:00",
-      "importance": 61,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/18/parcoursup-en-france-les-representations-collectives-de-ce-qu-est-une-orientation-reussie-restent-largement-genrees_6822844_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-21",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f62a37a65528d243d267d0e127b2d85b2e00372489cb3d6b0dab7f72fdaad9b3",
       "detailLevel": "preview"
     }
   ],
@@ -1107,7 +1102,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "publisher": "Franceinfo",
@@ -1119,7 +1114,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 20
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1131,19 +1126,19 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 15
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 14
+      "candidates": 13
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Le Figaro",
@@ -1173,13 +1168,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 7
+      "candidates": 5
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 13
+      "candidates": 14
     },
     {
       "publisher": "Le Monde",
