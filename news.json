@@ -1,67 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-22",
-  "preparedAt": "2026-12-22T08:56:50.338940+00:00",
+  "preparedAt": "2026-12-22T16:48:58.711831+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
-    {
-      "id": "rss-6de2039d7ee1b1e510",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?",
-      "bullets": [
-        "Face aux cyberattaques et aux vols de données qui se multiplient, notamment avec l'intelligence artificielle, la Banque centrale européenne alertait une nouvelle fois lundi 21 décembre sur le risque qui pèse sur les banques.",
-        "Je crois que je mettrai un peu d'argent de côté, sous le matelas, comme à l'ancienne.\"Pour Cécile, en revanche, cela ne fait que confirmer ses doutes.",
-        "En 2026, le nombre d'incidents informatiques visant des banques a doublé, selon la Banque centrale européenne."
-      ],
-      "publishedAt": "2026-12-22T05:19:42+00:00",
-      "updatedAt": "2026-12-22T05:19:42+00:00",
-      "importance": 99,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "1e29570da2e57764523a11be1c8016b6f0c8151256d9240e325412e259ed1e47",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-9f044e71a1740f16d7",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Suffisamment d'argent liquide pour les urgences\" : face à la hausse des cyberattaques bancaires, la BCE conseille d'avoir des espèces chez soi",
-      "bullets": [
-        "Face à la multiplication des cyberattaques visant les banques, les consommateurs européens devraient conserver une petite réserve d'argent liquide chez eux pour faire face à d'éventuelles perturbations, affirme lundi 21 décembre une responsable de la Banque centrale européenne.",
-        "Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026, passant de 45 à 90, avec une hausse particulièrement marquée au second semestre, a-t-elle précisé.",
-        "\"Une des plus graves\" attaques, selon elle, a visé le Crédit Mutuel Arkéa, pour un préjudice d'au moins 100 millions d'euros."
-      ],
-      "publishedAt": "2026-12-21T21:13:17+00:00",
-      "updatedAt": "2026-12-21T21:13:17+00:00",
-      "importance": 89,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "23db2776598dc1f7bda41bc3b822ca67fbf848bef4038e3920936c00b3c6226b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T01:28:03.705171+00:00",
-      "context": null
-    },
     {
       "id": "rss-7821e6befb652d9be6",
       "revision": 1,
@@ -91,6 +35,30 @@
       "context": null
     },
     {
+      "id": "rss-13dc59c2c570ad65d9",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "La France contrainte d’emprunter 340 milliards d’euros en 2027, un record",
+      "bullets": [
+        "Alors que la dette continue sa course folle (119,6% du PIB), le pays va devoir se financer plus que jamais sur les marchés, dans un contexte de taux élevés."
+      ],
+      "publishedAt": "2026-12-22T14:07:49+00:00",
+      "updatedAt": "2026-12-22T14:07:49+00:00",
+      "importance": 81,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/la-france-contrainte-d-emprunter-340-milliards-d-euros-en-2027-un-record-20261222",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ad9f5048ec976d509a917a9c0832978fd00373666a7a20d8ddd47b37ccfed176",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-3eef834bec390bc006",
       "revision": 1,
       "category": "eco",
@@ -118,34 +86,6 @@
       "context": null
     },
     {
-      "id": "rss-861ce03842bcdac0da",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "États-Unis : Donald Trump impose 100% de droits de douane sur le charbon anthracite",
-      "bullets": [
-        "Selon les données de la Banque mondiale, les États-Unis avaient importé en 2025 un peu plus de 213.000 tonnes de charbon anthracite, pour un total de 42,5 millions de dollars, plus de 60% provenant du Pérou.",
-        "En comparaison, les États-Unis exportent l'immense majorité de leur production, avec 502.500 tonnes vendues à l'étranger en 2025, pour 137 millions de dollars.",
-        "Au total, le pays consomme un peu plus de 415.000 tonnes de ce type de charbon, selon les données du département de l'Énergie."
-      ],
-      "publishedAt": "2026-12-22T06:00:05+00:00",
-      "updatedAt": "2026-12-22T06:00:05+00:00",
-      "importance": 81,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/etats-unis-donald-trump-impose-100-de-droits-de-douane-sur-le-charbon-anthracite-20261221",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "98565e37a60ab646a2e8efbbd66d1e85ce5bda0bcdc0419f1429a02a8d7d4583",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
-      "context": null
-    },
-    {
       "id": "rss-5bd2428e92dee8aafc",
       "revision": 1,
       "category": "eco",
@@ -158,7 +98,7 @@
       ],
       "publishedAt": "2026-12-21T21:00:56+00:00",
       "updatedAt": "2026-12-21T21:00:56+00:00",
-      "importance": 81,
+      "importance": 80,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -174,166 +114,219 @@
       "context": null
     },
     {
-      "id": "rss-6ef273028c5ae4ede8",
+      "id": "rss-137746c09e7628d13d",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "L’Autriche autorise le dégel partiel d’avoirs russes au profit de la banque Raiffeisen",
+      "title": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
       "bullets": [
-        "Cette décision fait suite à un jugement rendu en septembre par un tribunal de Vienne, condamnant Rasperia à verser quelque 3,2 milliards d'euros à la Raiffeisen Bank (RBI) et sa filiale russe, souligne la banque autrichienne dans un communiqué.",
-        "La justice russe a ensuite condamné la filiale locale RBI à verser environ 2,4 milliards d'euros à Rasperia, ce qui a conduit la banque autrichienne à engager à son tour une procédure pour obtenir réparation sur les actifs de la société gelés en Autriche."
+        "RÉCIT - Alors que le secteur des médias accuse le coup après le piratage des données de l’organisme chargé de délivrer les cartes de presse, les zones d’ombre restent nombreuses au lendemain de l’attaque."
       ],
-      "publishedAt": "2026-12-21T23:07:16+00:00",
-      "updatedAt": "2026-12-21T23:07:16+00:00",
-      "importance": 79,
+      "publishedAt": "2026-12-22T16:12:45+00:00",
+      "updatedAt": "2026-12-22T16:12:45+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/l-autriche-autorise-le-degel-partiel-d-avoirs-russes-au-profit-de-la-banque-raiffeisen-20261222",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "942a9b2c054d5741b6eb79347003bbf85f454e521bc01878064855f03fcc71fc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-9abb0665094961e58a",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "«La truite fumée remplace le saumon » : avec l’inflation, les Français adaptent leur menu de Noël",
-      "bullets": [
-        "DÉCRYPTAGE - À cause de l’augmentation du prix des produits frais, le repas de Noël descend en gamme.",
-        "Mais différentes alternatives existent pour remplacer les mets habituels."
-      ],
-      "publishedAt": "2026-12-21T18:30:00+00:00",
-      "updatedAt": "2026-12-21T18:30:00+00:00",
-      "importance": 68,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/economie/la-truite-fumee-remplace-le-saumon-avec-l-inflation-les-francais-adaptent-leur-menu-de-noel-20261221",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "rss-excerpt",
-      "summaryInput": "759dfdd05f577bfd28e4ed62c16a20578cf40c25140d6fe8b44486626b77bb52",
+      "summaryInput": "98f6e8e9b6c1a598f9ac1e9c07e46dcd25138ae41d76e9583c3c4a3f976f5282",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b6b241d3fe7dee254e",
+      "id": "rss-50cf577b8cce54d677",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "EDF maintient ses prévisions de production nucléaire et dévoile celles pour 2029",
+      "title": "\"On peut nous trouver partout\" : que deviennent les données volées lors de cyberattaques ?",
       "bullets": [
-        "Pour l'année 2027, la production nucléaire, qui représente environ les deux tiers (68 %) de l'électricité fabriquée en France, devrait être comprise entre 350 et 370 TWh, a indiqué le groupe dans un communiqué.",
-        "Le grand chantier des EPR2 lancé Elles s'inscrivent également «dans un programme de maintenance important» qui prévoit notamment la «première visite complète de Flamanville 3», le premier réacteur de technologie EPR en France, à l'arrêt pour cette raison depuis près de deux mois et pour un an au total."
+        "IKEA, Fnac Darty ou encore Leclerc… Ces géants du commerce ont été victimes de vols de données ces derniers jours.",
+        "Dans le cas de Fnac Darty, des noms, prénoms, e-mails, adresses postales ont été dérobés.",
+        "Plus de commandes sur Internet signifient plus de colis et plus de chances de confondre un message légitime avec un message frauduleux.\"Ça va permettre aux attaquants de créer des escroqueries beaucoup plus crédibles et de nous inonder et de se perdre dans la masse de mails et de communications qu'on reçoit."
       ],
-      "publishedAt": "2026-12-21T20:20:39+00:00",
-      "updatedAt": "2026-12-21T20:20:39+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-22T13:28:05+00:00",
+      "updatedAt": "2026-12-22T13:28:05+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/on-peut-nous-trouver-partout-que-deviennent-les-donnees-volees-lors-de-cyberattaques_8340065.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "68f974f6760586c02c772389dca34a70ff1786ce5d9152bd644814ba52ec7213",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-f70e8902c61fe260d8",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Vague de cyberattaques : «Cette année, le Père Noël est devenu une ordure numérique», lance Michel-Édouard Leclerc",
+      "bullets": [
+        "Fnac Darty, Carrefour Belgique, Ikea… «Cette année, le Père Noël est devenu une ordure numérique», a lancé, mardi 22 décembre au micro de BFMTV, Michel-Édouard Leclerc, président du comité stratégique des centres E.",
+        "Une vague dont a également été victime le leader français de la grande distribution vendredi 18 décembre.",
+        "Leclerc ne sont concernés», rassure de son côté l’enseigne."
+      ],
+      "publishedAt": "2026-12-22T10:31:22+00:00",
+      "updatedAt": "2026-12-22T10:31:22+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/edf-maintient-ses-previsions-de-production-nucleaire-et-devoile-celles-pour-2029-20261221",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/vague-de-cyberattaques-cette-annee-le-pere-noel-est-devenu-une-ordure-numerique-lance-michel-edouard-leclerc-20261222",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "article-extract",
-      "summaryInput": "24558accf18673c0f8f5824c45a520b0d46c6c6df886e14f78641d2f1c810310",
+      "summaryInput": "b9c01a2ba3036fb261cc933583a0e24a0a100ac51feb7dd3b903751f6f9c6ddd",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
       "context": null
     },
     {
-      "id": "rss-96f95e921dd313f7a7",
+      "id": "rss-8c8ba1032bc8b2d99a",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Les données personnelles de clients d'Ikea exposées après une cyberattaque",
+      "title": "La prolongation des soldes d'hivers est-elle vraiment utile ?",
       "bullets": [
-        "Une fuite de données dont l'ampleur reste encore à déterminer.",
-        "L'ampleur de la fuite fait l'objet d'une enquête et il est trop tôt pour déterminer combien de personnes pourraient être concernées, a fait savoir un porte-parole.",
-        "Dans une déclaration publiée ce week-end, Ikea avait précisé que les données compromises comprenaient les noms ou pseudonymes, ainsi que les adresses e-mail des clients ayant publié des avis en ligne en 2024 ou avant."
+        "Certains commerçants disent avoir perdu au moins 30% de leur chiffre d'affaires par rapport à 2025.",
+        "Mais cette prolongation des soldes avec des sollicitations toute l'année, n'est pas vraiment utile.",
+        "Une semaine ça ne fera pas de mal et ça va dans le bon sens pour permettre de récupérer un petit du chiffre d’affaires perdu."
       ],
-      "publishedAt": "2026-12-21T16:26:17+00:00",
-      "updatedAt": "2026-12-21T16:26:17+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-22T15:57:25+00:00",
+      "updatedAt": "2026-12-22T15:57:25+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-donnees-personnelles-de-clients-d-ikea-exposees-apres-une-cyberattaque_8338727.html",
+          "url": "https://www.franceinfo.fr/economie/commerce/la-prolongation-des-soldes-d-hivers-est-elle-vraiment-utile_8340158.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "article-extract",
-      "summaryInput": "2867e4ee6ec504cf18c1c89cbf36d20496bdab73906b073008f07797c85e1aa0",
+      "summaryInput": "77b3d4057bb03e2b189d37deacb3c541f12d9194695310e0b362fb8bd5f17fed",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
       "context": null
     },
     {
-      "id": "rss-647cbc85ec1373bba5",
+      "id": "rss-32059db57b225e8c6d",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le groupe Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d'être compromises",
+      "title": "La prolongation des soldes d’hiver par le gouvernement divise les professionnels du commerce",
       "bullets": [
-        "Le groupe Fnac Darty a été visé par une cyberattaque ayant pu compromettre des données de contacts de clients, a annoncé le groupe de distribution dans un e-mail envoyé à ses clients lundi 21 décembre et consulté par l'AFP.",
-        "Les données susceptibles d'avoir fuité \"sont des informations de contact (nom, prénom, e-mail, adresse postale)\", explique le groupe, qui souligne qu'\"aucune donnée bancaire ni aucun mot de passe n'est concerné\" par l'attaque.",
-        "Le groupe ne précise pas le nombre de personnes potentiellement concernées."
+        "La mesure prise par le premier ministre, Sébastien Lecornu, lundi, vise à soutenir les commerçants pénalisés ces dernières semaines par les dégradations et les fermetures temporaires en marge des mobilisations sociales."
       ],
-      "publishedAt": "2026-12-21T16:11:30+00:00",
-      "updatedAt": "2026-12-21T16:11:30+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-22T15:42:30+00:00",
+      "updatedAt": "2026-12-22T15:42:30+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "rss-excerpt",
+      "summaryInput": "14d9cac9f0a738fc5df2a762ecda47abb7f074f0a96ece7772b5fbdbeb532af4",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1086eafed07b66157d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "La taxation rétroactive des indemnités de licenciement adoptée dans le budget 2027 est \"un changement radical\", dénonce la sénatrice LR Christine Lavarde",
+      "bullets": [
+        "\"C'est quand même un changement radical\", dénonce mardi 22 décembre sur France Inter Christine Lavarde, sénatrice LR des Hauts-de-Seine et rapporteure générale de la commission des finances, à propos de la taxation des indemnités de licenciement et de rupture conventionnelle prévue par le budget 2027.",
+        "Ces indemnités n'étaient pas fiscalisées \"jusqu'à 300 000 euros\" et le seront désormais \"à partir de 48 000 euros\", explique l'élue.",
+        "\"Cette perte de confiance, elle a beaucoup plus de prix que les quelques centaines de millions d'euros qui pourraient être gagnés\", tranche-t-elle."
+      ],
+      "publishedAt": "2026-12-22T14:01:55+00:00",
+      "updatedAt": "2026-12-22T14:01:55+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-groupe-fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises_8338748.html",
+          "url": "https://www.franceinfo.fr/economie/budget/la-taxation-retroactive-des-indemnites-de-licenciement-dans-le-budget-2027-est-un-changement-radical-denonce-la-senatrice-lr-des-hauts-de-seine-christine-lavarde_8340128.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "article-extract",
-      "summaryInput": "963a5bf116cb39ce99181845c7e368084668786961427d541276acf7d808df48",
+      "summaryInput": "1e5a6752aaa47e5aa9b5f351d389fa717663261f53763056abf68721f3410be3",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
       "context": null
     },
     {
-      "id": "rss-6557bf52e915fc90f2",
+      "id": "rss-330d3a064cdc5b7b7d",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "En 2027, 900 suppressions de postes annoncées à France Travail, les syndicats inquiets",
+      "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
       "bullets": [
-        "Alors qu'ils devaient initialement perdre 400 postes, en équivalent temps plein annuel travaillés (ETPT), dans le projet de loi de finances pour 2027, les syndicats de France Travail ont appris mi-décembre que ce nombre s'élèverait finalement, dans la version finale adoptée vendredi, à 900, selon la CGT et la CFDT.",
-        "France Travail a déjà perdu 515 postes en 2026.",
-        "La subvention de l'Etat doit également baisser de 125 millions d'euros supplémentaires dans la version finale du budget."
+        "Après plusieurs passes d’armes avec Emmanuel Moulin, le gouverneur de la Banque de France, Jean-Luc Mélenchon réclame sa tête s’il arrive à l’Élysée en mai prochain.",
+        "«Si je suis élu, nous lui demanderons de s’en aller, car il a commis une faute», assure-t-il dans un entretien à la revue européenne Le Grand Continent, publié ce lundi.",
+        "Crédité entre 19% et 21,5% dans le dernier sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio, le candidat Insoumis ne compte pas s’arrêter là dans sa série de renvois."
       ],
-      "publishedAt": "2026-12-21T19:13:21+00:00",
-      "updatedAt": "2026-12-21T19:13:21+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-22T12:01:06+00:00",
+      "updatedAt": "2026-12-22T12:01:06+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/en-2027-900-suppressions-de-postes-annoncees-a-france-travail-les-syndicats-inquiets_8338844.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de-france-en-cas-de-victoire-20261222",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "article-extract",
-      "summaryInput": "3a4ba005266c0dc692b63081a986ee3b51f9548e618dba28be77d3508ad61653",
+      "summaryInput": "ff93e5f3cee777aaa3192f15411a32d2020d5dc8fb11a03ba23ef12a8a4fb1e0",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-dd71006938383740dc",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"La libération des stocks de gazole doit s'effectuer jusque fin janvier\"",
+      "bullets": [
+        "Une mesure, qui selon Mathieu Lefèvre, doit permettre de conserver des prix en-deçà de 2 euros le litre.#franceinfoRF",
+        "Les 14 000 salariés de TotalEnergies vont bénéficier d'une hausse de salaire de 2 400 euros et d'une prime exceptionnelle",
+        "Une famille des Deux-Sèvres remporte 157 millions d'euros à l'Euromillions"
+      ],
+      "publishedAt": "2026-12-22T11:32:31+00:00",
+      "updatedAt": "2026-12-22T11:32:31+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/automobile/essence/la-liberation-des-stocks-de-gazole-doit-s-effectuer-jusque-fin-janvier_8339975.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "050f3353889835930383e50939d5dac874351cd89339c2c9a9f17bfd88073652",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
       "context": null
     },
     {
@@ -349,7 +342,7 @@
       ],
       "publishedAt": "2026-12-21T10:01:02+00:00",
       "updatedAt": "2026-12-21T10:01:02+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -365,28 +358,32 @@
       "context": null
     },
     {
-      "id": "rss-e3bf945b8b949b5fae",
+      "id": "rss-0894e7fd24405a7665",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.75%",
+      "title": "CAC 40 : Les nouvelles restrictions américaines sur les semi-conducteurs ont beau inquiéter le marché, le CAC 40 poursuit sa remontée",
       "bullets": [
-        "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-075-1176105.html"
+        "L'indice phare de la Bourse de Paris avance de 0,64% à 8.274,07 points à la mi-séance de ce mardi 22 décembre.",
+        "ASML perd 3,3% à Amsterdam tandis qu'à Paris, Soitec chute de 7,2% et STMicroelectronics recule de 2,6%.",
+        "Safran s'adjuge pour sa part 1% après avoir annoncé le rachat du spécialiste de la transmission de puissance pour les moteurs d'avions civils et militaires TGS pour une valeur d'entreprise de 570 millions d'euros."
       ],
-      "publishedAt": "2026-12-22T08:00:00+00:00",
-      "updatedAt": "2026-12-22T08:00:00+00:00",
+      "publishedAt": "2026-12-22T12:07:30+00:00",
+      "updatedAt": "2026-12-22T12:07:30+00:00",
       "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-075-1176105.html",
-          "access": "extrait"
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-les-nouvelles-restrictions-americaines-sur-les-semi-conducteurs-ont-beau-inquieter-le-marche-le-cac-40-poursuit-sa-remontee-1176133.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a493fdc17d589d5047faa407e57027df639035d8d324649a9c0f6c247f3200c9",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "c409907de851fadfb1c6e731337aac480285829ad8783610f4612c5b97c584bc",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
     },
     {
       "id": "rss-04d9b528cbef0c91c4",
@@ -401,7 +398,7 @@
       ],
       "publishedAt": "2026-12-21T14:09:45+00:00",
       "updatedAt": "2026-12-21T14:09:45+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -429,7 +426,7 @@
       ],
       "publishedAt": "2026-12-21T11:43:53+00:00",
       "updatedAt": "2026-12-21T11:43:53+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -442,6 +439,90 @@
       "summaryInput": "0733619988637087cf143beefd03746ad81f6f167d51dbd38781422b32662167",
       "detailLevel": "article",
       "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-f999c1853bab077633",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "Hermes International : Une fin d'année 2026 «torride»… Jefferies table sur un quatrième trimestre ultra-terne pour le luxe et voit la croissance d'Hermès tomber à seulement 1,6%",
+      "bullets": [
+        "Dans le cas d'Hermès, groupe habitué il y a encore peu à afficher une croissance en données comparables proche de ou supérieure à 10%, Jefferies anticipe une progression des revenus de… 1,6% en données comparables.",
+        "La banque table sur une chute de 7,5% des ventes de cette division sur les trois derniers mois de 2026 après une baisse de 5% au troisième trimestre.",
+        "Pour l'an prochain, Jefferies table sur des revenus stables chez Kering, en hausse de seulement 0,3% chez LVMH dans la mode et maroquinerie et de seulement 3,6% chez Hermès."
+      ],
+      "publishedAt": "2026-12-22T15:17:20+00:00",
+      "updatedAt": "2026-12-22T15:17:20+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/hermes-intl-FR0000052292/actualites/hermes-intl-une-fin-d-annee-2026-torride-jefferies-table-sur-un-quatrieme-trimestre-ultra-terne-pour-le-luxe-et-voit-la-croissance-d-hermes-tomber-a-seulement-16-1176152.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "ac38fac9db7ef22ac5a9fc74de33c0be5b76b4964bec3f64fffb5a2fb8227c51",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-1644c6e8d85c7a6a20",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "BOA CONCEPT : Jusqu’à 1.200 cartons traités par heure… Samsonite automatise sa logistique européenne avec BOA Concept, dont le titre bondit en Bourse",
+      "bullets": [
+        "L’heureux élu du jour est BOA Concept, dont l’action progresse de 9% à la Bourse de Paris, vers 15h30, ce mardi 22 décembre.",
+        "Mais l’activité de la filiale Benelux a reculé de 16%, pénalisée par les difficultés rencontrées sur un contrat important.",
+        "En Bourse, malgré la hausse enregistrée aujourd’hui, l’action BOA Concept affiche encore un recul d’environ 37% depuis le début de l’année."
+      ],
+      "publishedAt": "2026-12-22T14:34:58+00:00",
+      "updatedAt": "2026-12-22T14:34:58+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/boa-concept-FR0011365907/actualites/boa-concept-jusqua-1200-cartons-traites-par-heure-samsonite-automatise-sa-logistique-europeenne-avec-boa-concept-dont-le-titre-bondit-en-bourse-1176147.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "29c1686e22c4ecdc4fc4ae4596a69f66dad764fb1e45e662e8b6b0f6d0ef4da0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-f343c73a442b1ffd1a",
+      "revision": 1,
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "SOITEC : Le MATCH Act américain met le feu aux poudres et secoue le secteur européen des semi-conducteurs... ASML et Soitec chutent en Bourse",
+      "bullets": [
+        "A la Bourse d'Amsterdam, le champion des semi-conducteurs ASML recule de 2,8%, vers 12h20, ce mardi 22 décembre, après l'annonce de ce vote.",
+        "Nous continuons également d’étudier une hausse de nos capacités pour 2028, au-delà des 30% annoncés précédemment\", souligne ASML qui s’est néanmoins déclaré préoccupé par les conséquences du MATCH Act.",
+        "À Paris, Soitec chute de plus de 6,8%, tandis que STMicroelectronics, plus forte baisse du CAC 40, recule de 2,5%."
+      ],
+      "publishedAt": "2026-12-22T11:36:16+00:00",
+      "updatedAt": "2026-12-22T11:36:16+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/soitec-FR0013227113/actualites/soitec-le-match-act-americain-met-le-feu-aux-poudres-et-secoue-le-secteur-europeen-des-semi-conducteurs-asml-et-soitec-chutent-en-bourse-1176124.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "eb15a15743222e798323560da1a667fb9790b3fbc9579319a31fdb022555291b",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
       "context": null
     },
     {
@@ -469,42 +550,46 @@
       "provenance": "article-extract",
       "summaryInput": "e94a6541bbdad526874356d054355be3fefd31dee25cf40f9ea845c8b78106d4",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-22T01:28:03.705171+00:00",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
       "context": null
     },
     {
-      "id": "rss-cd707f8dd36698dc3e",
+      "id": "rss-2fd54343316ba1d2d2",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+      "title": "REPORTAGE. \"Le gouvernement nous encourage à réduire notre consommation\" : l'Iran face à une importante pénurie de gaz",
       "bullets": [
-        "L’analyse des votes et des déclarations du Rassemblement national et de La France insoumise à l’Assemblée nationale et au Parlement européen depuis l’invasion de l’Ukraine ne peut que ravir le chef du Kremlin, observe l’ancien champion du monde d’échecs et opposant russe en exil, dans une tribune au « Monde…"
+        "L'Iran ferme ses administrations dans tout le pays mardi 22 décembre pour économiser de l'énergie.",
+        "L'Etat iranien fait face à une importante pénurie de gaz alors qu'il est assis sur l'une des plus grandes réserves naturelles du monde.",
+        "Le gouvernement incite donc sa population à baisser le thermostat, comme l'explique cette Iranienne : \"Le gouvernement nous encourage à réduire notre consommation afin que tout le monde puisse avoir du gaz."
       ],
-      "publishedAt": "2026-12-22T05:00:04+00:00",
-      "updatedAt": "2026-12-22T05:00:04+00:00",
-      "importance": 97,
+      "publishedAt": "2026-12-22T11:22:08+00:00",
+      "updatedAt": "2026-12-22T11:22:08+00:00",
+      "importance": 85,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/reportage-le-gouvernement-nous-encourage-a-reduire-notre-consommation-l-iran-face-a-une-importante-penurie-de-gaz_8339756.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "638a80b1f5a8d2debe4d3894d2bcae666f85fda58a5d7cfae5d7573a156a2a07",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "a7e80d5c629292956e2f3866d21c53f549a68978520d0b7f9860b620ba756314",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
     },
     {
       "id": "rss-3e18313cf42fa69fcb",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
-      "topic": "International",
-      "title": "La Chine promet de \"défendre fermement\" ses intérêts devant l'OMC après la procédure engagée par l'UE contre les droits de douane sur ses produits laitiers",
+      "topic": "Santé",
+      "title": "Visé par une procédure de l'UE contre des droits de douane appliqués à des produits laitiers européens, la Chine promet de \"défendre fermement\" ses intérêts auprès de l'OMC",
       "bullets": [
         "La Chine a promis, mardi 22 décembre, de \"défendre fermement\" ses intérêts.",
-        "L'Union européenne a engagé une procédure à l'Organisation mondiale du commerce pour contester les droits de douane chinois sur certains produits laitiers européens.",
+        "L'Union européenne a engagé lundi une procédure auprès de l'Organisation mondiale du commerce pour contester les droits de douane chinois sur certains produits laitiers européens.",
         "La Chine avait initialement imposé des droits de douane plus élevés sur les produits laitiers de l'UE, avant de les ramener en février à un niveau compris entre 7,4% et 11,7%, alors que les deux parties cherchaient à apaiser les tensions."
       ],
       "publishedAt": "2026-12-22T08:08:51+00:00",
@@ -519,122 +604,132 @@
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "article-extract",
-      "summaryInput": "2bac9aafda79d58135927b0d041143bd23b026978b29ff5afafa8b4e5e3fb961",
+      "summaryInput": "ec3070bdfbf70f495ae53700293273bda8373cfc00d6b7c62624b71a7fedb727",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
       "context": null
     },
     {
-      "id": "rss-fa7b45b309a9149185",
+      "id": "rss-f044042c72a207ed55",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Le nouveau Premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump aux Etats-Unis, l'Iran \"principal sujet à l'ordre du jour\"",
+      "title": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
       "bullets": [
-        "Le nouveau Premier ministre israélien doit rencontrer Donald Trump pour la première fois, mardi 22 décembre, aux Etats-Unis.",
-        "Gadi Eisenkot a annoncé son départ sur X aux premières heures, annonçant son intention de renforcer \"la relation spéciale [d'Israël] avec les Etats-Unis\".",
-        "\"Les dirigeants doivent discuter des moyens d'empêcher l'Iran d'acquérir l'arme nucléaire, de faire avancer le plan de paix en 20 points du président Trump pour Gaza, de préserver la stabilité en Cisjordanie et de voir comment faire avancer la paix régionale entre Israël et ses voisins\", a-t-il ajouté."
+        "Le nouveau chef du gouvernement israélien, qui a succédé le 10 décembre à Benyamin Nétanyahou, effectue son premier voyage chez son allié américain, espérant faire perdurer leur lien."
       ],
-      "publishedAt": "2026-12-22T05:25:04+00:00",
-      "updatedAt": "2026-12-22T05:25:04+00:00",
+      "publishedAt": "2026-12-22T15:53:54+00:00",
+      "updatedAt": "2026-12-22T15:53:54+00:00",
       "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "527f627633afc88873aee6501a087704c7a646823b6e31719d630d811d2c1f27",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "5f1d08888f605fe1abeb96171e1f056a550774b23c759b8e709482d426694c22",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-9a9266e76db9c26e98",
+      "id": "rss-b796723addb233eb12",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Explosion du port de Beyrouth : des arrestations en série",
+      "title": "Sénégal : le FMI donne son approbation définitive pour débloquer une aide de 2 milliards de dollars",
       "bullets": [
-        "L'explosion du port de Beyrouth ravage des quartiers entiers.",
-        "Plus de 230 personnes décèdent, 6 500 sont blessées.",
-        "Des mandats d'arrêt ont aussi été délivrés contre trois anciens ministres du pays."
+        "Le déblocage de l’aide dépendait de Dakar et du vote d’un budget pour l’année 2027, alors que le pays fait face à un fort endettement.",
+        "Le Sénégal bénéficiera également de « 3 milliards de dollars d’appuis budgétaires » de ses différentes partenaires, selon le ministère de l’économie."
       ],
-      "publishedAt": "2026-12-22T07:18:55+00:00",
-      "updatedAt": "2026-12-22T07:18:55+00:00",
-      "importance": 73,
+      "publishedAt": "2026-12-22T14:12:09+00:00",
+      "updatedAt": "2026-12-22T14:12:09+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/explosion-du-port-de-beyrouth-des-arrestations-en-serie_8339660.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/22/senegal-le-fmi-donne-son-approbation-definitive-pour-debloquer-une-aide-de-2-milliards-de-dollars_6824516_3212.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "32fed0217aa587dd2b90bc7df6d050d9448ff2d354cb7f5a5c7e268acff697cc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "dca6567edf1355babc41398408c297e26875f06a750cd29e082f950ff7eefdc2",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-f4680baaf105240074",
+      "id": "rss-fc39680b75febef436",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "L’ancien chancelier allemand Gerhard Schröder quitte la direction d’une entreprise russe, deux mois après sa prise de fonction",
+      "title": "Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump",
       "bullets": [
-        "Cette annonce intervient au lendemain de l’adoption par l’Union européenne d’un 22e train de sanctions contre la Russie parmi lesquelles figure l’interdiction, pour les citoyens de l’Union, d’occuper des postes au sein des «organes de direction d’entreprises russes».",
-        "Les liens de Gerhard Schröder, chancelier allemand de 1998 à 2005, avec Vladimir Poutine suscitent le malaise dans son pays, qui est l’un des principaux soutiens de l’Ukraine.",
-        "Les relations entre la Russie et les pays de l’Union européenne sont au plus bas en raison de l’offensive à grande échelle lancée par Moscou en Ukraine en 2022."
+        "DÉCRYPTAGE - Le chef du gouvernement israélien va rencontrer pour la première fois mardi le président américain en Floride et tenter d’établir un contrat de confiance avec lui."
       ],
-      "publishedAt": "2026-12-18T21:01:56+00:00",
-      "updatedAt": "2026-12-18T21:01:56+00:00",
-      "importance": 73,
+      "publishedAt": "2026-12-22T13:33:50+00:00",
+      "updatedAt": "2026-12-22T13:33:50+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/l-ancien-chancelier-allemand-gerhard-schroeder-quitte-la-direction-d-une-entreprise-russe-deux-mois-apres-sa-prise-de-fonction-20261218",
-          "access": "public"
+          "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "ac1fadbde4934118766f00ce03aea2ddd9669a0cd9e29c624d49d1d50cff54d5",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "88c604c38af3c8fbe1c309dbabf7996f98e4afa7ef644f8849e24ec4aa8d5f79",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-e6c51adb31343df612",
+      "id": "rss-2b5cf9f86e5587fb86",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Guerre en Ukraine : un Noël sous la menace des bombes à Zaporijjia",
+      "title": "Au Yémen, au moins 17 morts dans une frappe attribuée à l’Arabie saoudite par les houthistes, qui annoncent une riposte",
       "bullets": [
-        "Le sapin de Noël vient d'être installé à Zaporijjia (Ukraine).",
-        "Malgré les dangers, un lieu incontournable pour un couple, il n'était plus revenu dans la ville depuis un an et demi.",
-        "Noël est une fête familiale, donc il est tout à fait approprié d'avoir un sapin ici."
+        "En riposte, les houthistes ont annoncé mardi avoir mené des frappes en Arabie saoudite, notamment contre un site du géant pétrolier Aramco à Riyad."
       ],
-      "publishedAt": "2026-12-22T07:29:43+00:00",
-      "updatedAt": "2026-12-22T07:29:43+00:00",
+      "publishedAt": "2026-12-22T12:05:49+00:00",
+      "updatedAt": "2026-12-22T12:05:49+00:00",
       "importance": 67,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-un-noel-sous-la-menace-des-bombes-a-zaporijjia_8339663.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/au-yemen-13-civils-tues-dans-une-frappe-attribuee-a-l-arabie-saoudite-par-les-houthistes_6824504_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "e8f9dae9edf37714fd533ad780971c7bb826f6be29473f9ca0a13a0188a80a78",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "2f5aaad7e1c12052f862ddf0decdc3b67a7419333d8f3982e2568d5a2092aa8a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-6f0a5d442ef1e0da5e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "« Une fois qu’ils avaient tout pris, ils ont fouetté les gens et leur ont tiré dessus » : Souk Libya, ancien bastion des FSR et miroir d’un Soudan fragmenté",
+      "bullets": [
+        "REPORTAGE - À l’ouest de Khartoum, le plus grand marché de gros du pays a retrouvé une partie de son activité depuis la reprise de la capitale aux rebelles des Forces de soutien rapide par l’armée.",
+        "Mais la guerre a fermé les routes commerciales qui faisaient sa prospérité."
+      ],
+      "publishedAt": "2026-12-22T11:00:00+00:00",
+      "updatedAt": "2026-12-22T11:00:00+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/une-fois-qu-ils-avaient-tout-pris-ils-ont-fouette-les-gens-et-leur-ont-tire-dessus-souk-libya-ancien-bastion-des-fsr-et-miroir-d-un-soudan-fragmente-20261222",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0efc06f24c606ff5ffb11c41afb827ba8c0116d297c7bd2d7ddbde75793c624b",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-3e4e6e09d87c39a4a1",
@@ -661,175 +756,159 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-704402d283f8dbf1c1",
-      "revision": 2,
+      "id": "rss-ca247f93bda078256d",
+      "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "John McEntee, le trublion Maga que l’extrême droite américaine rêve d’avoir à la Maison-Blanche",
+      "title": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
       "bullets": [
-        "PORTRAIT - Cet ancien conseiller de Trump est devenu la star d’une frange radicale du mouvement Maga qui voudrait en faire son candidat pour l’élection présidentielle de 2028."
+        "Des décisions sans précédent dans l'histoire du Liban.",
+        "Plus de six ans après l'explosion au port de Beyrouth, la justice a arrêté lundi 21 décembre plusieurs hauts gradés de l'armée et des forces de sécurité, et délivré des citations à comparaître à l'encontre de 30 personnalités politiques et militaires, dont un ancien Premier ministre et plusieurs ministres.",
+        "1:41 Le 4 août 2020, l'explosion, l'une des plus grandes déflagrations d'origine non nucléaire dans l'histoire récente, a tué plus de 200 personnes et fait plus de 6 500 blessés, dévastant une grande partie de la ville."
       ],
-      "publishedAt": "2026-12-22T06:31:17+00:00",
-      "updatedAt": "2026-12-22T06:31:17+00:00",
+      "publishedAt": "2026-12-22T14:55:13+00:00",
+      "updatedAt": "2026-12-22T14:55:13+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "33dbeca91175cfae22e154441bf0bf85da5a44e38f5aa3c5b971839ff33c3cbe",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6647d3f071095e8d52",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 17 morts et 30 blessés",
+      "bullets": [
+        "Les Houthis ont affirmé, mardi 22 décembre, qu'une frappe attribuée à l'Arabie saoudite avait fait 17 morts dans un camp au nord de la capitale Sanaa (Yémen), contrôlée par le mouvement pro-iranien.",
+        "\"Le bilan des victimes des frappes aériennes de l'ennemi saoudien (...) s'élève désormais à 17 morts et 30 blessés, dont des femmes et des enfants\", a déclaré le porte-parole du ministère de la Santé houthi.",
+        "Depuis la reprise des hostilités au Yémen cet été, l'Arabie saoudite, qui soutient le gouvernement yéménite, bombarde régulièrement les positions des Houthis."
+      ],
+      "publishedAt": "2026-12-22T14:10:45+00:00",
+      "updatedAt": "2026-12-22T14:10:45+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-une-frappe-saoudienne-pres-de-sanaa-fait-au-moins-17-morts-et-30-blesses_8340122.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "3a594926f5c47881b015f2ab9ae9a4cc817ef5fdaf93fc11767788cfac64d63f",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-db1a6cf0aca0196cae",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "«Un monarque non élu prenant la défense de pairs non élus» : la Chambre des lords au cœur d’une bataille entre le roi Charles III et le gouvernement",
+      "bullets": [
+        "DÉCRYPTAGE - L’annonce par le premier ministre britannique Andy Burnham d’une réforme radicale de la Haute Assemblée enflamme le royaume et promet de rudes débats à venir."
+      ],
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "updatedAt": "2026-12-22T12:00:00+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/john-mcentee-le-trublion-maga-que-l-extreme-droite-americaine-reve-d-avoir-a-la-maison-blanche-20261222",
+          "url": "https://www.lefigaro.fr/international/un-monarque-non-elu-prenant-la-defense-de-pairs-non-elus-la-chambre-des-lords-au-coeur-d-une-bataille-entre-le-roi-charles-iii-et-le-gouvernement-20261222",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "rss-excerpt",
-      "summaryInput": "480356885bbe3323d886bfe0b332f9b5785a4b62d53a711f9d1d4902d801e51c",
+      "summaryInput": "6dcba50c483c37e8858fd1294315c2f848effb62f8821ee73fd247357011cb89",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-1f86ea918a2ae7ca29",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
-      "bullets": [
-        "Lors de son premier déplacement en Israël depuis la chute de Benyamin Nétanyahou, le ministre des affaires étrangères français a été autorisé à effectuer quelques pas dans l’enclave palestinienne.",
-        "La France veut croire à un changement d’attitude du nouveau gouvernement israélien vis-à-vis de Gaza, où persistent la misère et les…"
-      ],
-      "publishedAt": "2026-12-21T18:50:03+00:00",
-      "updatedAt": "2026-12-21T18:50:03+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c84c36b81944328844032f50d60eb86844767416bb6f7babba10d8b1e6d85a8a",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-54c8c8ec3c04d0e158",
+      "id": "rss-63f9f0a7a3701e80b3",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Au Danemark, la réforme du service militaire, désormais obligatoire pour les femmes, n’a pas fait ses preuves",
+      "title": "REPORTAGE. \"Ça ne marchera pas\" : à Londres, les associations doutent de la promesse du gouvernement de sortir les sans-abri de la rue d'ici Noël",
       "bullets": [
-        "Entrée en vigueur en 2026, la réforme de la conscription vise à accroître la capacité opérationnelle du royaume, en la rendant obligatoire pour les femmes comme les hommes et en portant sa durée à onze mois.",
-        "Seulement 34 % des Danois se disent prêts à défendre leur pays."
+        "Au Royaume-Uni, plus personne ne sera à la rue d'ici Noël.",
+        "Dans la capitale britannique, près de 13 000 personnes ont dormi dehors en 2026, le défi est donc immense.",
+        "Mais chaque mois, le nombre de sans-abri ne cesse d'augmenter."
       ],
-      "publishedAt": "2026-12-21T18:00:08+00:00",
-      "updatedAt": "2026-12-21T18:00:08+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-22T11:32:18+00:00",
+      "updatedAt": "2026-12-22T11:32:18+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/sdf/reportage-ca-ne-marchera-pas-a-londres-les-associations-doutent-de-la-promesse-du-gouvernement-de-sortir-les-sans-abri-de-la-rue-d-ici-noel_8339693.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "694f0e405c634cbb0bd287e1e74a13dde779c72a7a9c9b9d8cfe0578e1b2aafa",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "abce03eb06545980d1506d683d5bd67178d6eeb0af29ed81d7a0d1c7cecc9ae1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
     },
     {
-      "id": "rss-5b3e036d2f8c23f3ef",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "À Jérusalem, Jean-Noël Barrot et Yaïr Lapid tentent d’enterrer la hache de guerre",
-      "bullets": [
-        "Le ministre français des Affaires étrangères espère renouer avec Israël malgré les divergences qui continuent d’opposer les deux pays."
-      ],
-      "publishedAt": "2026-12-20T18:16:49+00:00",
-      "updatedAt": "2026-12-20T18:16:49+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/a-jerusalem-jean-noel-barrot-et-yair-lapid-tentent-d-enterrer-la-hache-de-guerre-20261220",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ac9272db6538648f9fd9dc3f205283ca5c2b5c3a36c92d83c315bf6f1a2c2745",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-5f1adb379ad85449ba",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "«Never Vance» : les ambitions présidentielles de JD Vance mises à l’épreuve après des huées lors d’un discours en Arizona",
-      "bullets": [
-        "Pressenti pour être candidat à la présidentielle de 2028, JD Vance est confronté à la colère d’une partie de la jeunesse conservatrice après la défaite des républicains aux élections de mi-mandat."
-      ],
-      "publishedAt": "2026-12-20T23:12:07+00:00",
-      "updatedAt": "2026-12-20T23:12:07+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/never-vance-les-ambitions-presidentielles-de-jd-vance-mises-a-l-epreuve-apres-des-huees-lors-d-un-discours-en-arizona-20261220",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "91c6c58562cabcb08c11c897decb93bbeaba2fab9908304293ac5e129e844771",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-d4f26f6c437fc6afbd",
+      "id": "rss-cd707f8dd36698dc3e",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
+      "title": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
       "bullets": [
-        "Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête.",
-        "Les « insoumis » veulent en finir avec le cycle de politique sécuritaire amorcé par Nicolas Sarkozy."
+        "L’analyse des votes et des déclarations du Rassemblement national et de La France insoumise à l’Assemblée nationale et au Parlement européen depuis l’invasion de l’Ukraine ne peut que ravir le chef du Kremlin, observe l’ancien champion du monde d’échecs et opposant russe en exil, dans une tribune au « Monde…"
       ],
       "publishedAt": "2026-12-22T05:00:04+00:00",
       "updatedAt": "2026-12-22T05:00:04+00:00",
-      "importance": 93,
+      "importance": 97,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "rss-excerpt",
-      "summaryInput": "84bf03a44335fc64254213339c2ce246fe534d0be24b748f67e3477c74586b44",
+      "summaryInput": "638a80b1f5a8d2debe4d3894d2bcae666f85fda58a5d7cfae5d7573a156a2a07",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-6a0fff1f934006ab48",
-      "revision": 2,
+      "id": "rss-ae68f872a69fea9b4a",
+      "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+      "title": "Un jour, une visite pour préparer le bac : au Musée de la vie romantique, la vie de George Sand comme une série Netflix",
       "bullets": [
-        "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris.",
-        "Cinq des neuf suspects ont été placés en détention provisoire."
+        "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité…"
       ],
-      "publishedAt": "2026-12-21T02:07:30+00:00",
-      "updatedAt": "2026-12-21T02:07:30+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-22T08:00:04+00:00",
+      "updatedAt": "2026-12-22T08:00:04+00:00",
+      "importance": 55,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+          "url": "https://www.lemonde.fr/intimites/article/2026/12/22/un-jour-une-visite-pour-preparer-le-bac-au-musee-de-la-vie-romantique-la-vie-de-george-sand-comme-une-serie-netflix_6824475_6190330.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "rss-excerpt",
-      "summaryInput": "0d43ae8baf70374e0459e2acc4da2b8a69a0949088e0d4b4333db5d25b30982b",
+      "summaryInput": "30292ecb999d6ce6024ebc0fe02a8d45c0fc32dd1e970cad692a8eb234d2a514",
       "detailLevel": "preview"
     },
     {
@@ -896,7 +975,7 @@
       ],
       "publishedAt": "2026-12-19T23:30:56+00:00",
       "updatedAt": "2026-12-19T23:30:56+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -907,83 +986,6 @@
       "verifiedAt": "2026-12-22",
       "provenance": "rss-excerpt",
       "summaryInput": "5b687066e30cf3bf4763a450f966d8ad5c179715be16575fb9f4977acaf80964",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-f501f3b6391da3dc46",
-      "revision": 2,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "Deux jeunes mis en examen pour un projet d'attentat visant notamment des personnalités de LFI",
-      "bullets": [
-        "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à 92 ans",
-        "Un adolescent de 15 ans meurt après trois passages aux urgences",
-        "Comment Swann, 15 ans, a-t-il pu succomber à une mononucléose ?"
-      ],
-      "publishedAt": "2026-12-21T08:39:34+00:00",
-      "updatedAt": "2026-12-21T08:39:34+00:00",
-      "importance": 85,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "ea187d4f196deea313d5700b822d454f9c9da4dec0cfa7fbd037ccce70558400",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T01:28:03.705171+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1effa491c09915ea4d",
-      "revision": 1,
-      "category": "france",
-      "topic": "Culture",
-      "title": "Les séries de la semaine : « Phony », « Masters of Sex » et « Chronique arctique »",
-      "bullets": [
-        "Chaque mardi, La Matinale du Monde propose une sélection de séries à (re) découvrir sur petit écran.",
-        "Aujourd’hui, notamment, retour aux sources de la sexologie moderne."
-      ],
-      "publishedAt": "2026-12-22T03:30:08+00:00",
-      "updatedAt": "2026-12-22T03:30:08+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/22/les-series-de-la-semaine-phony-masters-of-sex-et-chronique-arctique_6824272_3246.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "5fb04c66d3f620b8f99effce9abae3283772b80a7ee0fb20704cc8c2da3b5c19",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ab5c88266834fea241",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »",
-      "bullets": [
-        "Dans une tribune au « Monde », le chercheur Paul Wohrer exhorte les candidats à la présidentielle à faire de la sécurité spatiale une priorité du prochain quinquennat."
-      ],
-      "publishedAt": "2026-12-21T14:30:02+00:00",
-      "updatedAt": "2026-12-21T14:30:02+00:00",
-      "importance": 84,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "762158f86c935e89744f8ddb95058d4f3dc08498cf29d55e1672c60977f325dd",
       "detailLevel": "preview"
     },
     {
@@ -999,7 +1001,7 @@
       ],
       "publishedAt": "2026-12-21T14:14:24+00:00",
       "updatedAt": "2026-12-21T14:14:24+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1012,6 +1014,161 @@
       "summaryInput": "0932380372659932936a4b47632a86997607692ccfaa4f81574bdcd8327c5ae7",
       "detailLevel": "article",
       "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-1effa491c09915ea4d",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "Les séries de la semaine : « Phony », « Masters of Sex » et « Chronique arctique »",
+      "bullets": [
+        "Chaque mardi, La Matinale du Monde propose une sélection de séries à (re) découvrir sur petit écran.",
+        "Aujourd’hui, notamment, retour aux sources de la sexologie moderne."
+      ],
+      "publishedAt": "2026-12-22T03:30:08+00:00",
+      "updatedAt": "2026-12-22T03:30:08+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/22/les-series-de-la-semaine-phony-masters-of-sex-et-chronique-arctique_6824272_3246.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "rss-excerpt",
+      "summaryInput": "5fb04c66d3f620b8f99effce9abae3283772b80a7ee0fb20704cc8c2da3b5c19",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-14c2acc9afbfb3f3be",
+      "revision": 1,
+      "category": "france",
+      "topic": "Environnement",
+      "title": "REPORTAGE. \"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte",
+      "bullets": [
+        "Malheureusement, au mois de septembre, sur 300 casiers, on avait pêché 10 kg de bulots\", a observé Julien Mouton, le patron du Père Vonvon, un bulotier classé \"moins de 9 mètres\".",
+        "En une dizaine d'années, la pêche est passée de 14 000 tonnes par an à moins de 2 000 dans la baie de Granville.",
+        "La flottille granvillaise passera alors de 80 pêcheurs dans les années 2000 à une quarantaine."
+      ],
+      "publishedAt": "2026-12-22T14:16:24+00:00",
+      "updatedAt": "2026-12-22T14:16:24+00:00",
+      "importance": 47,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/reportage-le-bulot-c-est-vraiment-une-sentinelle-climat-face-a-la-rarefaction-du-coquillage-les-pecheurs-normands-contraints-de-reduire-leur-flotte_8338940.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "65341d73838034c98086ae469c0296e116d116cae4459d3b6a25d407334e3166",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-d4f26f6c437fc6afbd",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
+      "bullets": [
+        "Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête.",
+        "Les « insoumis » veulent en finir avec le cycle de politique sécuritaire amorcé par Nicolas Sarkozy."
+      ],
+      "publishedAt": "2026-12-22T05:00:04+00:00",
+      "updatedAt": "2026-12-22T05:00:04+00:00",
+      "importance": 93,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "rss-excerpt",
+      "summaryInput": "84bf03a44335fc64254213339c2ce246fe534d0be24b748f67e3477c74586b44",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-07638ec84fae87cd80",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après la présidentielle",
+      "bullets": [
+        "Dans une circulaire publiée mardi 22 décembre, Bercy gèle d’emblée 6,5 % des crédits, soit 10,9 milliards d’euros, afin de laisser les coudées franches au futur exécutif."
+      ],
+      "publishedAt": "2026-12-22T16:23:24+00:00",
+      "updatedAt": "2026-12-22T16:23:24+00:00",
+      "importance": 77,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "rss-excerpt",
+      "summaryInput": "256c3390894c571cb1805b83c1f7a14deca3ea27a8c30c3b3f92504b2a3bfdf8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-5cd56c54d00a448130",
+      "revision": 1,
+      "category": "france",
+      "topic": "Justice",
+      "title": "Cancer du pancréas : une patiente française annonce saisir la Cour de justice de la République pour accélérer l’accès à un traitement innovant, déjà autorisé par l’UE",
+      "bullets": [
+        "La Commission européenne avait approuvé, en novembre, la mise sur le marché du traitement daraxonrasib, faisant passer la médiane de survie des patients de six à treize mois.",
+        "Le prix du médicament fait l’objet de discussions entre le laboratoire à son origine et la France."
+      ],
+      "publishedAt": "2026-12-22T16:40:31+00:00",
+      "updatedAt": "2026-12-22T16:40:31+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/sante/article/2026/12/22/cancer-du-pancreas-une-patiente-francaise-annonce-saisir-la-cour-de-justice-de-la-republique-pour-accelerer-l-acces-a-un-traitement-innovant-deja-autorise-par-l-ue_6824539_1651302.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "rss-excerpt",
+      "summaryInput": "a900a2e8e5e161f85696dc4a0d1e5331013eadb235d02f22f69b3e88acb17b24",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-8a3d8fc606e0d72254",
+      "revision": 1,
+      "category": "france",
+      "topic": "Faits divers",
+      "title": "Projet d'attentat déjoué : qui sont les deux jeunes suspects arrêtés ?",
+      "bullets": [
+        "Deux adolescents de 17 et 18 ans ont été arrêtés dans le cadre d'une enquête pour un attentat déjoué.",
+        "Une famille des Deux-Sèvres remporte 157 millions d'euros à l'Euromillions",
+        "Un adolescent de 15 ans meurt après trois passages aux urgences"
+      ],
+      "publishedAt": "2026-12-22T09:28:30+00:00",
+      "updatedAt": "2026-12-22T09:28:30+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attentat-dejoue-qui-sont-les-deux-jeunes-suspects-arretes_8339813.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "article-extract",
+      "summaryInput": "c5eaabefb99bd60dbe8086116485924c79916246d65b94f6e3a29a0f7e7ac660",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-22T16:48:58.711831+00:00",
       "context": null
     },
     {
@@ -1039,129 +1196,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-830910373f27701d1c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Faits divers",
-      "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
-      "bullets": [
-        "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués en novembre, soupçonnés d'avoir préparé un attentat terroriste, notamment contre La France insoumise, mais aussi contre des médias d'extrême droite.",
-        "Le ministre de l'Intérieur, Laurent Nunez, a évoqué leur appartenance à la mouvance du nihilisme violent.",
-        "Laurence Bindner, associée fondatrice de JOS Project, une structure qui analyse les stratégies de communication des extrémistes violents, décrypte les caractéristiques de ce phénomène et les moyens de lutter contre sa progression."
-      ],
-      "publishedAt": "2026-12-21T09:49:48+00:00",
-      "updatedAt": "2026-12-21T09:49:48+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "article-extract",
-      "summaryInput": "95fbb17d502752c36b73cb0d44dabd4879954c861fa8cf733fbea2791f45b306",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-22T08:56:50.338940+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-9952870d6a150535a7",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad",
-      "bullets": [
-        "Le projet de loi de financement de la Sécurité sociale, adopté le 18 décembre, revoit les équilibres budgétaires, au bénéfice des départements et en partie aux dépens de la « Sécu »."
-      ],
-      "publishedAt": "2026-12-22T04:00:21+00:00",
-      "updatedAt": "2026-12-22T04:00:21+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3f8cd55957a9496da8f1b9180481ccf5b0b1ba3dddf9e5b047a870e6464fd0d4",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-221a659929c0d267d3",
-      "revision": 1,
+      "id": "rss-6a0fff1f934006ab48",
+      "revision": 2,
       "category": "france",
       "topic": "Justice",
-      "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
+      "title": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
       "bullets": [
-        "Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ».",
-        "Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonnés d’avoir planifié une action violente aux ressorts idéologiques confus, entre marqueurs de l’ultradroite radicale et…"
+        "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris.",
+        "Cinq des neuf suspects ont été placés en détention provisoire."
       ],
-      "publishedAt": "2026-12-20T11:27:20+00:00",
-      "updatedAt": "2026-12-20T11:27:20+00:00",
+      "publishedAt": "2026-12-21T02:07:30+00:00",
+      "updatedAt": "2026-12-21T02:07:30+00:00",
       "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-22",
       "provenance": "rss-excerpt",
-      "summaryInput": "d3d4c97261e1b55ddb1e1996e7b4f2be2f222415dd42ae8b8e5ed0ad012b0505",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-a171343c4f5f9099ba",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Rythmes scolaires à Paris : les conseils d’école appelés à voter au début de 2027 sur la semaine de quatre ou cinq jours",
-      "bullets": [
-        "Cette réforme, qui doit avoir lieu à la rentrée de 2027, fait suite aux recommandations de la convention citoyenne sur la protection et les temps de l’enfant, mise en place par Emmanuel Grégoire, maire (Parti socialiste) de Paris.",
-        "A la fin de juin, la convention s’était majoritairement prononcée pour un…"
-      ],
-      "publishedAt": "2026-12-19T12:42:27+00:00",
-      "updatedAt": "2026-12-19T12:42:27+00:00",
-      "importance": 60,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/19/rythmes-scolaires-a-paris-les-conseils-d-ecole-appeles-a-voter-au-debut-de-2027-sur-la-semaine-de-quatre-ou-cinq-jours_6823419_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "8d93103769c105ada3f9a752626b920da1992f678cf39354f9cd44ac9e7f4489",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-e586eaf0aa40bc9db9",
-      "revision": 2,
-      "category": "france",
-      "topic": "Justice",
-      "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension",
-      "bullets": [
-        "La préfecture de police avait interdit jeudi le parcours déclaré par la coordination nationale des gilets jaunes, l’Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat CGT-Paris, proposant un rassemblement statique au cours de Vincennes."
-      ],
-      "publishedAt": "2026-12-18T19:53:17+00:00",
-      "updatedAt": "2026-12-18T19:53:17+00:00",
-      "importance": 60,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-22",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7dd3998e80e46ae7e5573228f79e34fdd2cfe024aeb73afc7a9a14b0cfaebc76",
+      "summaryInput": "0d43ae8baf70374e0459e2acc4da2b8a69a0949088e0d4b4333db5d25b30982b",
       "detailLevel": "preview"
     },
     {
@@ -1187,6 +1243,31 @@
       "provenance": "rss-excerpt",
       "summaryInput": "d79bf272138b176430225a119c9615141a446814939814e495ea0aac5a0d32c9",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-a171343c4f5f9099ba",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Rythmes scolaires à Paris : les conseils d’école appelés à voter au début de 2027 sur la semaine de quatre ou cinq jours",
+      "bullets": [
+        "Cette réforme, qui doit avoir lieu à la rentrée de 2027, fait suite aux recommandations de la convention citoyenne sur la protection et les temps de l’enfant, mise en place par Emmanuel Grégoire, maire (Parti socialiste) de Paris.",
+        "A la fin de juin, la convention s’était majoritairement prononcée pour un…"
+      ],
+      "publishedAt": "2026-12-19T12:42:27+00:00",
+      "updatedAt": "2026-12-19T12:42:27+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/19/rythmes-scolaires-a-paris-les-conseils-d-ecole-appeles-a-voter-au-debut-de-2027-sur-la-semaine-de-quatre-ou-cinq-jours_6823419_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-22",
+      "provenance": "rss-excerpt",
+      "summaryInput": "8d93103769c105ada3f9a752626b920da1992f678cf39354f9cd44ac9e7f4489",
+      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1200,7 +1281,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1224,19 +1305,19 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 16
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 13
+      "candidates": 14
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Le Figaro",
@@ -1248,13 +1329,13 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 10
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 20
     },
     {
       "publisher": "Le Monde",
@@ -1266,19 +1347,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 5
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 14
+      "candidates": 15
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
@@ -1302,7 +1383,7 @@
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 29
+      "candidates": 30
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
