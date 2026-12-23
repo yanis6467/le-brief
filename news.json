@@ -1,38 +1,84 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-23",
-  "preparedAt": "2026-12-23T10:05:44.793864+00:00",
+  "preparedAt": "2026-12-23T17:20:50.347072+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
     {
-      "id": "rss-cf2172762f015d8021",
+      "id": "rss-1eabd6d21960977ed8",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "La Corée du Sud annonce un plan pour délocaliser la Banque centrale et d’autres institutions à Sejong",
+      "title": "Foie gras, champagne, chocolat : avec l’inflation, le repas de Noël coûtera-t-il plus cher cette année ?",
       "bullets": [
-        "Le gouvernement de Corée du Sud a annoncé mercredi un plan pour délocaliser 27 institutions, dont la Banque de Corée, vers la nouvelle capitale administrative du pays, Sejong, située à 120 km au sud de Séoul.",
-        "«Au total, 27 institutions intervenant dans les domaines de la politique financière, des échanges internationaux, du soutien administratif, de la radiodiffusion et des médias seront transférées à Sejong», a annoncé le ministère de l’Aménagement du territoire dans un communiqué.",
-        "«Les institutions qui seront transférées comprennent la Banque de Corée», a-t-il précisé."
+        "Sur fond de guerre au Moyen-Orient, l’inflation culmine à 2,8% en France sur un an en novembre 2026, contre 0,9% en novembre 2025.",
+        "Mais cette accélération des prix atteint-elle la table du réveillon ?"
       ],
-      "publishedAt": "2026-12-23T01:36:27+00:00",
-      "updatedAt": "2026-12-23T01:36:27+00:00",
-      "importance": 87,
+      "publishedAt": "2026-12-23T14:48:31+00:00",
+      "updatedAt": "2026-12-23T14:48:31+00:00",
+      "importance": 89,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/la-coree-du-sud-annonce-un-plan-pour-delocaliser-la-banque-centrale-et-d-autres-institutions-a-sejong-20261223",
-          "access": "public"
+          "url": "https://www.lefigaro.fr/conso/foie-gras-champagne-chocolat-avec-l-inflation-le-repas-de-noel-coutera-t-il-plus-cher-cette-annee-20261223",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "37ec26bb356e0759f91f333ad00b5e74b48ea28e6baf3986329fadb8614fd5cf",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "9d9f6e1de79318a277ec6755af5367d5ebcaf9d8e4b6db8b1a84fbfc48a9bf72",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-db10c9120652a98b43",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Une crise profonde » : en Bolivie, la récession sans fin attise la colère sociale",
+      "bullets": [
+        "RÉCIT - Le président de centre droit a freiné le rythme d’inflation, mais le pays continue de plonger.",
+        "À La Paz, les habitants se serrent la ceinture et craignent de nouveaux blocages."
+      ],
+      "publishedAt": "2026-12-23T16:15:00+00:00",
+      "updatedAt": "2026-12-23T16:15:00+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/une-crise-profonde-en-bolivie-la-recession-sans-fin-attise-la-colere-sociale-20261223",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "5ad3482d29988787d83091d2ed586f9ec2ebf2f9cff8b26382943253dec70e04",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-dcc3c090681b6b7a9d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
+      "bullets": [
+        "« La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Mais l’arrivée de nouvelles technologies, le retour des guerres et l’endettement du pays menacent…"
+      ],
+      "publishedAt": "2026-12-23T13:00:09+00:00",
+      "updatedAt": "2026-12-23T13:00:09+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e891da2f18e4e7ff98b6e68caa16e520f66b287b91d9f7de9ca64dc55c187cc2",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-7fa7ec79d15a1bb96e",
@@ -91,16 +137,150 @@
       "context": null
     },
     {
-      "id": "rss-dd1b22c2103cb6dcf0",
+      "id": "rss-c20661bd20bf620e63",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Élections dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+      "title": "La Banque centrale de Corée vent debout contre sa délocalisation",
+      "bullets": [
+        "Les employés de la Banque centrale de Corée du Sud ont déclaré « une guerre totale » au gouvernement.",
+        "Très en colère, ils lui reprochent la décision annoncée mercredi de transférer 174 institutions, dont la Banque centrale, hors de Séoul.",
+        "La Banque de Corée a longtemps défendu la nécessité de transférer les institutions publiques et administratives hors de la région de la capitale."
+      ],
+      "publishedAt": "2026-12-23T16:22:52+00:00",
+      "updatedAt": "2026-12-23T16:22:52+00:00",
+      "importance": 69,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/economie/la-banque-centrale-de-coree-vent-debout-contre-sa-delocalisation-20261223",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "article-extract",
+      "summaryInput": "c51587980be1511c0504ced7bae4d8941a3e1bd6dc96a7c4ff31f453dcc70fa9",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-13abc3554c82d4f62d",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les Français ont encore davantage retiré que déposé sur le Livret A en novembre, à cause de son taux jugé moins attractif que d'autres placements",
+      "bullets": [
+        "Les épargnants ont continué de se détourner du placement le plus connu des Français au mois de novembre, selon les données publiées mercredi 23 décembre par la Caisse des dépôts.",
+        "En un mois, les Français ont retiré 590 millions d'euros de plus qu'ils n'en ont déposé sur les Livrets A.",
+        "Le Livret de développement durable et solidaire (LDDS), aux caractéristiques très proches, est logé à la même enseigne : son encours, c'est-à-dire la somme totale épargnée par les Français sur ce livret, a baissé de 380 millions d'euros en novembre."
+      ],
+      "publishedAt": "2026-12-23T13:00:43+00:00",
+      "updatedAt": "2026-12-23T13:00:43+00:00",
+      "importance": 69,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "article-extract",
+      "summaryInput": "22b0b3aa5f409cd506336376e0987eac7ae2a202c49c27732172b971eb83838c",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-ddf999c40bb7f41c0c",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Cyberattaques : ces bons réflexes à adopter si vous êtes concerné par une fuite de données personnelles",
+      "bullets": [
+        "Ces dernières semaines, les cyberattaques se multiplient en France, n’épargnant aucun secteur, du commerce en ligne aux banques en passant par les médias.",
+        "À défaut de pouvoir se prémunir totalement contre ces piratages, il existe quelques façons d’éviter d’autres mauvaises surprises."
+      ],
+      "publishedAt": "2026-12-23T15:19:03+00:00",
+      "updatedAt": "2026-12-23T15:19:03+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-ces-bons-reflexes-a-adopter-si-vous-etes-concerne-par-une-fuite-de-donnees-personnelles-20261223",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "04a5e056805630907f11d9ad2b7d1927ffaa90cf61151333bc534eab20ca2473",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-416673c383db0bd935",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
+      "bullets": [
+        "La course aux derniers cadeaux de Noël, pas de panique les candidats à la présidentielle 2027 y pensent pour vous ; 12 euros le mug Marine Présidente, 20 euros pour le chien de Gabriel Attal, version peluche, et 60 euros les gants de boxe Édouard Philippe, qui aime monter sur le ring.",
+        "Mais le produit phare, c'était lui : le maillot de foot à 25 euros.",
+        "Les 250 exemplaires prévus pour le meeting ont été achetés sans trop s'interroger sur le lieu de fabrication."
+      ],
+      "publishedAt": "2026-12-23T15:17:57+00:00",
+      "updatedAt": "2026-12-23T15:17:57+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "article-extract",
+      "summaryInput": "662a47316bbe20354edff6b9f178b600c0026dd479cabf3b6cd9f623108141a3",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-88f69c7dada535702a",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Quelle est cette « taxe émeutes » qui pourrait faire augmenter les prix des contrats d’assurance ?",
+      "bullets": [
+        "Voté dans le cadre du budget 2026, ce dispositif entrera en vigueur au 1er janvier 2027.",
+        "Il obligera les assureurs à couvrir le risque d’émeutes dans leurs contrats d’assurance auto et habitation, en échange de la création d’un « fonds de mutualisation » garanti par l’État."
+      ],
+      "publishedAt": "2026-12-23T13:44:39+00:00",
+      "updatedAt": "2026-12-23T13:44:39+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/quelle-est-cette-taxe-emeutes-qui-pourrait-faire-augmenter-les-prix-des-contrats-d-assurance-20261029",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "17e0281aee1aa16f05761e1a43491cadf2baee9fcc40cb7a3a4f1887a77821cf",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-dd1b22c2103cb6dcf0",
+      "revision": 2,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
       "bullets": [
         "Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022."
       ],
-      "publishedAt": "2026-12-23T09:46:32+00:00",
-      "updatedAt": "2026-12-23T09:46:32+00:00",
+      "publishedAt": "2026-12-23T09:46:29+00:00",
+      "updatedAt": "2026-12-23T09:46:29+00:00",
       "importance": 65,
       "sources": [
         {
@@ -111,7 +291,7 @@
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "8bdc94d50dbff47e3912982cb89b57328ddf7510a27606290c6f269de6609c6a",
+      "summaryInput": "fd3bee22b5ae4eaddaae695dbcad4d0e1c56e346b68cf601e0f7a506ca460eae",
       "detailLevel": "preview"
     },
     {
@@ -143,184 +323,6 @@
       "context": null
     },
     {
-      "id": "rss-043a6eb1458eb1f9cc",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Des salariés pleurent dans les couloirs\" : les personnels de la RTS dénoncent \"une destruction brutale\" du média de service public suisse après l'annonce d'une refonte des programmes de la radio",
-      "bullets": [
-        "Les personnels de la Radio Télévision Suisse (RTS) dénoncent \"une destruction brutale\" du média de service public suisse romande après l'annonce d'une refonte des programmes, rapporte mardi 22 décembre France Inter.",
-        "La direction de la RTS a annoncé son intention de supprimer la quasi-totalité des émissions de sa grille.",
-        "\"Des salariés pleurent dans les couloirs, je ne reconnais plus ma radio\", confie une journaliste."
-      ],
-      "publishedAt": "2026-12-22T20:43:46+00:00",
-      "updatedAt": "2026-12-22T20:43:46+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/medias/des-salaries-pleurent-dans-les-couloirs-les-personnels-de-la-rts-denoncent-une-destruction-brutale-du-media-de-service-public-suisse-apres-l-annonce-d-une-refonte-des-programmes-de-la-radio_8340539.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "a1cfa8a801f7d8d3f64a4192cebb1ff96e1fc1487580f855d5a3e5433cae02d1",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-36a4d9f1fcf4170bdf",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "« Ce budget va porter un coup au cinéma français » : après la hausse de TVA, le courrier de Canal+ inquiète la filière",
-      "bullets": [
-        "DÉCRYPTAGE - Le premier financeur du cinéma tricolore pourrait revoir à la baisse ses investissements dans le septième art après la décision du gouvernement de modifier son nouveau régime fiscal."
-      ],
-      "publishedAt": "2026-12-22T19:15:00+00:00",
-      "updatedAt": "2026-12-22T19:15:00+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/medias/ce-budget-va-porter-un-coup-au-cinema-francais-apres-la-hausse-de-tva-le-courrier-de-canal-inquiete-la-filiere-20261222",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "48ed4e4e5dbef87f8101226496c9ce88855645c01b490aa5d753bb587cad9101",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-72efcde3d54f1c9d10",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Hausse de la TVA sur les chaînes de télévision payantes : Canal+ va augmenter ses tarifs en février",
-      "bullets": [
-        "Le groupe avait prévenu ses abonnés de cette possible augmentation dès début octobre, lorsque le projet de loi de finances incluant cette hausse de la TVA de 10 % à 20% avait été dévoilé.",
-        "«Nous poursuivons pleinement nos investissements afin de vous proposer les meilleurs contenus», ajoute le groupe.",
-        "À l’heure actuelle, Canal+ investit jusqu’à 170 millions d’euros par an dans cette industrie, en contrepartie du droit de diffuser les films six mois après leur sortie en salles, et s’est engagé à en dépenser 196 millions en moyenne pour 2028-2032."
-      ],
-      "publishedAt": "2026-12-22T19:05:19+00:00",
-      "updatedAt": "2026-12-22T19:05:19+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/medias/canal-va-augmenter-ses-tarifs-a-cause-de-la-hausse-de-tva-sur-les-chaines-de-television-payantes-20261222",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "e200568d9387d172aed8809c44b7b532890c133a64720e1cf732ae5e0d928611",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-dfa41e82ffa08b7bf4",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "«Ce qui est perdu est perdu» : la prolongation des soldes d’hiver laisse les commerçants sceptiques",
-      "bullets": [
-        "TÉMOIGNAGES - Après un automne marqué par les manifestations, le gouvernement espère soutenir le commerce en ajoutant une semaine aux soldes d’hiver.",
-        "Les professionnels doutent de l’efficacité de cette mesure."
-      ],
-      "publishedAt": "2026-12-22T18:00:00+00:00",
-      "updatedAt": "2026-12-22T18:00:00+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conso/ce-qui-est-perdu-est-perdu-la-prolongation-des-soldes-d-hiver-laisse-les-commercants-sceptiques-20261222",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0b2b75c2529223ab4d78ba7cddc1d2192f34933fdcc43395c33f88976d493818",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-32059db57b225e8c6d",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "La prolongation des soldes d’hiver par le gouvernement divise les professionnels du commerce",
-      "bullets": [
-        "La mesure prise par le premier ministre, Sébastien Lecornu, lundi, vise à soutenir les commerçants pénalisés ces dernières semaines par les dégradations et les fermetures temporaires en marge des mobilisations sociales."
-      ],
-      "publishedAt": "2026-12-22T15:42:27+00:00",
-      "updatedAt": "2026-12-22T15:42:27+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "14d9cac9f0a738fc5df2a762ecda47abb7f074f0a96ece7772b5fbdbeb532af4",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-8cdfa660478ba21622",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Stellantis, les raisons d’un krach boursier",
-      "bullets": [
-        "DÉCRYPTAGE - Passée sous la barre des 3 euros, l’action est au plus bas. Les ventes du constructeur sont en berne, des usines sont à l’arrêt. Le modèle économique du groupe suscite désormais des interrogations."
-      ],
-      "publishedAt": "2026-12-22T20:26:15+00:00",
-      "updatedAt": "2026-12-22T20:26:15+00:00",
-      "importance": 62,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/economie/stellantis-les-raisons-d-un-krach-boursier-20261222",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7226a07b40a58cbcfd17a67b5c5f79c97e0d16e53ce4ccfed1f780a436d3bc80",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-58fb24516081eb90fa",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
-      "bullets": [
-        "Le site breton enchaîne les périodes de chômage depuis le mois d’octobre alors que les commandes reculent.",
-        "Le constructeur automobile négocie en parallèle avec le chinois Dongfeng, qui produira ses voitures à Rennes dès 2028."
-      ],
-      "publishedAt": "2026-12-22T16:34:09+00:00",
-      "updatedAt": "2026-12-22T16:34:09+00:00",
-      "importance": 62,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "6e5ec22b9574651988d55e630ccdc2e556d8949c42a0999114e407905dd247bf",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-4c4f212e564dbfcd3f",
       "revision": 1,
       "category": "markets",
@@ -349,28 +351,32 @@
       "context": null
     },
     {
-      "id": "rss-22643c464f17c69a15",
+      "id": "rss-b15116092c8930f2f8",
       "revision": 1,
       "category": "markets",
       "topic": "Marchés",
-      "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.68%",
+      "title": "CAC 40 : Alors que les prix du pétrole chutent, le CAC 40 poursuit son ascension vers les 8.400 points",
       "bullets": [
-        "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-068-1176181.html"
+        "Sur le front de la croissance, le PIB a enregistré son rythme de progression annualisé le plus élevé depuis trois ans, porté par la plus forte hausse des dépenses de consommation des ménages depuis le quatrième trimestre 2024.",
+        "Du côté de l’indicateur d’inflation privilégié par la Réserve fédérale américaine, l’indice PCE publié ce mercredi par le département du Commerce montre que l’inflation aux États-Unis s'est établie à a target=\"_blank\" href=\"https://www.bfmtv.com/economie/la-baisse-des-prix-du-carburant-ne-suffit-pas-a-reduire-l-inflation-aux-etats-unis-qui-reste-proche-des-4-sur-un-an-en-novembre_AD-202612230445.html\">3,8% sur un an en novembre.",
+        "La hausse des prix a augmenté de 0,1 point, malgré la chute des prix des carburants."
       ],
-      "publishedAt": "2026-12-23T08:00:00+00:00",
-      "updatedAt": "2026-12-23T08:00:00+00:00",
+      "publishedAt": "2026-12-23T16:42:23+00:00",
+      "updatedAt": "2026-12-23T16:42:23+00:00",
       "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-068-1176181.html",
-          "access": "extrait"
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-prix-du-petrole-chutent-le-cac-40-poursuit-son-ascension-vers-les-8400-points-1176228.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "e9a1debb36887ba8b8b9e64e05339dcaaa0bdef9d451d075c48f985885afdebd",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "191c444ec6f419990387125e4abcf5da287d9c8ba791f9b40f57dfd39ca6512a",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
+      "context": null
     },
     {
       "id": "rss-04d9b528cbef0c91c4",
@@ -385,7 +391,7 @@
       ],
       "publishedAt": "2026-12-21T14:09:45+00:00",
       "updatedAt": "2026-12-21T14:09:45+00:00",
-      "importance": 60,
+      "importance": 59,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -413,7 +419,7 @@
       ],
       "publishedAt": "2026-12-21T11:43:53+00:00",
       "updatedAt": "2026-12-21T11:43:53+00:00",
-      "importance": 60,
+      "importance": 59,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -441,7 +447,7 @@
       ],
       "publishedAt": "2026-12-22T15:17:20+00:00",
       "updatedAt": "2026-12-22T15:17:20+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -469,7 +475,7 @@
       ],
       "publishedAt": "2026-12-22T14:34:58+00:00",
       "updatedAt": "2026-12-22T14:34:58+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -497,7 +503,7 @@
       ],
       "publishedAt": "2026-12-22T11:36:16+00:00",
       "updatedAt": "2026-12-22T11:36:16+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -513,52 +519,75 @@
       "context": null
     },
     {
-      "id": "rss-dd782b0bd55f0f8361",
+      "id": "rss-c6a9ab423e0b2851c4",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "En Serbie, les étudiants choisissent le pro-européen Dejan Soskic comme premier ministre sur fond de soupçon de sabotage russe",
+      "title": "Sur fond de soupçons d’attaque russe, le pro-occidental Dejan Soskic nommé à la tête d’une Serbie en crise",
       "bullets": [
-        "Vainqueur des législatives d’octobre, le mouvement étudiant a confié mardi les rênes de l’exécutif à ancien gouverneur de la banque centrale de Serbie, enseignant à l’université de Belgrade.",
-        "Une nomination stratégique au moment où le pays, en pleine transition politique, enquête sur la catastrophe de l’usine d’armement de Baric."
+        "DÉCRYPTAGE - Après des semaines de tractations, l’économiste a été désigné pour former un gouvernement, au moment où les suspicions de sabotage russe contre l’usine d’armement de Barić s’intensifient."
       ],
-      "publishedAt": "2026-12-23T07:26:35+00:00",
-      "updatedAt": "2026-12-23T07:26:35+00:00",
-      "importance": 99,
+      "publishedAt": "2026-12-23T15:59:17+00:00",
+      "updatedAt": "2026-12-23T15:59:17+00:00",
+      "importance": 85,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/sur-fond-de-soupcons-d-attaque-russe-le-pro-occidental-dejan-soskic-nomme-a-la-tete-d-une-serbie-en-crise-20261223",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "8f1f6bcc40fc2ad0544e9f12c328b35ec8132360073bb318acc85d70e1a7852c",
+      "summaryInput": "dda0987f8add4dba6f5345080a9d649a91432173bd1903eb5124cc7c154407d8",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-7f026f297e6306a177",
-      "revision": 2,
+      "id": "rss-a3a735f99d8c36e7fc",
+      "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
+      "title": "« Donald Trump pensait voir sa puissance consacrée au sommet du G20, mais l’heure est venue de son déclin »",
       "bullets": [
-        "Tokyo a révisé, vendredi, sa stratégie de sécurité nationale, notamment en augmentant fortement son budget de défense, dans un contexte de tensions croissantes avec d’autres Etats de la région."
+        "Depuis la défaite aux élections de mi-mandat et les votes du Congrès pour permettre la publication intégrale des archives de l’affaire Epstein par le département de la justice, le président des Etats-Unis a fait le choix du déni, constate dans sa chronique Gilles Paris, éditorialiste au « Monde »."
       ],
-      "publishedAt": "2026-12-23T02:15:16+00:00",
-      "updatedAt": "2026-12-23T02:15:16+00:00",
+      "publishedAt": "2026-12-23T13:00:02+00:00",
+      "updatedAt": "2026-12-23T13:00:02+00:00",
       "importance": 85,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/23/donald-trump-pensait-voir-sa-puissance-consacree-au-sommet-du-g20-mais-l-heure-est-venue-de-son-declin_6824874_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "7b6d6daf7218f90a24392d113ea782c149e2e36fc5f308fd5e8c309f1456cb5a",
+      "summaryInput": "1e2658195f33011f775c72a85ec0589686be67287984af469ecf060e39621cee",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1fde0921cf848a4df2",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "«Nous devons nous préparer à un scénario de reprise à haute intensité» : face au conflit en Iran, l’armée française se tient prête à Al-Dhafra",
+      "bullets": [
+        "RÉCIT - Mis à rude épreuve au cours de la « guerre de quarante jours » entre les États-Unis et l’Iran au printemps dernier, les aviateurs français de la BA 104, aux Émirats arabes unis, se préparent à toutes les éventualités."
+      ],
+      "publishedAt": "2026-12-23T12:03:03+00:00",
+      "updatedAt": "2026-12-23T12:03:03+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/nous-devons-nous-preparer-a-un-scenario-de-reprise-a-haute-intensite-face-au-conflit-en-iran-l-armee-francaise-se-tient-prete-a-al-dhafra-20261223",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "01b6aa2150c93e7a9f634ac0561ac878132ba6c3dd170d4ec487741f37fae4a8",
       "detailLevel": "preview"
     },
     {
@@ -585,58 +614,6 @@
       "verifiedAt": "2026-12-23",
       "provenance": "article-extract",
       "summaryInput": "1df86eebce4d26c9087a9df10f2bf1dcbd45784555f4bf82f3a450c6a2052ae4",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1fde0921cf848a4df2",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "«Nous devons nous préparer à un scénario de reprise à haute intensité» : face au conflit en Iran, l’armée française se tient prête à Al-Dhafra",
-      "bullets": [
-        "RÉCIT - Mis à rude épreuve au cours de la « guerre de quarante jours » entre les États-Unis et l’Iran au printemps dernier, les aviateurs français de la BA 104, aux Émirats arabes unis, se préparent à toutes les éventualités."
-      ],
-      "publishedAt": "2026-12-23T08:30:00+00:00",
-      "updatedAt": "2026-12-23T08:30:00+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/nous-devons-nous-preparer-a-un-scenario-de-reprise-a-haute-intensite-face-au-conflit-en-iran-l-armee-francaise-se-tient-prete-a-al-dhafra-20261223",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "01b6aa2150c93e7a9f634ac0561ac878132ba6c3dd170d4ec487741f37fae4a8",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-211e16c384640cc7c0",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L'Iran promet une \"réponse décisive et sévère\" après une attaque meurtrière attribuée aux Etats-Unis en Irak",
-      "bullets": [
-        "L'Iran a promis, mardi 22 décembre dans la soirée, une \"réponse décisive et sévère\" à une attaque, attribuée aux États-Unis par Téhéran, qui a tué trois Iraniens et un commandant pro-iranien en Irak la veille.",
-        "\"Il ne fait aucun doute que les États-Unis agresseurs feront face à une réponse décisive et sévère au titre du droit à la légitime défense\", ont déclaré les Gardiens de la révolution iraniens dans un communiqué cité par l'agence Irna.",
-        "Les pourparlers pour mettre fin au conflit, déclenché par les bombardements israélo-américains sur l'Iran en février, patinent toujours."
-      ],
-      "publishedAt": "2026-12-23T05:49:58+00:00",
-      "updatedAt": "2026-12-23T05:49:58+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/irak/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-attribuee-aux-etats-unis-en-irak_8341031.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "335f8162d926de0b3bb42596ea9effbae8fd5f8a545740dad493c705b8d7d096",
       "detailLevel": "article",
       "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
       "context": null
@@ -670,60 +647,29 @@
       "context": null
     },
     {
-      "id": "rss-bc31ed146b1f2dd425",
+      "id": "rss-20bce860a3fa7fedfd",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Donald Trump est le \"meilleur ami d'Israël\", lance le nouveau Premier ministre israélien Gadi Eisenkot à l'issue de leur première rencontre",
+      "title": "Mark Carney : 2026, l’année de la consécration internationale pour le premier ministre canadien",
       "bullets": [
-        "Donald Trump est le \"meilleur ami d'Israël\", a lancé le nouveau Premier ministre israélien Gadi Eisenkot à l'issue de sa première rencontre avec le président américain, en Floride, mardi 22 décembre.",
-        "Les manifestations en Israël contre le nouveau gouvernement vont \"se calmer\", a estimé de son côté Donald Trump à l'issue de cette rencontre.",
-        "Donald Trump a également minimisé les chances d'une nouvelle offensive des États-Unis et Israël contre l'Iran."
+        "Propulsé sur le devant de la scène internationale par son discours à Davos, en Suisse, en janvier, le dirigeant s’est posé en figure de la résistance face à Donald Trump et à ses ambitions hégémoniques.",
+        "Mais au Canada, sa lune de miel semble sur le point de s’achever."
       ],
-      "publishedAt": "2026-12-23T05:36:20+00:00",
-      "updatedAt": "2026-12-23T05:36:20+00:00",
+      "publishedAt": "2026-12-23T15:30:05+00:00",
+      "updatedAt": "2026-12-23T15:30:05+00:00",
       "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/mark-carney-2026-l-annee-de-la-consecration-internationale-pour-le-premier-ministre-canadien_6824890_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "da235318033443fcd51812a54c86ccc5556a695e352be08d2353c7f7a9d17566",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1a11b85eab27ceeef4",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Gadi Eisenkot aux États-Unis : une première visite pour le nouveau Premier ministre israélien, sur fond de duel avec Benyamin Nétanyahou",
-      "bullets": [
-        "Le nouveau Premier ministre israélien, Gadi Eisenkot, est arrivé aux États-Unis, mardi 22 décembre.",
-        "Mais Benyamin Nétanyahou a décidé de parasiter cette visite en s'invitant à la télévision américaine.",
-        "L'Iran, l'angle d'attaque de l'ex-chef du gouvernement israélien contre son successeur, qu'il accuse de manquer de fermeté, d'avoir annulé des frappes qu'il avait prévues contre le régime de Téhéran."
-      ],
-      "publishedAt": "2026-12-22T21:33:32+00:00",
-      "updatedAt": "2026-12-22T21:33:32+00:00",
-      "importance": 76,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/gadi-eisenkot-aux-etats-unis-une-premiere-visite-pour-le-nouveau-premier-ministre-israelien-sur-fond-de-duel-avec-benyamin-netanyahou_8340713.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "b5dc07ba03c9c7e3b6a04868d861525644ee77b6d48310c77f3e61bd410c13c8",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "6e991d49b60e66eded7be22a2eda9da5ff610f142b1ce8b7cc4586841e2080c9",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-fc39680b75febef436",
@@ -736,7 +682,7 @@
       ],
       "publishedAt": "2026-12-22T13:33:50+00:00",
       "updatedAt": "2026-12-22T13:33:50+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -750,160 +696,212 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-127798bebaef306c70",
+      "id": "rss-5bc304a09ce6f1d68d",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Guerre en Ukraine : les habitants dans l'espoir d'une trêve",
+      "title": "Au Nigeria, la campagne pour l’élection présidentielle prend une tournure sanglante",
       "bullets": [
-        "Le son d'une sirène est à peine audible.",
-        "En Ukraine, à 24 heures d'une trêve annoncée pour Noël, les bombes continuent de tomber, comme à Sumy.",
-        "Une trêve dès ce mercrediDe la ligne de front jusqu'aux grandes villes, le pays encaisse chaque jour de nouvelles frappes russes."
+        "Au moins 33 personnes ont été tuées dans des violences électorales depuis le lancement de la campagne, le 19 août.",
+        "A trois semaines de la présidentielle, des ONG nigérianes signalent des appels de plusieurs responsables politiques et de candidats au meurtre de leurs opposants."
       ],
-      "publishedAt": "2026-12-23T07:09:32+00:00",
-      "updatedAt": "2026-12-23T07:09:32+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-les-habitants-dans-l-espoir-d-une-treve_8341103.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "ea36136a77a6d67bb3d0b47f9397d999f5283dbf509d1194fb0ecf749b5bfab7",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-5ffd3d0f5e998af830",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Cuba : « Donald Trump continue de caresser l’idée de réussir là où ses prédécesseurs se sont cassé les dents »",
-      "bullets": [
-        "Les universitaires Thomas Posado et Jean-Baptiste Thomas alertent, dans une tribune au « Monde », sur la multiplication des signaux d’une intervention imminente des Etats-Unis à Cuba."
-      ],
-      "publishedAt": "2026-12-23T08:30:04+00:00",
-      "updatedAt": "2026-12-23T08:30:04+00:00",
-      "importance": 67,
+      "publishedAt": "2026-12-23T15:00:07+00:00",
+      "updatedAt": "2026-12-23T15:00:07+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/23/cuba-donald-trump-continue-de-caresser-l-idee-de-reussir-la-ou-ses-predecesseurs-se-sont-casse-les-dents_6824852_3232.html",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/23/au-nigeria-la-campagne-pour-l-election-presidentielle-prend-une-tournure-sanglante_6824885_3212.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "a517639247081243249bdda6c1905bcd7b866dd838dd71e375ad847edbca69ce",
+      "summaryInput": "975ba5b39d204af4ab06cd64b8fadc5dbfb394962dbcfd6c5693e2d3930fc416",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-fbc719e5feda83369b",
+      "id": "rss-5f568ed8c362f8c52d",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "\"La menace est toujours là\", déplore la compositrice ukrainienne Kateryna Rohova, après de nouveaux bombardements russes en Ukraine avant Noël",
+      "title": "\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\" : un \"objet volant\" en provenance de Russie abattu en Finlande",
       "bullets": [
-        "\"La menace est toujours là, c'est cynique\", déplore mercredi 23 décembre sur franceinfo la compositrice ukrainienne Kateryna Rohova, après des bombardements russes à la veille d'une trêve de Noël.",
-        "Si elle est partie d'Ukraine pour un mois, sa famille, elle, est restée sur place.",
-        "Kateryna Rohova avoue ne plus avoir \"aucun espoir\" d'un cessez-le-feu durable."
+        "Pour l'heure, l'armée finlandaise a annoncé, mercredi 23 décembre, avoir abattu un engin volant qui avait pénétré dans son espace aérien en provenance de Russie.",
+        "\"Aujourd'hui, à 11h18 (10h18 à Paris) un objet volant, seul, a franchi la frontière orientale de la Finlande, selon les observations radar\", a déclaré Timo Herranen, le chef de l'armée de l'air, au cours d'une conférence de presse.",
+        "La zone est bouclée et sécurisée par les autorités.\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\", a réagi le président finlandais, Alexander Stubb, sur X."
       ],
-      "publishedAt": "2026-12-23T07:52:19+00:00",
-      "updatedAt": "2026-12-23T07:52:19+00:00",
+      "publishedAt": "2026-12-23T16:22:51+00:00",
+      "updatedAt": "2026-12-23T16:22:51+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-menace-est-toujours-la-deplore-la-compositrice-ukrainienne-kateryna-rohova-apres-de-nouveaux-bombardements-russes-en-ukraine-avant-noel_8341136.html",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-guerre-fait-rage-a-proximite-de-nos-frontieres-et-nous-en-ressentons-les-effets-un-objet-volant-en-provenance-de-russie-abattu-en-finlande_8341748.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "article-extract",
-      "summaryInput": "3591541fc974d4c551a02d068d12b03d24f52f805df164e172889f14b4fd9760",
+      "summaryInput": "deeb93630df63914faa34a815ed934aa9353b67a373495ef4332c87881a7d99a",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
       "context": null
     },
     {
-      "id": "rss-cd707f8dd36698dc3e",
+      "id": "rss-97b63562e196f64e2f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Birmanie : le dirigeant birman proclame une trêve de Noël de trente-six heures dans sa guerre contre les minorités ethniques",
+      "bullets": [
+        "Le dernier cessez-le-feu remonte à avril 2025.",
+        "Celui-ci permettra aux communautés chrétiennes de célébrer noël."
+      ],
+      "publishedAt": "2026-12-23T16:07:47+00:00",
+      "updatedAt": "2026-12-23T16:07:47+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/birmanie-le-dirigeant-birman-proclame-une-treve-de-noel-de-trente-six-heures-dans-sa-guerre-contre-les-minorites-ethniques_6824896_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "926e29586e089bf38203a458fde6a3705fffcc7977ee5bc1c21f9dc808673de7",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ab3d44f01264ab7402",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "En Israël, le ministre de la défense, Avigdor Lieberman, maintient le cap militaire de Benyamin Nétanyahou",
+      "bullets": [
+        "Le nouveau responsable entend renforcer les capacités d’une armée éprouvée par trois années de guerre sur plusieurs fronts.",
+        "La conscription des ultraorthodoxes, devenue un impératif militaire, pourrait toutefois fragiliser la nouvelle coalition."
+      ],
+      "publishedAt": "2026-12-23T16:00:10+00:00",
+      "updatedAt": "2026-12-23T16:00:10+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/en-israel-le-ministre-de-la-defense-avigdor-lieberman-maintient-le-cap-militaire-de-benyamin-netanyahou_6824892_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "bbf92164d37337428f2abb44767dc4a5ef98717deb200b2c56c1a4d81228a8c8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3de842df4aec136cff",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Quand est-ce que ça finira ?\" : les Ukrainiens sous le choc après une nuit de frappes meurtrières juste avant la trêve",
+      "bullets": [
+        "L'armée russe diffuse des images de frappes, comme pour bien montrer qu'elle ne fera pas de cadeaux aux Ukrainiens, au moins jusqu'à la trêve.",
+        "À Zaporijia, dans l'est de l'Ukraine, une frappe russe a touché un quartier résidentiel, dans la nuit du mardi 22 au mercredi 23 décembre.",
+        "Une femme et ses deux filles ont été tuées, elles avaient 11 et 13 ans."
+      ],
+      "publishedAt": "2026-12-23T14:11:58+00:00",
+      "updatedAt": "2026-12-23T14:11:58+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/quand-est-ce-que-ca-finira-les-ukrainiens-sous-le-choc-apres-une-nuit-de-frappes-meurtrieres-juste-avant-la-treve_8341544.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "article-extract",
+      "summaryInput": "d70872ffd4879eeaab64e76ad0783ab5df93d201bd44a16195980bb004b7c416",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6adc14479bc8e29f34",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+      "title": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
       "bullets": [
-        "L’analyse des votes et des déclarations du Rassemblement national et de La France insoumise à l’Assemblée nationale et au Parlement européen depuis l’invasion de l’Ukraine ne peut que ravir le chef du Kremlin, observe l’ancien champion du monde d’échecs et opposant russe en exil, dans une tribune au « Monde…"
+        "Ces nouvelles dates chevauchent les vacances scolaires des trois zones, qui s’étalent du 3 avril au 2 mai.",
+        "Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le 18 avril et le 2 mai."
       ],
-      "publishedAt": "2026-12-22T05:00:04+00:00",
-      "updatedAt": "2026-12-22T05:00:04+00:00",
-      "importance": 95,
+      "publishedAt": "2026-12-23T15:11:07+00:00",
+      "updatedAt": "2026-12-23T15:11:07+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "638a80b1f5a8d2debe4d3894d2bcae666f85fda58a5d7cfae5d7573a156a2a07",
+      "summaryInput": "5e981f174c045fb55c61673de6b88f21b2ad5be38b1d968ff0a127295f488013",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b5a5425efedc84d870",
+      "id": "rss-160173829e638c27a6",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+      "title": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
       "bullets": [
-        "Le directeur général de Reporters sans frontières Thibaut Bruttin estime mardi 22 décembre que Jean-Luc Mélenchon \"a manifestement déclaré la guerre aux médias\", dans une tribune publiée sur le site du Figaro.",
-        "Interrogé début décembre sur les médias et les journalistes que le prétendant à l'Elysée cible nommément sur le réseau social X lorsque leurs articles lui déplaisent, Jean-Luc Mélenchon avait répondu qu'il s'agissait d'un \"dialogue\".",
-        "Thibaut Bruttin déplore que le candidat à la présidentielle critique \"un titre qui ne lui plaît pas\", une information omise et \"remet en cause la probité de la presse\"."
+        "Agnès Pannier-Runacher, députée du Pas-de-Calais, ancienne ministre de la Transition écologique, liste trois mesures du budget 2027, qu’elle qualifie de \"très mauvais\" : indemnités de licenciement taxées, contrats photovoltaïques stoppés, retraites indexées.",
+        "Budget 2027 : \"Il y a quand même 27 milliards d'impôts et de taxes\", regrette le sénateur Hervé Marseille",
+        "Au moins 31 morts dans une nouvelle coulée de boue au Pérou"
       ],
-      "publishedAt": "2026-12-22T21:00:16+00:00",
-      "updatedAt": "2026-12-22T21:00:16+00:00",
-      "importance": 84,
+      "publishedAt": "2026-12-23T16:47:46+00:00",
+      "updatedAt": "2026-12-23T16:47:46+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+          "url": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "article-extract",
-      "summaryInput": "77d1b1f5a8d416884e900c44fb77b1d4fa1b49d64715037d8039de78984eedff",
+      "summaryInput": "2f8fbdc4b1090db2fe1a226cf8cd485d6433e6f585ba31481f07bfae91da9870",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
       "context": null
     },
     {
-      "id": "rss-5bb8195d7271c5c5b6",
+      "id": "rss-813da05f02cfd16ba3",
       "revision": 1,
       "category": "france",
       "topic": "Éducation",
-      "title": "Bac dépassé, orientation par l’échec, impact de l’IA… La Cour des comptes appelle à fixer « un cap stratégique clair » pour les universités",
+      "title": "« Avec le chèque éducation, le risque est de passer du libre choix de l’établissement par les parents au libre choix des élèves par l’établissement »",
       "bullets": [
-        "DÉCRYPTAGE - Dans une note datée du 20 décembre, les magistrats excluent un scénario de « réinvestissement public massif ».",
-        "Ils préconisent une « réforme structurelle », qui mettrait à l’honneur les filières « techniques, professionnelles et d’apprentissage »."
+        "L’historien de l’éducation Sylvain Charat analyse, dans une tribune au « Monde », la proposition du candidat à l’élection présidentielle David Lisnard d’instaurer un chèque éducation.",
+        "Il estime que la mise en concurrence n’est pas une priorité de l’éducation nationale."
       ],
-      "publishedAt": "2026-12-22T19:13:18+00:00",
-      "updatedAt": "2026-12-22T19:13:18+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-23T16:30:08+00:00",
+      "updatedAt": "2026-12-23T16:30:08+00:00",
+      "importance": 85,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/bac-depasse-orientation-par-l-echec-impact-de-l-ia-la-cour-des-comptes-appelle-a-fixer-un-cap-strategique-clair-pour-les-universites-20261222",
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/23/avec-le-cheque-education-le-risque-est-de-passer-du-libre-choix-de-l-etablissement-par-les-parents-au-libre-choix-des-eleves-par-l-etablissement_6824899_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "1c61f330469ea1b621de72695856f971f2d5dfcf4ecf71ddcc8c74bc82ce19a7",
+      "summaryInput": "8b8fcbf3c1c3f0d31cca44b0477ea6c1948b66e6346c88dcb749db4b857a6d74",
       "detailLevel": "preview"
     },
     {
@@ -935,80 +933,80 @@
       "context": null
     },
     {
-      "id": "rss-0eddb3b1cb19b25ca6",
+      "id": "rss-d4f26f6c437fc6afbd",
       "revision": 1,
       "category": "france",
       "topic": "Justice",
-      "title": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+      "title": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
       "bullets": [
-        "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national.",
-        "Elle construit déjà le récit du retrait de son…"
+        "Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête.",
+        "Les « insoumis » veulent en finir avec le cycle de politique sécuritaire amorcé par Nicolas Sarkozy."
       ],
-      "publishedAt": "2026-12-22T19:03:27+00:00",
-      "updatedAt": "2026-12-22T19:03:27+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-22T05:00:04+00:00",
+      "updatedAt": "2026-12-22T05:00:04+00:00",
+      "importance": 90,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "beabbe2da3b4a6daf50621fd19b451044bce88d0d04201e9e74ff4216f2f40d7",
+      "summaryInput": "84bf03a44335fc64254213339c2ce246fe534d0be24b748f67e3477c74586b44",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-8a3d8fc606e0d72254",
-      "revision": 2,
+      "id": "rss-8e467a37e9cfdf991c",
+      "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Projet d'attentat déjoué : qui sont les deux jeunes suspects arrêtés ?",
+      "title": "Dix ans après la mort d'Adama Traoré, la Cour européenne des droits de l'homme va réexaminer le dossier",
       "bullets": [
-        "Deux adolescents de 17 et 18 ans ont été arrêtés dans le cadre d'une enquête pour un attentat déjoué.",
-        "Clint Eastwood, légende du cinéma, est mort à 96 ans",
-        "Une famille des Deux-Sèvres remporte 157 millions d'euros à l'Euromillions"
+        "La Cour européenne des droits de l'homme (CEDH) va réexaminer l'affaire Adama Traoré, a appris mercredi 23 décembre France Inter auprès de la CEDH, dix ans après la mort de ce jeune homme noir de 24 ans dans la gendarmerie de Persan, dans le Val-d'Oise.",
+        "Depuis, l'affaire est devenue le symbole des accusations de violences et de racisme visant les forces de l'ordre.",
+        "Seulement 18% des requêtes déposées devant la CEDH sont jugées recevables, et c'est même seulement 5% pour celles déposées contre la France"
       ],
-      "publishedAt": "2026-12-22T09:28:30+00:00",
-      "updatedAt": "2026-12-22T09:28:30+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-23T12:44:34+00:00",
+      "updatedAt": "2026-12-23T12:44:34+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attentat-dejoue-qui-sont-les-deux-jeunes-suspects-arretes_8339813.html",
+          "url": "https://www.franceinfo.fr/faits-divers/adama-traore/dix-ans-apres-la-mort-d-adama-traore-la-cour-europeenne-des-droits-de-l-homme-va-reexaminer-le-dossier_8341478.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "article-extract",
-      "summaryInput": "c5eaabefb99bd60dbe8086116485924c79916246d65b94f6e3a29a0f7e7ac660",
+      "summaryInput": "98fa550488b4a134a71427dba7df5bbfd6c2af108f8537b2855fd6fe47e9d468",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
       "context": null
     },
     {
-      "id": "rss-5182347764c6fea5ed",
+      "id": "rss-9d3ffe8eaba3d18493",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Clint Eastwood, un chef d’équipe fidèle et respecté",
+      "title": "Mort de Clint Eastwood : la sélection des meilleurs films du cinéaste à voir ou à revoir",
       "bullets": [
-        "Mort mardi 22 décembre à l’âge de 96 ans, il était l’un des plus vieux cinéastes en exercice. Et aussi l’un des plus prolifiques. Depuis ses débuts, l’Américain, a réuni de dévoués collaborateurs autour d’une même vision du cinéma."
+        "De « Sully » à « Un frisson dans la nuit » en passant par « Impitoyable » ou « Million Dollar Baby », plongée dans la filmographie du réalisateur américain."
       ],
-      "publishedAt": "2026-12-23T09:21:28+00:00",
-      "updatedAt": "2026-12-23T09:21:28+00:00",
-      "importance": 47,
+      "publishedAt": "2026-12-23T14:33:37+00:00",
+      "updatedAt": "2026-12-23T14:33:37+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/clint-eastwood-un-chef-d-equipe-fidele-et-respecte_6100482_4500056.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/23/mort-de-clint-eastwood-la-selection-des-meilleurs-films-du-cineaste-a-voir-ou-a-revoir_6824882_3246.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "250cf002112de0e9876d23c2e175797000918ec7a72557f6de059a721fa596bd",
+      "summaryInput": "8d6bfa429b8da82a34193017e68b4c3eceb71d3a28611e4a49ce547a166edb40",
       "detailLevel": "preview"
     },
     {
@@ -1024,7 +1022,7 @@
       ],
       "publishedAt": "2026-12-22T14:16:24+00:00",
       "updatedAt": "2026-12-22T14:16:24+00:00",
-      "importance": 46,
+      "importance": 45,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1038,31 +1036,6 @@
       "detailLevel": "article",
       "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
       "context": null
-    },
-    {
-      "id": "rss-d4f26f6c437fc6afbd",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
-      "bullets": [
-        "Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête.",
-        "Les « insoumis » veulent en finir avec le cycle de politique sécuritaire amorcé par Nicolas Sarkozy."
-      ],
-      "publishedAt": "2026-12-22T05:00:04+00:00",
-      "updatedAt": "2026-12-22T05:00:04+00:00",
-      "importance": 91,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "84bf03a44335fc64254213339c2ce246fe534d0be24b748f67e3477c74586b44",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-b2fca143ee55d3d8f8",
@@ -1093,27 +1066,28 @@
       "context": null
     },
     {
-      "id": "rss-cb07fb641684c9c0de",
+      "id": "rss-0eddb3b1cb19b25ca6",
       "revision": 1,
       "category": "france",
-      "topic": "Politique",
-      "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
+      "topic": "Justice",
+      "title": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
       "bullets": [
-        "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
+        "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national.",
+        "Elle construit déjà le récit du retrait de son…"
       ],
-      "publishedAt": "2026-12-22T09:20:16+00:00",
-      "updatedAt": "2026-12-22T09:20:16+00:00",
-      "importance": 75,
+      "publishedAt": "2026-12-22T19:03:27+00:00",
+      "updatedAt": "2026-12-22T19:03:27+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "13d9795580e776d906834c2a3ea6b8c04dcb64322e1018f47006e1fb0a4f09bf",
+      "summaryInput": "beabbe2da3b4a6daf50621fd19b451044bce88d0d04201e9e74ff4216f2f40d7",
       "detailLevel": "preview"
     },
     {
@@ -1142,28 +1116,77 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5cd56c54d00a448130",
+      "id": "rss-37a96031907a9427ee",
       "revision": 1,
       "category": "france",
-      "topic": "Justice",
-      "title": "Cancer du pancréas : une patiente française annonce saisir la Cour de justice de la République pour accélérer l’accès à un traitement innovant, déjà autorisé par l’UE",
+      "topic": "Politique",
+      "title": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
       "bullets": [
-        "La Commission européenne avait approuvé, en novembre, la mise sur le marché du traitement daraxonrasib, faisant passer la médiane de survie des patients de six à treize mois.",
-        "Le prix du médicament fait l’objet de discussions entre le laboratoire à son origine et la France."
+        "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours.",
+        "Il a finalement rencontré les syndicats vendredi et mis une proposition…"
       ],
-      "publishedAt": "2026-12-22T16:40:30+00:00",
-      "updatedAt": "2026-12-22T16:40:30+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-23T08:25:15+00:00",
+      "updatedAt": "2026-12-23T08:25:15+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/22/cancer-du-pancreas-une-patiente-francaise-annonce-saisir-la-cour-de-justice-de-la-republique-pour-accelerer-l-acces-a-un-traitement-innovant-deja-autorise-par-l-ue_6824539_1651302.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "a900a2e8e5e161f85696dc4a0d1e5331013eadb235d02f22f69b3e88acb17b24",
+      "summaryInput": "94d886fa8520d468852a562b5bb00e97aff2a53be14b049adc0df337655ba2b4",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d0e1ff104f438f57c2",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
+      "bullets": [
+        "Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier."
+      ],
+      "publishedAt": "2026-12-22T21:51:59+00:00",
+      "updatedAt": "2026-12-22T21:51:59+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "a2880079de6bf5f182296a70ae425bdc4e1418b9c0f086c4ce5bb9b5b8704cf5",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-5bb8195d7271c5c5b6",
+      "revision": 1,
+      "category": "france",
+      "topic": "Éducation",
+      "title": "Bac dépassé, orientation par l’échec, impact de l’IA… La Cour des comptes appelle à fixer « un cap stratégique clair » pour les universités",
+      "bullets": [
+        "DÉCRYPTAGE - Dans une note datée du 20 décembre, les magistrats excluent un scénario de « réinvestissement public massif ».",
+        "Ils préconisent une « réforme structurelle », qui mettrait à l’honneur les filières « techniques, professionnelles et d’apprentissage »."
+      ],
+      "publishedAt": "2026-12-22T19:13:18+00:00",
+      "updatedAt": "2026-12-22T19:13:18+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/bac-depasse-orientation-par-l-echec-impact-de-l-ia-la-cour-des-comptes-appelle-a-fixer-un-cap-strategique-clair-pour-les-universites-20261222",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1c61f330469ea1b621de72695856f971f2d5dfcf4ecf71ddcc8c74bc82ce19a7",
       "detailLevel": "preview"
     },
     {
@@ -1213,31 +1236,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "03ad520592cb802fe512f623bc47ca01e20c5948cac5c42f4bbe05f791d28f7d",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-b60cde32b77c132e92",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "« Mettre à poil » les syndicats et « virer le Planning familial » : lorsque le député RN Roger Chudeau parlait sans filtre de ce qu’il ferait s’il était ministre de l’éducation",
-      "bullets": [
-        "Dans une rencontre privée avec des spécialistes de l’éducation, le 11 juin 2024, que dévoile « Le Monde », l’ex-référent dans ce domaine pour le Rassemblement national déroulait le programme qu’il entendait mener une fois nommé Rue de Grenelle, comme il l’espérait alors.",
-        "Au menu, « une cascade de mesures…"
-      ],
-      "publishedAt": "2026-12-21T05:00:02+00:00",
-      "updatedAt": "2026-12-21T05:00:02+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "21003bc39cf58735d92e4d7801265f6ea2cc5181405c24331f07475476d41eda",
-      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1251,7 +1249,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 9
     },
     {
       "publisher": "Franceinfo",
@@ -1263,7 +1261,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1275,7 +1273,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1299,7 +1297,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Le Figaro",
@@ -1317,19 +1315,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
@@ -1341,7 +1339,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
@@ -1353,7 +1351,7 @@
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 30
+      "candidates": 29
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
