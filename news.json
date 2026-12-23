@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-23",
-  "preparedAt": "2026-12-23T17:20:50.347072+00:00",
+  "preparedAt": "2026-12-23T22:58:54.885230+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
+    {
+      "id": "rss-b0139847b8cc8568ef",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "«En cas de problème, c’est le moyen de paiement le plus fiable» : qui sont ces Français qui conservent encore de l’argent liquide ?",
+      "bullets": [
+        "Face à la multiplication des cyberattaques visant notamment le secteur bancaire, une responsable de la Banque centrale européenne (BCE) a récemment incité les consommateurs à garder une petite réserve de cash chez eux pour faire face à d’éventuelles perturbations."
+      ],
+      "publishedAt": "2026-12-23T18:28:45+00:00",
+      "updatedAt": "2026-12-23T18:28:45+00:00",
+      "importance": 99,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/en-cas-de-probleme-c-est-le-moyen-de-paiement-le-plus-fiable-qui-sont-ces-francais-qui-conservent-encore-de-l-argent-liquide-20261223",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "75c848e10a424554bd647b03aa88271f2f11b79937f3e95f7c3e149d1b3b1310",
+      "detailLevel": "preview"
+    },
     {
       "id": "rss-1eabd6d21960977ed8",
       "revision": 1,
@@ -93,7 +117,7 @@
       ],
       "publishedAt": "2026-12-23T09:56:47+00:00",
       "updatedAt": "2026-12-23T09:56:47+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -105,35 +129,7 @@
       "provenance": "article-extract",
       "summaryInput": "ad4e83fc71e1933267d95c5c1e562ae172602f73455be2aee11dfc33797d23ce",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-57beae94ad42624d44",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Gel de près de deux milliards d'euros supplémentaires pour les ministères : Eric Coquerel dénonce \"un coup de rabot dans le dos\"",
-      "bullets": [
-        "De telles économies ne figuraient pas dans la copie initiale du budget 2027 adopté via le 49.3.",
-        "En tout, ce sont 11 milliards d'euros qui sont mis en réserve par précaution.",
-        "\"Ce qui me gêne, c'est que, à peine le budget adopté, au bout de quelques jours, on annonce des coupes budgétaires, en plus cachées, derrière des réserves qui sont augmentées par rapport aux années précédentes\", s'étonne Éric Coquerel."
-      ],
-      "publishedAt": "2026-12-23T07:33:41+00:00",
-      "updatedAt": "2026-12-23T07:33:41+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/gel-de-pres-de-deux-milliards-d-euros-supplementaires-pour-les-ministeres-eric-coquerel-denonce-un-coup-de-rabot-dans-le-dos_8341127.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "96a615070fd6eefdb59cbbbf52985a896f15a2b1ffde36ab150cbc5abd55432a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -193,6 +189,34 @@
       "context": null
     },
     {
+      "id": "rss-181fb34aa30408d5a3",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Un suspect interpellé à Tours pour la cyberattaque de la Commission de la carte de presse",
+      "bullets": [
+        "Selon Le Monde, Valentin B., âgé de 19 ans, a été interpellé à Tours dès le lendemain de la diffusion de données personnelles de journalistes français.",
+        "La CCIJP a porté plainte pour le vol de données de près de 157.000 personnes, en activité ou retraitées, a-t-elle indiqué mercredi dans un communiqué.",
+        "«Cette cyberattaque concerne toutes les personnes disposant d’un espace personnel sur la plateforme (de la CCIJP, NDLR), qu’elles soient ou non titulaires de la carte de presse, ainsi que des journalistes retraités, soit 156.839 comptes», selon la Commission."
+      ],
+      "publishedAt": "2026-12-23T20:26:11+00:00",
+      "updatedAt": "2026-12-23T20:26:11+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-20261223",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "article-extract",
+      "summaryInput": "244dc65fc60316db01722fed1d914f29e324cd67ba82b81a7afe161836beb736",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
+      "context": null
+    },
+    {
       "id": "rss-ddf999c40bb7f41c0c",
       "revision": 1,
       "category": "eco",
@@ -215,6 +239,30 @@
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
       "summaryInput": "04a5e056805630907f11d9ad2b7d1927ffaa90cf61151333bc534eab20ca2473",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-7ef21fa974bca6dda9",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Syndicats : après les mobilisations, un léger sursaut dans les urnes",
+      "bullets": [
+        "DÉCRYPTAGE - Après un automne de grèves, la participation aux élections professionnelles dans la fonction publique progresse pour la première fois depuis près de quinze ans, à 45,8 %."
+      ],
+      "publishedAt": "2026-12-23T17:30:00+00:00",
+      "updatedAt": "2026-12-23T17:30:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/social/syndicats-apres-les-mobilisations-un-leger-sursaut-dans-les-urnes-20261223",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e1ca8c58f73f55dc6074c13b01e2bd360403e3b674da071ad58cde57be808cf6",
       "detailLevel": "preview"
     },
     {
@@ -246,31 +294,6 @@
       "context": null
     },
     {
-      "id": "rss-88f69c7dada535702a",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Quelle est cette « taxe émeutes » qui pourrait faire augmenter les prix des contrats d’assurance ?",
-      "bullets": [
-        "Voté dans le cadre du budget 2026, ce dispositif entrera en vigueur au 1er janvier 2027.",
-        "Il obligera les assureurs à couvrir le risque d’émeutes dans leurs contrats d’assurance auto et habitation, en échange de la création d’un « fonds de mutualisation » garanti par l’État."
-      ],
-      "publishedAt": "2026-12-23T13:44:39+00:00",
-      "updatedAt": "2026-12-23T13:44:39+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/quelle-est-cette-taxe-emeutes-qui-pourrait-faire-augmenter-les-prix-des-contrats-d-assurance-20261029",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "17e0281aee1aa16f05761e1a43491cadf2baee9fcc40cb7a3a4f1887a77821cf",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-dd1b22c2103cb6dcf0",
       "revision": 2,
       "category": "eco",
@@ -281,7 +304,7 @@
       ],
       "publishedAt": "2026-12-23T09:46:29+00:00",
       "updatedAt": "2026-12-23T09:46:29+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -293,34 +316,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "fd3bee22b5ae4eaddaae695dbcad4d0e1c56e346b68cf601e0f7a506ca460eae",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-1e8cab5df7487ff347",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Le budget 2027 est \"mauvais\", et \"récessif\", estime Agnès Pannier-Runacher, députée EPR, dont le groupe saisit le Conseil constitutionnel",
-      "bullets": [
-        "Le budget 2027 adopté par 49.3 est \"un mauvais budget qui va être récessif\", estime mercredi 23 décembre sur franceinfo Agnès Pannier-Runacher, députée EPR du Pas-de-Calais.",
-        "Son groupe, comme d'autres, a annoncé saisir le Conseil constitutionnel sur deux mesures.",
-        "Une mesure qui s'applique rétroactivement à des indemnités perçues en 2026.\"Vous quittez votre travail, ce n'est pas confortable, vous êtes dans un moment d'incertitude, à la veille de Noël et là on vous dit : 'Vous ne vous y attendez pas, mais vous allez être taxés'\", déplore Agnès Pannier-Runacher."
-      ],
-      "publishedAt": "2026-12-23T08:59:29+00:00",
-      "updatedAt": "2026-12-23T08:59:29+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/le-budget-2027-est-mauvais-et-recessif-estime-agnes-pannier-runacher-deputee-epr-dont-le-groupe-saisit-le-conseil-constitutionnel_8341199.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "e139b44a3b2d0631cf540a05685b36293ee7ced0fa7c5cefcc552eac70a33a64",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
     },
     {
       "id": "rss-4c4f212e564dbfcd3f",
@@ -335,7 +330,7 @@
       ],
       "publishedAt": "2026-12-21T10:01:02+00:00",
       "updatedAt": "2026-12-21T10:01:02+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -347,7 +342,7 @@
       "provenance": "article-extract",
       "summaryInput": "884fcb7513a3dca96685696e881594ff014f5bcc723eb324e549eb749ae1e11f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -403,7 +398,7 @@
       "provenance": "article-extract",
       "summaryInput": "3326936a1f8cc4ce3aa48108816b8c828643a43fc876cd95511d7db2ca5a0769",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -431,7 +426,7 @@
       "provenance": "article-extract",
       "summaryInput": "0733619988637087cf143beefd03746ad81f6f167d51dbd38781422b32662167",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -459,7 +454,7 @@
       "provenance": "article-extract",
       "summaryInput": "ac38fac9db7ef22ac5a9fc74de33c0be5b76b4964bec3f64fffb5a2fb8227c51",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -487,7 +482,7 @@
       "provenance": "article-extract",
       "summaryInput": "29c1686e22c4ecdc4fc4ae4596a69f66dad764fb1e45e662e8b6b0f6d0ef4da0",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -515,7 +510,7 @@
       "provenance": "article-extract",
       "summaryInput": "eb15a15743222e798323560da1a667fb9790b3fbc9579319a31fdb022555291b",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -543,28 +538,56 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a3a735f99d8c36e7fc",
+      "id": "rss-e44e891087753643cf",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "« Donald Trump pensait voir sa puissance consacrée au sommet du G20, mais l’heure est venue de son déclin »",
+      "title": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
       "bullets": [
-        "Depuis la défaite aux élections de mi-mandat et les votes du Congrès pour permettre la publication intégrale des archives de l’affaire Epstein par le département de la justice, le président des Etats-Unis a fait le choix du déni, constate dans sa chronique Gilles Paris, éditorialiste au « Monde »."
+        "Cette décision vise à « éviter des interruptions évitables à l’économie, alors que nous cherchons à rebâtir nos industries critiques », a affirmé le secrétaire au Trésor américain, Scott Bessent."
       ],
-      "publishedAt": "2026-12-23T13:00:02+00:00",
-      "updatedAt": "2026-12-23T13:00:02+00:00",
-      "importance": 85,
+      "publishedAt": "2026-12-23T22:29:57+00:00",
+      "updatedAt": "2026-12-23T22:29:57+00:00",
+      "importance": 81,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/23/donald-trump-pensait-voir-sa-puissance-consacree-au-sommet-du-g20-mais-l-heure-est-venue-de-son-declin_6824874_3232.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "1e2658195f33011f775c72a85ec0589686be67287984af469ecf060e39621cee",
+      "summaryInput": "cb441c69cc514cd0f1d2753bb56736cc6ea8ea7af5e68a3aecb27520dc0a48b9",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d37ce7c9126941e8c6",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+      "bullets": [
+        "Une trêve de 48 heures est entrée en vigueur pour Noël dans la soirée du mercredi 23 décembre entre la Russie et l'Ukraine, les deux pays s'engageant à cesser le feu, tout en promettant de riposter rapidement à toute violation par l'un ou par l'autre de cet accord.",
+        "Cette rare pause dans les hostilités, négociée sous l'égide des Etats-Unis doit durer jusqu'au vendredi 25 décembre, selon des déclarations antérieures des deux armées.",
+        "Dans la nuit de mardi à mercredi 852 drones ukrainiens ont été abattus au-dessus du territoire russe selon les autorités."
+      ],
+      "publishedAt": "2026-12-23T22:29:15+00:00",
+      "updatedAt": "2026-12-23T22:29:15+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "article-extract",
+      "summaryInput": "6651cea14e66f31a8414fdbd35f96f61255e31bfd5a5092aad5fa856bc7418db",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
+      "context": null
     },
     {
       "id": "rss-1fde0921cf848a4df2",
@@ -591,34 +614,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-76e8651c6e38026345",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Après l'explosion d'une usine en Serbie, Jean-Noël Barrot \"souhaite que l'enquête internationale puisse faire toute la lumière sur cette attaque\"",
-      "bullets": [
-        "Des enquêteurs, dit-il, \"vont se rendre en Serbie dans les prochains jours\".",
-        "Selon lui, le président russe \"cherche à décourager le peuple ukrainien, ce qu'il n'a pas réussi à faire depuis cinq ans\".\"La priorité\" de la France, dit Jean-Noël Barrot, \"c'est d'assurer la sécurité du ciel ukrainien\".",
-        "Emmanuel Macron a appelé mercredi dernier les pays qui le peuvent à fournir à l'Ukraine des intercepteurs de missiles, qui lui font défaut face aux attaques russes, en attendant que voie le jour un projet européen d'intercepteur en 2027."
-      ],
-      "publishedAt": "2026-12-23T08:44:13+00:00",
-      "updatedAt": "2026-12-23T08:44:13+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/apres-l-explosion-d-une-usine-en-serbie-jean-noel-barrot-souhaite-que-l-enquete-internationale-puisse-faire-toute-la-lumiere-sur-cette-attaque_8341160.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "article-extract",
-      "summaryInput": "1df86eebce4d26c9087a9df10f2bf1dcbd45784555f4bf82f3a450c6a2052ae4",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
-      "context": null
-    },
-    {
       "id": "rss-3e18313cf42fa69fcb",
       "revision": 2,
       "category": "world",
@@ -631,7 +626,7 @@
       ],
       "publishedAt": "2026-12-22T08:08:51+00:00",
       "updatedAt": "2026-12-22T08:08:51+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -643,7 +638,7 @@
       "provenance": "article-extract",
       "summaryInput": "ec3070bdfbf70f495ae53700293273bda8373cfc00d6b7c62624b71a7fedb727",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -721,110 +716,108 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5f568ed8c362f8c52d",
+      "id": "rss-c1f4377e799e097a2b",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\" : un \"objet volant\" en provenance de Russie abattu en Finlande",
+      "title": "La Russie frappe Kiev à quelques heures de la trêve de Noël",
       "bullets": [
-        "Pour l'heure, l'armée finlandaise a annoncé, mercredi 23 décembre, avoir abattu un engin volant qui avait pénétré dans son espace aérien en provenance de Russie.",
-        "\"Aujourd'hui, à 11h18 (10h18 à Paris) un objet volant, seul, a franchi la frontière orientale de la Finlande, selon les observations radar\", a déclaré Timo Herranen, le chef de l'armée de l'air, au cours d'une conférence de presse.",
-        "La zone est bouclée et sécurisée par les autorités.\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\", a réagi le président finlandais, Alexander Stubb, sur X."
+        "Au moins 31 morts dans une nouvelle coulée de boue au Pérou",
+        "Clint Eastwood, géant du cinéma américain, est mort à 96 ans",
+        "Loterie en Espagne : plus de 800 millions d'euros à se partager"
       ],
-      "publishedAt": "2026-12-23T16:22:51+00:00",
-      "updatedAt": "2026-12-23T16:22:51+00:00",
+      "publishedAt": "2026-12-23T21:00:02+00:00",
+      "updatedAt": "2026-12-23T21:00:02+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-guerre-fait-rage-a-proximite-de-nos-frontieres-et-nous-en-ressentons-les-effets-un-objet-volant-en-provenance-de-russie-abattu-en-finlande_8341748.html",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel_8342033.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "article-extract",
-      "summaryInput": "deeb93630df63914faa34a815ed934aa9353b67a373495ef4332c87881a7d99a",
+      "summaryInput": "8dacf17de1bcf354af18e27764d67576cfd71c346ccfe897d9da5afbdc5a124a",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
-      "id": "rss-97b63562e196f64e2f",
+      "id": "rss-1dc3d207d85565f98a",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Birmanie : le dirigeant birman proclame une trêve de Noël de trente-six heures dans sa guerre contre les minorités ethniques",
+      "title": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve",
       "bullets": [
-        "Le dernier cessez-le-feu remonte à avril 2025.",
-        "Celui-ci permettra aux communautés chrétiennes de célébrer noël."
+        "Les sirènes d'alerte aérienne interrompent la classe une nouvelle fois.",
+        "Les détonations sont incessantes depuis mardi 22 décembre dans le ciel de la capitale ukrainienne.",
+        "Ces dernières 24 heures ce mercredi 23 décembre, les frappes ont fait six morts, rien qu'à Kiev, dont deux justes en bas de chez Lioudmila."
       ],
-      "publishedAt": "2026-12-23T16:07:47+00:00",
-      "updatedAt": "2026-12-23T16:07:47+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/birmanie-le-dirigeant-birman-proclame-une-treve-de-noel-de-trente-six-heures-dans-sa-guerre-contre-les-minorites-ethniques_6824896_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "926e29586e089bf38203a458fde6a3705fffcc7977ee5bc1c21f9dc808673de7",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ab3d44f01264ab7402",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Israël, le ministre de la défense, Avigdor Lieberman, maintient le cap militaire de Benyamin Nétanyahou",
-      "bullets": [
-        "Le nouveau responsable entend renforcer les capacités d’une armée éprouvée par trois années de guerre sur plusieurs fronts.",
-        "La conscription des ultraorthodoxes, devenue un impératif militaire, pourrait toutefois fragiliser la nouvelle coalition."
-      ],
-      "publishedAt": "2026-12-23T16:00:10+00:00",
-      "updatedAt": "2026-12-23T16:00:10+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/en-israel-le-ministre-de-la-defense-avigdor-lieberman-maintient-le-cap-militaire-de-benyamin-netanyahou_6824892_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "bbf92164d37337428f2abb44767dc4a5ef98717deb200b2c56c1a4d81228a8c8",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-3de842df4aec136cff",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "\"Quand est-ce que ça finira ?\" : les Ukrainiens sous le choc après une nuit de frappes meurtrières juste avant la trêve",
-      "bullets": [
-        "L'armée russe diffuse des images de frappes, comme pour bien montrer qu'elle ne fera pas de cadeaux aux Ukrainiens, au moins jusqu'à la trêve.",
-        "À Zaporijia, dans l'est de l'Ukraine, une frappe russe a touché un quartier résidentiel, dans la nuit du mardi 22 au mercredi 23 décembre.",
-        "Une femme et ses deux filles ont été tuées, elles avaient 11 et 13 ans."
-      ],
-      "publishedAt": "2026-12-23T14:11:58+00:00",
-      "updatedAt": "2026-12-23T14:11:58+00:00",
+      "publishedAt": "2026-12-23T20:51:50+00:00",
+      "updatedAt": "2026-12-23T20:51:50+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/quand-est-ce-que-ca-finira-les-ukrainiens-sous-le-choc-apres-une-nuit-de-frappes-meurtrieres-juste-avant-la-treve_8341544.html",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "article-extract",
-      "summaryInput": "d70872ffd4879eeaab64e76ad0783ab5df93d201bd44a16195980bb004b7c416",
+      "summaryInput": "2f90b8572fa12538acb850da5baa9fa455c8698aa823649b01716739c9055758",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T17:20:50.347072+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
+    },
+    {
+      "id": "rss-b6b443019e07f1d946",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Afrique du Sud : six morts et 11 blessés frappés par la foudre lors d’un match de football",
+      "bullets": [
+        "La tragédie s’est produite à un moment où l’Afrique du Sud connaît un temps estival instable, avec de fortes chaleurs dans certaines régions tandis que d’autres sont touchées par des pluies intenses et des orages."
+      ],
+      "publishedAt": "2026-12-23T20:51:36+00:00",
+      "updatedAt": "2026-12-23T20:51:36+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/23/afrique-du-sud-six-morts-et-11-blesses-frappes-par-la-foudre-lors-d-un-match-de-football_6824923_3212.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1086cdfeb055fa74c2ad43cd7cab09fed26c0c442b1a33f2c46d7452181d4056",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-a1eab554493cd4657e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Attaques meurtrières, infrastructures détruites, plusieurs villes touchées… En Ukraine, pluie de missiles avant la trêve de Noël",
+      "bullets": [
+        "RÉCIT - La Russie a massivement bombardé Kiev et d’autres villes ukrainiennes, à la veille d’une trêve pour les fêtes de Noël, du 24 au 26 décembre, prévues par les deux pays."
+      ],
+      "publishedAt": "2026-12-23T17:15:00+00:00",
+      "updatedAt": "2026-12-23T17:15:00+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "bc13604a9b031d265b4305706c38243fd901ebaffd854af44e078d16e91e3ad1",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-6adc14479bc8e29f34",
@@ -905,31 +898,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0b290513f1eba4e02c",
+      "id": "rss-fdbec9faf647f577f3",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "INFO RADIO FRANCE. Une patiente souffrant d'un cancer du pancréas annonce avoir déposé plainte à la CJR contre la ministre de la Santé Stéphanie Rist pour \"non-assistance à personne en péril\"",
+      "title": "Avec la nouvelle hausse du forfait hospitalier au 1er février le gouvernement \"est en train d'affaiblir notre modèle social\", dénonce l'Unsa",
       "bullets": [
-        "Valérie Paecht, une patiente de 65 ans souffrant du cancer du pancréas, annonce avoir saisi la Cour de Justice de la République (CJR) pour porter plainte contre la ministre de la Santé Stéphanie Rist et le Premier ministre Sébastien Lecornu, révèle lundi 21 décembre France Inter.",
-        "\"Ce médicament, je peux aller le chercher si je veux en Allemagne\", il coûte \"40 900 euros\", explique Valérie Paecht.",
-        "Stéphanie Rist dit suivre \"ce dossier et mobiliser tous les leviers à sa disposition pour permettre aux patients français d’accéder à ce traitement le plus rapidement possible\"."
+        "Le gouvernement \"est en train, d'une façon ou d'une autre, d'affaiblir notre modèle social\", dénonce mercredi 23 décembre sur France Inter Dominique Corona, secrétaire général adjoint de l'Unsa, alors qu'une nouvelle hausse du forfait journalier hospitalier est prévue au 1er février.",
+        "Le forfait pour un passage non programmé dans un service d'urgences doit augmenter de 23 à 28,50 euros.",
+        "Maintenant, il augmente encore le forfait journalier hospitalier\", fustige Dominique Corona.\"Ce n'est pas acceptable\"\"Dès que vous irez maintenant à l'hôpital, vous aurez un forfait à payer de 28,50 euros."
       ],
-      "publishedAt": "2026-12-21T18:15:27+00:00",
-      "updatedAt": "2026-12-21T18:15:27+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-23T18:40:32+00:00",
+      "updatedAt": "2026-12-23T18:40:32+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/justice/info-radio-france-une-patiente-souffrant-d-un-cancer-du-pancreas-veut-saisir-la-cjr-contre-la-ministre-de-la-sante-stephanie-rist-pour-non-assistance-a-personne-en-peril_8339018.html",
+          "url": "https://www.franceinfo.fr/sante/avec-la-nouvelle-hausse-du-forfait-hospitalier-au-1er-fevrier-le-gouvernement-est-en-train-d-affaiblir-notre-modele-social-denonce-l-unsa_8341958.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "article-extract",
-      "summaryInput": "eda34db8d66baf336172e31aaee73915ae4e964fbed604bd84f4c067288fbd6c",
+      "summaryInput": "05d492def25d8f79e441bfef87c2a499696bce245cf70646261b690d254d3b6b",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -1034,7 +1027,7 @@
       "provenance": "article-extract",
       "summaryInput": "65341d73838034c98086ae469c0296e116d116cae4459d3b6a25d407334e3166",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -1050,7 +1043,7 @@
       ],
       "publishedAt": "2026-12-23T08:22:37+00:00",
       "updatedAt": "2026-12-23T08:22:37+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1062,7 +1055,7 @@
       "provenance": "article-extract",
       "summaryInput": "b91745fe3ee4525c8bf9f379be2372268049f7dab9b68da81b6c009095cfb4d8",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-23T10:05:44.793864+00:00",
+      "enrichedAt": "2026-12-23T22:58:54.885230+00:00",
       "context": null
     },
     {
@@ -1077,7 +1070,7 @@
       ],
       "publishedAt": "2026-12-22T19:03:27+00:00",
       "updatedAt": "2026-12-22T19:03:27+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1091,28 +1084,52 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-f0c5c235cdd691e011",
+      "id": "rss-464318a49e00dfdede",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
-      "title": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
+      "topic": "Justice",
+      "title": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
       "bullets": [
-        "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi, avoir subi une intrusion.",
-        "Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données »."
+        "Xavier de Rosnay et Gaspard Augé, qui ont composé « Grand Theft Auto VI : Original Score », la bande originale du très populaire jeu vidéo, se sont hissés en tête des écoutes des plateformes de musique streaming grâce au single « Flower in a Hurricane »."
       ],
-      "publishedAt": "2026-12-22T19:39:22+00:00",
-      "updatedAt": "2026-12-22T19:39:22+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-23T19:00:07+00:00",
+      "updatedAt": "2026-12-23T19:00:07+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
-      "summaryInput": "454eb07351c1789b1df6179da523a6b9d194bb139e49761c36bdc94c091c8f88",
+      "summaryInput": "b1c07a31bff7a318a3bc5fccf081143d702592e47a56bd8ba57d12534dc2cb20",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ccbc6a6d1d91ca95fd",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
+      "bullets": [
+        "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée.",
+        "La CGT conserve la première place."
+      ],
+      "publishedAt": "2026-12-23T18:00:04+00:00",
+      "updatedAt": "2026-12-23T18:00:04+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-23",
+      "provenance": "rss-excerpt",
+      "summaryInput": "eb46868173df609017fc83dbe0d8c6d60e528d5d6e59780adf01412438c47489",
       "detailLevel": "preview"
     },
     {
@@ -1127,7 +1144,7 @@
       ],
       "publishedAt": "2026-12-23T08:25:15+00:00",
       "updatedAt": "2026-12-23T08:25:15+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1151,7 +1168,7 @@
       ],
       "publishedAt": "2026-12-22T21:51:59+00:00",
       "updatedAt": "2026-12-22T21:51:59+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1176,7 +1193,7 @@
       ],
       "publishedAt": "2026-12-22T19:13:18+00:00",
       "updatedAt": "2026-12-22T19:13:18+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1200,7 +1217,7 @@
       ],
       "publishedAt": "2026-12-22T17:45:00+00:00",
       "updatedAt": "2026-12-22T17:45:00+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1211,30 +1228,6 @@
       "verifiedAt": "2026-12-23",
       "provenance": "rss-excerpt",
       "summaryInput": "8b9f8e567c308d4e2fd1067ba81b281c7500b236e6c114cf0d04866f2ee20ba6",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-10f9ca066e7d7fdcf0",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "« On ne peut pas se réjouir des conflits mais... » : Bourges, une ville au rythme de l’économie de guerre",
-      "bullets": [
-        "REPORTAGE - Une commande de 50.000 obus, des embauches en pagaille… Historiquement liée à l’industrie de la défense, la ville du Cher sait qu’une telle dépendance n’est pas sans risques, et cherche par tous les moyens à se diversifier."
-      ],
-      "publishedAt": "2026-12-21T19:26:10+00:00",
-      "updatedAt": "2026-12-21T19:26:10+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/on-ne-peut-pas-se-rejouir-des-conflits-mais-bourges-une-ville-au-rythme-de-l-economie-de-guerre-20261221",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-23",
-      "provenance": "rss-excerpt",
-      "summaryInput": "03ad520592cb802fe512f623bc47ca01e20c5948cac5c42f4bbe05f791d28f7d",
       "detailLevel": "preview"
     }
   ],
@@ -1249,7 +1242,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1273,19 +1266,19 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 17
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "publisher": "Le Figaro",
@@ -1297,7 +1290,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 10
     },
     {
       "publisher": "Le Figaro",
@@ -1309,13 +1302,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/culture/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 20
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 10
     },
     {
       "publisher": "Le Monde",
@@ -1351,7 +1344,7 @@
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 29
+      "candidates": 28
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
