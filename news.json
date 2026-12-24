@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-24",
-  "preparedAt": "2026-12-24T11:30:04.040339+00:00",
+  "preparedAt": "2026-12-24T18:45:57.426749+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -41,7 +41,7 @@
       ],
       "publishedAt": "2026-12-23T13:00:01+00:00",
       "updatedAt": "2026-12-23T13:00:01+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -107,6 +107,62 @@
       "context": null
     },
     {
+      "id": "rss-a5cfe6b3364e627d37",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Indre-et-Loire : à Esvres-sur-Indre, ce bistrot sert le café à un euro depuis 17 ans",
+      "bullets": [
+        "Le jour se lève à peine à Esvres-sur-Indre (Indre-et-Loire) et le café de David Rouchez est déjà plein.",
+        "Voilà 17 ans que le prix du café n'a pas augmenté dans cet établissement.",
+        "Un prix d'achat négocié avec son fournisseurÀ quelques kilomètres de là, il faut déjà débourser 1,80 euro pour un expresso et parfois plus de 2,50 euros dans les grandes villes."
+      ],
+      "publishedAt": "2026-12-24T14:56:10+00:00",
+      "updatedAt": "2026-12-24T14:56:10+00:00",
+      "importance": 69,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/indre-et-loire-a-esvres-sur-indre-ce-bistrot-sert-le-cafe-a-un-euro-depuis-17-ans_8343038.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "provenance": "article-extract",
+      "summaryInput": "0280c927823862e92d3a56bfce810dc9a43c390a48cf4399da36a06417b512fc",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-ed036e81590c443eaf",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
+      "bullets": [
+        "Dans les aéroports, pour la journée la plus chargée de l'année, mercredi 23 décembre, plus de 7 000 vols ont été retardés et 400 annulés à cause du vent et du givre.",
+        "Je devais prendre l'avion dimanche soir, mais mon vol a été retardé, puis annulé, puis reprogrammé pour hier soir à minuit\", raconte une voyageuse.",
+        "L'État de New York désormais menacéDans l'Iowa, jusqu'à 28 cm de neige sont tombés."
+      ],
+      "publishedAt": "2026-12-24T17:22:24+00:00",
+      "updatedAt": "2026-12-24T17:22:24+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "provenance": "article-extract",
+      "summaryInput": "7aadae3133aaf0475fb267651fd7aacdb6d553692dcf5e31312889a59fd3e5b6",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "context": null
+    },
+    {
       "id": "rss-9148afbbc816c95756",
       "revision": 1,
       "category": "eco",
@@ -117,8 +173,8 @@
         "Ce système, appelé HESPERIS, permet notamment aux employés d’accéder aux boîtes de messagerie mail.",
         "« Les moyens opérationnels des policiers et gendarmes ne sont pas concernés »."
       ],
-      "publishedAt": "2026-12-24T10:46:03+00:00",
-      "updatedAt": "2026-12-24T10:46:03+00:00",
+      "publishedAt": "2026-12-24T12:14:05+00:00",
+      "updatedAt": "2026-12-24T12:14:05+00:00",
       "importance": 67,
       "sources": [
         {
@@ -130,34 +186,6 @@
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
       "summaryInput": "1a534ac0e6f9f40bf01d22d6f15ffe18645871866527a306f170e767e263bbd5",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-48e239492614a8c1b7",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Australie : face au risque de cyberattaques, l'accès en ligne à plusieurs services suspendu durant les fêtes",
-      "bullets": [
-        "Les Australiens ne peuvent plus depuis ce mercredi 23 décembre, au soir, contacter certaines administrations par internet, notamment le fisc qui invoque une mesure de précaution pour parer à d'éventuelles cyberattaques en période de moindres effectifs durant les fêtes.",
-        "Cette suspension intervient après une mise en garde de l'agence australienne de cybersécurité (ASD) pour qui les effectifs réduits et la moindre surveillance durant les fêtes risquaient de rendre les services de l'État «plus exposés» aux piratages informatiques.",
-        "La société spécialisée dans la cybersécurité IronSights a recensé plus de 90 entités touchées."
-      ],
-      "publishedAt": "2026-12-24T06:25:18+00:00",
-      "updatedAt": "2026-12-24T06:25:18+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/australie-face-au-risque-de-cyberattaques-l-acces-en-ligne-a-plusieurs-services-suspendu-durant-les-fetes-20261224",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "article-extract",
-      "summaryInput": "43a573e4778816dec45b2394fbcfaf4c8d4ccbb0ea6f879812b6fea99d2e69fe",
       "detailLevel": "article",
       "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
       "context": null
@@ -191,138 +219,133 @@
       "context": null
     },
     {
-      "id": "rss-416673c383db0bd935",
+      "id": "rss-0e009ae30892391127",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
+      "title": "Dans les mines de la République démocratique du Congo, les Américains tentent leur retour face à la Chine",
       "bullets": [
-        "La course aux derniers cadeaux de Noël, pas de panique les candidats à la présidentielle 2027 y pensent pour vous ; 12 euros le mug Marine Présidente, 20 euros pour le chien de Gabriel Attal, version peluche, et 60 euros les gants de boxe Édouard Philippe, qui aime monter sur le ring.",
-        "Mais le produit phare, c'était lui : le maillot de foot à 25 euros.",
-        "Les 250 exemplaires prévus pour le meeting ont été achetés sans trop s'interroger sur le lieu de fabrication."
+        "RÉCIT - Après avoir largement déserté le secteur minier congolais, les investisseurs américains cherchent à reprendre pied dans l’un des principaux réservoirs mondiaux de cuivre et de cobalt."
       ],
-      "publishedAt": "2026-12-23T15:17:57+00:00",
-      "updatedAt": "2026-12-23T15:17:57+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-24T17:32:12+00:00",
+      "updatedAt": "2026-12-24T17:32:12+00:00",
+      "importance": 59,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "article-extract",
-      "summaryInput": "662a47316bbe20354edff6b9f178b600c0026dd479cabf3b6cd9f623108141a3",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-dd1b22c2103cb6dcf0",
-      "revision": 2,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
-      "bullets": [
-        "Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022."
-      ],
-      "publishedAt": "2026-12-23T09:46:29+00:00",
-      "updatedAt": "2026-12-23T09:46:29+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/dans-les-mines-de-la-republique-democratique-du-congo-les-americains-tentent-leur-retour-face-a-la-chine-20261224",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "rss-excerpt",
-      "summaryInput": "fd3bee22b5ae4eaddaae695dbcad4d0e1c56e346b68cf601e0f7a506ca460eae",
+      "summaryInput": "5a69f6ccaca32703c029ab49b8e0509ff2cbe82fe861ef24afb30ea52bc63de1",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-7a18e81283707764cd",
+      "id": "rss-934c22196d271dc160",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Tabac : Imperial Brands, derrière les Gauloises, ouvre la porte à un rachat à 30,2 milliards de livres par Altria et Japan Tobacco",
+      "title": "Bientôt du camembert, du parmesan ou de la feta «made in USA» ? Les AOP européennes menacées par une nouvelle loi de Donald Trump",
       "bullets": [
-        "Le conseil d’administration du producteur britannique de cigarettes Imperial Brands a annoncé jeudi qu’il était prêt à recommander à ses actionnaires une offre de rachat à 30,2 milliards de livres par le géant américain du tabac Altria et le groupe japonais Japan Tobacco (JT).",
-        "La proposition s’élève à 40 livres par action, ce qui valorise le groupe britannique, à 30,2 milliards de livres en numéraire.",
-        "Cette cinquième offre représente une prime de 32 % par rapport au cours de son action à la clôture du marché le 25 novembre, avant qu’Altria annonce étudier un rachat."
+        "Promulguée par le président américain mercredi 23 décembre, cette loi-cadre agricole autorise les producteurs américains à utiliser 53 dénominations alimentaires, dont beaucoup d’appellations protégées européennes.",
+        "De quoi susciter de vives inquiétudes sur le Vieux Continent."
       ],
-      "publishedAt": "2026-12-24T08:20:58+00:00",
-      "updatedAt": "2026-12-24T08:20:58+00:00",
+      "publishedAt": "2026-12-24T17:30:00+00:00",
+      "updatedAt": "2026-12-24T17:30:00+00:00",
       "importance": 59,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/tabac-imperial-brands-derriere-les-gauloises-ouvre-la-porte-a-un-rachat-a-30-2-milliards-de-livres-par-altria-et-japan-tobacco-20261224",
-          "access": "public"
+          "url": "https://www.lefigaro.fr/conso/bientot-du-camembert-du-parmesan-ou-de-la-feta-made-in-usa-les-aop-europeennes-menacees-par-une-nouvelle-loi-de-donald-trump-20261224",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-24",
-      "provenance": "article-extract",
-      "summaryInput": "bf2e258d7e1b7d1b2accbb307a5b4a9cb1f9e9ae66b234df1e79898f7c9ad0b7",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "cfcb3bc32e0e1aa956a7fad61700f54df4479b9f20d98405257f767184741b43",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-79d115327a0656c078",
+      "id": "rss-b691bf42d77ab2e7eb",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Fêtes de fin d’année : les virements bancaires seront suspendus six jours, dont du 25 au 27 décembre",
+      "title": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
       "bullets": [
-        "Si vous avez prévu d’envoyer de l’argent à vos proches pour les fêtes de fin d’année, mieux vaut anticiper.",
-        "Comme chaque année, les virements bancaires seront suspendus plusieurs jours autour de Noël et du jour de l’An.",
-        "Cette interruption temporaire des virements lors des fêtes de fin d’année ne concerne que les virements standards interbancaires."
+        "Des vidéos virales qui dénoncent le rapport qualité-prix de l’offre alimentaire des marchés de Noël à Paris cumulent des millions de vues sur les réseaux sociaux.",
+        "L’organisateur de ceux de la Défense et des Champs-Elysées préfère insister sur la hausse de l’affluence."
       ],
-      "publishedAt": "2026-12-24T07:27:32+00:00",
-      "updatedAt": "2026-12-24T07:27:32+00:00",
+      "publishedAt": "2026-12-24T13:46:31+00:00",
+      "updatedAt": "2026-12-24T13:46:31+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "provenance": "rss-excerpt",
+      "summaryInput": "95465c5380240271817c83e2458940e52b740267339a84cea1a0a7d5e8c08bbd",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ca7834894d5db46b7e",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Les avions les plus bruyants progressivement interdits à l’aéroport Paris-Charles-de-Gaulle d'ici 2033",
+      "bullets": [
+        "Les avions les plus bruyants seront progressivement interdits à l'aéroport de Paris-Charles-de-Gaulle à partir de 2030, avec une interdiction totale à compter de 2033, afin de réduire les nuisances sonores pour les riverains, selon un arrêté publié jeudi au Journal officiel.",
+        "Le texte, signé le 21 décembre par les ministres des Transports et de la Transition écologique, prévoit de retirer progressivement de l'aéroport de Roissy, situé à 25 km au nord de Paris, les appareils «présentant une faible marge de conformité aux normes acoustiques internationales».",
+        "Les essais de moteurs restent interdits entre 22h et 6h."
+      ],
+      "publishedAt": "2026-12-24T12:50:51+00:00",
+      "updatedAt": "2026-12-24T12:50:51+00:00",
       "importance": 59,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203",
+          "url": "https://www.lefigaro.fr/conjoncture/les-avions-les-plus-bruyants-progressivement-interdits-a-l-aeroport-paris-charles-de-gaulle-d-ici-2033-20261224",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "d544ad4d54017fd7a60aa83bbbbcfb4652a35a810f7fa1010aa0644e7b813ef7",
+      "summaryInput": "a38727936337508fa0e2bc7b62027a99ab1f15082978530cb601f6974faeba10",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
-      "id": "rss-f0c00c9c6bfc600f47",
+      "id": "rss-d92824e2547a94da03",
       "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Les virements entre les banques seront bloqués entre le 25 et le 28 décembre puis entre le 1er et le 4 janvier",
+      "category": "markets",
+      "topic": "Marchés",
+      "title": "CAC 40 : Avant la pause de Noël, le CAC 40 termine en hausse, porté par l'extension de la trève commerciale entre Pékin et Washington",
       "bullets": [
-        "\"Les transferts d'argent ne seront effectifs qu'à partir du lundi 28 décembre (pour la première fermeture) ou du lundi 4 janvier 2027 (pour la seconde)\", signale ainsi le site gouvernemental Service public.",
-        "Les flux d'argent entre les banques de la zone euro transitent via le système Target 2, ouvert tous les jours sauf les week-ends et lors de quelques moments dans l'année : le 1er janvier, le 1er mai, les 25 et 26décembre, ainsi que le Vendredi saint et le lundi de Pâques."
+        "Le CAC 40, son indice phare, a enregistré quatre hausses sur quatre séances et termine celle de ce jeudi 24 décembre sur une progression de 0,32% à 8.382,20 points.",
+        "Hors CAC 40, Abivax a pris 3% après avoir annoncé le dépôt d'une demande d'autorisation aux États-Unis pour son traitement phare.",
+        "Nexity s'est de son côté adjugé 3,9% alors que le groupe a annoncé un projet de cession de sa filiale spécialisée dans les résidences étudiantes."
       ],
-      "publishedAt": "2026-12-24T06:54:24+00:00",
-      "updatedAt": "2026-12-24T06:54:24+00:00",
-      "importance": 59,
+      "publishedAt": "2026-12-24T12:21:58+00:00",
+      "updatedAt": "2026-12-24T12:21:58+00:00",
+      "importance": 63,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/les-virements-entre-les-banques-seront-bloques-entre-le-25-et-le-28-decembre-puis-entre-le-1er-et-le-4-janvier_8341646.html",
+          "publisher": "BFM Bourse",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "6557fee132a05c4adb511457233c07eee1b1ca63f61899ed4f29345dc7b65e88",
+      "summaryInput": "c52304ddabba7bf86bb24193f72e2cae96456f7ca2cca99ec5350f33dfe80897",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
@@ -354,30 +377,6 @@
       "context": null
     },
     {
-      "id": "rss-15c3ec11e1cce3c4be",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.20%",
-      "bullets": [
-        "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-020-1176251.html"
-      ],
-      "publishedAt": "2026-12-24T08:00:00+00:00",
-      "updatedAt": "2026-12-24T08:00:00+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-020-1176251.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "rss-excerpt",
-      "summaryInput": "fae9cf69b9a2f898db5508612fdd604c9b815a1186f2b2135bdcd81cda38cb9c",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-c859f9d003a2dbdb46",
       "revision": 1,
       "category": "markets",
@@ -406,62 +405,6 @@
       "context": null
     },
     {
-      "id": "rss-04d9b528cbef0c91c4",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "Une semaine de Noël sous haute tension en Bourse ? Deutsche Bank rappelle le terrible exemple de 2018 (Wall Street avait perdu plus de 7% sur les quatre séances précédant le 25 décembre)",
-      "bullets": [
-        "Ce lundi 21 décembre, le CAC 40 évolue en hausse (+0,8%) dans des volumes peu fournis, avec 725 millions d'euros échangés vers 14h.",
-        "Lors de cette dernière année, le S&P 500, le grand baromètre de Wall Street, avait perdu 7,7%,en cumulé, sur les quatre séances précédant le 25 décembre.",
-        "Et en 2024, on avait également assisté à un 'rallye de Noël' qui avait fait grimper le S&P 500 de +2,9% au cours des trois jours précédant Noël\", énumère Deutsche Bank."
-      ],
-      "publishedAt": "2026-12-21T14:09:45+00:00",
-      "updatedAt": "2026-12-21T14:09:45+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/actualites/marches-financiers/une-semaine-de-noel-sous-haute-tension-en-bourse-deutsche-bank-rappelle-le-terrible-exemple-de-2018-wall-street-avait-perdu-plus-de-7-sur-les-quatre-seances-precedant-le-25-decembre-1176057.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "article-extract",
-      "summaryInput": "3326936a1f8cc4ce3aa48108816b8c828643a43fc876cd95511d7db2ca5a0769",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-198b639ec96fc6cf05",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "À l'aube d'une semaine qui sera écourtée par les célébrations de Noël, le CAC 40 grappille du terrain",
-      "bullets": [
-        "L'indice phare de la Bourse de Paris avance de 0,5% à 8.196,98 points à la mi-séance de ce lundi 21 décembre.",
-        "L'indice parisien aborde une semaine écourtée avec seulement trois jours et demi de cotation puisque le marché parisien fermera ses portes jeudi à 14h05 pour ensuite célébrer les festivités de Noël.",
-        "Les deux groupes de BTP et de concession ont abaissé leurs objectifs pour 2026, intégrant l'alourdissement de plusieurs contributions contenues dans les textes budgétaires pour 2027."
-      ],
-      "publishedAt": "2026-12-21T11:43:53+00:00",
-      "updatedAt": "2026-12-21T11:43:53+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/actualites/marches-financiers/a-l-aube-d-une-semaine-qui-sera-ecourtee-par-les-celebrations-de-noel-le-cac-40-grappille-du-terrain-1176047.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "article-extract",
-      "summaryInput": "0733619988637087cf143beefd03746ad81f6f167d51dbd38781422b32662167",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
-      "context": null
-    },
-    {
       "id": "rss-f999c1853bab077633",
       "revision": 1,
       "category": "markets",
@@ -474,7 +417,7 @@
       ],
       "publishedAt": "2026-12-22T15:17:20+00:00",
       "updatedAt": "2026-12-22T15:17:20+00:00",
-      "importance": 56,
+      "importance": 55,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -502,7 +445,7 @@
       ],
       "publishedAt": "2026-12-22T14:34:58+00:00",
       "updatedAt": "2026-12-22T14:34:58+00:00",
-      "importance": 56,
+      "importance": 55,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -530,7 +473,7 @@
       ],
       "publishedAt": "2026-12-22T11:36:16+00:00",
       "updatedAt": "2026-12-22T11:36:16+00:00",
-      "importance": 56,
+      "importance": 55,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -556,7 +499,7 @@
       ],
       "publishedAt": "2026-12-23T15:59:17+00:00",
       "updatedAt": "2026-12-23T15:59:17+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -570,87 +513,87 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5a87e79e0ce694b035",
+      "id": "rss-ad23208a80ad48f91e",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "L'Opéra national de Kiev remplace le traditionnel \"Casse-Noisette\" de Noël, jugé trop russe, par un nouveau ballet 100% ukrainien",
+      "title": "Un pétrolier frappé par un \"projectile d'origine inconnue\" près du détroit d'Ormuz, deux marins indiens portés disparus",
       "bullets": [
-        "Alors que les œuvres russes - dont le très populaire Casse-Noisette de Piotr Tchaïkovski - ont été retirées du répertoire en Ukraine depuis l'invasion russe de février 2022, Chtchedryk s'impose comme une production \"100 % ukrainienne\" sur la plus grande scène de ce pays.",
-        "Le spectacle réunit 52 danseurs, 60 musiciens et 40 choristes.",
-        "L'attaque de drones à réaction dont il a été victime le 2 décembre, a provoqué la mort du contrebassiste de l'orchestre et cinq membres du personnel ont été blessés."
+        "Un pétrolier a été frappé par un \"projectile d'origine inconnue\" près des côtes omanaises, jeudi 24 décembre, selon l'agence britannique de sécurité maritime UKMTO.",
+        "Les autorités indiennes affirment que deux de leurs ressortissants, marins à bord, sont portés disparus.",
+        "Quelques heures plus tard, le ministère des Affaires étrangères indien a dénoncé dans un communiqué \"les attaques persistantes contre la marine marchande\" dans la région, indiquant également que trois marins indiens, sur les 13 à bord, ont été blessés."
       ],
-      "publishedAt": "2026-12-24T09:50:10+00:00",
-      "updatedAt": "2026-12-24T09:50:10+00:00",
+      "publishedAt": "2026-12-24T15:40:46+00:00",
+      "updatedAt": "2026-12-24T15:40:46+00:00",
       "importance": 79,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/culture/spectacles/danse/l-opera-national-de-kiev-remplace-le-traditionnel-casse-noisette-de-noel-juge-trop-russe-par-un-nouveau-ballet-100-ukrainien_8342555.html",
+          "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/un-petrolier-frappe-par-un-projectile-d-origine-inconnue-pres-d-oman-deux-marins-indiens-portes-disparus_8343050.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "af42049a3c9b6d655b3ff16cf7336ba6f9796d266ac7e9218f08fff58f43258a",
+      "summaryInput": "2aff2d26af554c378697d5d03d58d0517a0e8f5b40443d931bc7569b74048e81",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
-      "id": "rss-1918414ebb731cfc46",
+      "id": "rss-12e9d2df11c1917261",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "La Chine et les Etats-Unis prolongent leur trêve commerciale malgré les tensions",
+      "title": "La trêve de Noël en Ukraine est une \"occasion unique\" pour une paix plus durable avec la Russie, jugent l'UE et cinq grandes puissances européennes",
       "bullets": [
-        "Les Etats-Unis et la Chine vont prolonger jusqu'au 10 juillet 2027 la trêve concernant les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi 23 décembre sur X le secrétaire américain au Trésor, Scott Bessent.",
-        "La précédente prolongation remontait au 23 septembre et devait aller jusqu'au 10 janvier.",
-        "\"Cela va nous permettre de poursuivre les progrès sans précédent, relocaliser les industries essentielles aux Etats-Unis et rééquilibrer nos relations commerciales tout en évitant de déstabiliser l'économie américaine\", a-t-il ajouté lors d'un événement dans sa résidence floridienne de Mar-a-Lago."
+        "La France, l'Allemagne, le Royaume-Uni, l'Italie et la Pologne ont appelé jeudi 24 décembre à un \"cessez-le-feu total et continu\" en Ukraine pendant toute la période des fêtes, dans un communiqué cosigné par les présidents de la Commission et du Conseil européen.",
+        "\"L'Europe appelle à un cessez-le-feu pleinement respecté\", a renchéri sur X la présidente de la Commission européenne, Ursula von der Leyen.",
+        "Volodymyr Zelensky a appelé jeudi à étendre \"sans interruption\" jusqu'à la date du Noël orthodoxe, le 7 janvier, le cessez-le-feu de 48 heures entré en vigueur mercredi soir."
       ],
-      "publishedAt": "2026-12-24T06:30:04+00:00",
-      "updatedAt": "2026-12-24T06:30:04+00:00",
+      "publishedAt": "2026-12-24T15:01:54+00:00",
+      "updatedAt": "2026-12-24T15:01:54+00:00",
       "importance": 79,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/droits-de-douane/malgre-les-tensions-pekin-et-washington-prolongent-leur-treve-commerciale_8342459.html",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-en-ukraine-est-une-occasion-unique-pour-une-paix-plus-durable-avec-la-russie-jugent-l-ue-et-cinq-grandes-puissances-europeennes_8343056.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "0f495f48378c31785d3b9d95e75be46ae746faf387fc57f6c921a4eade1cf847",
+      "summaryInput": "1526013fe0140e66e51d7d9f0619f11714ef875c357c29078fb64a27e16a1a60",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
-      "id": "rss-d37ce7c9126941e8c6",
-      "revision": 2,
+      "id": "rss-a8708b21697fe121d0",
+      "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardements",
+      "title": "\"L'Eglise ce n'est plus l'Italie\", le pape Léon XIV a internationalisé ses équipes",
       "bullets": [
-        "Une trêve de 48 heures est entrée en vigueur pour Noël dans la soirée du mercredi 23 décembre entre la Russie et l'Ukraine, les deux pays s'engageant à cesser le feu, tout en promettant de riposter rapidement à toute violation par l'un ou par l'autre de cet accord.",
-        "Cette rare pause dans les hostilités, négociée sous l'égide des Etats-Unis, doit durer jusqu'au vendredi 25 décembre, selon des déclarations antérieures des deux armées.",
-        "Dans la nuit de mardi à mercredi 852 drones ukrainiens ont été abattus au-dessus du territoire russe selon les autorités."
+        "Cette année 2026 a été celle de sa révélation au grand public, entre son affrontement à distance avec Trump, l'encyclique sur l'intelligence artificielle et ses nombreux voyages, dont celui en France, le pape Léon a été sur tous les fronts.",
+        "L'Eglise ce n'est plus l'Italie\", insiste Manuela Tulli.",
+        "Encore pas mal tout de même, c'est le pays qui a le plus d'hommes en rouge et leur langue reste incontournable dans le travail quotidien et les cérémonies, y compris en ce Noël 2026."
       ],
-      "publishedAt": "2026-12-23T22:29:15+00:00",
-      "updatedAt": "2026-12-23T22:29:15+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-24T13:06:58+00:00",
+      "updatedAt": "2026-12-24T13:06:58+00:00",
+      "importance": 77,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html",
+          "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/l-eglise-ce-n-est-plus-l-italie-le-pape-leon-xiv-a-internationalise-ses-equipes_8342903.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "2cd609f32add6ad48595abf69dfa1cdcf58629ea444927d10be3fb0d2e96f499",
+      "summaryInput": "3ebc2f382704f699685969ecb159b6e54534656ab962842c307eda7094d176bf",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
@@ -664,7 +607,7 @@
       ],
       "publishedAt": "2026-12-23T12:03:03+00:00",
       "updatedAt": "2026-12-23T12:03:03+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -678,27 +621,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-904d568d51bf1822c2",
+      "id": "rss-2df6eb549aae3ae31d",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur américain",
+      "title": "Des politiciens sur écoute, un logiciel espion, le Premier ministre dans la tourmente… On vous résume le \"Predatorgate\", le scandale qui secoue la Grèce",
       "bullets": [
-        "Coutumier des polémiques, Bill White, l’ambassadeur des Etats-Unis en Belgique, a laissé éclater sa colère après qu’une commande d’avions de chasse américains a été retardée pour cause de démission du gouvernement belge."
+        "Comparé à l'affaire d'espionnage politique qui a conduit à la démission du président américain Richard Nixon en 1974, le scandale qui secoue le pays européen fait ici trembler Kyriakos Mitsotakis, Premier ministre conservateur de la Grèce.",
+        "Le Premier ministre de la Grèce, Kyriakos Mitsotakis, lors d'un sommet européen à Bruxelles (Belgique), le 16 décembre 2026.",
+        "Celui qui brigue un troisième mandat a pour l'heure exclu d'avancer de plusieurs mois les élections législatives, prévues au printemps 2027, comme l'en somme l'opposition."
       ],
-      "publishedAt": "2026-12-24T08:00:04+00:00",
-      "updatedAt": "2026-12-24T08:00:04+00:00",
-      "importance": 77,
+      "publishedAt": "2026-12-24T15:05:23+00:00",
+      "updatedAt": "2026-12-24T15:05:23+00:00",
+      "importance": 73,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/grece/des-politiciens-sur-ecoute-un-logiciel-espion-le-premier-ministre-dans-la-tourmente-on-vous-resume-le-predatorgate-le-scandale-qui-secoue-la-grece_8342801.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "provenance": "article-extract",
+      "summaryInput": "ecaff4d3ccbb06cada97889d0f2d71053314c02d03d64dcd4fa038f16ae92cc0",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-651884bf61a932bfe9",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
+      "bullets": [
+        "La province du Khyber Pakhtunkhwa a été placée en état d’urgence le mois dernier, le gouvernement local n’arrivant pas à endiguer une insurrection dont la violence s’accroît."
+      ],
+      "publishedAt": "2026-12-24T12:51:41+00:00",
+      "updatedAt": "2026-12-24T12:51:41+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "rss-excerpt",
-      "summaryInput": "8cfde9d72b53a545f175bcdb2c05c7f76510b7085a8768813b26b9aa31b56fd0",
+      "summaryInput": "ddce5be4b98a36a7b02b74ac5cfc1b1ed686bad8b8f1aaa5293afff4703ec860",
       "detailLevel": "preview"
     },
     {
@@ -712,7 +683,7 @@
       ],
       "publishedAt": "2026-12-22T13:33:50+00:00",
       "updatedAt": "2026-12-22T13:33:50+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -726,193 +697,161 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-e9d2b946f98ab22158",
+      "id": "rss-10cab292dd753ec586",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+      "title": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
       "bullets": [
-        "La Russie a accusé, jeudi 24 décembre, l'Ukraine d'avoir violé la trêve entrée vigueur la veille au soir entre les deux pays.",
-        "Nous appelons donc à l'instauration d'un cessez-le-feu complet et continu, sur terre, dans les airs et en mer, couvrant toute la période des fêtes, du 24 décembre au 8 janvier.",
-        "Le président ukrainien, Volodymyr Zelensky a, lui aussi, appelé jeudi à étendre le cessez-le-feu \"sans interruption\" jusqu'au Noël orthodoxe le 7 janvier."
+        "Trois personnes ont été tuées jeudi 24 décembre à Damas (Syrie) dans l'explosion d'une voiture, ont déclaré les autorités syriennes.",
+        "Plusieurs attentats ces derniers moisDepuis la chute fin 2024 du régime de Bachar al-Assad, renversé par une coalition de groupes islamistes, la Syrie est régulièrement frappée par des explosions et des attaques contre des civils ou les forces de sécurité.",
+        "Et plus tard ce même mois, des explosions survenues dans la capitale lors d'une visite du président français, Emmanuel Macron, avaient fait un mort et 36 blessés."
       ],
-      "publishedAt": "2026-12-24T10:30:13+00:00",
-      "updatedAt": "2026-12-24T10:30:13+00:00",
+      "publishedAt": "2026-12-24T17:48:59+00:00",
+      "updatedAt": "2026-12-24T17:48:59+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html",
+          "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/en-syrie-l-explosion-d-une-voiture-a-damas-fait-trois-morts-et-sept-blesses_8343326.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "c62f4eeeaaddfdec552f3ae62059e25bfb1e1f72299791692e273e1a5b13c09a",
+      "summaryInput": "814c7e83bf3ff37f5a2974ce7828e618112b854cd95a8392cedda061b36d316b",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
-      "id": "rss-ba36e9c9946d87a3f6",
+      "id": "rss-b49da287a4213310c2",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Les autorités russes rappellent leur \"confiance\" dans le respect de la trêve avec l'Ukraine, qui a commencé cette nuit",
+      "title": "Avant Noël, une trêve fragile dans la capitale ukrainienne",
       "bullets": [
-        "Cette trêve est la première de trois cessez-le-feu de 48 heures chacun, prévus au cours des deux prochaines semaines.",
-        "Rien à voir avec la veille, où les autorités russes avaient annoncé avoir abattu 800 drones ukrainiens.",
-        "Juste une question en ouverture du journal télévisé de 8 heures sur la chaîne pro-Kremlin NTV : la trêve risque-t-elle de prendre fin avant l'heure ?"
+        "Le cessez-le-feu, censé durer 48 heures, semble tenir du moins dans la capitale ukrainienne.",
+        "\"Ces gens-là font leurs achats pour le repas du réveillon\", indique une habitante qui souhaite fêter Noël coûte que coûte pour ses enfants.",
+        "Ça fait déjà plus de 24 heures\", ajoute-t-elle."
       ],
-      "publishedAt": "2026-12-24T09:30:45+00:00",
-      "updatedAt": "2026-12-24T09:30:45+00:00",
+      "publishedAt": "2026-12-24T16:27:54+00:00",
+      "updatedAt": "2026-12-24T16:27:54+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-autorites-russes-rappellent-leur-confiance-dans-le-respect-de-la-treve-avec-l-ukraine-qui-a-commence-cette-nuit_8342543.html",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-noel-une-treve-fragile-dans-la-capitale-ukrainienne_8342891.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "7fb18a41a31a41241a81c6dd6c49303baf7f96ff736ab7c9bf5732208e36c122",
+      "summaryInput": "31079114958a070020f2025984041bc215b8962b28ca376d4e31ed9d901669b7",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
-      "id": "rss-39361f37cacb6095b2",
+      "id": "rss-689954381f08b90f52",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "En Ukraine, les images de la première nuit de trêve respectée à l’occasion des fêtes",
+      "title": "Une tempête de neige paralyse les transports aux États-Unis",
       "bullets": [
-        "Le court cessez-le-feu prévu du 24 au 26 décembre est le premier à entrer en vigueur parmi les trois qui ont été convenus entre Moscou, Kiev et Washington pour les fêtes de fin d’année.",
-        "Le Kremlin a prévenu d’une réplique « massive et immédiate » en cas de rupture de…"
+        "L'une des jumelles de 3 mois défenestrées à Pantin est m0rte",
+        "Deux bébés de 3 mois jetés du 3e étage d'un immeuble, le suspect en garde à vue",
+        "Des animaux 100 % créoles menacés d’abandon en Guadeloupe"
       ],
-      "publishedAt": "2026-12-24T07:53:32+00:00",
-      "updatedAt": "2026-12-24T07:53:32+00:00",
+      "publishedAt": "2026-12-24T16:00:01+00:00",
+      "updatedAt": "2026-12-24T16:00:01+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-tempete-de-neige-paralyse-les-transports-aux-etats-unis_8342927.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "provenance": "article-extract",
+      "summaryInput": "ec1f6f3a55d7425d260cc85e369c06f3190610f694dc3611136c417e3cef3fa6",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-74caf6da5727456688",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
+      "bullets": [
+        "Paris avait attribué à une unité relevant des gardiens de la révolution la responsabilité de la cyberattaque ayant ciblé, dans la nuit du 11 au 12 octobre, des contrôleurs de réfrigération de supermarchés."
+      ],
+      "publishedAt": "2026-12-24T14:45:55+00:00",
+      "updatedAt": "2026-12-24T14:45:55+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/video/2026/12/24/en-ukraine-les-images-de-la-premiere-nuit-de-treve-respectee-a-l-occasion-des-fetes_6825051_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "rss-excerpt",
-      "summaryInput": "feae4ea809864c9794a55c661574fba7160846ed66f6076f2185bd0b7090d9d1",
+      "summaryInput": "7d1c3b94083d63ea55ba1035b73d8f24c27160c032a60746e37da19667395217",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-3d5770b28424749fcf",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Ukraine, malgré la nuit calme, les doutes persistent sur le respect de la trêve",
-      "bullets": [
-        "Les deux jours de cessez-le-feu ont été instaurés notamment par une médiation américaine, mais jusqu'au dernier moment, Moscou a durement frappé : encore 12 morts au moins coté ukrainien et de vastes coupures d'électricité, mercredi 23 décembre.",
-        "Mercredi, la Russie a déchaîné un véritable barrage de missiles, principalement contre la capitale.",
-        "Pour marquer la rupture avec la Russie, depuis trois ans, l'Ukraine célèbre Noël les 24 et 25 décembre, et non plus le 7 janvier comme les orthodoxes."
-      ],
-      "publishedAt": "2026-12-24T07:50:08+00:00",
-      "updatedAt": "2026-12-24T07:50:08+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-malgre-la-nuit-calme-les-doutes-persistent-sur-le-respect-de-la-treve_8342516.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "article-extract",
-      "summaryInput": "6d04d0f6ac0f345b2fa71c00987f7efecfc3f6893ac820dafdaa7aa14cd810fc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-666433e933de6fc5bf",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : malgré la trêve, les habitants fuient Kiev",
-      "bullets": [
-        "Quand la guerre a éclaté, Svitlana vivait à l'ouest.",
-        "Avec la guerre, il vaut mieux d'ailleurs.\"Trois courtes trêves prévuesComme Svitlana, ils sont nombreux ces derniers jours à avoir fait le choix de quitter Kiev en raison de l'intensification des frappes russes.",
-        "Ce sont surtout des personnes âgées ou des mères de famille\", a fait savoir Amy Pope, directrice de l'Organisation internationale pour les migrations.\"Quant à tous ceux qui ont choisi de rester, ils attendent fébrilement la première des trois courtes trêves prévues pour les fêtes."
-      ],
-      "publishedAt": "2026-12-24T06:57:50+00:00",
-      "updatedAt": "2026-12-24T06:57:50+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-malgre-la-treve-les-habitants-fuient-kiev_8342477.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "article-extract",
-      "summaryInput": "08f19c38ea342552d55ae644a6d7dc3b11f6c0394fd658c764b544697d6af081",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-c236be3e30b75fcf50",
+      "id": "rss-451ee9428bb0b21d8c",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+      "title": "Quinze sujets de dispute 100 % politique pour animer vos repas de fêtes : LFI et RN, bilan de Macron, vote à 16 ans, clim partout…",
       "bullets": [
-        "Quatre médecins, dont André Grimaldi et Mady Denantes, expliquent, dans une tribune au « Monde », pourquoi la proposition de David Lisnard, candidat (Nouvelle Energie) à la présidentielle, de mettre la « Sécu » en concurrence avec les assurances privées conduirait à la fin de son principe fondateur."
+        "En pleine campagne présidentielle, les débats risquent plus que jamais de s’inviter à votre table de Noël. Autant prendre un peu d’avance : voici quelques controverses brûlantes de l’actualité à glisser entre le fromage et le dessert. Avec en supplément les principaux arguments à dégainer."
       ],
-      "publishedAt": "2026-12-24T11:00:10+00:00",
-      "updatedAt": "2026-12-24T11:00:10+00:00",
+      "publishedAt": "2026-12-24T13:00:17+00:00",
+      "updatedAt": "2026-12-24T13:00:17+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/quinze-sujets-de-dispute-100-politique-pour-animer-vos-repas-de-fetes-lfi-et-rn-bilan-de-macron-vote-a-16-ans-clim-partout_6825088_4355770.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "rss-excerpt",
-      "summaryInput": "62ef567075f275cb5d9daeba9bac4a4a2bd29388710d50f55fe5d2602f743cbc",
+      "summaryInput": "1f7c6117104577935ac936c73f3f00ef2c1df8ddd2b1728107c91ea69f5cae3d",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-160173829e638c27a6",
-      "revision": 2,
+      "id": "rss-ccbc6a6d1d91ca95fd",
+      "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
+      "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
       "bullets": [
-        "Agnès Pannier-Runacher, députée du Pas-de-Calais, ancienne ministre de la Transition écologique, liste trois mesures du budget 2027, qu’elle qualifie de \"très mauvais\" : indemnités de licenciement taxées, contrats photovoltaïques stoppés, retraites indexées.",
-        "Budget 2027 : \"Il y a quand même 27 milliards d'impôts et de taxes\", regrette le sénateur Hervé Marseille",
-        "L'une des jumelles de 3 mois défenestrées à Pantin est m0rte"
+        "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée.",
+        "La CGT conserve la première place."
       ],
-      "publishedAt": "2026-12-23T16:47:46+00:00",
-      "updatedAt": "2026-12-23T16:47:46+00:00",
-      "importance": 76,
+      "publishedAt": "2026-12-23T18:00:04+00:00",
+      "updatedAt": "2026-12-23T18:00:04+00:00",
+      "importance": 63,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-24",
-      "provenance": "article-extract",
-      "summaryInput": "2f8fbdc4b1090db2fe1a226cf8cd485d6433e6f585ba31481f07bfae91da9870",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "eb46868173df609017fc83dbe0d8c6d60e528d5d6e59780adf01412438c47489",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-813da05f02cfd16ba3",
@@ -926,7 +865,7 @@
       ],
       "publishedAt": "2026-12-23T16:30:08+00:00",
       "updatedAt": "2026-12-23T16:30:08+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -940,31 +879,30 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-fdbec9faf647f577f3",
+      "id": "rss-d5b343a234743dde60",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Avec la nouvelle hausse du forfait hospitalier au 1er février le gouvernement \"est en train d'affaiblir notre modèle social\", dénonce l'Unsa",
+      "title": "Le gouvernement accentue sa pression sur le laboratoire producteur du Rasonque pour obtenir un \"accès précoce\" à ce traitement contre le cancer du pancréas, bloqué en France",
       "bullets": [
-        "Le gouvernement \"est en train, d'une façon ou d'une autre, d'affaiblir notre modèle social\", dénonce mercredi 23 décembre sur France Inter Dominique Corona, secrétaire général adjoint de l'Unsa, alors qu'une nouvelle hausse du forfait journalier hospitalier est prévue au 1er février.",
-        "Le forfait pour un passage non programmé dans un service d'urgences doit augmenter de 23 à 28,50 euros.",
-        "Maintenant, il augmente encore le forfait journalier hospitalier\", fustige Dominique Corona.\"Ce n'est pas acceptable\"\"Dès que vous irez maintenant à l'hôpital, vous aurez un forfait à payer de 28,50 euros."
+        "La ministre française de la Santé a annoncé jeudi 24 décembre avoir relancé le laboratoire américain Revolution Medicines pour demander un \"accès précoce\" à son traitement contre le cancer du pancréas, ce qui permettrait potentiellement aux patients d'en bénéficier \"dès les premières semaines de janvier\".",
+        "Une patiente atteinte d'un cancer du pancréas métastasé, Valérie Paecht, 65 ans, avait affirmé mardi avoir saisi la Cour de justice de la République d'une plainte visant le Premier ministre et la ministre de la Santé pour \"non-assistance à personne en péril\"."
       ],
-      "publishedAt": "2026-12-23T18:40:32+00:00",
-      "updatedAt": "2026-12-23T18:40:32+00:00",
-      "importance": 72,
+      "publishedAt": "2026-12-24T15:11:33+00:00",
+      "updatedAt": "2026-12-24T15:11:33+00:00",
+      "importance": 73,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/avec-la-nouvelle-hausse-du-forfait-hospitalier-au-1er-fevrier-le-gouvernement-est-en-train-d-affaiblir-notre-modele-social-denonce-l-unsa_8341958.html",
+          "url": "https://www.franceinfo.fr/sante/cancer/le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-obtenir-un-acces-precoce-a-ce-traitement-contre-le-cancer-du-pancreas-bloque-en-france_8343020.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "05d492def25d8f79e441bfef87c2a499696bce245cf70646261b690d254d3b6b",
+      "summaryInput": "528bd0069694ce54b063921525865e526750a299b39465397d05f71be1eb6a5f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
@@ -979,7 +917,7 @@
       ],
       "publishedAt": "2026-12-22T05:00:04+00:00",
       "updatedAt": "2026-12-22T05:00:04+00:00",
-      "importance": 89,
+      "importance": 88,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -993,31 +931,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-8e467a37e9cfdf991c",
+      "id": "rss-4acec97545de506ef8",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Dix ans après la mort d'Adama Traoré, la Cour européenne des droits de l'homme va réexaminer le dossier",
+      "title": "A Pantin, après le drame des jumelles défenestrées, les habitants du quartier n'imaginent pas fêter Noël",
       "bullets": [
-        "La Cour européenne des droits de l'homme (CEDH) va réexaminer l'affaire Adama Traoré, a appris mercredi 23 décembre France Inter auprès de la CEDH, dix ans après la mort de ce jeune homme noir de 24 ans dans la gendarmerie de Persan, dans le Val-d'Oise.",
-        "Depuis, l'affaire est devenue le symbole des accusations de violences et de racisme visant les forces de l'ordre.",
-        "Seulement 18% des requêtes déposées devant la CEDH sont jugées recevables, et c'est même seulement 5% pour celles déposées contre la France"
+        "Le drame a provoqué une énorme émotion dans le quartier ce matin.",
+        "Les voisins et les habitants du quartier totalement sidérés sont venus allumer des bougies devant les lieux du drame.",
+        "En me réveillant ce matin, j'ai appris qu'une des petites filles était décédée\", dit-elle, assaillie par l'émotion."
       ],
-      "publishedAt": "2026-12-23T12:44:34+00:00",
-      "updatedAt": "2026-12-23T12:44:34+00:00",
-      "importance": 58,
+      "publishedAt": "2026-12-24T14:05:15+00:00",
+      "updatedAt": "2026-12-24T14:05:15+00:00",
+      "importance": 55,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/adama-traore/dix-ans-apres-la-mort-d-adama-traore-la-cour-europeenne-des-droits-de-l-homme-va-reexaminer-le-dossier_8341478.html",
+          "url": "https://www.franceinfo.fr/faits-divers/a-pantin-apres-le-drame-des-jumelles-defenestrees-les-habitants-du-quartier-n-imaginent-pas-feter-noel_8342888.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-24",
       "provenance": "article-extract",
-      "summaryInput": "98fa550488b4a134a71427dba7df5bbfd6c2af108f8537b2855fd6fe47e9d468",
+      "summaryInput": "742eda07fead94785b4a189a6c0d315b2dc165a6b4486c2b823012dad8120cb0",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
       "context": null
     },
     {
@@ -1031,7 +969,7 @@
       ],
       "publishedAt": "2026-12-23T14:33:37+00:00",
       "updatedAt": "2026-12-23T14:33:37+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1057,7 +995,7 @@
       ],
       "publishedAt": "2026-12-22T14:16:24+00:00",
       "updatedAt": "2026-12-22T14:16:24+00:00",
-      "importance": 44,
+      "importance": 43,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1098,6 +1036,59 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-fdbec9faf647f577f3",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "Avec la nouvelle hausse du forfait hospitalier au 1er février le gouvernement \"est en train d'affaiblir notre modèle social\", dénonce l'Unsa",
+      "bullets": [
+        "Le gouvernement \"est en train, d'une façon ou d'une autre, d'affaiblir notre modèle social\", dénonce mercredi 23 décembre sur France Inter Dominique Corona, secrétaire général adjoint de l'Unsa, alors qu'une nouvelle hausse du forfait journalier hospitalier est prévue au 1er février.",
+        "Le forfait pour un passage non programmé dans un service d'urgences doit augmenter de 23 à 28,50 euros.",
+        "Maintenant, il augmente encore le forfait journalier hospitalier\", fustige Dominique Corona.\"Ce n'est pas acceptable\"\"Dès que vous irez maintenant à l'hôpital, vous aurez un forfait à payer de 28,50 euros."
+      ],
+      "publishedAt": "2026-12-23T18:40:32+00:00",
+      "updatedAt": "2026-12-23T18:40:32+00:00",
+      "importance": 71,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/avec-la-nouvelle-hausse-du-forfait-hospitalier-au-1er-fevrier-le-gouvernement-est-en-train-d-affaiblir-notre-modele-social-denonce-l-unsa_8341958.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "provenance": "article-extract",
+      "summaryInput": "05d492def25d8f79e441bfef87c2a499696bce245cf70646261b690d254d3b6b",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-24T11:30:04.040339+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-a3db1a0c9ebed7e4b1",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+      "bullets": [
+        "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France.",
+        "Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril."
+      ],
+      "publishedAt": "2026-12-24T16:40:19+00:00",
+      "updatedAt": "2026-12-24T16:40:19+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "provenance": "rss-excerpt",
+      "summaryInput": "591614f87436f90dc38d981a4ca41c92517ec0123a611144c45c62b191b81b55",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-464318a49e00dfdede",
       "revision": 1,
       "category": "france",
@@ -1119,6 +1110,30 @@
       "verifiedAt": "2026-12-24",
       "provenance": "rss-excerpt",
       "summaryInput": "b1c07a31bff7a318a3bc5fccf081143d702592e47a56bd8ba57d12534dc2cb20",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c236be3e30b75fcf50",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+      "bullets": [
+        "Quatre médecins, dont André Grimaldi et Mady Denantes, expliquent, dans une tribune au « Monde », pourquoi la proposition de David Lisnard, candidat (Nouvelle Energie) à la présidentielle, de mettre la « Sécu » en concurrence avec les assurances privées conduirait à la fin de son principe fondateur."
+      ],
+      "publishedAt": "2026-12-24T11:00:10+00:00",
+      "updatedAt": "2026-12-24T11:00:10+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "provenance": "rss-excerpt",
+      "summaryInput": "62ef567075f275cb5d9daeba9bac4a4a2bd29388710d50f55fe5d2602f743cbc",
       "detailLevel": "preview"
     },
     {
@@ -1147,55 +1162,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-62bb5db2392471b0e4",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
-      "bullets": [
-        "Alors qu’Edouard Philippe et Gabriel Attal ont, jusqu’à présent, mené campagne à droite, le MoDem et de nombreux macronistes sont persuadés que la clé de l’élection à venir se trouve auprès des électeurs de droite et de gauche captés par Emmanuel Macron en 2017 et 2022."
-      ],
-      "publishedAt": "2026-12-24T04:30:17+00:00",
-      "updatedAt": "2026-12-24T04:30:17+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "rss-excerpt",
-      "summaryInput": "dbf3d0e2cfd081f0f58e912ce31d3388478b5ffb1f4fae066c1c298919e338dc",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ccbc6a6d1d91ca95fd",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
-      "bullets": [
-        "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée.",
-        "La CGT conserve la première place."
-      ],
-      "publishedAt": "2026-12-23T18:00:04+00:00",
-      "updatedAt": "2026-12-23T18:00:04+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "rss-excerpt",
-      "summaryInput": "eb46868173df609017fc83dbe0d8c6d60e528d5d6e59780adf01412438c47489",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-5bb8195d7271c5c5b6",
       "revision": 1,
       "category": "france",
@@ -1218,30 +1184,6 @@
       "verifiedAt": "2026-12-24",
       "provenance": "rss-excerpt",
       "summaryInput": "1c61f330469ea1b621de72695856f971f2d5dfcf4ecf71ddcc8c74bc82ce19a7",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-f04166f1bebe42f880",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Plus de sélection à l’entrée, cursus adaptés au marché du travail… Un think-tank veut révolutionner l’université publique",
-      "bullets": [
-        "EXCLUSIF – Le cercle de réflexion libéral Hémisphère droit propose une série de mesures pour en finir avec le taux d’échec massif de certaines formations proposées par ces établissements."
-      ],
-      "publishedAt": "2026-12-22T17:45:00+00:00",
-      "updatedAt": "2026-12-22T17:45:00+00:00",
-      "importance": 62,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/plus-de-selection-a-l-entree-cursus-adaptes-au-marche-du-travail-un-think-tank-veut-revolutionner-l-universite-publique-20261222",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-24",
-      "provenance": "rss-excerpt",
-      "summaryInput": "8b9f8e567c308d4e2fd1067ba81b281c7500b236e6c114cf0d04866f2ee20ba6",
       "detailLevel": "preview"
     },
     {
@@ -1280,7 +1222,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "publisher": "Franceinfo",
@@ -1304,7 +1246,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 16
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1316,7 +1258,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_actualite-france.xml",
       "ok": true,
-      "candidates": 15
+      "candidates": 16
     },
     {
       "publisher": "Le Figaro",
@@ -1346,19 +1288,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 4
+      "candidates": 5
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 17
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
@@ -1382,7 +1324,7 @@
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 30
+      "candidates": 27
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
