@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-25",
-  "preparedAt": "2026-12-25T06:03:24.196213+00:00",
+  "preparedAt": "2026-12-25T13:50:34.084221+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
-    {
-      "id": "rss-b0139847b8cc8568ef",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "«En cas de problème, c’est le moyen de paiement le plus fiable» : qui sont ces Français qui conservent encore de l’argent liquide ?",
-      "bullets": [
-        "Face à la multiplication des cyberattaques visant notamment le secteur bancaire, une responsable de la Banque centrale européenne (BCE) a récemment incité les consommateurs à garder une petite réserve de cash chez eux pour faire face à d’éventuelles perturbations."
-      ],
-      "publishedAt": "2026-12-23T18:28:45+00:00",
-      "updatedAt": "2026-12-23T18:28:45+00:00",
-      "importance": 99,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/en-cas-de-probleme-c-est-le-moyen-de-paiement-le-plus-fiable-qui-sont-ces-francais-qui-conservent-encore-de-l-argent-liquide-20261223",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "rss-excerpt",
-      "summaryInput": "75c848e10a424554bd647b03aa88271f2f11b79937f3e95f7c3e149d1b3b1310",
-      "detailLevel": "preview"
-    },
     {
       "id": "rss-e44e891087753643cf",
       "revision": 2,
@@ -41,7 +17,7 @@
       ],
       "publishedAt": "2026-12-23T22:29:57+00:00",
       "updatedAt": "2026-12-23T22:29:57+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -67,7 +43,7 @@
       ],
       "publishedAt": "2026-12-23T20:24:20+00:00",
       "updatedAt": "2026-12-23T20:24:20+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -107,7 +83,35 @@
       "provenance": "article-extract",
       "summaryInput": "0280c927823862e92d3a56bfce810dc9a43c390a48cf4399da36a06417b512fc",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-ed036e81590c443eaf",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
+      "bullets": [
+        "Dans les aéroports, pour la journée la plus chargée de l'année, mercredi 23 décembre, plus de 7 000 vols ont été retardés et 400 annulés à cause du vent et du givre.",
+        "Je devais prendre l'avion dimanche soir, mais mon vol a été retardé, puis annulé, puis reprogrammé pour hier soir à minuit\", raconte une voyageuse.",
+        "L'État de New York désormais menacéDans l'Iowa, jusqu'à 28 cm de neige sont tombés."
+      ],
+      "publishedAt": "2026-12-24T17:22:24+00:00",
+      "updatedAt": "2026-12-24T17:22:24+00:00",
+      "importance": 66,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "article-extract",
+      "summaryInput": "7aadae3133aaf0475fb267651fd7aacdb6d553692dcf5e31312889a59fd3e5b6",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
@@ -123,7 +127,7 @@
       ],
       "publishedAt": "2026-12-24T12:14:05+00:00",
       "updatedAt": "2026-12-24T12:14:05+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -139,31 +143,58 @@
       "context": null
     },
     {
-      "id": "rss-a898c20c3a93b63aa3",
+      "id": "rss-0b27f2268b08537854",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Guerre en Ukraine : SpaceX reconnaît avoir limité certaines connexions militaires",
+      "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
       "bullets": [
-        "L'entreprise américaine SpaceX a confirmé mercredi avoir placé certaines limites sur l'utilisation en Ukraine de Starlink, son réseau de fourniture d'accès internet par satellite, et affirme en avoir levé certaines pour permettre à Kiev de se défendre contre des attaques russes.",
-        "En apprenant que ces lignes militaires étaient utilisées pour «de la guerre de drones» en Ukraine, SpaceX a limité la vitesse de déplacement avec laquelle n'importe quel terminal Starlink, civil ou militaire, peut recevoir une connexion.",
-        "Kiev se plaignait d'une coupure au-delà de 160 km/h, SpaceX évoque mercredi une limite établie à 130 km/h."
+        "Les Américains \"sont en train d'essayer de voler notre gastronomie, mais aussi notre valeur ajoutée\".",
+        "\"On ne peut pas accepter que des produits tels que le munster (...) deviennent génériques, c'est le comble\", a-t-il conclu."
       ],
-      "publishedAt": "2026-12-23T22:37:07+00:00",
-      "updatedAt": "2026-12-23T22:37:07+00:00",
-      "importance": 65,
+      "publishedAt": "2026-12-25T11:57:53+00:00",
+      "updatedAt": "2026-12-25T11:57:53+00:00",
+      "importance": 59,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-spacex-reconnait-avoir-limite-certaines-connexions-militaires-20261223",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "article-extract",
-      "summaryInput": "1fc5b83f63e87d6e6586e5c9fbf509869e2b7d346fb07731a6d6b813d19fd076",
+      "summaryInput": "18ed1f5c5d108bed6337bcd0bdb61acebd2ab407a8fbac11c44425f6a6d49c1d",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-25T06:03:24.196213+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-79d115327a0656c078",
+      "revision": 2,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Fêtes de fin d’année : les virements bancaires seront suspendus six jours, dont ceux du 25 au 27 décembre",
+      "bullets": [
+        "Si vous avez prévu d’envoyer de l’argent à vos proches pour les fêtes de fin d’année, mieux vaut anticiper.",
+        "Comme chaque année, les virements bancaires seront suspendus plusieurs jours autour de Noël et du jour de l’An.",
+        "Cette interruption temporaire des virements lors des fêtes de fin d’année ne concerne que les virements standards interbancaires."
+      ],
+      "publishedAt": "2026-12-25T06:19:18+00:00",
+      "updatedAt": "2026-12-25T06:19:18+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "article-extract",
+      "summaryInput": "25e881a7a9f84a28463517996390759d9349ef2808d22c182c07c70031004ed8",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
@@ -216,6 +247,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-b691bf42d77ab2e7eb",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
+      "bullets": [
+        "Des vidéos virales qui dénoncent le rapport qualité-prix de l’offre alimentaire des marchés de Noël à Paris cumulent des millions de vues sur les réseaux sociaux.",
+        "L’organisateur de ceux de la Défense et des Champs-Elysées préfère insister sur la hausse de l’affluence."
+      ],
+      "publishedAt": "2026-12-24T13:46:31+00:00",
+      "updatedAt": "2026-12-24T13:46:31+00:00",
+      "importance": 57,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "rss-excerpt",
+      "summaryInput": "95465c5380240271817c83e2458940e52b740267339a84cea1a0a7d5e8c08bbd",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-ca7834894d5db46b7e",
       "revision": 1,
       "category": "eco",
@@ -228,7 +284,7 @@
       ],
       "publishedAt": "2026-12-24T12:50:51+00:00",
       "updatedAt": "2026-12-24T12:50:51+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -240,7 +296,7 @@
       "provenance": "article-extract",
       "summaryInput": "a38727936337508fa0e2bc7b62027a99ab1f15082978530cb601f6974faeba10",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
@@ -256,7 +312,7 @@
       ],
       "publishedAt": "2026-12-24T08:20:58+00:00",
       "updatedAt": "2026-12-24T08:20:58+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -268,63 +324,7 @@
       "provenance": "article-extract",
       "summaryInput": "bf2e258d7e1b7d1b2accbb307a5b4a9cb1f9e9ae66b234df1e79898f7c9ad0b7",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T23:28:02.737261+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-79d115327a0656c078",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Fêtes de fin d’année : les virements bancaires seront suspendus six jours, dont du 25 au 27 décembre",
-      "bullets": [
-        "Si vous avez prévu d’envoyer de l’argent à vos proches pour les fêtes de fin d’année, mieux vaut anticiper.",
-        "Comme chaque année, les virements bancaires seront suspendus plusieurs jours autour de Noël et du jour de l’An.",
-        "Cette interruption temporaire des virements lors des fêtes de fin d’année ne concerne que les virements standards interbancaires."
-      ],
-      "publishedAt": "2026-12-24T07:27:32+00:00",
-      "updatedAt": "2026-12-24T07:27:32+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "article-extract",
-      "summaryInput": "d544ad4d54017fd7a60aa83bbbbcfb4652a35a810f7fa1010aa0644e7b813ef7",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T23:28:02.737261+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-04dfabc6df218d9fc5",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Aux Pays-Bas, la justice interdit la vente des lunettes connectées de Meta",
-      "bullets": [
-        "Ce jeudi 24 décembre, le tribunal d’Amsterdam a décidé, en référé, de l’arrêt immédiat des ventes de lunettes connectées Meta dans tout le pays.",
-        "Si la firme ne respecte pas cette décision, elle s’expose à une astreinte de 100.000 euros par jour, plafonnée à 10 millions d’euros au total, à partir du 18 janvier.",
-        "Cette interdiction à la vente des lunettes Meta aux Pays-Bas pourrait encourager une application plus stricte des règles européennes en matière de protection de la vie privée."
-      ],
-      "publishedAt": "2026-12-24T16:20:40+00:00",
-      "updatedAt": "2026-12-24T16:20:40+00:00",
-      "importance": 54,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/aux-pays-bas-la-justice-interdit-la-vente-des-lunettes-connectees-de-meta-20261224",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "article-extract",
-      "summaryInput": "2e298afadbbba87fa21023e9d731e500e40d609039737cb9a26b4b689edb3729",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-25T06:03:24.196213+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
@@ -340,7 +340,7 @@
       ],
       "publishedAt": "2026-12-24T12:21:58+00:00",
       "updatedAt": "2026-12-24T12:21:58+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -352,7 +352,7 @@
       "provenance": "article-extract",
       "summaryInput": "c52304ddabba7bf86bb24193f72e2cae96456f7ca2cca99ec5350f33dfe80897",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
@@ -368,7 +368,7 @@
       ],
       "publishedAt": "2026-12-24T10:35:38+00:00",
       "updatedAt": "2026-12-24T10:35:38+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -396,7 +396,7 @@
       ],
       "publishedAt": "2026-12-24T09:32:02+00:00",
       "updatedAt": "2026-12-24T09:32:02+00:00",
-      "importance": 58,
+      "importance": 57,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -468,34 +468,6 @@
       "context": null
     },
     {
-      "id": "rss-f343c73a442b1ffd1a",
-      "revision": 1,
-      "category": "markets",
-      "topic": "Marchés",
-      "title": "SOITEC : Le MATCH Act américain met le feu aux poudres et secoue le secteur européen des semi-conducteurs... ASML et Soitec chutent en Bourse",
-      "bullets": [
-        "A la Bourse d'Amsterdam, le champion des semi-conducteurs ASML recule de 2,8%, vers 12h20, ce mardi 22 décembre, après l'annonce de ce vote.",
-        "Nous continuons également d’étudier une hausse de nos capacités pour 2028, au-delà des 30% annoncés précédemment\", souligne ASML qui s’est néanmoins déclaré préoccupé par les conséquences du MATCH Act.",
-        "À Paris, Soitec chute de plus de 6,8%, tandis que STMicroelectronics, plus forte baisse du CAC 40, recule de 2,5%."
-      ],
-      "publishedAt": "2026-12-22T11:36:16+00:00",
-      "updatedAt": "2026-12-22T11:36:16+00:00",
-      "importance": 54,
-      "sources": [
-        {
-          "publisher": "BFM Bourse",
-          "url": "https://www.tradingsat.com/soitec-FR0013227113/actualites/soitec-le-match-act-americain-met-le-feu-aux-poudres-et-secoue-le-secteur-europeen-des-semi-conducteurs-asml-et-soitec-chutent-en-bourse-1176124.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "article-extract",
-      "summaryInput": "eb15a15743222e798323560da1a667fb9790b3fbc9579319a31fdb022555291b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-25T06:03:24.196213+00:00",
-      "context": null
-    },
-    {
       "id": "rss-c6a9ab423e0b2851c4",
       "revision": 1,
       "category": "world",
@@ -520,60 +492,81 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-ad23208a80ad48f91e",
+      "id": "rss-fee68e071e7d382531",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Un pétrolier frappé par un \"projectile d'origine inconnue\" près du détroit d'Ormuz, deux marins indiens portés disparus",
+      "title": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
       "bullets": [
-        "Un pétrolier a été frappé par un \"projectile d'origine inconnue\" près des côtes omanaises, jeudi 24 décembre, selon l'agence britannique de sécurité maritime UKMTO.",
-        "Les autorités indiennes affirment que deux de leurs ressortissants, marins à bord, sont portés disparus.",
-        "Quelques heures plus tard, le ministère des Affaires étrangères indien a dénoncé dans un communiqué \"les attaques persistantes contre la marine marchande\" dans la région, indiquant également que trois marins indiens, sur les 13 à bord, ont été blessés."
+        "Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service.",
+        "Aux Etats-Unis, des élus du Congrès demandent une enquête."
       ],
-      "publishedAt": "2026-12-24T15:40:46+00:00",
-      "updatedAt": "2026-12-24T15:40:46+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-25T10:35:43+00:00",
+      "updatedAt": "2026-12-25T10:35:43+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "rss-excerpt",
+      "summaryInput": "2b328cee58a3c05156e0825463d85b7997439ed2a86f06c232048831e46c02f2",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-3076f46d7145595fbd",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Campus américains, l'eldorado des athlètes français",
+      "bullets": [
+        "Pendant les dix premiers kilomètres, j’étais avec les premiers” : Remco Evenepoel raconte son premier semi-marathon à 16 ans",
+        "Arefeh Azimi, cette Iranienne de 13 ans est devenue virale après avoir enlevé son voile au foot",
+        "L'impressionnante victoire des Françaises en finale de l'Euro, un titre qui les qualifie pour les JO 2028"
+      ],
+      "publishedAt": "2026-12-25T07:00:02+00:00",
+      "updatedAt": "2026-12-25T07:00:02+00:00",
+      "importance": 75,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/un-petrolier-frappe-par-un-projectile-d-origine-inconnue-pres-d-oman-deux-marins-indiens-portes-disparus_8343050.html",
+          "url": "https://www.franceinfo.fr/sports/campus-americains-l-eldorado-des-athletes-francais_8319981.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "article-extract",
-      "summaryInput": "2aff2d26af554c378697d5d03d58d0517a0e8f5b40443d931bc7569b74048e81",
+      "summaryInput": "a3aecb30d10eec371cc0d11e32b09caf1b499a3d55c50efa87ef91ba6227c9de",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
-      "id": "rss-12e9d2df11c1917261",
-      "revision": 1,
+      "id": "rss-a4e319d5305f263a0c",
+      "revision": 2,
       "category": "world",
       "topic": "International",
-      "title": "La trêve de Noël en Ukraine est une \"occasion unique\" pour une paix plus durable avec la Russie, jugent l'UE et cinq grandes puissances européennes",
+      "title": "RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu",
       "bullets": [
-        "La France, l'Allemagne, le Royaume-Uni, l'Italie et la Pologne ont appelé jeudi 24 décembre à un \"cessez-le-feu total et continu\" en Ukraine pendant toute la période des fêtes, dans un communiqué cosigné par les présidents de la Commission et du Conseil européen.",
-        "\"L'Europe appelle à un cessez-le-feu pleinement respecté\", a renchéri sur X la présidente de la Commission européenne, Ursula von der Leyen.",
-        "Volodymyr Zelensky a appelé jeudi à étendre \"sans interruption\" jusqu'à la date du Noël orthodoxe, le 7 janvier, le cessez-le-feu de 48 heures entré en vigueur mercredi soir."
+        "Médecins sans frontières dénonce les violences ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées."
       ],
-      "publishedAt": "2026-12-24T15:01:54+00:00",
-      "updatedAt": "2026-12-24T15:01:54+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-25T02:21:54+00:00",
+      "updatedAt": "2026-12-25T02:21:54+00:00",
+      "importance": 75,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-en-ukraine-est-une-occasion-unique-pour-une-paix-plus-durable-avec-la-russie-jugent-l-ue-et-cinq-grandes-puissances-europeennes_8343056.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-25",
-      "provenance": "article-extract",
-      "summaryInput": "1526013fe0140e66e51d7d9f0619f11714ef875c357c29078fb64a27e16a1a60",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "58d24aed090e8ec29b071861b6af315934960bd4f90d6a86eb5327daccf039e2",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-1fde0921cf848a4df2",
@@ -586,7 +579,7 @@
       ],
       "publishedAt": "2026-12-23T12:03:03+00:00",
       "updatedAt": "2026-12-23T12:03:03+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -600,263 +593,241 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a4e319d5305f263a0c",
+      "id": "rss-cf4739042bddc074c1",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu",
+      "title": "REPORTAGE. \"Les gens ont peur de venir\" : à Bethléem, la messe de Noël reste fortement marquée par la guerre",
       "bullets": [
-        "Médecins sans frontières dénonce les violences, ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées."
+        "A Bethléem, en Cisjordanie occupée, les festivités de Noël ont repris pour la deuxième année consécutive.",
+        "A Bethléem, comme ailleurs en Cisjordanie occupée et en Israël ces dernières semaines, les Palestiniens sont visés par des violences croissantes.",
+        "Début décembre, plusieurs églises palestiniennes ont été brûlées ou profanées par des colons.\"On fait la fête, mais le cœur n'y est pas\"\"Toute forme de racisme ou de discrimination fondée sur l’appartenance ou la foi de quelqu’un devrait révolter tout le monde."
       ],
-      "publishedAt": "2026-12-25T02:21:55+00:00",
-      "updatedAt": "2026-12-25T02:21:55+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "rss-excerpt",
-      "summaryInput": "108f765ca1ec4a970cc62cd83009624553baed5fd6b6d5241f02f9b5fc85ef45",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-2df6eb549aae3ae31d",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Des politiciens sur écoute, un logiciel espion, le Premier ministre dans la tourmente… On vous résume le \"Predatorgate\", le scandale qui secoue la Grèce",
-      "bullets": [
-        "Comparé à l'affaire d'espionnage politique qui a conduit à la démission du président américain Richard Nixon en 1974, le scandale qui secoue le pays européen fait ici trembler Kyriakos Mitsotakis, Premier ministre conservateur de la Grèce.",
-        "Le Premier ministre de la Grèce, Kyriakos Mitsotakis, lors d'un sommet européen à Bruxelles (Belgique), le 16 décembre 2026.",
-        "Celui qui brigue un troisième mandat a pour l'heure exclu d'avancer de plusieurs mois les élections législatives, prévues au printemps 2027, comme l'en somme l'opposition."
-      ],
-      "publishedAt": "2026-12-24T15:05:23+00:00",
-      "updatedAt": "2026-12-24T15:05:23+00:00",
-      "importance": 72,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/grece/des-politiciens-sur-ecoute-un-logiciel-espion-le-premier-ministre-dans-la-tourmente-on-vous-resume-le-predatorgate-le-scandale-qui-secoue-la-grece_8342801.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "article-extract",
-      "summaryInput": "ecaff4d3ccbb06cada97889d0f2d71053314c02d03d64dcd4fa038f16ae92cc0",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-651884bf61a932bfe9",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
-      "bullets": [
-        "La province du Khyber Pakhtunkhwa a été placée en état d’urgence le mois dernier, le gouvernement local n’arrivant pas à endiguer une insurrection dont la violence s’accroît."
-      ],
-      "publishedAt": "2026-12-24T12:51:41+00:00",
-      "updatedAt": "2026-12-24T12:51:41+00:00",
-      "importance": 72,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ddce5be4b98a36a7b02b74ac5cfc1b1ed686bad8b8f1aaa5293afff4703ec860",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-fc39680b75febef436",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump",
-      "bullets": [
-        "DÉCRYPTAGE - Le chef du gouvernement israélien va rencontrer pour la première fois mardi le président américain en Floride et tenter d’établir un contrat de confiance avec lui."
-      ],
-      "publishedAt": "2026-12-22T13:33:50+00:00",
-      "updatedAt": "2026-12-22T13:33:50+00:00",
-      "importance": 72,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "rss-excerpt",
-      "summaryInput": "88c604c38af3c8fbe1c309dbabf7996f98e4afa7ef644f8849e24ec4aa8d5f79",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-3266e25a06cd2e2227",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : un Noël particulier sur le front",
-      "bullets": [
-        "À Tchernihiv (Ukraine), une mère de famille a préparé, en plus du sapin de Noël, un repas de fête qu'elle ne partage, ce jeudi 24 décembre au soir, qu'avec ses filles.",
-        "\"Malheureusement, à cause de cette guerre maudite, leur papa ne peut pas être assis à table avec nous en ce moment\", regrette-t-elle.",
-        "\"Que Dieu fasse que ce cessez-le-feu prévu jusqu'à demain (vendredi 25 décembre) se prolonge et dure pour toujours\", espère-t-elle."
-      ],
-      "publishedAt": "2026-12-24T21:29:23+00:00",
-      "updatedAt": "2026-12-24T21:29:23+00:00",
+      "publishedAt": "2026-12-25T11:18:16+00:00",
+      "updatedAt": "2026-12-25T11:18:16+00:00",
       "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/reportage-les-gens-ont-peur-de-venir-a-bethleem-la-messe-de-noel-reste-fortement-marquee-par-la-guerre_8344115.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "article-extract",
-      "summaryInput": "93c80e901dd26dc309149f1e1970092dd1d1b744d3635f377ef655d5fe7104b6",
+      "summaryInput": "7f5dad1fa71c495902997e217d3fb111b39e11c9ecfdff67731bc337de4b2b14",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T23:28:02.737261+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
-      "id": "rss-10cab292dd753ec586",
+      "id": "rss-f397c4ca7507c559bb",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
-      "bullets": [
-        "Trois personnes ont été tuées jeudi 24 décembre à Damas (Syrie) dans l'explosion d'une voiture, ont déclaré les autorités syriennes.",
-        "Plusieurs attentats ces derniers moisDepuis la chute fin 2024 du régime de Bachar al-Assad, renversé par une coalition de groupes islamistes, la Syrie est régulièrement frappée par des explosions et des attaques contre des civils ou les forces de sécurité.",
-        "Et plus tard ce même mois, des explosions survenues dans la capitale lors d'une visite du président français, Emmanuel Macron, avaient fait un mort et 36 blessés."
-      ],
-      "publishedAt": "2026-12-24T17:48:59+00:00",
-      "updatedAt": "2026-12-24T17:48:59+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/en-syrie-l-explosion-d-une-voiture-a-damas-fait-trois-morts-et-sept-blesses_8343326.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "article-extract",
-      "summaryInput": "814c7e83bf3ff37f5a2974ce7828e618112b854cd95a8392cedda061b36d316b",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-ed036e81590c443eaf",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
-      "bullets": [
-        "Dans les aéroports, pour la journée la plus chargée de l'année, mercredi 23 décembre, plus de 7 000 vols ont été retardés et 400 annulés à cause du vent et du givre.",
-        "Je devais prendre l'avion dimanche soir, mais mon vol a été retardé, puis annulé, puis reprogrammé pour hier soir à minuit\", raconte une voyageuse.",
-        "L'État de New York désormais menacéDans l'Iowa, jusqu'à 28 cm de neige sont tombés."
-      ],
-      "publishedAt": "2026-12-24T17:22:24+00:00",
-      "updatedAt": "2026-12-24T17:22:24+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "article-extract",
-      "summaryInput": "7aadae3133aaf0475fb267651fd7aacdb6d553692dcf5e31312889a59fd3e5b6",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-689954381f08b90f52",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Une tempête de neige paralyse les transports aux États-Unis",
+      "title": "En Ukraine, des robots acheminent des cadeaux de Noël sur le front",
       "bullets": [
         "L'une des jumelles de 3 mois défenestrées à Pantin est m0rte",
         "Deux bébés de 3 mois jetés du 3e étage d'un immeuble, le suspect en garde à vue",
         "Des animaux 100 % créoles menacés d’abandon en Guadeloupe"
       ],
-      "publishedAt": "2026-12-24T16:00:01+00:00",
-      "updatedAt": "2026-12-24T16:00:01+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-25T10:48:17+00:00",
+      "updatedAt": "2026-12-25T10:48:17+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-tempete-de-neige-paralyse-les-transports-aux-etats-unis_8342927.html",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-robots-acheminent-des-cadeaux-de-noel-sur-le-front_8344199.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "article-extract",
-      "summaryInput": "ec1f6f3a55d7425d260cc85e369c06f3190610f694dc3611136c417e3cef3fa6",
+      "summaryInput": "108ccf25ce286c19cf76f48f67874fe10a3b763a554bf19889498fc32f9be7e1",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
-      "id": "rss-451ee9428bb0b21d8c",
+      "id": "rss-bee3db9b61d5ea876e",
       "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Quinze sujets de dispute 100 % politique pour animer vos repas de fêtes : LFI et RN, bilan de Macron, vote à 16 ans, clim partout…",
+      "category": "world",
+      "topic": "International",
+      "title": "REPORTAGE. \"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
       "bullets": [
-        "En pleine campagne présidentielle, les débats risquent plus que jamais de s’inviter à votre table de Noël. Autant prendre un peu d’avance : voici quelques controverses brûlantes de l’actualité à glisser entre le fromage et le dessert. Avec en supplément les principaux arguments à dégainer."
+        "A Kherson, dans le sud de l’Ukraine, une ville située à moins de 10 kilomètres des positions russes, la population civile y est quotidiennement prise pour cible.",
+        "Malgré la trêve, ce soldat patrouille dans le centre-ville, à l'affût de drones russes.\"Ici à Kherson, l'objectif, c'est d'assurer la sécurité des habitants, des civils, pour qu'ils ne soient pas touchés lorsqu'ils vont dans les magasins.",
+        "Mais cette fois-ci, je ne peux pas en dire autant.\"Sacha, soldat ukrainien âgé de 20 ansfranceinfoLe jeune soldat a à peine 20 ans."
       ],
-      "publishedAt": "2026-12-24T13:00:17+00:00",
-      "updatedAt": "2026-12-24T13:00:17+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-25T10:29:43+00:00",
+      "updatedAt": "2026-12-25T10:29:43+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "article-extract",
+      "summaryInput": "eda2b46ad1211b61bbbf7440b95e7bcd816f18d59d6a5b9ff36b63a76225eac1",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-5e197a7f0dbe6c1659",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "En Ukraine, la trêve de Noël menacée",
+      "bullets": [
+        "L'une des jumelles de 3 mois défenestrées à Pantin est m0rte",
+        "Deux bébés de 3 mois jetés du 3e étage d'un immeuble, le suspect en garde à vue",
+        "Des animaux 100 % créoles menacés d’abandon en Guadeloupe"
+      ],
+      "publishedAt": "2026-12-25T09:11:11+00:00",
+      "updatedAt": "2026-12-25T09:11:11+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "article-extract",
+      "summaryInput": "bafeecf1acd7f47ac905ed0b6a8fb6ce0b2d27fd1950a9b5ee4837b432447967",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-bf09d6fb3498f95862",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"L'élection présidentielle française permettrait à Vladimir Poutine de changer l'équilibre des forces en Europe\", estime Garry Kasparov",
+      "bullets": [
+        "\"L'élection présidentielle française permettrait à Vladimir Poutine de changer l'équilibre des forces en Europe\", estime sur France Culture vendredi 25 décembre le champion des échecs russe et dissident politique en exil depuis 2013 Garry Kasparov.",
+        "Dans une tribune publiée mardi dans les colonnes du Monde, il voyait en Marine Le Pen et Jean-Luc Mélenchon \"les deux finalistes favoris de Vladimir Poutine\".",
+        "Sa seule chance de changer l'équilibre des forces en Europe, c'est la France et c'est Le Pen et Mélenchon\", insiste Garry Kasparov."
+      ],
+      "publishedAt": "2026-12-25T08:58:26+00:00",
+      "updatedAt": "2026-12-25T08:58:26+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/l-election-presidentielle-francaise-permettrait-a-vladimir-poutine-de-changer-l-equilibre-des-forces-en-europe-estime-garry-kasparov_8344082.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "article-extract",
+      "summaryInput": "f9fe83d3c67a8c02a8195a6fc4464f900b75542e0b9e150b04ed7ed80b53a442",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-2ae00f4aadfffe4873",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "En Ouganda, des œufs en poudre pour lutter contre la malnutrition",
+      "bullets": [
+        "Les retards de croissance touchent 2 millions d’enfants dans le pays d’Afrique de l’Est.",
+        "Pour endiguer cette crise majeure, le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé, dans la région de Toro, un programme de distribution d’œufs lyophilisés."
+      ],
+      "publishedAt": "2026-12-25T07:30:05+00:00",
+      "updatedAt": "2026-12-25T07:30:05+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/quinze-sujets-de-dispute-100-politique-pour-animer-vos-repas-de-fetes-lfi-et-rn-bilan-de-macron-vote-a-16-ans-clim-partout_6825088_4355770.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "rss-excerpt",
-      "summaryInput": "1f7c6117104577935ac936c73f3f00ef2c1df8ddd2b1728107c91ea69f5cae3d",
+      "summaryInput": "d14948fef2dae316220295900289b41c0bec70f3dd3f7d506c8772a973c21950",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-c236be3e30b75fcf50",
+      "id": "rss-3fcae68618080851be",
       "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+      "category": "world",
+      "topic": "International",
+      "title": "Cibles d’attaques et marginalisés, les chrétiens syriens célèbrent Noël dans la peur",
       "bullets": [
-        "Quatre médecins, dont André Grimaldi et Mady Denantes, expliquent, dans une tribune au « Monde », pourquoi la proposition de David Lisnard, candidat (Nouvelle Energie) à la présidentielle, de mettre la « Sécu » en concurrence avec les assurances privées conduirait à la fin de son principe fondateur."
+        "Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC."
       ],
-      "publishedAt": "2026-12-24T11:00:10+00:00",
-      "updatedAt": "2026-12-24T11:00:10+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-24T06:55:51+00:00",
+      "updatedAt": "2026-12-24T06:55:51+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/cibles-d-attaques-et-marginalises-les-chretiens-syriens-celebrent-noel-dans-la-peur-20261224",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "rss-excerpt",
-      "summaryInput": "62ef567075f275cb5d9daeba9bac4a4a2bd29388710d50f55fe5d2602f743cbc",
+      "summaryInput": "de8c24a40313619e245b577d6965d6d5585797a33cf6b56d7ca50d60969f168d",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-74caf6da5727456688",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
+      "bullets": [
+        "Paris avait attribué à une unité relevant des gardiens de la révolution la responsabilité de la cyberattaque ayant ciblé, dans la nuit du 11 au 12 octobre, des contrôleurs de réfrigération de supermarchés."
+      ],
+      "publishedAt": "2026-12-24T14:45:55+00:00",
+      "updatedAt": "2026-12-24T14:45:55+00:00",
+      "importance": 66,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "rss-excerpt",
+      "summaryInput": "7d1c3b94083d63ea55ba1035b73d8f24c27160c032a60746e37da19667395217",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ccbc6a6d1d91ca95fd",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
+      "bullets": [
+        "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée.",
+        "La CGT conserve la première place."
+      ],
+      "publishedAt": "2026-12-23T18:00:04+00:00",
+      "updatedAt": "2026-12-23T18:00:04+00:00",
+      "importance": 62,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "rss-excerpt",
+      "summaryInput": "eb46868173df609017fc83dbe0d8c6d60e528d5d6e59780adf01412438c47489",
       "detailLevel": "preview"
     },
     {
@@ -908,7 +879,7 @@
       "provenance": "article-extract",
       "summaryInput": "528bd0069694ce54b063921525865e526750a299b39465397d05f71be1eb6a5f",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T18:45:57.426749+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
@@ -937,31 +908,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5ba0f42385cf974326",
+      "id": "rss-4acec97545de506ef8",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Haute-Garonne : une bataille judiciaire longue de dix ans pour des copropriétaires",
+      "title": "A Pantin, après le drame des jumelles défenestrées, les habitants du quartier n'imaginent pas fêter Noël",
       "bullets": [
-        "Difficile à croire, mais cette résidence de Cugnaux (Haute-Garonne) a été construite il y a à peine onze ans.",
-        "Jusqu'à 1,30 mètre d'eau et des inondations à répétition.",
-        "L'addition, dix ans après, c'est 1,104 millions d'euros\", fait savoir Me Julien Deviers."
+        "Le drame a provoqué une énorme émotion dans le quartier ce matin.",
+        "Les voisins et les habitants du quartier totalement sidérés sont venus allumer des bougies devant les lieux du drame.",
+        "En me réveillant ce matin, j'ai appris qu'une des petites filles était décédée\", dit-elle, assaillie par l'émotion."
       ],
-      "publishedAt": "2026-12-24T20:55:53+00:00",
-      "updatedAt": "2026-12-24T20:55:53+00:00",
-      "importance": 55,
+      "publishedAt": "2026-12-24T14:05:15+00:00",
+      "updatedAt": "2026-12-24T14:05:15+00:00",
+      "importance": 54,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/immobilier/haute-garonne-une-bataille-judiciaire-longue-de-dix-ans-pour-des-coproprietaires_8343440.html",
+          "url": "https://www.franceinfo.fr/faits-divers/a-pantin-apres-le-drame-des-jumelles-defenestrees-les-habitants-du-quartier-n-imaginent-pas-feter-noel_8342888.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "article-extract",
-      "summaryInput": "c4cca6ae9fca400b6d60bcd49049e1912f7b00ae64e5b6328b620ef4ae09c4cd",
+      "summaryInput": "742eda07fead94785b4a189a6c0d315b2dc165a6b4486c2b823012dad8120cb0",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-24T23:28:02.737261+00:00",
+      "enrichedAt": "2026-12-25T13:50:34.084221+00:00",
       "context": null
     },
     {
@@ -989,6 +960,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-40af25be79e770ba2c",
+      "revision": 1,
+      "category": "france",
+      "topic": "Environnement",
+      "title": "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie",
+      "bullets": [
+        "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité…"
+      ],
+      "publishedAt": "2026-12-25T08:00:09+00:00",
+      "updatedAt": "2026-12-25T08:00:09+00:00",
+      "importance": 55,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "rss-excerpt",
+      "summaryInput": "e00ecb13467036c800101e3be82c0ebfcd8f34425fa1ff23eb9c282f0c441c88",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-0eddb3b1cb19b25ca6",
       "revision": 1,
       "category": "france",
@@ -1000,7 +995,7 @@
       ],
       "publishedAt": "2026-12-22T19:03:27+00:00",
       "updatedAt": "2026-12-22T19:03:27+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1026,7 +1021,7 @@
       ],
       "publishedAt": "2026-12-23T18:40:32+00:00",
       "updatedAt": "2026-12-23T18:40:32+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1077,7 +1072,7 @@
       ],
       "publishedAt": "2026-12-23T19:00:07+00:00",
       "updatedAt": "2026-12-23T19:00:07+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1091,76 +1086,75 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-fda32008ecb9d615fc",
+      "id": "rss-6050e3e0b6add1f5c7",
       "revision": 1,
       "category": "france",
-      "topic": "Société",
-      "title": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+      "topic": "France",
+      "title": "Chômage, IA, alternance en berne… Ces jeunes tentés de lâcher leurs études",
       "bullets": [
-        "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques.",
-        "La liesse autour de la visite en France du pape Léon XIV en septembre a laissé place à un mouvement social et une campagne électorale qui divisent les familles."
+        "RÉCIT - Face à la crise du marché du travail, certains étudiants doutent de l’utilité d’obtenir un diplôme universitaire et envisagent de commencer leur carrière professionnelle sans plus attendre."
       ],
-      "publishedAt": "2026-12-24T10:24:59+00:00",
-      "updatedAt": "2026-12-24T10:24:59+00:00",
-      "importance": 64,
+      "publishedAt": "2026-12-25T08:30:00+00:00",
+      "updatedAt": "2026-12-25T08:30:00+00:00",
+      "importance": 63,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/chomage-ia-alternance-en-berne-ces-jeunes-tentes-de-lacher-leurs-etudes-20261225",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "rss-excerpt",
-      "summaryInput": "beeb41b2af5e2808b14007786169c94319f5a7b684209277cf292ff1f10ad740",
+      "summaryInput": "d16ca07ae6af0ae51d231fc70bfa1514d6777ec02ed7b6c3d8050e83445fab74",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-954b3a387a5aca3081",
+      "id": "rss-451ee9428bb0b21d8c",
       "revision": 1,
       "category": "france",
       "topic": "Politique",
-      "title": "En Suède, des centristes font de la résistance contre la décision de leur parti de collaborer avec l’extrême droite",
+      "title": "Quinze sujets de dispute 100 % politique pour animer vos repas de fêtes : LFI et RN, bilan de Macron, vote à 16 ans, clim partout…",
       "bullets": [
-        "Dix des vingt-cinq députés du Parti du centre, dont l’ancien responsable des questions économique, Martin Adahl, continuent de s’opposer à la participation de leur formation à un gouvernement minoritaire, dépendant des Démocrates de Suède."
+        "En pleine campagne présidentielle, les débats risquent plus que jamais de s’inviter à votre table de Noël. Autant prendre un peu d’avance : voici quelques controverses brûlantes de l’actualité à glisser entre le fromage et le dessert. Avec en supplément les principaux arguments à dégainer."
       ],
-      "publishedAt": "2026-12-24T09:30:01+00:00",
-      "updatedAt": "2026-12-24T09:30:01+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/en-suede-des-centristes-font-de-la-resistance-contre-la-decision-de-leur-parti-de-collaborer-avec-l-extreme-droite_6825061_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "rss-excerpt",
-      "summaryInput": "9e8d82fffca69e2396943172eeae7ca54f56f3a88c9fe92535b394fb76f5c0c0",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-62bb5db2392471b0e4",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
-      "bullets": [
-        "Alors qu’Edouard Philippe et Gabriel Attal ont, jusqu’à présent, mené campagne à droite, le MoDem et de nombreux macronistes sont persuadés que la clé de l’élection à venir se trouve auprès des électeurs de droite et de gauche captés par Emmanuel Macron en 2017 et 2022."
-      ],
-      "publishedAt": "2026-12-24T04:30:17+00:00",
-      "updatedAt": "2026-12-24T04:30:17+00:00",
+      "publishedAt": "2026-12-24T13:00:17+00:00",
+      "updatedAt": "2026-12-24T13:00:17+00:00",
       "importance": 63,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/quinze-sujets-de-dispute-100-politique-pour-animer-vos-repas-de-fetes-lfi-et-rn-bilan-de-macron-vote-a-16-ans-clim-partout_6825088_4355770.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-25",
       "provenance": "rss-excerpt",
-      "summaryInput": "dbf3d0e2cfd081f0f58e912ce31d3388478b5ffb1f4fae066c1c298919e338dc",
+      "summaryInput": "1f7c6117104577935ac936c73f3f00ef2c1df8ddd2b1728107c91ea69f5cae3d",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-c236be3e30b75fcf50",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+      "bullets": [
+        "Quatre médecins, dont André Grimaldi et Mady Denantes, expliquent, dans une tribune au « Monde », pourquoi la proposition de David Lisnard, candidat (Nouvelle Energie) à la présidentielle, de mettre la « Sécu » en concurrence avec les assurances privées conduirait à la fin de son principe fondateur."
+      ],
+      "publishedAt": "2026-12-24T11:00:10+00:00",
+      "updatedAt": "2026-12-24T11:00:10+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-25",
+      "provenance": "rss-excerpt",
+      "summaryInput": "62ef567075f275cb5d9daeba9bac4a4a2bd29388710d50f55fe5d2602f743cbc",
       "detailLevel": "preview"
     },
     {
@@ -1175,7 +1169,7 @@
       ],
       "publishedAt": "2026-12-22T19:13:18+00:00",
       "updatedAt": "2026-12-22T19:13:18+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1186,30 +1180,6 @@
       "verifiedAt": "2026-12-25",
       "provenance": "rss-excerpt",
       "summaryInput": "1c61f330469ea1b621de72695856f971f2d5dfcf4ecf71ddcc8c74bc82ce19a7",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-10f9ca066e7d7fdcf0",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "« On ne peut pas se réjouir des conflits mais... » : Bourges, une ville au rythme de l’économie de guerre",
-      "bullets": [
-        "REPORTAGE - Une commande de 50.000 obus, des embauches en pagaille… Historiquement liée à l’industrie de la défense, la ville du Cher sait qu’une telle dépendance n’est pas sans risques, et cherche par tous les moyens à se diversifier."
-      ],
-      "publishedAt": "2026-12-21T19:26:10+00:00",
-      "updatedAt": "2026-12-21T19:26:10+00:00",
-      "importance": 61,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/on-ne-peut-pas-se-rejouir-des-conflits-mais-bourges-une-ville-au-rythme-de-l-economie-de-guerre-20261221",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-25",
-      "provenance": "rss-excerpt",
-      "summaryInput": "03ad520592cb802fe512f623bc47ca01e20c5948cac5c42f4bbe05f791d28f7d",
       "detailLevel": "preview"
     }
   ],
@@ -1248,13 +1218,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 16
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Figaro",
@@ -1272,13 +1242,13 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 9
     },
     {
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
@@ -1296,7 +1266,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 16
     },
     {
       "publisher": "Le Monde",
@@ -1320,13 +1290,13 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/societe/rss_full.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "BFM Bourse",
       "url": "https://www.tradingsat.com/rssbourse.xml",
       "ok": true,
-      "candidates": 27
+      "candidates": 24
     }
   ],
   "editorialPolicy": "Courts extraits factuels des articles accessibles ou aperçu RSS ; aucun appel IA ; pas de contournement des abonnements."
