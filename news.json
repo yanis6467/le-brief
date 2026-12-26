@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2026-12-26",
-  "preparedAt": "2026-12-26T18:06:17.033659+00:00",
+  "preparedAt": "2026-12-26T21:52:00.635530+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -217,33 +217,6 @@
       "context": null
     },
     {
-      "id": "rss-0b27f2268b08537854",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
-      "bullets": [
-        "Les Américains \"sont en train d'essayer de voler notre gastronomie, mais aussi notre valeur ajoutée\".",
-        "\"On ne peut pas accepter que des produits tels que le munster (...) deviennent génériques, c'est le comble\", a-t-il conclu."
-      ],
-      "publishedAt": "2026-12-25T15:21:04+00:00",
-      "updatedAt": "2026-12-25T15:21:04+00:00",
-      "importance": 57,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-26",
-      "provenance": "article-extract",
-      "summaryInput": "18ed1f5c5d108bed6337bcd0bdb61acebd2ab407a8fbac11c44425f6a6d49c1d",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-26T13:08:04.116690+00:00",
-      "context": null
-    },
-    {
       "id": "rss-f7cf7c7929874c8c49",
       "revision": 1,
       "category": "eco",
@@ -294,27 +267,52 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-04d8a031ef806bbd3a",
+      "id": "rss-0e009ae30892391127",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
+      "title": "Dans les mines de la République démocratique du Congo, les Américains tentent leur retour face à la Chine",
       "bullets": [
-        "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère."
+        "RÉCIT - Après avoir largement déserté le secteur minier congolais, les investisseurs américains cherchent à reprendre pied dans l’un des principaux réservoirs mondiaux de cuivre et de cobalt."
       ],
-      "publishedAt": "2026-12-26T09:30:04+00:00",
-      "updatedAt": "2026-12-26T09:30:04+00:00",
+      "publishedAt": "2026-12-24T17:32:12+00:00",
+      "updatedAt": "2026-12-24T17:32:12+00:00",
       "importance": 55,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/dans-les-mines-de-la-republique-democratique-du-congo-les-americains-tentent-leur-retour-face-a-la-chine-20261224",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-26",
       "provenance": "rss-excerpt",
-      "summaryInput": "cfca68ccfd8f0e9ffdca18b98e7787ce328dfdd65afeb59a1efab2fb00501388",
+      "summaryInput": "5a69f6ccaca32703c029ab49b8e0509ff2cbe82fe861ef24afb30ea52bc63de1",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-934c22196d271dc160",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Bientôt du camembert, du parmesan ou de la feta «made in USA» ? Les AOP européennes menacées par une nouvelle loi de Donald Trump",
+      "bullets": [
+        "Promulguée par le président américain mercredi 23 décembre, cette loi-cadre agricole autorise les producteurs américains à utiliser 53 dénominations alimentaires, dont beaucoup d’appellations protégées européennes.",
+        "De quoi susciter de vives inquiétudes sur le Vieux Continent."
+      ],
+      "publishedAt": "2026-12-24T17:30:00+00:00",
+      "updatedAt": "2026-12-24T17:30:00+00:00",
+      "importance": 55,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conso/bientot-du-camembert-du-parmesan-ou-de-la-feta-made-in-usa-les-aop-europeennes-menacees-par-une-nouvelle-loi-de-donald-trump-20261224",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-26",
+      "provenance": "rss-excerpt",
+      "summaryInput": "cfcb3bc32e0e1aa956a7fad61700f54df4479b9f20d98405257f767184741b43",
       "detailLevel": "preview"
     },
     {
@@ -386,7 +384,7 @@
       ],
       "publishedAt": "2026-12-24T09:32:02+00:00",
       "updatedAt": "2026-12-24T09:32:02+00:00",
-      "importance": 55,
+      "importance": 54,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -399,6 +397,34 @@
       "summaryInput": "6db904a6dc063288db751f9368266e51e3121c640e9dc56186aca8758e19b762",
       "detailLevel": "article",
       "enrichedAt": "2026-12-26T13:08:04.116690+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6a790ea0af7b862c9c",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"Notre préparation a été intensive\" : alors que la pression américaine s'intensifie, Cuba se dit prêt à résister",
+      "bullets": [
+        "Pour les télévisions américaines, le navire présent au large de Cuba est un signal de plus d'une possible opération militaire.",
+        "Le président Miguel Díaz-Canel assure que les Américains n'arriveront jamais à leurs fins : \"Notre préparation a été intensive pour transformer chaque champ de bataille en un enfer sur terre, pour n'importe quel envahisseur.\" La pression américaine rappelle l'exercice à Caracas, au Venezuela, jusqu'à l'opération militaire de janvier dernier.",
+        "La Chine appelle les États-Unis à cesser immédiatement leurs menaces contre Cuba."
+      ],
+      "publishedAt": "2026-12-26T20:43:37+00:00",
+      "updatedAt": "2026-12-26T20:43:37+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/notre-preparation-a-ete-intensive-alors-que-la-pression-americaine-s-intensifie-cuba-se-dit-pret-a-resister_8345492.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-26",
+      "provenance": "article-extract",
+      "summaryInput": "fa19c2c0dc8867e2e4cfb125bc19bda694bf9f804b434f96b8a7da246e0996bb",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-26T21:52:00.635530+00:00",
       "context": null
     },
     {
@@ -423,31 +449,6 @@
       "verifiedAt": "2026-12-26",
       "provenance": "rss-excerpt",
       "summaryInput": "dda0987f8add4dba6f5345080a9d649a91432173bd1903eb5124cc7c154407d8",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-b88d6a81e4450d6984",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
-      "bullets": [
-        "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe.",
-        "Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documentation, le pays espère que ces crimes contre la nature ne resteront pas…"
-      ],
-      "publishedAt": "2026-12-26T05:00:08+00:00",
-      "updatedAt": "2026-12-26T05:00:08+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-26",
-      "provenance": "rss-excerpt",
-      "summaryInput": "f9d61c2e6515f171eb9ef8c90319e412b64cab708fef7401f512f9ecfe340db0",
       "detailLevel": "preview"
     },
     {
@@ -497,34 +498,6 @@
       "provenance": "rss-excerpt",
       "summaryInput": "01b6aa2150c93e7a9f634ac0561ac878132ba6c3dd170d4ec487741f37fae4a8",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-ed0d95258eaf5ebf3d",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
-      "bullets": [
-        "La Russie a frappé Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins un mort et ignorant les appels à prolonger le cessez-le-feu de Noël qui avait permis une nette diminution des hostilités.",
-        "Plus de 3 000 immeubles résidentiels étaient sans chauffage samedi à Kiev après la reprise des frappes russes, a rapporté le président, Volodymyr Zelensky, samedi après-midi.",
-        "Les deux suivants sont prévus du 31 décembre au 2 janvier pour le Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe."
-      ],
-      "publishedAt": "2026-12-26T16:11:57+00:00",
-      "updatedAt": "2026-12-26T16:11:57+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-26",
-      "provenance": "article-extract",
-      "summaryInput": "0faf95c720937b25211a397c4b1d4961377541f13baf40a2e8be9938819d2fb8",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-26T18:06:17.033659+00:00",
-      "context": null
     },
     {
       "id": "rss-ead143597ac59a3e12",
@@ -629,55 +602,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-e423c231eb76d05b94",
+      "id": "rss-6f7ae9e02aeb7a6b46",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "À Odessa, pendant la trêve de Noël, les Ukrainiens s’efforcent de profiter « d’une vie normale comme avant la guerre » : le récit de l’envoyée spéciale du Figaro",
+      "title": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile",
       "bullets": [
-        "REPORTAGE - Une procession, une sortie avec les enfants, une nuit sans guetter le ciel… Entré en vigueur mercredi soir après des frappes massives sur le pays, le cessez-le-feu a offert un répit au grand port de la mer Noire."
+        "Depuis l’entrée en vigueur d’un cessez-le-feu entre Israël et le mouvement islamiste palestinien Hamas, en octobre 2025, les frappes israéliennes ont diminué sans jamais cesser."
       ],
-      "publishedAt": "2026-12-25T19:00:00+00:00",
-      "updatedAt": "2026-12-25T19:00:00+00:00",
-      "importance": 66,
+      "publishedAt": "2026-12-26T13:11:07+00:00",
+      "updatedAt": "2026-12-26T13:11:07+00:00",
+      "importance": 67,
       "sources": [
         {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/a-odessa-pendant-la-treve-de-noel-les-ukrainiens-s-efforcent-de-profiter-d-une-vie-normale-comme-avant-la-guerre-le-recit-de-l-envoyee-speciale-du-figaro-20261225",
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2026-12-26",
       "provenance": "rss-excerpt",
-      "summaryInput": "8d9412f7e808ec6d0aa0a8bd70309d3c86281e3ea49c7a96e13cfa1f6bd7b1c2",
+      "summaryInput": "1e50bf24da3451e505e0e488ef67e0b5274886e6a880c00d2e427e0542aacaa6",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-720831e2e6c06c201e",
+      "id": "rss-2a4c8d67ad03b1b961",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+      "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
       "bullets": [
-        "Le Hezbollah bloque, samedi 26 décembre, les axes routiers menant à l'aéroport de Beyrouth, reprenant sa mobilisation contre le gouvernement libanais après une brève suspension pour Noël.",
-        "Les manifestations ont été déclenchées par la décision du gouvernement de porter devant la plus haute juridiction pénale d'exception du Liban l'affaire de la saisie d'une demi-tonne d'explosifs du Hezbollah.",
-        "Le mouvement affirme que cette cargaison était destinée à sa lutte contre Israël, dont les forces occupent toujours une partie du sud du Liban."
+        "Plusieurs milliers de personnes sont rassemblées samedi soir à Tel-Aviv à l'appel de l'ancien Premier ministre israélien Benjamin Nétanyahou pour protester contre le gouvernement de Gadi Eisenkot, une semaine après un rassemblement marqué par des violences d'une intensité inhabituelle en Israël.",
+        "Les tensions se sont exacerbées dans le pays depuis l'investiture le 10 décembre du gouvernement de M.",
+        "Évincé après avoir cumulé 19 ans au pouvoir depuis 1996, Benyamin Nétanyahou multiplie les appels à la mobilisation pour faire tomber le gouvernement, dont il conteste la légitimité."
       ],
-      "publishedAt": "2026-12-26T16:10:35+00:00",
-      "updatedAt": "2026-12-26T16:10:35+00:00",
+      "publishedAt": "2026-12-26T20:07:12+00:00",
+      "updatedAt": "2026-12-26T20:07:12+00:00",
       "importance": 65,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
+          "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-26",
       "provenance": "article-extract",
-      "summaryInput": "44608f588f41d266f1e9db1fb2230bfb4519d47eaaf1044f1fe3e821d39dcafd",
+      "summaryInput": "5bc910ffb21853585b6a7dfe83662d5eb23646a8a32fd3a8a82fc1aa200593cf",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T18:06:17.033659+00:00",
+      "enrichedAt": "2026-12-26T21:52:00.635530+00:00",
       "context": null
     },
     {
@@ -691,8 +664,8 @@
         "La manifestation avait dégénéré en émeute, faisant 43 blessés parmi les forces de l'ordre et entraînant 45 interpellations, selon la police.",
         "Ces élus sont accusés par l'opposition de soutenir le mouvement islamiste palestinien Hamas, auteur le 7 octobre 2023 de l'attaque la plus meurtrière de l'histoire d'Israël, qui a déclenché la guerre dans la bande de Gaza."
       ],
-      "publishedAt": "2026-12-26T15:32:54+00:00",
-      "updatedAt": "2026-12-26T15:32:54+00:00",
+      "publishedAt": "2026-12-26T19:50:56+00:00",
+      "updatedAt": "2026-12-26T19:50:56+00:00",
       "importance": 65,
       "sources": [
         {
@@ -704,6 +677,34 @@
       "verifiedAt": "2026-12-26",
       "provenance": "article-extract",
       "summaryInput": "872d283d677131926533da2482a666c31b54fe7c09592d85676be959de95f86a",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-26T18:06:17.033659+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-720831e2e6c06c201e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+      "bullets": [
+        "Le Hezbollah bloque, samedi 26 décembre, les axes routiers menant à l'aéroport de Beyrouth, reprenant sa mobilisation contre le gouvernement libanais après une brève suspension pour Noël.",
+        "Les manifestations ont été déclenchées par la décision du gouvernement de porter devant la plus haute juridiction pénale d'exception du Liban l'affaire de la saisie d'une demi-tonne d'explosifs du Hezbollah.",
+        "Le mouvement affirme que cette cargaison était destinée à sa lutte contre Israël, dont les forces occupent toujours une partie du sud du Liban."
+      ],
+      "publishedAt": "2026-12-26T19:39:38+00:00",
+      "updatedAt": "2026-12-26T19:39:38+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-26",
+      "provenance": "article-extract",
+      "summaryInput": "44608f588f41d266f1e9db1fb2230bfb4519d47eaaf1044f1fe3e821d39dcafd",
       "detailLevel": "article",
       "enrichedAt": "2026-12-26T18:06:17.033659+00:00",
       "context": null
@@ -822,7 +823,7 @@
       ],
       "publishedAt": "2026-12-22T19:03:27+00:00",
       "updatedAt": "2026-12-22T19:03:27+00:00",
-      "importance": 70,
+      "importance": 69,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -836,31 +837,31 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b4ef5453b6d7efac39",
+      "id": "rss-8bab348c1b1f5d1197",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre",
+      "title": "Disparition de Joy Valentin, 15 ans : d'importantes recherches mobilisent les habitants de Meurthe-et-Moselle",
       "bullets": [
-        "L'homme de 48 ans suspecté d'avoir défenestré mercredi à Pantin (Seine-Saint-Denis) les deux bébés jumelles de son ex-compagne, dont il n'est pas le père, a été présenté à un juge d'instruction samedi 26 décembre.",
-        "Un pansement blanc barrait son arcade sourcilière droite.",
-        "Séparé de la mère des nourrissons depuis plusieurs années, l'homme, d'origine burkinabè et qui vit en Italie, a conservé des contacts réguliers avec les deux enfants issus de leur union, qui sont âgés de 11 et 14 ans et vivent à Pantin avec leur mère."
+        "Jeudi 24 décembre, l'adolescente quitte la maison de ses parents vers 3 heures du matin.",
+        "À 3 heures du matin, il a aboyé.",
+        "250 bénévoles réunis pour aider dans les recherchesAvec le renfort de réservistes, des fouilles approfondies du canal débuteront dimanche 27 décembre."
       ],
-      "publishedAt": "2026-12-26T17:14:10+00:00",
-      "updatedAt": "2026-12-26T17:14:10+00:00",
-      "importance": 55,
+      "publishedAt": "2026-12-26T20:27:50+00:00",
+      "updatedAt": "2026-12-26T20:27:50+00:00",
+      "importance": 59,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-valentin-15-ans-d-importantes-recherches-mobilisent-les-habitants-de-meurthe-et-moselle_8345453.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2026-12-26",
       "provenance": "article-extract",
-      "summaryInput": "e83801cfc90196773882da01eecabe825a8caedae6727ad2f44d8280c9cd250d",
+      "summaryInput": "997e07f3f8035bf682460a6f77ab5ab364b3ff089cdfa5e278051370ed64a862",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T18:06:17.033659+00:00",
+      "enrichedAt": "2026-12-26T21:52:00.635530+00:00",
       "context": null
     },
     {
@@ -875,7 +876,7 @@
       ],
       "publishedAt": "2026-12-25T08:00:05+00:00",
       "updatedAt": "2026-12-25T08:00:05+00:00",
-      "importance": 57,
+      "importance": 56,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -899,7 +900,7 @@
       ],
       "publishedAt": "2026-12-25T08:00:09+00:00",
       "updatedAt": "2026-12-25T08:00:09+00:00",
-      "importance": 53,
+      "importance": 52,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -949,7 +950,7 @@
       ],
       "publishedAt": "2026-12-25T18:11:54+00:00",
       "updatedAt": "2026-12-25T18:11:54+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1012,6 +1013,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-3fcae68618080851be",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Cibles d’attaques et marginalisés, les chrétiens syriens célèbrent Noël dans la peur",
+      "bullets": [
+        "Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC."
+      ],
+      "publishedAt": "2026-12-24T06:55:51+00:00",
+      "updatedAt": "2026-12-24T06:55:51+00:00",
+      "importance": 62,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/cibles-d-attaques-et-marginalises-les-chretiens-syriens-celebrent-noel-dans-la-peur-20261224",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-26",
+      "provenance": "rss-excerpt",
+      "summaryInput": "de8c24a40313619e245b577d6965d6d5585797a33cf6b56d7ca50d60969f168d",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-6050e3e0b6add1f5c7",
       "revision": 1,
       "category": "france",
@@ -1022,7 +1047,7 @@
       ],
       "publishedAt": "2026-12-25T08:30:00+00:00",
       "updatedAt": "2026-12-25T08:30:00+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1057,31 +1082,6 @@
       "verifiedAt": "2026-12-26",
       "provenance": "rss-excerpt",
       "summaryInput": "4bb49fcbcf41cba03072b0f28c9c6d736a023eba3e14d8c542b5d5733a649903",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-5bb8195d7271c5c5b6",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Bac dépassé, orientation par l’échec, impact de l’IA… La Cour des comptes appelle à fixer « un cap stratégique clair » pour les universités",
-      "bullets": [
-        "DÉCRYPTAGE - Dans une note datée du 20 décembre, les magistrats excluent un scénario de « réinvestissement public massif ».",
-        "Ils préconisent une « réforme structurelle », qui mettrait à l’honneur les filières « techniques, professionnelles et d’apprentissage »."
-      ],
-      "publishedAt": "2026-12-22T19:13:18+00:00",
-      "updatedAt": "2026-12-22T19:13:18+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/bac-depasse-orientation-par-l-echec-impact-de-l-ia-la-cour-des-comptes-appelle-a-fixer-un-cap-strategique-clair-pour-les-universites-20261222",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-26",
-      "provenance": "rss-excerpt",
-      "summaryInput": "1c61f330469ea1b621de72695856f971f2d5dfcf4ecf71ddcc8c74bc82ce19a7",
       "detailLevel": "preview"
     },
     {
@@ -1121,7 +1121,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "publisher": "Franceinfo",
@@ -1145,7 +1145,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
