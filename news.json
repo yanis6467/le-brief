@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-26",
-  "preparedAt": "2026-12-26T21:52:00.635530+00:00",
+  "edition": "2026-12-27",
+  "preparedAt": "2026-12-27T01:30:26.130905+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -18,7 +18,7 @@
       ],
       "publishedAt": "2026-12-26T12:09:31+00:00",
       "updatedAt": "2026-12-26T12:09:31+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -26,7 +26,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "9f4f804aa78f17af8cda5405dc52b3c456fa5a780d603e51abb72a361b7463b7",
       "detailLevel": "preview"
@@ -50,7 +50,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "92012ae32bd7f85a2a9320ef8aa2c22a0efeeb2d78fbe5de3dec81824ca819a1",
       "detailLevel": "preview"
@@ -74,7 +74,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "94feaff861300d7f686be54705d0f90303e3ba8d0cd78dd601d1650f0930c8b8",
       "detailLevel": "preview"
@@ -100,11 +100,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "10f8698dae96b72d7848567e34685b2c3e85b92fcde0f5415bbbc4eda06b5374",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T13:08:04.116690+00:00",
+      "enrichedAt": "2026-12-27T01:30:26.130905+00:00",
       "context": null
     },
     {
@@ -128,11 +128,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "5e03e375d96fbe400d000e072ce81dad6e56f8899e90b309e8f7f2f33f11b677",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T13:08:04.116690+00:00",
+      "enrichedAt": "2026-12-27T01:30:26.130905+00:00",
       "context": null
     },
     {
@@ -148,7 +148,7 @@
       ],
       "publishedAt": "2026-12-24T12:14:05+00:00",
       "updatedAt": "2026-12-24T12:14:05+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -156,11 +156,39 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "1a534ac0e6f9f40bf01d22d6f15ffe18645871866527a306f170e767e263bbd5",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T13:08:04.116690+00:00",
+      "enrichedAt": "2026-12-27T01:30:26.130905+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-6c4d054f399588c550",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "125 hectares de bâtiments en glace : en Chine, le festival de Harbin dresse un village enchanté aux airs de conte de fées",
+      "bullets": [
+        "Le Festival de glace de Harbin, un lieu aussi magique qu'éphémère car ces immenses monuments, palais, temples, pagodes ou toboggans, longs de plus de 500 mètres, sont tous sculptés dans la glace.",
+        "Toujours plus vite, en 20 jours à peine, pour un chantier titanesque : 10 000 ouvriers, tailleurs, sculpteurs, ingénieurs ont bâti cette ville de glace et de neige.",
+        "Comptez 28 euros le ticket d'entrée le jour, 45 euros la nuit."
+      ],
+      "publishedAt": "2026-12-26T22:48:02+00:00",
+      "updatedAt": "2026-12-26T22:48:02+00:00",
+      "importance": 59,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "provenance": "article-extract",
+      "summaryInput": "dafaca739643d599f31ac1a6beaa0900f32366c6573c1bb68c7d009cb8840397",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-27T01:30:26.130905+00:00",
       "context": null
     },
     {
@@ -183,7 +211,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "5d10776768602c519de445df75121e19146abbaf0a3a4b479e5945fa8d8b6ef8",
       "detailLevel": "preview"
@@ -209,11 +237,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "d941fd4a798a71061646e9d1ae7a3309b027192e12a25464d44455b848f9da61",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T13:08:04.116690+00:00",
+      "enrichedAt": "2026-12-27T01:30:26.130905+00:00",
       "context": null
     },
     {
@@ -236,7 +264,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "eb692742af35e3fc6167914f754583169b206f1b294bfe8002e3e73ed9dae653",
       "detailLevel": "preview"
@@ -261,7 +289,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "ae16164447d3305ebf5442e48dbeedc49f41da4ab1975bc79132d2c1afaf7807",
       "detailLevel": "preview"
@@ -285,34 +313,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "5a69f6ccaca32703c029ab49b8e0509ff2cbe82fe861ef24afb30ea52bc63de1",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-934c22196d271dc160",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Bientôt du camembert, du parmesan ou de la feta «made in USA» ? Les AOP européennes menacées par une nouvelle loi de Donald Trump",
-      "bullets": [
-        "Promulguée par le président américain mercredi 23 décembre, cette loi-cadre agricole autorise les producteurs américains à utiliser 53 dénominations alimentaires, dont beaucoup d’appellations protégées européennes.",
-        "De quoi susciter de vives inquiétudes sur le Vieux Continent."
-      ],
-      "publishedAt": "2026-12-24T17:30:00+00:00",
-      "updatedAt": "2026-12-24T17:30:00+00:00",
-      "importance": 55,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conso/bientot-du-camembert-du-parmesan-ou-de-la-feta-made-in-usa-les-aop-europeennes-menacees-par-une-nouvelle-loi-de-donald-trump-20261224",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-26",
-      "provenance": "rss-excerpt",
-      "summaryInput": "cfcb3bc32e0e1aa956a7fad61700f54df4479b9f20d98405257f767184741b43",
       "detailLevel": "preview"
     },
     {
@@ -328,7 +331,7 @@
       ],
       "publishedAt": "2026-12-24T12:21:58+00:00",
       "updatedAt": "2026-12-24T12:21:58+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -336,7 +339,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "c52304ddabba7bf86bb24193f72e2cae96456f7ca2cca99ec5350f33dfe80897",
       "detailLevel": "article",
@@ -356,7 +359,7 @@
       ],
       "publishedAt": "2026-12-24T10:35:38+00:00",
       "updatedAt": "2026-12-24T10:35:38+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -364,11 +367,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "d7c046e68148dde661a27ac2e1d1d7033f563092c94f1acb6ef33d7d0518a15d",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T13:08:04.116690+00:00",
+      "enrichedAt": "2026-12-27T01:30:26.130905+00:00",
       "context": null
     },
     {
@@ -392,11 +395,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "6db904a6dc063288db751f9368266e51e3121c640e9dc56186aca8758e19b762",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T13:08:04.116690+00:00",
+      "enrichedAt": "2026-12-27T01:30:26.130905+00:00",
       "context": null
     },
     {
@@ -410,8 +413,8 @@
         "Le président Miguel Díaz-Canel assure que les Américains n'arriveront jamais à leurs fins : \"Notre préparation a été intensive pour transformer chaque champ de bataille en un enfer sur terre, pour n'importe quel envahisseur.\" La pression américaine rappelle l'exercice à Caracas, au Venezuela, jusqu'à l'opération militaire de janvier dernier.",
         "La Chine appelle les États-Unis à cesser immédiatement leurs menaces contre Cuba."
       ],
-      "publishedAt": "2026-12-26T20:43:37+00:00",
-      "updatedAt": "2026-12-26T20:43:37+00:00",
+      "publishedAt": "2026-12-26T22:31:27+00:00",
+      "updatedAt": "2026-12-26T22:31:27+00:00",
       "importance": 79,
       "sources": [
         {
@@ -420,7 +423,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "fa19c2c0dc8867e2e4cfb125bc19bda694bf9f804b434f96b8a7da246e0996bb",
       "detailLevel": "article",
@@ -446,7 +449,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "dda0987f8add4dba6f5345080a9d649a91432173bd1903eb5124cc7c154407d8",
       "detailLevel": "preview"
@@ -470,7 +473,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "9507ab296af6043ca85fc32dfff854dd262b946690af7b1e1e60b955df735bb6",
       "detailLevel": "preview"
@@ -486,7 +489,7 @@
       ],
       "publishedAt": "2026-12-23T12:03:03+00:00",
       "updatedAt": "2026-12-23T12:03:03+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -494,7 +497,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "01b6aa2150c93e7a9f634ac0561ac878132ba6c3dd170d4ec487741f37fae4a8",
       "detailLevel": "preview"
@@ -519,7 +522,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "b366bea88fcae63225e84c661d20f5a6d9179a66baebc2260ff4a779ebc090c6",
       "detailLevel": "preview"
@@ -543,7 +546,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "ce87cb5c57d7c8321d9648c97be94401ff5443ac2ac98471ad0413b6b078496e",
       "detailLevel": "preview"
@@ -569,7 +572,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "d0ae10e40faf3761d28fe5ce9ab4a26e79cdf1ff018805aa2601bd760ae7e4d3",
       "detailLevel": "article",
@@ -588,7 +591,7 @@
       ],
       "publishedAt": "2026-12-26T13:29:38+00:00",
       "updatedAt": "2026-12-26T13:29:38+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -596,23 +599,23 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "d250ce341bbff8ad5260313d4c023351fbd25b37c981e9c0656a059d60278443",
       "detailLevel": "preview"
     },
     {
       "id": "rss-6f7ae9e02aeb7a6b46",
-      "revision": 1,
+      "revision": 2,
       "category": "world",
       "topic": "International",
-      "title": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile",
+      "title": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile ; Israël annonce avoir tué un dirigeant du Hamas",
       "bullets": [
         "Depuis l’entrée en vigueur d’un cessez-le-feu entre Israël et le mouvement islamiste palestinien Hamas, en octobre 2025, les frappes israéliennes ont diminué sans jamais cesser."
       ],
       "publishedAt": "2026-12-26T13:11:07+00:00",
       "updatedAt": "2026-12-26T13:11:07+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -620,9 +623,34 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
-      "summaryInput": "1e50bf24da3451e505e0e488ef67e0b5274886e6a880c00d2e427e0542aacaa6",
+      "summaryInput": "f66b7c433d3ec312f0f7f82dc7e5f0d2d518934d77a9f11d9c19aa938809add5",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1f601130de8e6507f4",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel Aviv, contre le gouvernement Eisenkot",
+      "bullets": [
+        "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou.",
+        "La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche."
+      ],
+      "publishedAt": "2026-12-26T23:45:21+00:00",
+      "updatedAt": "2026-12-26T23:45:21+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "provenance": "rss-excerpt",
+      "summaryInput": "3a0533815d5fd257d45a6c270b3e4d49d3e1398588c1ece3f556cd01ab8dd01b",
       "detailLevel": "preview"
     },
     {
@@ -636,8 +664,8 @@
         "Les tensions se sont exacerbées dans le pays depuis l'investiture le 10 décembre du gouvernement de M.",
         "Évincé après avoir cumulé 19 ans au pouvoir depuis 1996, Benyamin Nétanyahou multiplie les appels à la mobilisation pour faire tomber le gouvernement, dont il conteste la légitimité."
       ],
-      "publishedAt": "2026-12-26T20:07:12+00:00",
-      "updatedAt": "2026-12-26T20:07:12+00:00",
+      "publishedAt": "2026-12-26T22:07:30+00:00",
+      "updatedAt": "2026-12-26T22:07:30+00:00",
       "importance": 65,
       "sources": [
         {
@@ -646,7 +674,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "5bc910ffb21853585b6a7dfe83662d5eb23646a8a32fd3a8a82fc1aa200593cf",
       "detailLevel": "article",
@@ -674,37 +702,9 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "872d283d677131926533da2482a666c31b54fe7c09592d85676be959de95f86a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-26T18:06:17.033659+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-720831e2e6c06c201e",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
-      "bullets": [
-        "Le Hezbollah bloque, samedi 26 décembre, les axes routiers menant à l'aéroport de Beyrouth, reprenant sa mobilisation contre le gouvernement libanais après une brève suspension pour Noël.",
-        "Les manifestations ont été déclenchées par la décision du gouvernement de porter devant la plus haute juridiction pénale d'exception du Liban l'affaire de la saisie d'une demi-tonne d'explosifs du Hezbollah.",
-        "Le mouvement affirme que cette cargaison était destinée à sa lutte contre Israël, dont les forces occupent toujours une partie du sud du Liban."
-      ],
-      "publishedAt": "2026-12-26T19:39:38+00:00",
-      "updatedAt": "2026-12-26T19:39:38+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-26",
-      "provenance": "article-extract",
-      "summaryInput": "44608f588f41d266f1e9db1fb2230bfb4519d47eaaf1044f1fe3e821d39dcafd",
       "detailLevel": "article",
       "enrichedAt": "2026-12-26T18:06:17.033659+00:00",
       "context": null
@@ -729,7 +729,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "3a9acf1a6783a37b1bbcd6a591e5754e2f0b0fe00b89834f86cb2e05739ea5b1",
       "detailLevel": "preview"
@@ -754,7 +754,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "87e0148f026875988d46e9d47c1e2510d04a4a516a6009b23e472ae1cb7ce1cf",
       "detailLevel": "preview"
@@ -779,7 +779,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "8b8fcbf3c1c3f0d31cca44b0477ea6c1948b66e6346c88dcb749db4b857a6d74",
       "detailLevel": "preview"
@@ -804,7 +804,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
       "summaryInput": "528bd0069694ce54b063921525865e526750a299b39465397d05f71be1eb6a5f",
       "detailLevel": "article",
@@ -831,24 +831,24 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "beabbe2da3b4a6daf50621fd19b451044bce88d0d04201e9e74ff4216f2f40d7",
       "detailLevel": "preview"
     },
     {
       "id": "rss-8bab348c1b1f5d1197",
-      "revision": 1,
+      "revision": 2,
       "category": "france",
       "topic": "Faits divers",
       "title": "Disparition de Joy Valentin, 15 ans : d'importantes recherches mobilisent les habitants de Meurthe-et-Moselle",
       "bullets": [
         "Jeudi 24 décembre, l'adolescente quitte la maison de ses parents vers 3 heures du matin.",
         "À 3 heures du matin, il a aboyé.",
-        "250 bénévoles réunis pour aider dans les recherchesAvec le renfort de réservistes, des fouilles approfondies du canal débuteront dimanche 27 décembre."
+        "Plus tôt dans la journée, samedi 26 décembre, les recherches des bénévoles n'ont rien donné."
       ],
-      "publishedAt": "2026-12-26T20:27:50+00:00",
-      "updatedAt": "2026-12-26T20:27:50+00:00",
+      "publishedAt": "2026-12-26T22:21:41+00:00",
+      "updatedAt": "2026-12-26T22:21:41+00:00",
       "importance": 59,
       "sources": [
         {
@@ -857,11 +857,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "article-extract",
-      "summaryInput": "997e07f3f8035bf682460a6f77ab5ab364b3ff089cdfa5e278051370ed64a862",
+      "summaryInput": "4a02341d252ecbe87fe6bad8e96727367dd8b9932ec324d55e58e0bc8170e8bd",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-26T21:52:00.635530+00:00",
+      "enrichedAt": "2026-12-27T01:30:26.130905+00:00",
       "context": null
     },
     {
@@ -884,7 +884,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "00add216159a6bcfb07bc7bdbb7e5d083b20b24f16661f433542e4b28def7136",
       "detailLevel": "preview"
@@ -908,7 +908,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "e00ecb13467036c800101e3be82c0ebfcd8f34425fa1ff23eb9c282f0c441c88",
       "detailLevel": "preview"
@@ -933,7 +933,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "ae6a75355e69cd77cc03c59005c7b92af85630736617e1512e64f03e637fc692",
       "detailLevel": "preview"
@@ -958,7 +958,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "ab8231592bad812044807d2b329446ede740ba6a1a5a33254076e284230c1c60",
       "detailLevel": "preview"
@@ -983,7 +983,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "591614f87436f90dc38d981a4ca41c92517ec0123a611144c45c62b191b81b55",
       "detailLevel": "preview"
@@ -1007,33 +1007,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "7d1c3b94083d63ea55ba1035b73d8f24c27160c032a60746e37da19667395217",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-3fcae68618080851be",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Cibles d’attaques et marginalisés, les chrétiens syriens célèbrent Noël dans la peur",
-      "bullets": [
-        "Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC."
-      ],
-      "publishedAt": "2026-12-24T06:55:51+00:00",
-      "updatedAt": "2026-12-24T06:55:51+00:00",
-      "importance": 62,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/cibles-d-attaques-et-marginalises-les-chretiens-syriens-celebrent-noel-dans-la-peur-20261224",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-26",
-      "provenance": "rss-excerpt",
-      "summaryInput": "de8c24a40313619e245b577d6965d6d5585797a33cf6b56d7ca50d60969f168d",
       "detailLevel": "preview"
     },
     {
@@ -1055,7 +1031,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "d16ca07ae6af0ae51d231fc70bfa1514d6777ec02ed7b6c3d8050e83445fab74",
       "detailLevel": "preview"
@@ -1069,8 +1045,8 @@
       "bullets": [
         "Le dispositif national de prévention du suicide, qui comprend 18 centres d’appels, voit le nombre de sollicitations croître alors que les hospitalisations de jeunes pour des tentatives de suicide et automutilations ont continué d’augmenter en 2025."
       ],
-      "publishedAt": "2026-12-26T16:00:12+00:00",
-      "updatedAt": "2026-12-26T16:00:12+00:00",
+      "publishedAt": "2026-12-26T16:00:04+00:00",
+      "updatedAt": "2026-12-26T16:00:04+00:00",
       "importance": 59,
       "sources": [
         {
@@ -1079,7 +1055,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "4bb49fcbcf41cba03072b0f28c9c6d736a023eba3e14d8c542b5d5733a649903",
       "detailLevel": "preview"
@@ -1104,9 +1080,33 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "provenance": "rss-excerpt",
       "summaryInput": "21003bc39cf58735d92e4d7801265f6ea2cc5181405c24331f07475476d41eda",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-534cd9a3b0d2663a01",
+      "revision": 1,
+      "category": "france",
+      "topic": "Justice",
+      "title": "Un ex-médecin condamné à 15 ans de prison pour viols retrouvé à Lille, après deux ans de cavale",
+      "bullets": [
+        "Antoine Devulder exerçait dans le Finistère jusqu’à sa condamnation pour viols sur son ex-épouse. Il avait disparu peu avant son procès. Un mandat d’arrêt européen avait été émis à son encontre. Il faisait aussi l’objet d’une notice rouge diffusée par Interpol."
+      ],
+      "publishedAt": "2026-12-25T16:18:12+00:00",
+      "updatedAt": "2026-12-25T16:18:12+00:00",
+      "importance": 57,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/25/un-ex-medecin-condamne-pour-viols-retrouve-a-lille-apres-deux-ans-de-cavale_6825287_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "provenance": "rss-excerpt",
+      "summaryInput": "02bab55bd63f3455134cf2635822001773a55e952328b1475c8dc118a69f4488",
       "detailLevel": "preview"
     }
   ],
@@ -1121,7 +1121,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 4
+      "candidates": 5
     },
     {
       "publisher": "Franceinfo",
