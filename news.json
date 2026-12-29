@@ -1,11 +1,39 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-28",
-  "preparedAt": "2026-12-28T19:03:52.027232+00:00",
+  "edition": "2026-12-29",
+  "preparedAt": "2026-12-29T02:25:13.201125+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
+    {
+      "id": "rss-7d09bd19f9c877bddf",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Logement social : le gouvernement allège les sanctions contre les communes hors des quotas",
+      "bullets": [
+        "\"Pour nous, une pénalité de 260 000 euros qui est ramenée à 130 000 euros aujourd'hui, c'est quand même une bouffée d'oxygène\", admet-il.",
+        "Dans sa commune de Cuges-les-Pins, il y en a à peine 10 % contre les 25 % exigés par la loi de Solidarité et renouvellement urbain, dite \"SRU\".",
+        "Ce n'est pas normal quand on sait qu'il y a 2,9 millions de Français qui attendent un logement social.\"Sur les plus de 2 000 communes soumises à la loi SRU, plus de la moitié d'entre elles ne respecteraient pas les quotas de logements sociaux."
+      ],
+      "publishedAt": "2026-12-28T22:39:02+00:00",
+      "updatedAt": "2026-12-28T22:39:02+00:00",
+      "importance": 97,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/logement-social-le-gouvernement-allege-les-sanctions-contre-les-communes-hors-des-quotas_8347628.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "2ddde8f286ab2e4c7d736a49ec2502bd349c6f33b1a9772c60be667b0800e3ad",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
+      "context": null
+    },
     {
       "id": "rss-2b94ff2ffc4db89440",
       "revision": 1,
@@ -19,7 +47,7 @@
       ],
       "publishedAt": "2026-12-28T14:10:11+00:00",
       "updatedAt": "2026-12-28T14:10:11+00:00",
-      "importance": 83,
+      "importance": 82,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -27,7 +55,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "c9e652a9b8cd5d7e554b8ffc5c5eac7dd82e6f703783169cdac4d470d40dd024",
       "detailLevel": "article",
@@ -54,7 +82,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "9191be4585150b5888cd5b49374e7369db1e26eb36eb929b370f9c1529f87d80",
       "detailLevel": "preview"
@@ -78,7 +106,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "fd4d1be6c283841e03e9e25e2ea042837066c6bd5858992fef999bc5e0219baf",
       "detailLevel": "preview"
@@ -96,7 +124,7 @@
       ],
       "publishedAt": "2026-12-28T07:10:18+00:00",
       "updatedAt": "2026-12-28T07:10:18+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -104,37 +132,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "41db2eabf4357b9b60cb3d21e448cfc5b91978ef2cafed87125f25897528f80e",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-28T08:09:27.839309+00:00",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
       "context": null
-    },
-    {
-      "id": "rss-407b4eb1abc0f47dad",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Brie, camembert, gorgonzola, parmesan… La France et l’Italie sous la menace du «Farm bill» de Donald Trump",
-      "bullets": [
-        "DÉCRYPTAGE - La loi agricole promulguée avant Noël, assortie d’un plan de financement de 1400 milliards de dollars, attaque les indications géographiques européennes.",
-        "Elle est vue comme une concurrence déloyale pour les Européens."
-      ],
-      "publishedAt": "2026-12-27T10:50:59+00:00",
-      "updatedAt": "2026-12-27T10:50:59+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/brie-camembert-gorgonzola-parmesan-la-france-et-l-italie-sous-la-menace-du-farm-bill-de-trump-20261226",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "rss-excerpt",
-      "summaryInput": "9f4f804aa78f17af8cda5405dc52b3c456fa5a780d603e51abb72a361b7463b7",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-f87d7102efd19e673f",
@@ -155,9 +158,34 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "db7db0e73bc51a3abe92fc02e35923b2be08e25a7f3fa08f5d5666f215be268c",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-44290c585600858bb3",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
+      "bullets": [
+        "Les principales autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain lundi matin, en raison des risques de tirs de missiles et de DCA (défense contre avion).",
+        "Ce qui perturbe les routes aériennes dans les Caraïbes et aggrave la crise de l’aviation civile cubaine."
+      ],
+      "publishedAt": "2026-12-28T20:28:17+00:00",
+      "updatedAt": "2026-12-28T20:28:17+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "d0db25831d01df98deb0daa6c94779347d95da395a54dfc6a80d0791a2285fa2",
       "detailLevel": "preview"
     },
     {
@@ -181,12 +209,64 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "c8554b5e3646516c0b1e31b16b0e02e241cd3602c1580d9385e9a94dba077c0f",
       "detailLevel": "article",
       "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
       "context": null
+    },
+    {
+      "id": "rss-22430d1125b9647ca7",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Suppression de postes à France Travail : les salariés en colère",
+      "bullets": [
+        "Le budget 2027 prévoit de supprimer 900 postes d’agents à France Travail.",
+        "Et ce, alors qu’il y a de plus en plus de demandeurs d’emploi.",
+        "Pour les syndicalistes et les conseillers d’emploi, l’annonce passe mal."
+      ],
+      "publishedAt": "2026-12-28T19:00:02+00:00",
+      "updatedAt": "2026-12-28T19:00:02+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/emploi/pole-emploi/suppression-de-postes-a-france-travail-les-salaries-en-colere_8347163.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "9298dcb4d7cfbabcf468cd0bec4a716a18a0dd0fd0e7f7fab18eb3f38fecb673",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-49bd9c0d05f1ae7476",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "« Une excellente nouvelle » : le paracétamol 100 % « made in France » bientôt disponible",
+      "bullets": [
+        "DÉCRYPTAGE - Le gouvernement a trouvé un accord pour augmenter le prix du médicament de 6 centimes par boîte pour les industriels, sans impact sur celui réglé par les patients."
+      ],
+      "publishedAt": "2026-12-28T18:30:00+00:00",
+      "updatedAt": "2026-12-28T18:30:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/une-excellente-nouvelle-le-paracetamol-100-made-in-france-bientot-disponible-20261228",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "13a7165d90815273bdfeaf261f6b4092cd888e614b4441a39098feee96ca5cb1",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-1a40fb9cfae624af65",
@@ -209,7 +289,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "fb5939cc9b1871250d1bba8e4a98d1c72fa87d83196612473f9323735b06dd33",
       "detailLevel": "article",
@@ -237,86 +317,9 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "fc91ca818a5ab97b489682e2ce4d273c7609197aa22f13e1cc3533f349491ef9",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-d7a404a40f83d1c07b",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "« L’Europe ne se réindustrialisera pas en retardant sa transformation environnementale »",
-      "bullets": [
-        "Derrière l’échec des négociations sur la préférence européenne et l’avenir du moteur thermique dans l’automobile se pose une question cruciale pour l’UE : quelle industrie les Européens veulent-ils pour demain ?, explique dans sa chronique Stéphane Lauer, éditorialiste au « Monde »."
-      ],
-      "publishedAt": "2026-12-28T14:30:10+00:00",
-      "updatedAt": "2026-12-28T14:30:10+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/28/l-europe-ne-se-reindustrialisera-pas-en-retardant-sa-transformation-environnementale_6826063_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4ccb373c1572cf1be20278fd8385d3761083831b510cf9781c25a40c3ec5b2a3",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-b1f9ce8985d81f53b8",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Dans le Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
-      "bullets": [
-        "Le chinois Estun s’est installé dans les locaux laissés vacants par Bosch, à Schwäbisch Gmünd.",
-        "C’est le reflet d’un renversement : en 2026, pour la première fois, l’Allemagne devrait importer plus de machines industrielles de Chine qu’elle n’en a exportées."
-      ],
-      "publishedAt": "2026-12-28T12:38:29+00:00",
-      "updatedAt": "2026-12-28T12:38:29+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "rss-excerpt",
-      "summaryInput": "531f48463bb67d62dc735a12727d8e5b3b50805c6ac8def118396304e114ba1a",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-79d115327a0656c078",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Fêtes de fin d’année : les virements bancaires seront suspendus six jours, dont ceux du 1er au 3 janvier",
-      "bullets": [
-        "Si vous avez prévu d’envoyer de l’argent à vos proches pour les fêtes de fin d’année, mieux vaut anticiper.",
-        "Les virements instantanés pas concernés Plus largement, les systèmes de règlement des paiements européens sont fermés les week-ends, ainsi que certains jours fériés.",
-        "Cette interruption temporaire des virements lors des fêtes de fin d’année ne concerne que les virements standards interbancaires."
-      ],
-      "publishedAt": "2026-12-28T11:31:03+00:00",
-      "updatedAt": "2026-12-28T11:31:03+00:00",
-      "importance": 59,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "article-extract",
-      "summaryInput": "a79b10b9b611f125d3b89095d540ca57a175ceeaa6b0817406a3dfefcda9b048",
       "detailLevel": "article",
       "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
       "context": null
@@ -342,11 +345,38 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "41ee21badd6612253e585e376e292c7a4a04aff7260b1277085efd6e72dfe488",
       "detailLevel": "article",
       "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-8510565895fdc3ec64",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "\"L'impérialisme ne passera pas\" : de nombreux rassemblements organisés à La Havane et en Europe pour dénoncer les frappes américaines sur Cuba",
+      "bullets": [
+        "Plusieurs milliers de manifestants se sont rassemblés, lundi 28 décembre au soir, à Paris et dans les capitales européennes, à l'appel des partis de gauche et d'extrême gauche, pour apporter leur soutien à Cuba après l'intervention des Etats-Unis et pour dénoncer \"l'agression\" des \"yankees\".",
+        "#canal16 #franceinfo https://t.co/m4XJ4nLVkf— franceinfo (@franceinfo) December 28, 2026A Rome, ce sont plus d'un millier de personnes qui ont manifesté devant l'ambassade des Etats-Unis, brandissant des banderoles sur lesquelles on pouvait lire \"Bas les pattes de Cuba\", \"Yankee go home\" ou encore \"L'impérialisme ne passera pas\", a constaté un photographe de l'AFP."
+      ],
+      "publishedAt": "2026-12-28T20:25:01+00:00",
+      "updatedAt": "2026-12-28T20:25:01+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-imperialisme-ne-passera-pas-de-nombreux-rassemblements-organises-a-la-havane-et-en-europe-pour-denoncer-les-frappes-americaines-sur-cuba_8347601.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "753999aad44e638e595cfa78ef84a5ed52ae86eb271e6ceb0ad2af7c63eb1e4d",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
       "context": null
     },
     {
@@ -370,11 +400,204 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "b7ac58bdcdd31dd341cb6f25b36fa53429b53b3369471779eb0ef27657ee6eaa",
       "detailLevel": "article",
       "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-495884ff083e7cb338",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Frappes américaines sur La Havane : de Sao Paulo à Paris, la solidarité internationale envers Cuba",
+      "bullets": [
+        "Des milliers de personnes affichent leur soutien à Cuba dans le monde, lundi 28 décembre au soir, après les récentes frappes américaines sur le port de La Havane.",
+        "Frappe sur Cuba : Donald Trump accélère sa croisade contre les \"régimes hostiles\"",
+        "Une fillette de 6 ans meurt dans un accident de manège à La Grande-Motte"
+      ],
+      "publishedAt": "2026-12-28T22:17:23+00:00",
+      "updatedAt": "2026-12-28T22:17:23+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-la-havane-de-sao-paulo-a-paris-la-solidarite-internationale-envers-cuba_8347688.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "72abb3c078f8ce6081f888c6b6a98cc8a13b55f770ad664db78515f0507b90d2",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-cce80f4d035c1b56c0",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba",
+      "bullets": [
+        "Un drapeau des États-Unis a été mis à feu par des manifestants lors d'un rassemblement organisé place de la République à Paris, lundi 28 décembre au soir.",
+        "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
+        "Une fillette de 6 ans meurt dans un accident de manège à La Grande-Motte"
+      ],
+      "publishedAt": "2026-12-28T22:01:14+00:00",
+      "updatedAt": "2026-12-28T22:01:14+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "18c090736c09f90bd2041d93f3b553b97bf3dbaf318a78f13c7802f32996f3f8",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-a60e34f86d0edf585d",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Cuba : le chef de la diplomatie déclare \"la rupture de la relation diplomatique avec les États-Unis",
+      "bullets": [
+        "Dans la matinée, les États-Unis ont mené des frappes visant le port de la Havane, détruisant un chantier naval et une installation militaire.",
+        "Frappe sur Cuba : Donald Trump accélère sa croisade contre les \"régimes hostiles\"",
+        "Une fillette de 6 ans meurt dans un accident de manège à La Grande-Motte"
+      ],
+      "publishedAt": "2026-12-28T21:24:49+00:00",
+      "updatedAt": "2026-12-28T21:24:49+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "1f47f28cdc7f692f0d1550bb976b1b1d14e10132b8fc9a292d337c397c6491dd",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-0e6d74c0e999a0d55a",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "VIDEO. \"Quelque chose se passe après 67 ans, et ça n'est que le début\" : les relations tempétueuses de Cuba et les États-Unis",
+      "bullets": [
+        "Le président américain parle d'armes incroyablement sophistiquées, qui menaçaient les États-Unis.",
+        "\"On célèbre le fait que Cuba est enfin libre\", se réjouit une femme.",
+        "D'autres choses vont arriver\", assure de son côté un homme.\"Donald Trump veut le départ des dirigeants historiques de Cuba\"S'il parvient à renverser le régime cubain, Donald Trump pourra aussi se targuer d'avoir réussi, là où ses prédécesseurs ont échoué, à se débarrasser d'un régime communiste situé à 150 kilomètres de la Floride."
+      ],
+      "publishedAt": "2026-12-28T20:17:22+00:00",
+      "updatedAt": "2026-12-28T20:17:22+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/quelque-chose-se-passe-apres-67-ans-et-ca-n-est-que-le-debut-les-relations-tempetueuses-de-cuba-et-les-etats-unis_8347586.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "972a2505a7a1f3597979a69d080d0bec9d73f5f701671cf331309446a5078eec",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-342f97f24a27be6d91",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
+      "bullets": [
+        "Le président américain a justifié les frappes aériennes contre La Havane, en assurant que les Cubains étaient en train de se munir de nouveaux armements dans l’objectif de mener des actions contre les Etats-Unis, sans apporter de preuves.",
+        "Chuck Schumer, le leader des démocrates au Sénat, a dénoncé un «…"
+      ],
+      "publishedAt": "2026-12-28T19:40:08+00:00",
+      "updatedAt": "2026-12-28T19:40:08+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "568fd5c2459a2f5bbd745af666cdbdd93ed6aa1d4ed31ff74a54642daeeb37b3",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-682872fe2161e22503",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Frappes américaines : \"Cuba sur le point de s'effondrer\" assure Donald Trump",
+      "bullets": [
+        "“Cuba préparait des armes incroyablement sophistiquées”, affirme Donald Trump tout en reconnaissant qu’il n’a pas la preuve formelle qu’une attaque contre les États-Unis était imminente.",
+        "Frappe sur Cuba : Donald Trump accélère sa croisade contre les \"régimes hostiles\"",
+        "Une fillette de 6 ans meurt dans un accident de manège à La Grande-Motte"
+      ],
+      "publishedAt": "2026-12-28T19:30:02+00:00",
+      "updatedAt": "2026-12-28T19:30:02+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-cuba-sur-le-point-de-s-effondrer-assure-donald-trump_8347571.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "65673940d96ac4a423fa15c8c29621bbf9a49d06206511579464030528e49d4a",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-ab1c35055681efe2bc",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Après les frappes américaines sur La Havane, Donald Trump appelle Emmanuel Macron à \"se concentrer\" sur la France plutôt que sur Cuba",
+      "bullets": [
+        "Donald Trump n'a pas apprécié la prise de position française.",
+        "Le président américain a appelé Emmanuel Macron, qui a critiqué les frappes américaines contre La Havane, à \"se concentrer sur la 'Révolution française' qui semble se dérouler en ce moment et pas sur Cuba\".",
+        "Emmanuel Macron a déploré sur X une \"action militaire (…) menée en violation du droit international\", ajoutant souhaiter \"que les Etats-Unis fassent preuve de retenue\"."
+      ],
+      "publishedAt": "2026-12-28T19:19:55+00:00",
+      "updatedAt": "2026-12-28T19:19:55+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-donald-trump-appelle-emmanuel-macron-a-se-concentrer-sur-la-france-plutot-que-sur-cuba_8347568.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "article-extract",
+      "summaryInput": "45c752839566d6a78747ee7d5d0c6432eac86cc0be31ce69030af451ef05c439",
+      "detailLevel": "article",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
       "context": null
     },
     {
@@ -397,38 +620,10 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "5d4414740dc0bbf80fe79519465d0d8fb11af39b4c22eaf2047c79222cf6b7b6",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-63a6e4604a0ae4ea4a",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "\"Il ne s'agit pas d'un danger théorique\" : après les frappes américaines, Donald Trump évoque des négociations tout en menaçant l'île d'une nouvelle attaque \"dévastatrice\"",
-      "bullets": [
-        "Le président américain a salué un \"succès total\", quelques heures après les frappes contre des installations militaires et navales à La Havane, lundi 28 décembre.",
-        "Cette expression fait référence à la théorie de politique étrangère américaine, vieille de plus de 200 ans, selon laquelle l'ensemble de l'Amérique latine et centrale est la chasse gardée des Etats-Unis.",
-        "\"C'est intolérable que tout régime développe un tel programme contre nous\", a-t-il ajouté."
-      ],
-      "publishedAt": "2026-12-28T17:06:10+00:00",
-      "updatedAt": "2026-12-28T17:06:10+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "article-extract",
-      "summaryInput": "3c4fb310a2ddf61d681bd9bf11a07f3dfba065408a1353e1b1baf06a362a7eff",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
-      "context": null
     },
     {
       "id": "rss-884f26662f167763d2",
@@ -451,148 +646,9 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "15c46b326bc2213629bf5ba1743dba8039d56589c69c1e31e56d475121a75adc",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1b982ccafd325c87d7",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
-      "bullets": [
-        "Le président russe, Vladimir Poutine, a admis lors d'un appel téléphonique avec son homologue finlandais, Alexander Stubb, que le missile de croisière russe chargé d'explosifs et abattu la semaine dernière en Finlande avait bien pénétré l'espace aérien du pays, a déclaré la présidence finlandaise, lundi 28 décembre.",
-        "Cet incident avait suscité l'indignation des alliés européens et été vivement condamné.\"La Finlande avait informé au préalable ses principaux alliés et partenaires de cet entretien\" téléphonique avec Vladimir Poutine, a précisé la présidence."
-      ],
-      "publishedAt": "2026-12-28T17:00:38+00:00",
-      "updatedAt": "2026-12-28T17:00:38+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "article-extract",
-      "summaryInput": "71ee10fdf8e09959d2158cc324b028d7d519a5decf52bbfa53e0abc8dd312ff9",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-4052d9e3ddd13616f0",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "EN IMAGES. Après les frappes américaines à Cuba, les habitants de La Havane découvrent les dégâts et ceux de Miami célèbrent Donald Trump",
-      "bullets": [
-        "Pour la première fois depuis 1961, l'armée américaine a attaqué, lundi 28 décembre, une infrastructure militaire cubaine, détruisant des installations dans le port de la capitale.",
-        "L'opération, réalisée à l'aide de 32 bombes, visait un site de construction de \"divers drones d'attaque\", selon Donald Trump.",
-        "Au même moment, devant le Café Versailles de Miami (Floride), haut lieu de la communauté américano-cubaine, traditionnellement hostile au régime communiste de l'île, des dizaines de personnes se sont rassemblées pour célébrer l'attaque américaine."
-      ],
-      "publishedAt": "2026-12-28T16:27:27+00:00",
-      "updatedAt": "2026-12-28T16:27:27+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/en-images-apres-les-frappes-americaines-a-cuba-les-habitants-de-la-havane-decouvrent-les-degats-et-ceux-de-miami-celebrent-donald-trump_8347157.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "article-extract",
-      "summaryInput": "cf1467fd2653cb9019221c459586281c4dcc2ed678d914f7e3edf3cffb66f738",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-12f6dea16d7b01b540",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Qui est Miguel Diaz-Canel, le discret président cubain désormais en première ligne face à Donald Trump ?",
-      "bullets": [
-        "Le président cubain Miguel Diaz-Canel a réagi à la mi-journée, lundi 28 décembre, par une série de messages sur X pour condamner les frappes américaines sur la capitale de l'île.",
-        "Miguel Diaz-Canel succède d'ailleurs à son mentor à la tête du parti communiste de Cuba en 2021 et s'inscrit dans sa droite ligne.",
-        "Lorsqu'il est réélu, sans aucun suspense, pour un second mandat en 2023, il promet de \"résoudre les problèmes d’inefficacité\" dans le pays, \"d'augmenter l’offre de biens et de services et de contrôler l’inflation\"."
-      ],
-      "publishedAt": "2026-12-28T16:16:29+00:00",
-      "updatedAt": "2026-12-28T16:16:29+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "article-extract",
-      "summaryInput": "c5e58f9e2a69987b3534c96847f41c74c53efb91c33c85c04808dc187d932355",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-0bc77a40ff282a3d58",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Frappe sur Cuba : Donald Trump accélère sa croisade contre les \"régimes hostiles\"",
-      "bullets": [
-        "Après le Venezuela et l'Iran, le président américain continue sa croisade contre les \"régimes hostiles\" aux États-Unis",
-        "Une fillette de 6 ans meurt dans un accident de manège à La Grande-Motte",
-        "Ces carpes ont plus de 140 ans… et sont en pleine forme"
-      ],
-      "publishedAt": "2026-12-28T14:59:49+00:00",
-      "updatedAt": "2026-12-28T14:59:49+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappe-sur-cuba-donald-trump-accelere-sa-croisade-contre-les-regimes-hostiles_8347259.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "article-extract",
-      "summaryInput": "26afe4089127ba046f0eeb0f1195286adf6696476348cf579347fe2afeb688ae",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-b68d018645c871624e",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
-      "bullets": [
-        "L'attaque américaine contre des installations militaires du lundi 28 décembre à Cuba \"viole le droit international alors que l’île ne représente aucune menace pour les Etats-Unis\".",
-        "La communauté internationale a condamné quasi unanimement lundi les frappes menées par l'armée américaine contre des installations militaires et navales à La Havane.",
-        "A Téhéran, le porte-parole de la diplomatie condamne \"avec la plus grande fermeté\" cette attaque qu'il qualifie \"d’agression militaire\"."
-      ],
-      "publishedAt": "2026-12-28T14:51:23+00:00",
-      "updatedAt": "2026-12-28T14:51:23+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "article-extract",
-      "summaryInput": "6aa26f7c8bf7435d0bd09e7698a0ada0b5cb1726608c6bea92a7c4a239887e55",
       "detailLevel": "article",
       "enrichedAt": "2026-12-28T19:03:52.027232+00:00",
       "context": null
@@ -608,7 +664,7 @@
       ],
       "publishedAt": "2026-12-28T13:20:18+00:00",
       "updatedAt": "2026-12-28T13:20:18+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -616,57 +672,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "73eedb20559128cdace3bda80bb755390b91861e37e236ea19328b1b0c9a0624",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-38277de226a6b4eb59",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "« Ici, sans la Russie, nous ne sommes rien » : Kaliningrad redoute l’extension du conflit ukrainien à la Baltique",
-      "bullets": [
-        "REPORTAGE - Les habitants de l’exclave, bastion russe avancé en Europe, ne croient pas à un blocus des Européens, mais déplorent les sanctions imposées par leurs voisins polonais et baltes et voient avec inquiétude se profiler des menaces sur le transport maritime, vital pour son économie."
-      ],
-      "publishedAt": "2026-12-28T08:36:56+00:00",
-      "updatedAt": "2026-12-28T08:36:56+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/ici-sans-la-russie-nous-ne-sommes-rien-kaliningrad-redoute-l-extension-du-conflit-ukrainien-a-la-baltique-20261227",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "rss-excerpt",
-      "summaryInput": "ed4fe04786d8ca0096a7e605f9792afdc27ce3321719a2ac86e68a00e7ee8007",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-cb328fdadd64c009fb",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Face aux menaces de Vladimir Poutine sur Kaliningrad, les Européens refusent l’escalade",
-      "bullets": [
-        "RÉCIT - Disant vouloir la protéger d’une possible invasion, Vladimir Poutine a annoncé l’envoi de renforts militaires dans cette exclave russe coincée entre la Pologne et la Lituanie."
-      ],
-      "publishedAt": "2026-12-28T08:31:03+00:00",
-      "updatedAt": "2026-12-28T08:31:03+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/face-aux-menaces-de-vladimir-poutine-sur-kaliningrad-les-europeens-refusent-l-escalade-20261227",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "rss-excerpt",
-      "summaryInput": "6b27c9e199826bd8a9f050e3259efbd51f1f3a8820dd285d3eac2f671e74fa80",
       "detailLevel": "preview"
     },
     {
@@ -680,7 +688,7 @@
       ],
       "publishedAt": "2026-12-28T12:30:01+00:00",
       "updatedAt": "2026-12-28T12:30:01+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -688,7 +696,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "bb5129d99663f0072a7be43f91b5f7a6ba85277e0a314c989eeaa3059b146521",
       "detailLevel": "preview"
@@ -712,7 +720,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "12a36ac4e70ef04bd99197c2ac2b8b0c8c6b423ccdeec2834aad302a5d6f2824",
       "detailLevel": "preview"
@@ -737,7 +745,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "8b8fcbf3c1c3f0d31cca44b0477ea6c1948b66e6346c88dcb749db4b857a6d74",
       "detailLevel": "preview"
@@ -754,7 +762,7 @@
       ],
       "publishedAt": "2026-12-28T09:00:10+00:00",
       "updatedAt": "2026-12-28T09:00:10+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -762,7 +770,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "0c37ba30c67189ebd164c0cfd63dbf0441b745afaf4636c6087f8f19173efb0c",
       "detailLevel": "preview"
@@ -787,7 +795,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "87e0148f026875988d46e9d47c1e2510d04a4a516a6009b23e472ae1cb7ce1cf",
       "detailLevel": "preview"
@@ -805,7 +813,7 @@
       ],
       "publishedAt": "2026-12-28T09:45:49+00:00",
       "updatedAt": "2026-12-28T09:45:49+00:00",
-      "importance": 55,
+      "importance": 54,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -813,7 +821,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "eb81850e8d538e3d1609465a15218b6241d892f2700931eabb20600ff7edb883",
       "detailLevel": "article",
@@ -821,27 +829,27 @@
       "context": null
     },
     {
-      "id": "rss-23d2654a4491d6f29a",
+      "id": "rss-aa7533f1b3f48ad814",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Stéphane Varupenne, comédien caméléon de la Comédie-Française : « Il y a toujours chez moi le syndrome de l’imposteur »",
+      "title": "Les brèves critiques « littérature » du « Monde des livres » : Amandine Agic, Wolfgang Borchert, Sena Jeter Naslund, Marie Petitcuénot, Arthur Rimbaud, Dominique Sigaud…",
       "bullets": [
-        "A l’affiche de « Ruy Blas », pièce de Victor Hugo dont il incarne le rôle-titre avec une force saisissante, l’acteur de 44 ans est un pilier essentiel de la troupe."
+        "Comme chaque semaine, notre sélection de parutions récentes, au-delà des titres phares."
       ],
-      "publishedAt": "2026-12-28T05:00:20+00:00",
-      "updatedAt": "2026-12-28T05:00:20+00:00",
-      "importance": 54,
+      "publishedAt": "2026-12-28T22:00:10+00:00",
+      "updatedAt": "2026-12-28T22:00:10+00:00",
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/28/stephane-varupenne-comedien-cameleon-de-la-comedie-francaise-il-y-a-toujours-chez-moi-le-syndrome-de-l-imposteur_6826028_3246.html",
+          "url": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-litterature-du-monde-des-livres-amandine-agic-wolfgang-borchert-sena-jeter-naslund-marie-petitcuenot-arthur-rimbaud-dominique-sigaud_6826095_3260.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
-      "summaryInput": "00e6e2d48e6b33bee997377e8e32892dcf4bd35bf5af46a4d836c85a95300857",
+      "summaryInput": "c6e1bafc6eb4952c01da7247860ce4b07d271bce22d6de730325b8cad986a1c7",
       "detailLevel": "preview"
     },
     {
@@ -855,7 +863,7 @@
       ],
       "publishedAt": "2026-12-25T08:00:09+00:00",
       "updatedAt": "2026-12-25T08:00:09+00:00",
-      "importance": 49,
+      "importance": 48,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -863,7 +871,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "e00ecb13467036c800101e3be82c0ebfcd8f34425fa1ff23eb9c282f0c441c88",
       "detailLevel": "preview"
@@ -887,9 +895,57 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "d173a41c4728f2196b63a7dc936bbc51dc593d72b8acaad7f06c4bf5e13fc84e",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-e7656550cfe1fd3982",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "Les brèves critiques « essais » du « Monde des livres » : Christian Baudelot, Elie During, Sébastien Malaprade, Rahul Markovits, Montaigne…",
+      "bullets": [
+        "Comme chaque semaine, notre sélection de parutions récentes, au-delà des titres phares."
+      ],
+      "publishedAt": "2026-12-28T21:00:06+00:00",
+      "updatedAt": "2026-12-28T21:00:06+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-essais-du-monde-des-livres-christian-baudelot-elie-during-sebastien-malaprade-rahul-markovits-montaigne_6826094_3260.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "928f58256ce4a64e62bde4deb1e399ab08fff4fb549ce9e6fc783eb6333fd6a6",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-ab608f8a21eb8d911f",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
+      "bullets": [
+        "La plus haute juridiction administrative a rejeté, lundi 28 décembre, les recours déposés par l’UNSA-Fonction publique contre des décrets de juillet 2025 venus étendre les compétences des préfets."
+      ],
+      "publishedAt": "2026-12-28T20:03:57+00:00",
+      "updatedAt": "2026-12-28T20:03:57+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "16f1a00ae04437124bdb5e818d128cccb3db2624f42ac0c879e06eb0ecd21454",
       "detailLevel": "preview"
     },
     {
@@ -911,7 +967,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "e2c82d5a4a8157784bf294087cc0fe95887e3d20b913d150be9cbd03b669ad99",
       "detailLevel": "preview"
@@ -927,7 +983,7 @@
       ],
       "publishedAt": "2026-12-27T12:04:39+00:00",
       "updatedAt": "2026-12-27T12:04:39+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -935,7 +991,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "rss-excerpt",
       "summaryInput": "592ff9c5ef9214ea74b6fda7beb3850f103cbddf4ee47e33319247c8ad12be0c",
       "detailLevel": "preview"
@@ -953,7 +1009,7 @@
       ],
       "publishedAt": "2026-12-27T10:03:43+00:00",
       "updatedAt": "2026-12-27T10:03:43+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -961,12 +1017,36 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "9e112118af421e6a762366256f2cee686ec111799e74346fdd6a55ba905eafad",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-28T08:09:27.839309+00:00",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
       "context": null
+    },
+    {
+      "id": "rss-95f1881803463dd7c4",
+      "revision": 1,
+      "category": "france",
+      "topic": "Culture",
+      "title": "Ce que dit l’irritabilité du régime chinois à propos du film « Dune » et de Kylian Mbappé",
+      "bullets": [
+        "La menace d’un boycott en Chine du troisième volet de la saga « Dune », après la mise au ban du footballeur français en octobre, dans les deux cas à la suite de propos déplaisant à Pékin, révèle une forme de désinhibition et d’excès de confiance de la part du…"
+      ],
+      "publishedAt": "2026-12-28T10:30:14+00:00",
+      "updatedAt": "2026-12-28T10:30:14+00:00",
+      "importance": 58,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/28/ce-que-dit-l-irritabilite-du-regime-chinois-a-propos-du-film-dune-et-de-kylian-mbappe_6826049_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "provenance": "rss-excerpt",
+      "summaryInput": "f785562e55553b500566f6a6916079b2e38161716f64e1ff3464ec84b0026a97",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-b8b52ce3c8bdbf291a",
@@ -981,7 +1061,7 @@
       ],
       "publishedAt": "2026-12-28T07:45:14+00:00",
       "updatedAt": "2026-12-28T07:45:14+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -989,85 +1069,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "provenance": "article-extract",
       "summaryInput": "4091ca11d52b8bb8d4903595cb644d1b178d0d7f0e6ea823c3124b11a32bb622",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-28T08:09:27.839309+00:00",
+      "enrichedAt": "2026-12-29T02:25:13.201125+00:00",
       "context": null
-    },
-    {
-      "id": "rss-3fcae68618080851be",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Cibles d’attaques et marginalisés, les chrétiens syriens célèbrent Noël dans la peur",
-      "bullets": [
-        "Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC."
-      ],
-      "publishedAt": "2026-12-24T06:55:51+00:00",
-      "updatedAt": "2026-12-24T06:55:51+00:00",
-      "importance": 58,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/cibles-d-attaques-et-marginalises-les-chretiens-syriens-celebrent-noel-dans-la-peur-20261224",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "rss-excerpt",
-      "summaryInput": "de8c24a40313619e245b577d6965d6d5585797a33cf6b56d7ca50d60969f168d",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-6050e3e0b6add1f5c7",
-      "revision": 1,
-      "category": "france",
-      "topic": "France",
-      "title": "Chômage, IA, alternance en berne… Ces jeunes tentés de lâcher leurs études",
-      "bullets": [
-        "RÉCIT - Face à la crise du marché du travail, certains étudiants doutent de l’utilité d’obtenir un diplôme universitaire et envisagent de commencer leur carrière professionnelle sans plus attendre."
-      ],
-      "publishedAt": "2026-12-25T08:30:00+00:00",
-      "updatedAt": "2026-12-25T08:30:00+00:00",
-      "importance": 57,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/chomage-ia-alternance-en-berne-ces-jeunes-tentes-de-lacher-leurs-etudes-20261225",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d16ca07ae6af0ae51d231fc70bfa1514d6777ec02ed7b6c3d8050e83445fab74",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-5bb8195d7271c5c5b6",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Bac dépassé, orientation par l’échec, impact de l’IA… La Cour des comptes appelle à fixer « un cap stratégique clair » pour les universités",
-      "bullets": [
-        "DÉCRYPTAGE - Dans une note datée du 20 décembre, les magistrats excluent un scénario de « réinvestissement public massif ».",
-        "Ils préconisent une « réforme structurelle », qui mettrait à l’honneur les filières « techniques, professionnelles et d’apprentissage »."
-      ],
-      "publishedAt": "2026-12-22T19:13:18+00:00",
-      "updatedAt": "2026-12-22T19:13:18+00:00",
-      "importance": 56,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/bac-depasse-orientation-par-l-echec-impact-de-l-ia-la-cour-des-comptes-appelle-a-fixer-un-cap-strategique-clair-pour-les-universites-20261222",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2026-12-28",
-      "provenance": "rss-excerpt",
-      "summaryInput": "1c61f330469ea1b621de72695856f971f2d5dfcf4ecf71ddcc8c74bc82ce19a7",
-      "detailLevel": "preview"
     }
   ],
   "feedHealth": [
@@ -1081,7 +1088,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 5
+      "candidates": 8
     },
     {
       "publisher": "Franceinfo",
@@ -1093,7 +1100,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1105,13 +1112,13 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 15
+      "candidates": 16
     },
     {
       "publisher": "Le Figaro",
@@ -1135,7 +1142,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
       "ok": true,
-      "candidates": 20
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
@@ -1147,7 +1154,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 13
+      "candidates": 14
     },
     {
       "publisher": "Le Monde",
