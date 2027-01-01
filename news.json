@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2027-01-01",
-  "preparedAt": "2027-01-01T00:39:13.645366+00:00",
+  "preparedAt": "2027-01-01T08:23:40.040814+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -17,7 +17,7 @@
       ],
       "publishedAt": "2026-12-31T18:06:26+00:00",
       "updatedAt": "2026-12-31T18:06:26+00:00",
-      "importance": 97,
+      "importance": 96,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -42,7 +42,7 @@
       ],
       "publishedAt": "2026-12-31T14:17:32+00:00",
       "updatedAt": "2026-12-31T14:17:32+00:00",
-      "importance": 89,
+      "importance": 88,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -84,7 +84,7 @@
       "context": null
     },
     {
-      "id": "rss-a58643efc34daa0ef0",
+      "id": "rss-fd4ce0c437ff638970",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
@@ -92,19 +92,43 @@
       "bullets": [
         "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés."
       ],
-      "publishedAt": "2026-12-31T15:00:00+00:00",
-      "updatedAt": "2026-12-31T15:00:00+00:00",
+      "publishedAt": "2027-01-01T07:18:57+00:00",
+      "updatedAt": "2027-01-01T07:18:57+00:00",
       "importance": 81,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+          "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
       "provenance": "rss-excerpt",
       "summaryInput": "30fc9d97fcdf7a32f18f4c62c20ba9e71d9e74432afaad71c0ab9462e6e4fad1",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-dc4ba020554b382851",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+      "bullets": [
+        "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027."
+      ],
+      "publishedAt": "2027-01-01T01:56:56+00:00",
+      "updatedAt": "2027-01-01T01:56:56+00:00",
+      "importance": 81,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "69bac06804c47f80568db3d30b3afca3b52bda91b551d51c2d4d7c9224ecb7dc",
       "detailLevel": "preview"
     },
     {
@@ -119,7 +143,7 @@
       ],
       "publishedAt": "2026-12-31T06:31:04+00:00",
       "updatedAt": "2026-12-31T06:31:04+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -130,34 +154,6 @@
       "verifiedAt": "2027-01-01",
       "provenance": "article-extract",
       "summaryInput": "6a8ca8c310a95b9a42612194204398b5ac4507473f250a39ee34bd95e5a21803",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T00:39:13.645366+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-40bffec15a6a30c96a",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Moins de 5% des entreprises françaises sont couvertes\" par une assurance sur les cyberattaques, affirme une société spécialiste du secteur",
-      "bullets": [
-        "\"Moins de 5% des entreprises françaises sont couvertes\" par une assurance qui prend en charge les conséquences d'une cyberattaque ou d'une fuite de données, relève Thomas Renaud, directeur de Stoïk, spécialiste français de l'assurance cyber, sur France Inter, jeudi 31 décembre.",
-        "Sa société, qui couvre 8 000 entreprises tricolores, a vu le nombre de sinistres plus que doubler en décembre par rapport à septembre.",
-        "Sa société a \"enregistré plus de 500 nouveaux clients sur le seul mois de décembre\"."
-      ],
-      "publishedAt": "2026-12-31T07:02:12+00:00",
-      "updatedAt": "2026-12-31T07:02:12+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/moins-de-5-des-entreprises-francaises-sont-couvertes-par-une-assurance-sur-les-cyberattaques-affirme-une-societe-specialiste-du-secteur_8350958.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "f9ccb95b50800c15ac7f439d97fd1b8d460c66f6a4e89fd69d865d8bbe0880d7",
       "detailLevel": "article",
       "enrichedAt": "2027-01-01T00:39:13.645366+00:00",
       "context": null
@@ -174,7 +170,7 @@
       ],
       "publishedAt": "2026-12-31T13:00:02+00:00",
       "updatedAt": "2026-12-31T13:00:02+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -188,59 +184,56 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0a65c4e0e6a663c7e1",
+      "id": "rss-be3c5b4048bb702663",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le transfert du budget alloué au Pass Sport est une \"erreur grave\", juge Amélie Oudéa-Castéra, présidente du Comité national olympique",
+      "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
       "bullets": [
-        "Le transfert du budget alloué au Pass Sport est une \"erreur grave\", déplore jeudi 31 décembre auprès de la Direction des Sports de Radio France Amélie Oudéa-Castéra, présidente du Comité national olympique et sportif français (CNOSF) après la promulgation officielle du budget 2027 jeudi au Journal officiel.",
-        "Cette aide financière, à hauteur de 50 euros et qui permet de payer les licences sportives de certaines familles, ne fait plus partie du budget alloué au ministère des Sports.",
-        "Une mesure qui avait déjà suscité l'inquiétude du monde du sport à l'annonce du budget."
+        "À partir du 1er janvier, l'Assurance-maladie remboursera moins certains médicaments, frais dentaires et transports sanitaires.",
+        "Les médicaments dont l'efficacité est jugée \"modérée\" ne seront plus remboursés à 30% par la Sécurité sociale, mais à 15%.",
+        "Pour certains de ces médicaments, 5% de remboursement cela représente moins d'un euro."
       ],
-      "publishedAt": "2026-12-31T07:14:30+00:00",
-      "updatedAt": "2026-12-31T07:14:30+00:00",
-      "importance": 76,
+      "publishedAt": "2027-01-01T08:15:29+00:00",
+      "updatedAt": "2027-01-01T08:15:29+00:00",
+      "importance": 75,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sports/le-transfert-du-budget-alloue-au-pass-sport-est-une-erreur-grave-juge-amelie-oudea-castera-presidente-du-comite-national-olympique_8350973.html",
+          "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2027-01-01",
       "provenance": "article-extract",
-      "summaryInput": "317732a7bb4893553235cfa6a07bd503e528b2475d4508d45cd956e21daf9f79",
+      "summaryInput": "a1c759e676f22da92b31e854317d6df413556b87b558a22baab356f02d70e451",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T00:39:13.645366+00:00",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
       "context": null
     },
     {
-      "id": "rss-0a4adb119e4c36c3d1",
+      "id": "rss-123994e7896e94d5f7",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat",
+      "title": "Ce qui change le 1er janvier pour le budget des ménages",
       "bullets": [
-        "\"Je suis complètement estomaqué\", réagit le président du syndicat national des énergies renouvelables, Jules Nyssen, sur France Inter jeudi 31 décembre, alors que le Conseil constitutionnel a validé, mercredi, la résiliation anticipée de contrats garantissant, pendant 20 ans, aux producteurs d'électricité solaire des tarifs de rachat avantageux par l'Etat.",
-        "\"Il y a beaucoup d'incompréhension sur le fait qu'on puisse supprimer 220 000 contrats qui existent depuis 15 ans sans que cela ne pose un problème au regard de la garantie constitutionnelle\", poursuit Jules Nyssen."
+        "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles."
       ],
-      "publishedAt": "2026-12-31T06:28:33+00:00",
-      "updatedAt": "2026-12-31T06:28:33+00:00",
-      "importance": 76,
+      "publishedAt": "2027-01-01T06:16:43+00:00",
+      "updatedAt": "2027-01-01T06:16:43+00:00",
+      "importance": 73,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/energie/le-syndicat-national-des-energies-renouvelables-se-dit-estomaque-par-la-resiliation-anticipee-de-contrats-des-producteurs-d-energie-solaire-avec-l-etat_8350943.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "398ae85ea2f6139a196ea033a9e2c9d2ebcc2ad75582206a19a84ae9dd174525",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T00:39:13.645366+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "85ad690ce38da205091eb8065e5ede4721a627469f36bd634526ca8650391895",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-5bae880d8c28d4ba1d",
@@ -336,7 +329,7 @@
       ],
       "publishedAt": "2026-12-31T13:08:10+00:00",
       "updatedAt": "2026-12-31T13:08:10+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -348,7 +341,7 @@
       "provenance": "article-extract",
       "summaryInput": "ec50958247f5ec72f2d560da85b5e7c61cc5ffa55d99780a61c594e81fce7ef7",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
       "context": null
     },
     {
@@ -392,7 +385,7 @@
       ],
       "publishedAt": "2026-12-30T15:43:52+00:00",
       "updatedAt": "2026-12-30T15:43:52+00:00",
-      "importance": 61,
+      "importance": 60,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -448,7 +441,7 @@
       ],
       "publishedAt": "2026-12-31T14:23:11+00:00",
       "updatedAt": "2026-12-31T14:23:11+00:00",
-      "importance": 81,
+      "importance": 80,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -460,7 +453,63 @@
       "provenance": "article-extract",
       "summaryInput": "3e5eb78a47db55d898bc8f557eec0fb85736f97fb67ff56286227f77ef409ce7",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-dcf90ddb3170456c79",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Ukraine / Russie : une trêve fragile",
+      "bullets": [
+        "Alors que la trêve entre la Russie et l'Ukraine a débuté mercredi 30 décembre 2026, une attaque de drone a percuté une voiture et coûté la vie à un adolescent de 16 ans ce jeudi, près de Kharkiv.",
+        "Dans cette ville, à 35 km de la frontière avec la Russie, les habitants restent sceptiques, même s'ils espèrent toujours un réveillon calme.\"On ne peut jamais baisser la garde quand on a des voisins comme ceux-là\", témoigne l'un d'eux.",
+        "Nous craignons que les choses n'empirent encore après ce cessez-le-feu."
+      ],
+      "publishedAt": "2027-01-01T07:11:44+00:00",
+      "updatedAt": "2027-01-01T07:11:44+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/ukraine-russie-une-treve-fragile_8352230.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "article-extract",
+      "summaryInput": "9ea1498c54276007be12930c5f5cd44b3f1db540d98420f86d67074b9f503768",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-dc8cca00f75d2b4b19",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "REPORTAGE. \"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie",
+      "bullets": [
+        "Donald Trump s'apprête-t-il à lancer de nouvelles frappes sur Cuba ?",
+        "Les États-Unis ont suggéré à leurs ressortissants de quitter l'île et, à la veille du 68e anniversaire de la révolution cubaine, le président cubain a assuré, mercredi 30 décembre, qu'il ne comptait pas \"s'agenouiller devant l'empire\".",
+        "Mais elle redoute aussi que tout s'arrête là, qu'il n'y ait pas de suite, avant de lâcher : \"Nous vivons dans une prison.\" José, son mari, est à quelques mètres de là."
+      ],
+      "publishedAt": "2027-01-01T07:09:20+00:00",
+      "updatedAt": "2027-01-01T07:09:20+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "article-extract",
+      "summaryInput": "e33dde0238e13a6118f6782174c6f429d20503b02326b62509270d609f337efa",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
       "context": null
     },
     {
@@ -476,7 +525,7 @@
       ],
       "publishedAt": "2026-12-31T18:00:02+00:00",
       "updatedAt": "2026-12-31T18:00:02+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -488,64 +537,57 @@
       "provenance": "article-extract",
       "summaryInput": "fefe2b4136d26d235a750d0ac03ccd49850eb2321ea9d8d2bf98454c2a6ced77",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
       "context": null
     },
     {
-      "id": "rss-03cadd4323a99edcb4",
+      "id": "rss-730df35171c9a14bb5",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis",
+      "title": "Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme",
       "bullets": [
-        "Alors que les Etats-Unis viennent de frapper Cuba, vont-ils rouvrir un autre front ?",
-        "Le chef de la diplomatie iranienne, Abbas Araghchi, a affirmé jeudi 31 décembre que son pays se tenait \"prêt\" à une reprise de la guerre au moment où Donald Trump envisagerait de lancer de nouvelles frappes, selon des informations de presse.",
-        "Vance a rencontré le conseiller à la sécurité nationale israélien, Nitzan Alon, pour parler de l'Iran."
+        "Alors que des élections sont prévues dans sept Etats membres cette année, et que les partis populistes sont hauts dans les sondages, l’Union européenne a de plus en plus de mal à prendre des décisions politiques."
       ],
-      "publishedAt": "2026-12-31T11:29:13+00:00",
-      "updatedAt": "2026-12-31T11:29:13+00:00",
-      "importance": 78,
+      "publishedAt": "2027-01-01T07:00:09+00:00",
+      "updatedAt": "2027-01-01T07:00:09+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/union-europeenne-la-machine-se-grippe-sur-fond-de-montee-de-l-euroscepticisme_6827282_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "36e37fd20df6cd5cb900629648b23c3d5453b3ef9f57a864d7d7d627d467901c",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "145fa4d7d4f25275555c6c19e578938582cd0dfa92cdde597264a0e2132c930e",
+      "detailLevel": "preview"
     },
     {
-      "id": "rss-af9984f6d27ae730a1",
+      "id": "rss-f79dd9a6a2a3c36e3e",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+      "title": "2027, une année électorale qui pourrait changer radicalement le visage politique de l’Europe",
       "bullets": [
-        "Le monde est entré en 2027, avec le passage de la République des Kiribati au 1er janvier, alors qu'il n'était encore que 11 heures, jeudi 31 décembre, en France métropolitaine.",
-        "Pour 2027, le candidat à la présidentielle Edouard Philippe s'engage sur le même réseau social à \"défendre la République\" et \"rassembler les Français\".• Une Saint-Sylvestre particulière à Crans-Montana.",
-        "Avant une cérémonie officielle vendredi matin, un premier recueillement est prévu aux abords du Constellation, où des familles souhaitent se retrouver à 1h26 locale, heure à laquelle l'incendie s'est déclaré."
+        "Après les élections en Espagne en novembre 2026, sept autres pays de l’Union européenne doivent convoquer leurs citoyens aux urnes en 2027.",
+        "Sur fond de montée des populismes, de regain des tensions sociales et de marges budgétaires réduites, ces scrutins seront déterminants pour l’avenir du Vieux Continent."
       ],
-      "publishedAt": "2027-01-01T00:33:50+00:00",
-      "updatedAt": "2027-01-01T00:33:50+00:00",
-      "importance": 73,
+      "publishedAt": "2027-01-01T06:30:05+00:00",
+      "updatedAt": "2027-01-01T06:30:05+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/2027-une-annee-electorale-qui-pourrait-changer-radicalement-le-visage-politique-de-l-europe_6827279_3210.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "c3b68997912563b090f782541760d7a1509e523f465c004e33e0605aa83b569c",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T00:39:13.645366+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "6f9169a3e18df5fabf024059150703ba6ee669ed9eda1cdae0d69cd20e6dffc1",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-d42f758c115596ac3a",
@@ -560,7 +602,7 @@
       ],
       "publishedAt": "2026-12-31T16:54:58+00:00",
       "updatedAt": "2026-12-31T16:54:58+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -572,7 +614,58 @@
       "provenance": "article-extract",
       "summaryInput": "54ad581cdb17809d38df338a8787657ec2fa12c68e812e010823d450f1ec8093",
       "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-23f9bca5a8cace4fbe",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+      "bullets": [
+        "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails."
+      ],
+      "publishedAt": "2027-01-01T08:10:43+00:00",
+      "updatedAt": "2027-01-01T08:10:43+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "418d8378c21d488e33d7d0cdadf461cd35ae0e8fd008f0cd01c1bcc69566298a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-f92b3e00e92d87aa9e",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Au moins trois personnes tuées lors de violations par Moscou de la trêve de Nouvel An, selon Kiev",
+      "bullets": [
+        "L'Etat-major ukrainien a affirmé, jeudi 31 décembre, que trois civils ont été tués et onze autres blessés en Ukraine lors de violations par l'armée russe de la trêve de Nouvel An, entrée en vigueur la veille.",
+        "De son côté, le ministère de la Défense russe avait lui fait état jeudi matin d'une baisse de l'intensité des tirs mais accusé Kiev d'avoir mené des attaques d'artillerie et de drones dans certains secteurs, affirmant avoir recensé \"420 violations\" de la trêve."
+      ],
+      "publishedAt": "2027-01-01T07:31:28+00:00",
+      "updatedAt": "2027-01-01T07:31:28+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "article-extract",
+      "summaryInput": "3aaf08f06a277fc69c0d4de1054367f873a5554f72054d02563911bdb000933c",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
       "context": null
     },
     {
@@ -615,7 +708,7 @@
       ],
       "publishedAt": "2026-12-31T18:20:24+00:00",
       "updatedAt": "2026-12-31T18:20:24+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -640,7 +733,7 @@
       ],
       "publishedAt": "2026-12-31T14:30:09+00:00",
       "updatedAt": "2026-12-31T14:30:09+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -654,115 +747,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-a9b99fe0ee862b49f0",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
-      "bullets": [
-        "Deux frappes de drones russes ont causé la mort d'un enfant à Kharkiv pendant la trêve en vigueur pour le Nouvel An, annonce le maire de la ville.",
-        "Un enfant a été tué dans une voiture à la suite de la frappe.",
-        "\"Les forces armées ukrainiennes continuent, dans certains secteurs, de mener des tirs d'artillerie et de frapper les positions de nos troupes à l'aide de drones\", a affirmé le ministère russe de la Défense, en assurant avoir recensé \"420 violations\" de la trêve."
-      ],
-      "publishedAt": "2026-12-31T14:13:52+00:00",
-      "updatedAt": "2026-12-31T14:13:52+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "23fc644b2626e208ef502fe2d3044cd9be25352c3da5d4473ddfc1159d4a7008",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-bf4dd16b55fef5f219",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
-      "bullets": [
-        "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste.",
-        "Mais derrière l’euphorie de ces exilés qui ne rêvent plus d’un retour au pays, les nouvelles générations, plus américanisées…"
-      ],
-      "publishedAt": "2026-12-31T14:00:06+00:00",
-      "updatedAt": "2026-12-31T14:00:06+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "808803aac0635201a23f7a0741460f713e9d887517c1c8da02cdf3d5021a48a8",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7759e6af74ee528fb9",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
-      "bullets": [
-        "LE président américain envisage de lancer de nouvelles frappes contre l'Iran, après une réunion dans sa résidence de Mar-a-Lago.",
-        "En attendant une décision, ou pas, de la Maison Blanche, les gardiens de la Révolution affirment que 13 navires marchands avaient heurté des mines au cours de ces deux dernières nuits dans le détroit d'Ormuz.",
-        "Quant aux cours du pétrole, ils ont fortement rebondi avec une hausse de plus de 5%"
-      ],
-      "publishedAt": "2026-12-31T13:45:29+00:00",
-      "updatedAt": "2026-12-31T13:45:29+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "0801d03e981ba6ddfaf4a92ff1655322aeebd1ac7c03f8253bc274afc1451c9a",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-b1d113a9dc4264d229",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "REPORTAGE. \"On attend et on surveille\" : en Ukraine, des soldats proches du front espèrent que la trêve du Nouvel An sera vraiment respectée",
-      "bullets": [
-        "Cachés dans la cave d'un corps de ferme abandonné, ces hommes de la 26e Brigade d'artillerie scrutent une batterie d'écrans qui retransmettent en direct les images des drones de reconnaissance ukrainiens.",
-        "Une trêve pour le moment respectéeMercredi, à 23 heures, le cessez-le-feu entre en vigueur.",
-        "S'ils ont dit 23 heures, c'est 23 heures."
-      ],
-      "publishedAt": "2026-12-31T12:03:36+00:00",
-      "updatedAt": "2026-12-31T12:03:36+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-attend-et-on-surveille-en-ukraine-des-soldats-proches-du-front-esperent-que-la-treve-du-nouvel-an-sera-vraiment-respectee_8351162.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "8553ceb28f9d44b48a69730dd835f7be8d014c13a6a44a49e949d39000cc1e34",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
-      "context": null
-    },
-    {
       "id": "rss-0ece1a16d966e8a796",
       "revision": 1,
       "category": "france",
@@ -774,7 +758,7 @@
       ],
       "publishedAt": "2026-12-31T17:50:22+00:00",
       "updatedAt": "2026-12-31T17:50:22+00:00",
-      "importance": 97,
+      "importance": 96,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -788,31 +772,29 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-403c806abbcc30fece",
+      "id": "rss-7c500123d32b4a63cf",
       "revision": 1,
       "category": "france",
       "topic": "Société",
-      "title": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
+      "title": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
       "bullets": [
-        "La création, dans le budget 2027, d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", déplore jeudi 31 décembre sur France Inter Pascal Brice, président de la Fédération des acteurs de la solidarité (FAS).",
-        "Des logiques \"de préférence nationale\"\"De notre point de vue, il y a quelque chose de très problématique, qui relève de ces logiques dites de préférence nationale\", ajoute le président de la FAS, qui fédère des associations engagées contre les exclusions."
+        "A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie.",
+        "Le gouvernement espère récupérer 1 milliard d’euros en un an."
       ],
-      "publishedAt": "2026-12-31T13:01:22+00:00",
-      "updatedAt": "2026-12-31T13:01:22+00:00",
-      "importance": 65,
+      "publishedAt": "2027-01-01T04:00:08+00:00",
+      "updatedAt": "2027-01-01T04:00:08+00:00",
+      "importance": 77,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "15f8becc90dfa091bd62439c4a923963b97b0270324db8d534902be05efc4ff4",
-      "detailLevel": "article",
-      "enrichedAt": "2026-12-31T18:48:19.646343+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "ac549b76ac1c9c21b942b787daef8ce5254371527d7c3afb1e7005673e10e22b",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-4de0deca73420791ee",
@@ -825,7 +807,7 @@
       ],
       "publishedAt": "2026-12-31T15:00:00+00:00",
       "updatedAt": "2026-12-31T15:00:00+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -850,7 +832,7 @@
       ],
       "publishedAt": "2026-12-31T05:00:18+00:00",
       "updatedAt": "2026-12-31T05:00:18+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -874,7 +856,7 @@
       ],
       "publishedAt": "2026-12-30T15:51:32+00:00",
       "updatedAt": "2026-12-30T15:51:32+00:00",
-      "importance": 77,
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -888,56 +870,55 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-31e57a3f7d931ba2ae",
+      "id": "rss-04015aa819b5799f90",
       "revision": 1,
       "category": "france",
       "topic": "Faits divers",
-      "title": "Deux Français inculpés aux États-Unis, soupçonnés d’avoir massivement revendu des données dérobées lors de cyberattaques",
+      "title": "Crans-Montana : \"Il n'y a aucun risque\" qu'un tel drame \"arrive dans une discothèque\" en France, estime l'Union des métiers et des industries de l'hôtellerie",
       "bullets": [
-        "L’un d’entre eux, Sébastien Raoult, originaire d’Épinal, dans les Vosges, a été extradé vers les Etats-Unis avant d’être condamné à trois ans de prison en 2024.",
-        "Entre 2020 et 2021, le groupe, basé en France, s’est introduit dans les systèmes informatiques d’entreprises privées pour dérober des informations confidentielles et des données commerciales protégées.",
-        "proposait notamment ses services d’intermédiaire contre \"3% de la valeur des transactions\"."
+        "\"Il n'y a aucun risque\" qu'un drame comme celui de Crans-Montana \"arrive dans une discothèque\" en France, estime jeudi 31 décembre sur franceinfo, Thierry Fontaine, président de la branche nationale cafés, bars, brasseries, établissements de nuit (CBEN) de l'Union des métiers et des industries de l'hôtellerie (Umih).",
+        "Un an après, jeudi, un hommage sera rendu aux victimes en Suisse.",
+        "Thierry Fontaine précise qu'il y a eu \"énormément de contrôles en début d'année 2026 suite au drame de Crans-Montana\" dans ces bars dansants."
       ],
-      "publishedAt": "2026-12-31T11:27:51+00:00",
-      "updatedAt": "2026-12-31T11:27:51+00:00",
-      "importance": 78,
+      "publishedAt": "2026-12-31T07:55:43+00:00",
+      "updatedAt": "2026-12-31T07:55:43+00:00",
+      "importance": 57,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/deux-francais-inculpes-aux-etats-unis-soupconnes-d-avoir-massivement-revendu-des-donnees-derobees-lors-de-cyberattaques_8350160.html",
+          "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/crans-montana-il-n-y-a-aucun-risque-qu-un-tel-drame-arrive-dans-une-discotheque-en-france-estime-l-union-des-metiers-et-des-industries-de-l-hotellerie_8350997.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2027-01-01",
       "provenance": "article-extract",
-      "summaryInput": "6a39424f8cba9d457a8563d35f6eacdf8c060695c827ab7204b07c225466376d",
+      "summaryInput": "e7e6328d4722ac4c3538aa1a45456e4968ecdf2cc3dfae8ad0b575b0093b0b81",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T00:39:13.645366+00:00",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
       "context": null
     },
     {
-      "id": "rss-3c515da74fedb88d8a",
+      "id": "rss-44e839cf9d6148a552",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
+      "title": "« Dans le cas de J. K. Rowling comme dans celui de Clint Eastwood, le public acclame leur œuvre et se fiche de leurs mots polémiques »",
       "bullets": [
-        "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020.",
-        "Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins, dans un entretien au « Monde », un « hiver culturel » lié…"
+        "Les polémiques autour de l’autrice de la saga « Harry Potter » et les prises de position de l’acteur de « L’Inspecteur Harry » n’ont pas empêché le succès de la nouvelle série autour du jeune sorcier ou les louanges qui ont suivi la mort du cinéaste américain, observe Michel…"
       ],
-      "publishedAt": "2026-12-30T05:55:09+00:00",
-      "updatedAt": "2026-12-30T05:55:09+00:00",
-      "importance": 56,
+      "publishedAt": "2027-01-01T07:00:12+00:00",
+      "updatedAt": "2027-01-01T07:00:12+00:00",
+      "importance": 47,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html",
+          "url": "https://www.lemonde.fr/idees/article/2027/01/01/dans-le-cas-de-j-k-rowling-comme-dans-celui-de-clint-eastwood-le-public-acclame-leur-uvre-et-se-fiche-de-leurs-mots-polemiques_6827283_3232.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "f560acaea684049d13bc77390994e1bc625b74e75ba4b80d2061b69ae8be7746",
+      "summaryInput": "f08eb1d34e67451cebe1d50ad3549324db56fe296fe28514280992ca1e71f6d3",
       "detailLevel": "preview"
     },
     {
@@ -967,55 +948,6 @@
       "detailLevel": "article",
       "enrichedAt": "2027-01-01T00:39:13.645366+00:00",
       "context": null
-    },
-    {
-      "id": "rss-7c5ece37eb391c2476",
-      "revision": 1,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
-      "bullets": [
-        "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines zones et à certaines périodes."
-      ],
-      "publishedAt": "2026-12-30T20:02:13+00:00",
-      "updatedAt": "2026-12-30T20:02:13+00:00",
-      "importance": 83,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7dcee13480fe467a644871b0a3338a6eb5c4d88d47d46c7543d2953e499a2263",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-1ba23b72c75e528300",
-      "revision": 1,
-      "category": "france",
-      "topic": "Justice",
-      "title": "« Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice",
-      "bullets": [
-        "Un père de famille résidant à Erstein, dans le Bas-Rhin, a reçu, peu avant Noël, cette lettre anonyme.",
-        "Selon une copie qui circule sur les réseaux sociaux, celle-ci commence par les mots « Sale nègre » et s’achève par une croix gammée accompagnée du slogan « Erstein aux Ersteinois »."
-      ],
-      "publishedAt": "2026-12-29T14:08:52+00:00",
-      "updatedAt": "2026-12-29T14:08:52+00:00",
-      "importance": 69,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "d16c629a5a92d9dee5b89f603200e0bee92e4040df0f8be3744c95062693d26e",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-95a9b431c7c362a38d",
@@ -1053,7 +985,7 @@
       ],
       "publishedAt": "2026-12-31T08:09:08+00:00",
       "updatedAt": "2026-12-31T08:09:08+00:00",
-      "importance": 66,
+      "importance": 65,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1065,6 +997,81 @@
       "provenance": "rss-excerpt",
       "summaryInput": "a7517525f2586ca8b301daae53ccff5f768ddbf2f67b14db54dc4d9103b4fc43",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-05b8d4570665300890",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
+      "bullets": [
+        "Le président a reconnu qu’il n’avait « pas tout réussi », évoquant la réforme des retraites, le redressement des comptes publics et l’indépendance de la France. « Le temps passera, l’histoire jugera » son bilan, a-t-il déclaré."
+      ],
+      "publishedAt": "2026-12-31T20:07:09+00:00",
+      "updatedAt": "2026-12-31T20:07:09+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c5d8369d881ad5a04fc1061b2c967b6988794331f3142a95e04fd3d20952dfa5",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-0ce2a2761f7bc23631",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+      "bullets": [
+        "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027, a annoncé Matignon, jeudi 31 décembre."
+      ],
+      "publishedAt": "2026-12-31T18:01:20+00:00",
+      "updatedAt": "2026-12-31T18:01:20+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "70c707c36cc2217e52ed2a0e702b23f763ae9842bb9b419316ca2c3dfcbd7ef6",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-403c806abbcc30fece",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
+      "bullets": [
+        "La création, dans le budget 2027, d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", déplore jeudi 31 décembre sur France Inter Pascal Brice, président de la Fédération des acteurs de la solidarité (FAS).",
+        "Des logiques \"de préférence nationale\"\"De notre point de vue, il y a quelque chose de très problématique, qui relève de ces logiques dites de préférence nationale\", ajoute le président de la FAS, qui fédère des associations engagées contre les exclusions."
+      ],
+      "publishedAt": "2026-12-31T13:01:22+00:00",
+      "updatedAt": "2026-12-31T13:01:22+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "article-extract",
+      "summaryInput": "15f8becc90dfa091bd62439c4a923963b97b0270324db8d534902be05efc4ff4",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
+      "context": null
     },
     {
       "id": "rss-a415a674bb1427fcbe",
@@ -1116,30 +1123,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-5b59fe30b079120edc",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
-      "bullets": [
-        "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026."
-      ],
-      "publishedAt": "2026-12-31T06:31:01+00:00",
-      "updatedAt": "2026-12-31T06:31:01+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "053c6c24ca6ef78a40855ecda23e84fa08b15834fc923607d2644dc33d2c4afa",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-2981f2bc615591e3d1",
       "revision": 1,
       "category": "france",
@@ -1152,7 +1135,7 @@
       ],
       "publishedAt": "2026-12-31T06:07:41+00:00",
       "updatedAt": "2026-12-31T06:07:41+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1179,7 +1162,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 8
+      "candidates": 5
     },
     {
       "publisher": "Franceinfo",
@@ -1191,7 +1174,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers.rss",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Franceinfo",
@@ -1209,7 +1192,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante.rss",
       "ok": true,
-      "candidates": 17
+      "candidates": 15
     },
     {
       "publisher": "Le Figaro",
@@ -1239,19 +1222,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/culture/rss_full.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 9
+      "candidates": 12
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "publisher": "Le Monde",
