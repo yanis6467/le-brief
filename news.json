@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "edition": "2027-01-01",
-  "preparedAt": "2027-01-01T17:27:30.823740+00:00",
+  "edition": "2027-01-02",
+  "preparedAt": "2027-01-01T23:40:53.428975+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -17,7 +17,7 @@
       ],
       "publishedAt": "2026-12-31T18:06:26+00:00",
       "updatedAt": "2026-12-31T18:06:26+00:00",
-      "importance": 96,
+      "importance": 95,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -41,7 +41,7 @@
       ],
       "publishedAt": "2027-01-01T09:22:45+00:00",
       "updatedAt": "2027-01-01T09:22:45+00:00",
-      "importance": 89,
+      "importance": 88,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -67,7 +67,7 @@
       ],
       "publishedAt": "2026-12-31T09:25:08+00:00",
       "updatedAt": "2026-12-31T09:25:08+00:00",
-      "importance": 83,
+      "importance": 82,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -93,7 +93,7 @@
       ],
       "publishedAt": "2027-01-01T07:18:57+00:00",
       "updatedAt": "2027-01-01T07:18:57+00:00",
-      "importance": 81,
+      "importance": 80,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -131,59 +131,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-c04891ad549a745bbb",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-      "bullets": [
-        "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie.",
-        "Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient."
-      ],
-      "publishedAt": "2027-01-01T12:30:28+00:00",
-      "updatedAt": "2027-01-01T12:30:28+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "2c3257c259bd269432c12a8afa829359a5600bef63a918b0a2e17e7b92f2d90a",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-be3c5b4048bb702663",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
-      "bullets": [
-        "À partir du 1er janvier, l'Assurance-maladie remboursera moins certains médicaments, frais dentaires et transports sanitaires.",
-        "Les médicaments dont l'efficacité est jugée \"modérée\" ne seront plus remboursés à 30% par la Sécurité sociale, mais à 15%.",
-        "Pour certains de ces médicaments, 5% de remboursement cela représente moins d'un euro."
-      ],
-      "publishedAt": "2027-01-01T08:15:29+00:00",
-      "updatedAt": "2027-01-01T08:15:29+00:00",
-      "importance": 75,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "a1c759e676f22da92b31e854317d6df413556b87b558a22baab356f02d70e451",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
-      "context": null
-    },
-    {
       "id": "rss-143b9b9fcb2192ed87",
       "revision": 1,
       "category": "eco",
@@ -209,28 +156,60 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-123994e7896e94d5f7",
+      "id": "rss-be3c5b4048bb702663",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Ce qui change le 1er janvier pour le budget des ménages",
+      "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
       "bullets": [
-        "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles."
+        "À partir du 1er janvier, l'Assurance-maladie remboursera moins certains médicaments, frais dentaires et transports sanitaires.",
+        "Les médicaments dont l'efficacité est jugée \"modérée\" ne seront plus remboursés à 30% par la Sécurité sociale, mais à 15%.",
+        "Pour certains de ces médicaments, 5% de remboursement cela représente moins d'un euro."
       ],
-      "publishedAt": "2027-01-01T06:16:43+00:00",
-      "updatedAt": "2027-01-01T06:16:43+00:00",
-      "importance": 73,
+      "publishedAt": "2027-01-01T08:15:29+00:00",
+      "updatedAt": "2027-01-01T08:15:29+00:00",
+      "importance": 74,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html",
+          "access": "public"
         }
       ],
       "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "85ad690ce38da205091eb8065e5ede4721a627469f36bd634526ca8650391895",
-      "detailLevel": "preview"
+      "provenance": "article-extract",
+      "summaryInput": "a1c759e676f22da92b31e854317d6df413556b87b558a22baab356f02d70e451",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-b5ce04a5c343eaed01",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "\"Je m'auto-assure, c'est à ma charge\" : de plus en plus de Français sans mutuelle",
+      "bullets": [
+        "Des cagnottes personnelles C'est sa seule dépense de santé mensuelle, alors qu'une mutuelle lui coûterait 120 euros par mois.",
+        "Joël Drugeaud, lui, ne voit pas l'intérêt de prendre une mutuelle, d'autant qu'il est atteint de diabète, une affection de longue durée, couverte à 100% par la Sécurité sociale.",
+        "Une mutuelle coûte en moyenne entre 86 et 125 euros par mois."
+      ],
+      "publishedAt": "2027-01-01T21:35:00+00:00",
+      "updatedAt": "2027-01-01T21:35:00+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "article-extract",
+      "summaryInput": "0190f55aa61dfa40e2f126ebc386a08df7111d11069e4dbcd2c4b4394c85eb69",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
+      "context": null
     },
     {
       "id": "rss-b3497e86b549a019ea",
@@ -315,6 +294,34 @@
       "context": null
     },
     {
+      "id": "rss-70e3c43ccdcd09830c",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Cyberattaques : le site des impôts mis hors ligne «par précaution» jusqu’au matin du lundi 4 janvier",
+      "bullets": [
+        "Interrogé sur ce sujet, Bercy n’est pas encore revenu vers nous.",
+        "Normalement, certains contribuables avaient des tâches à effectuer jusqu’au 31 décembre, notamment pour déclarer un don permettant de réduire leur impôt, ou pour déclarer les paiements réalisés pour l’emploi de personnels à domicile.",
+        "LIRE AUSSI - «Peu de ministères sont au niveau requis» : face à l’intensification des cyberattaques, les inquiétantes failles de l’État Le site impots.gouv.fr n’est pas le seul à être concerné par une suspension."
+      ],
+      "publishedAt": "2026-12-31T11:55:43+00:00",
+      "updatedAt": "2026-12-31T11:55:43+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-le-site-des-impots-mis-hors-ligne-par-precaution-jusqu-au-matin-du-lundi-4-janvier-20261231",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "article-extract",
+      "summaryInput": "dd089f8137d6fbdc9b80e0f65da59c1b50acb2c76070b1707c8462c33c9938c2",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
+      "context": null
+    },
+    {
       "id": "rss-b3300877f3b42e049c",
       "revision": 1,
       "category": "markets",
@@ -339,7 +346,7 @@
       "provenance": "article-extract",
       "summaryInput": "ec50958247f5ec72f2d560da85b5e7c61cc5ffa55d99780a61c594e81fce7ef7",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
+      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
       "context": null
     },
     {
@@ -355,7 +362,7 @@
       ],
       "publishedAt": "2026-12-31T09:14:41+00:00",
       "updatedAt": "2026-12-31T09:14:41+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -503,6 +510,31 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-c04891ad549a745bbb",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+      "bullets": [
+        "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie.",
+        "Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient."
+      ],
+      "publishedAt": "2027-01-01T12:30:28+00:00",
+      "updatedAt": "2027-01-01T12:30:28+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "2c3257c259bd269432c12a8afa829359a5600bef63a918b0a2e17e7b92f2d90a",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-662e5b06dd6582da2e",
       "revision": 1,
       "category": "world",
@@ -513,7 +545,7 @@
       ],
       "publishedAt": "2027-01-01T10:33:35+00:00",
       "updatedAt": "2027-01-01T10:33:35+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -539,7 +571,7 @@
       ],
       "publishedAt": "2027-01-01T07:11:44+00:00",
       "updatedAt": "2027-01-01T07:11:44+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -551,84 +583,110 @@
       "provenance": "article-extract",
       "summaryInput": "9ea1498c54276007be12930c5f5cd44b3f1db540d98420f86d67074b9f503768",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
+      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
       "context": null
     },
     {
-      "id": "rss-dc8cca00f75d2b4b19",
+      "id": "rss-3609b722aa3bd3ec4e",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "REPORTAGE. \"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie",
+      "title": "En Pologne, la droitisation de Donald Tusk pour contrer les partis nationalistes",
       "bullets": [
-        "Donald Trump s'apprête-t-il à lancer de nouvelles frappes sur Cuba ?",
-        "Les États-Unis ont suggéré à leurs ressortissants de quitter l'île et, à la veille du 68e anniversaire de la révolution cubaine, le président cubain a assuré, mercredi 30 décembre, qu'il ne comptait pas \"s'agenouiller devant l'empire\".",
-        "Mais elle redoute aussi que tout s'arrête là, qu'il n'y ait pas de suite, avant de lâcher : \"Nous vivons dans une prison.\" José, son mari, est à quelques mètres de là."
+        "DÉCRYPTAGE - Alors qu’il promettait de sortir le pays de la dérive conservatrice des années PiS, le premier ministre polonais, europhile, est contraint de durcir sa ligne."
       ],
-      "publishedAt": "2027-01-01T07:09:20+00:00",
-      "updatedAt": "2027-01-01T07:09:20+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "e33dde0238e13a6118f6782174c6f429d20503b02326b62509270d609f337efa",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T08:23:40.040814+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-730df35171c9a14bb5",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme",
-      "bullets": [
-        "Alors que des élections sont prévues dans sept Etats membres cette année, et que les partis populistes sont hauts dans les sondages, l’Union européenne a de plus en plus de mal à prendre des décisions politiques."
-      ],
-      "publishedAt": "2027-01-01T07:00:09+00:00",
-      "updatedAt": "2027-01-01T07:00:09+00:00",
+      "publishedAt": "2027-01-01T18:30:00+00:00",
+      "updatedAt": "2027-01-01T18:30:00+00:00",
       "importance": 77,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/union-europeenne-la-machine-se-grippe-sur-fond-de-montee-de-l-euroscepticisme_6827282_3210.html",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-pologne-la-droitisation-de-donald-tusk-pour-contrer-les-partis-nationalistes-20270101",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "145fa4d7d4f25275555c6c19e578938582cd0dfa92cdde597264a0e2132c930e",
+      "summaryInput": "140f5e6e8d398f28748f6dd7a89b3f143159661312f66cfbe59df2d6d3a870e0",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-f79dd9a6a2a3c36e3e",
+      "id": "rss-e269a0e1c17bb4b8c5",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "2027, une année électorale qui pourrait changer radicalement le visage politique de l’Europe",
+      "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
       "bullets": [
-        "Après les élections en Espagne en novembre 2026, sept autres pays de l’Union européenne doivent convoquer leurs citoyens aux urnes en 2027.",
-        "Sur fond de montée des populismes, de regain des tensions sociales et de marges budgétaires réduites, ces scrutins seront déterminants pour l’avenir du Vieux Continent."
+        "Plusieurs médias américains ont rapporté mercredi que le président américain, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran."
       ],
-      "publishedAt": "2027-01-01T06:30:05+00:00",
-      "updatedAt": "2027-01-01T06:30:05+00:00",
-      "importance": 77,
+      "publishedAt": "2027-01-01T20:33:00+00:00",
+      "updatedAt": "2027-01-01T20:33:00+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/2027-une-annee-electorale-qui-pourrait-changer-radicalement-le-visage-politique-de-l-europe_6827279_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+          "access": "extrait"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
       "provenance": "rss-excerpt",
-      "summaryInput": "6f9169a3e18df5fabf024059150703ba6ee669ed9eda1cdae0d69cd20e6dffc1",
+      "summaryInput": "4fd40a849873ebdb551f3477e0ef2d16d72e9fe75db51fff490689fa7e6fa7a4",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-6e02cb833962ccc8f0",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
+      "bullets": [
+        "Au cours des trois derniers jours de l’année 2026, « Le Monde » a sillonné les rues de la capitale ukrainienne, en guerre depuis près de cinq ans.",
+        "Rencontre avec des habitants d’une ville plongée dans le noir, à la suite des intenses bombardements russes qui ont précédé la trêve…"
+      ],
+      "publishedAt": "2027-01-01T19:00:09+00:00",
+      "updatedAt": "2027-01-01T19:00:09+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "3462da74350da8c84445bc3e1171e4bfddbe9083c07071689f69e404af553d1e",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d94a0e04cd2f7c1ff3",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+      "bullets": [
+        "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts.",
+        "La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-siècle."
+      ],
+      "publishedAt": "2027-01-01T18:19:16+00:00",
+      "updatedAt": "2027-01-01T18:19:16+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "cc3471935249a88ab84c2bdaab39dec6c1026fa8d8647cd4a73f6b9137142a2e",
       "detailLevel": "preview"
     },
     {
@@ -688,66 +746,6 @@
       "context": null
     },
     {
-      "id": "rss-f92b3e00e92d87aa9e",
-      "revision": 2,
-      "category": "world",
-      "topic": "International",
-      "title": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
-      "bullets": [
-        "Les violations russes lors du cessez-le-feu de Nouvel An ont fait six morts et quinze blessés, a annoncé, vendredi 1er janvier, l'armée ukrainienne, accusant Moscou d'avoir rompu la trêve par des frappes de drones et des bombardements.",
-        "\"Depuis le début de la deuxième phase du cessez-le-feu, 5 726 violations commises par l'ennemi avaient été recensées au 1er janvier 2027 à 8 heures, parmi lesquelles 4 681 frappes de drones, 990 bombardements et 55 assauts\", a déclaré l'état-major ukrainien sur les réseaux sociaux."
-      ],
-      "publishedAt": "2027-01-01T10:23:13+00:00",
-      "updatedAt": "2027-01-01T10:23:13+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "34038a6dff3bf82dbe895e28d22bf9883bcdceb9089b94658d42be460141d463",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-4108489bba2020b797",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
-      "bullets": [
-        "Raul Castro a déclaré, jeudi 31 décembre, que Cuba pouvait \"surmonter tous les obstacles\", dans un message de Nouvel An adressé à ses compatriotes et diffusé par les médias d'Etat.",
-        "Le président américain, Donald Trump, a accentué la pression sur le pouvoir communiste en ordonnant lundi une frappe aérienne contre un chantier naval militaire à La Havane.",
-        "S'exprimant jeudi lors d'une fête du Nouvel An qu'il organisait en Floride, Donald Trump a déclaré que la famille Castro devrait quitter l'île."
-      ],
-      "publishedAt": "2027-01-01T10:06:33+00:00",
-      "updatedAt": "2027-01-01T10:06:33+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html",
-          "access": "public"
-        },
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "2e68c9d0b4a7d070b8c482dee9cec9091f63d1747c5134dbf852665ea5e9dd53",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
-      "context": null
-    },
-    {
       "id": "rss-0ece1a16d966e8a796",
       "revision": 1,
       "category": "france",
@@ -759,7 +757,7 @@
       ],
       "publishedAt": "2026-12-31T17:50:22+00:00",
       "updatedAt": "2026-12-31T17:50:22+00:00",
-      "importance": 96,
+      "importance": 95,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -784,7 +782,7 @@
       ],
       "publishedAt": "2027-01-01T10:42:51+00:00",
       "updatedAt": "2027-01-01T10:42:51+00:00",
-      "importance": 85,
+      "importance": 84,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -912,7 +910,7 @@
       ],
       "publishedAt": "2026-12-30T23:12:55+00:00",
       "updatedAt": "2026-12-30T23:12:55+00:00",
-      "importance": 56,
+      "importance": 55,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -926,32 +924,28 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9b8c36e92e4c4ce41c",
-      "revision": 2,
+      "id": "rss-80e9d18cc962e711c2",
+      "revision": 1,
       "category": "france",
       "topic": "Environnement",
-      "title": "Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent \"la double peine\"",
+      "title": "«On a connu pire, ça devrait aller», dans le Cotentin, les habitants se préparent sans inquiétude particulière à la tempête Eric",
       "bullets": [
-        "\"On a perdu en production environ 20 à 30% de notre production\", déplore-t-il.\"On constate un certain nombre de dépôts de bilan\"Les consommateurs choisissent toujours des mets de fête, mais un peu moins cette année.",
-        "\"On est à peu près entre 20 et 25% de chiffre d'affaires en moins par rapport aux autres années\", constate Pascal François, artisan poissonnier depuis cinquante ans.",
-        "Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent \"la double peine\" au micro de Marie Mutricy écouter (1:57)"
+        "REPORTAGE - Alors que les premières rafales attendues ont commencé à balayer l’ouest de la France dans la nuit de jeudi à vendredi, plus aucun train ne circule en Normandie, tandis que la population est invitée à éviter les sorties non essentielles."
       ],
-      "publishedAt": "2026-12-30T10:18:37+00:00",
-      "updatedAt": "2026-12-30T10:18:37+00:00",
-      "importance": 63,
+      "publishedAt": "2027-01-01T09:25:24+00:00",
+      "updatedAt": "2027-01-01T09:25:24+00:00",
+      "importance": 46,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html",
-          "access": "public"
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/meteo/on-a-connu-pire-ca-devrait-aller-dans-le-cotentin-les-habitants-se-preparent-sans-inquietude-particuliere-a-la-tempete-eric-20270101",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "25ab7fdfd90480f1434a5f9d53c0408e9eae1cec3384ccf79ed9a4e5b87a16f5",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "10c11c4494e82e886a78333d91215b2239c611d7ae0086b2b77102151084be8e",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-7c500123d32b4a63cf",
@@ -979,6 +973,30 @@
       "detailLevel": "preview"
     },
     {
+      "id": "rss-123994e7896e94d5f7",
+      "revision": 1,
+      "category": "france",
+      "topic": "Société",
+      "title": "Ce qui change le 1er janvier pour le budget des ménages",
+      "bullets": [
+        "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles."
+      ],
+      "publishedAt": "2027-01-01T06:16:43+00:00",
+      "updatedAt": "2027-01-01T06:16:43+00:00",
+      "importance": 72,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "provenance": "rss-excerpt",
+      "summaryInput": "85ad690ce38da205091eb8065e5ede4721a627469f36bd634526ca8650391895",
+      "detailLevel": "preview"
+    },
+    {
       "id": "rss-f93ab0ac6fed72cd9c",
       "revision": 1,
       "category": "france",
@@ -991,7 +1009,7 @@
       ],
       "publishedAt": "2027-01-01T08:34:35+00:00",
       "updatedAt": "2027-01-01T08:34:35+00:00",
-      "importance": 71,
+      "importance": 70,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1029,30 +1047,6 @@
       "verifiedAt": "2027-01-01",
       "provenance": "rss-excerpt",
       "summaryInput": "8483ae437f546dfc1fc096f344267e27a2cecc6895933606596b4d56aeedf6ce",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-a9d000c4559edeeb6c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Société",
-      "title": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
-      "bullets": [
-        "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat."
-      ],
-      "publishedAt": "2027-01-01T15:00:08+00:00",
-      "updatedAt": "2027-01-01T15:00:08+00:00",
-      "importance": 65,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c812d3ab4a5b5311be1922ffda9499b05db194ce9b507c0c31f7a107159677ec",
       "detailLevel": "preview"
     },
     {
@@ -1094,7 +1088,7 @@
       ],
       "publishedAt": "2026-12-31T08:53:53+00:00",
       "updatedAt": "2026-12-31T08:53:53+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1119,7 +1113,7 @@
       ],
       "publishedAt": "2026-12-31T08:09:08+00:00",
       "updatedAt": "2026-12-31T08:09:08+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -1143,7 +1137,7 @@
       ],
       "publishedAt": "2026-12-31T11:30:08+00:00",
       "updatedAt": "2026-12-31T11:30:08+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1168,7 +1162,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "publisher": "Franceinfo",
@@ -1222,7 +1216,7 @@
       "publisher": "Le Figaro",
       "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Le Monde",
@@ -1234,7 +1228,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 12
+      "candidates": 11
     },
     {
       "publisher": "Le Monde",
@@ -1246,7 +1240,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 19
+      "candidates": 18
     },
     {
       "publisher": "Le Monde",
