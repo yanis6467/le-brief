@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "2027-01-02",
-  "preparedAt": "2027-01-01T23:40:53.428975+00:00",
+  "preparedAt": "2027-01-02T06:22:47.997246+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
@@ -17,7 +17,7 @@
       ],
       "publishedAt": "2026-12-31T18:06:26+00:00",
       "updatedAt": "2026-12-31T18:06:26+00:00",
-      "importance": 95,
+      "importance": 94,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -25,7 +25,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "98ece2ab0d1acece2f98821abca807dc4b975f5463b1375c282488901198c658",
       "detailLevel": "preview"
@@ -49,38 +49,10 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "a52761ed98147a0e95aaf439f1e394cbbc03f0cc8577b31d72b64a8826c515d8",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-2d3748e946b05b1d1d",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "INFO RADIO FRANCE. Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
-      "bullets": [
-        "Le site internet impots.gouv.fr est fermé jeudi 31 décembre au matin \"ainsi que tous les services en ligne et ce de manière préventive jusqu'au lundi 4 janvier\", a appris France Inter auprès de la Direction générale des Finances publiques (DGFiP).",
-        "Cette fermeture à titre préventif \"répond à la doctrine de précaution demandée par le Premier ministre [mercredi]\", précise la DGFiP.",
-        "Jeudi, le ministre de l'Intérieur Laurent Nuñez a annoncé que le site de traitement des demandes de permis de conduire avait lui aussi été suspendu mercredi soir, préventivement, à la suite d'une suspicion de cyberattaque."
-      ],
-      "publishedAt": "2026-12-31T09:25:08+00:00",
-      "updatedAt": "2026-12-31T09:25:08+00:00",
-      "importance": 82,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "58032da0310f8914f73ca0df912b2577f443028cc3fc98ac8ccbc1d268f3371a",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
-      "context": null
     },
     {
       "id": "rss-fd4ce0c437ff638970",
@@ -101,7 +73,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "30fc9d97fcdf7a32f18f4c62c20ba9e71d9e74432afaad71c0ab9462e6e4fad1",
       "detailLevel": "preview"
@@ -117,7 +89,7 @@
       ],
       "publishedAt": "2027-01-01T01:56:54+00:00",
       "updatedAt": "2027-01-01T01:56:54+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -125,91 +97,35 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "ba37d51686372ba635aeecce4a1740e015d0cd92afe1b3a7493fed849d0634b8",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-143b9b9fcb2192ed87",
+      "id": "rss-c04891ad549a745bbb",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
       "bullets": [
-        "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt.",
-        "La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements."
+        "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie.",
+        "Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient."
       ],
-      "publishedAt": "2026-12-31T13:00:02+00:00",
-      "updatedAt": "2026-12-31T13:00:02+00:00",
-      "importance": 75,
+      "publishedAt": "2027-01-01T12:30:28+00:00",
+      "updatedAt": "2027-01-01T12:30:28+00:00",
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "b99d3a64113b0cfc88bfa54332601ba0dee581387b3ed9665bac386fc1d8b005",
+      "summaryInput": "2c3257c259bd269432c12a8afa829359a5600bef63a918b0a2e17e7b92f2d90a",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-be3c5b4048bb702663",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
-      "bullets": [
-        "À partir du 1er janvier, l'Assurance-maladie remboursera moins certains médicaments, frais dentaires et transports sanitaires.",
-        "Les médicaments dont l'efficacité est jugée \"modérée\" ne seront plus remboursés à 30% par la Sécurité sociale, mais à 15%.",
-        "Pour certains de ces médicaments, 5% de remboursement cela représente moins d'un euro."
-      ],
-      "publishedAt": "2027-01-01T08:15:29+00:00",
-      "updatedAt": "2027-01-01T08:15:29+00:00",
-      "importance": 74,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "a1c759e676f22da92b31e854317d6df413556b87b558a22baab356f02d70e451",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-b5ce04a5c343eaed01",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "\"Je m'auto-assure, c'est à ma charge\" : de plus en plus de Français sans mutuelle",
-      "bullets": [
-        "Des cagnottes personnelles C'est sa seule dépense de santé mensuelle, alors qu'une mutuelle lui coûterait 120 euros par mois.",
-        "Joël Drugeaud, lui, ne voit pas l'intérêt de prendre une mutuelle, d'autant qu'il est atteint de diabète, une affection de longue durée, couverte à 100% par la Sécurité sociale.",
-        "Une mutuelle coûte en moyenne entre 86 et 125 euros par mois."
-      ],
-      "publishedAt": "2027-01-01T21:35:00+00:00",
-      "updatedAt": "2027-01-01T21:35:00+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "0190f55aa61dfa40e2f126ebc386a08df7111d11069e4dbcd2c4b4394c85eb69",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
-      "context": null
     },
     {
       "id": "rss-b3497e86b549a019ea",
@@ -224,7 +140,7 @@
       ],
       "publishedAt": "2027-01-01T16:11:15+00:00",
       "updatedAt": "2027-01-01T16:11:15+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -232,11 +148,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "1827f41472495b1a32cae716e05cfcdbd68939372eadb00056c8c07dcc727b93",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -251,7 +167,7 @@
       ],
       "publishedAt": "2026-12-31T15:52:18+00:00",
       "updatedAt": "2026-12-31T15:52:18+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -259,11 +175,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "065134289b1cbda4e1ea7e40da8da6e8d7cc735c1a02e225ccc0e65e6f224d59",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -278,7 +194,7 @@
       ],
       "publishedAt": "2026-12-31T14:54:29+00:00",
       "updatedAt": "2026-12-31T14:54:29+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -286,11 +202,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "4043ff7808514cf582ab19625277acb337c28ba62c44272d05d903fe2223108e",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -306,7 +222,7 @@
       ],
       "publishedAt": "2026-12-31T11:55:43+00:00",
       "updatedAt": "2026-12-31T11:55:43+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -314,12 +230,92 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "dd089f8137d6fbdc9b80e0f65da59c1b50acb2c76070b1707c8462c33c9938c2",
       "detailLevel": "article",
       "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
       "context": null
+    },
+    {
+      "id": "rss-a039e18d4bac78b7df",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Le simulateur de cotisation de l'Urssaf mis hors service, des \"vérifications en cours\" sur une possible erreur de calcul",
+      "bullets": [
+        "Le simulateur de cotisations de l'Urssaf a été mis hors service mercredi 30 décembre par l'organisme, a rapporté jeudi l'Urssaf à l'Agence Radio France.",
+        "Cette suspension intervient après une alerte lancée par un internaute concernant une possible erreur de calcul.",
+        "Ces simulateurs sont mis à jour chaque année avec les derniers barèmes fiscaux et sociaux en vigueur, notamment les taux applicables en 2026 et la réduction générale dégressive."
+      ],
+      "publishedAt": "2026-12-31T09:59:23+00:00",
+      "updatedAt": "2026-12-31T09:59:23+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/le-simulateur-de-cotisation-de-l-urssaf-mis-hors-service-des-verifications-en-cours-sur-une-possible-erreur-de-calcul_8351123.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "0734529c4b15d26dd9fbc93caa010de323a268c52fa2caadca34217475152b84",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-b84877bfbd72438a6e",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Guerre en Iran : la menace de nouvelles attaques américaines fait s’envoler le pétrole de plus de 5%",
+      "bullets": [
+        "Son équivalent américain, le baril de West Texas Intermediate, pour livraison en janvier, gagnait 5,55 % à 80,60 dollars.",
+        "Certes, les cours étaient ces derniers jours sous pression face à la hausse des stocks de pétrole brut aux États-Unis - qui ont augmenté de 8,5 millions de barils la semaine dernière.",
+        "Repli de Hong Kong en 2026 La Bourse de Hong Kong a enregistré un recul de 11,15% sur l'année, pénalisée entre autres par une économie chinoise poussive, pénalisée par une consommation intérieure atone et les tensions douanières entre Pékin et Washington."
+      ],
+      "publishedAt": "2026-12-31T09:35:31+00:00",
+      "updatedAt": "2026-12-31T09:35:31+00:00",
+      "importance": 64,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/marches-le-petrole-bondit-avec-le-risque-de-nouvelles-frappes-en-iran-20261231",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "af2f8c50828d31b18292b75c39c077df5cf429759d09fff2b223289f9cf2ab9a",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-940b9cb1acc2885e3b",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+      "bullets": [
+        "Dans une tribune au « Monde », l’Américain connu pour avoir prédit la grande crise de 2008, explique que, pour échapper à la menace d’un effondrement dû à un chômage technologique massif, une distribution à tous les citoyens d’une part de la richesse créée par l’intelligence artificielle pourrait être envisagée."
+      ],
+      "publishedAt": "2027-01-02T05:25:09+00:00",
+      "updatedAt": "2027-01-02T05:25:09+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "b90b8c681c1704c53906b3608333663a2357b5cc41e97a4e120098e21d0044b3",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-b3300877f3b42e049c",
@@ -334,7 +330,7 @@
       ],
       "publishedAt": "2026-12-31T13:08:10+00:00",
       "updatedAt": "2026-12-31T13:08:10+00:00",
-      "importance": 73,
+      "importance": 72,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -342,7 +338,7 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "ec50958247f5ec72f2d560da85b5e7c61cc5ffa55d99780a61c594e81fce7ef7",
       "detailLevel": "article",
@@ -370,11 +366,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "fcdad19571da6be4b93acef51dbdb7589b3e4ae69e5e5da46c2df970ca72a173",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -390,7 +386,7 @@
       ],
       "publishedAt": "2027-01-01T13:00:00+00:00",
       "updatedAt": "2027-01-01T13:00:00+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -398,11 +394,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "94962c40518dd94eb28dce549b8584553a47aacf2fd9b7aa3f44ea9228d2cb08",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -418,7 +414,7 @@
       ],
       "publishedAt": "2026-12-30T15:43:52+00:00",
       "updatedAt": "2026-12-30T15:43:52+00:00",
-      "importance": 59,
+      "importance": 58,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -426,11 +422,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "eb3375214099a2b0e807cbd040b3cac0e19f0cf816112095f67fcfa2bd6208b7",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -446,7 +442,7 @@
       ],
       "publishedAt": "2027-01-01T14:33:53+00:00",
       "updatedAt": "2027-01-01T14:33:53+00:00",
-      "importance": 97,
+      "importance": 96,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -454,12 +450,61 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "283d8ae1a54446f2411943ae0920d5fff1520a51aa1a331c7eefd3248caef26b",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
+    },
+    {
+      "id": "rss-0213c1c46f22909539",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+      "bullets": [
+        "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ».",
+        "Téhéran a répliqué avec des tirs visant l’Etat hébreu, ainsi que les Emirats arabes unis, le Koweït, Bahreïn et l’Arabie saoudite…"
+      ],
+      "publishedAt": "2027-01-02T05:54:45+00:00",
+      "updatedAt": "2027-01-02T05:54:45+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "57e4361eda33368ee702c02be0332efdbd9025b8db7dd259f94ee00fa72e9ae8",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-6729fc238240776a56",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle",
+      "bullets": [
+        "« ONU, le multilatéralisme en crise » (2/5). Les Nations unies traversent la crise la plus grave de leur histoire, ce dont les guerres à Gaza et en Ukraine sont les symboles les plus criants. Malgré ce constat douloureux, les défenseurs du droit international ne veulent pas abdiquer, convaincus que…"
+      ],
+      "publishedAt": "2027-01-02T05:30:12+00:00",
+      "updatedAt": "2027-01-02T05:30:12+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "1514e24709fba3288b97fd4d6fdeb245f6599a7c78accf63fad329270f8963c0",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-fa1bc33fd84c82e8a7",
@@ -472,7 +517,7 @@
       ],
       "publishedAt": "2027-01-01T16:39:07+00:00",
       "updatedAt": "2027-01-01T16:39:07+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -480,7 +525,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "9b67708fa7f044937d7784450b78bf40e60ca9d307d4f26624e6e923ebb90ff0",
       "detailLevel": "preview"
@@ -496,7 +541,7 @@
       ],
       "publishedAt": "2027-01-01T13:00:02+00:00",
       "updatedAt": "2027-01-01T13:00:02+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -504,87 +549,10 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "72196eabb63df71d938957bab6c7e1743b87d89ee287769668c3bc053779e5b9",
       "detailLevel": "preview"
-    },
-    {
-      "id": "rss-c04891ad549a745bbb",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-      "bullets": [
-        "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie.",
-        "Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient."
-      ],
-      "publishedAt": "2027-01-01T12:30:28+00:00",
-      "updatedAt": "2027-01-01T12:30:28+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "2c3257c259bd269432c12a8afa829359a5600bef63a918b0a2e17e7b92f2d90a",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-662e5b06dd6582da2e",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
-      "bullets": [
-        "Dans son communiqué justifiant l’attaque, la Maison Blanche avait affirmé que Cuba était devenue une base pour les « adversaires étrangers » des Etats-Unis, tout près des côtes américaines."
-      ],
-      "publishedAt": "2027-01-01T10:33:35+00:00",
-      "updatedAt": "2027-01-01T10:33:35+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "c838a0cd56f1bbec65899deb5661c3686db63e9723889015ade7161b855ec2a9",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-dcf90ddb3170456c79",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Ukraine / Russie : une trêve fragile",
-      "bullets": [
-        "Alors que la trêve entre la Russie et l'Ukraine a débuté mercredi 30 décembre 2026, une attaque de drone a percuté une voiture et coûté la vie à un adolescent de 16 ans ce jeudi, près de Kharkiv.",
-        "Dans cette ville, à 35 km de la frontière avec la Russie, les habitants restent sceptiques, même s'ils espèrent toujours un réveillon calme.\"On ne peut jamais baisser la garde quand on a des voisins comme ceux-là\", témoigne l'un d'eux.",
-        "Nous craignons que les choses n'empirent encore après ce cessez-le-feu."
-      ],
-      "publishedAt": "2027-01-01T07:11:44+00:00",
-      "updatedAt": "2027-01-01T07:11:44+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/ukraine-russie-une-treve-fragile_8352230.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "9ea1498c54276007be12930c5f5cd44b3f1db540d98420f86d67074b9f503768",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
-      "context": null
     },
     {
       "id": "rss-3609b722aa3bd3ec4e",
@@ -605,9 +573,58 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "140f5e6e8d398f28748f6dd7a89b3f143159661312f66cfbe59df2d6d3a870e0",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-7b9fc1e47d12ea14ce",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel : « Si je passe un appel, est-ce que je ne risque pas de déclencher la bombe ? »",
+      "bullets": [
+        "Depuis le cessez-le-feu entré en vigueur le 20 juin 2026, 16 accidents liés à des munitions explosives ont été enregistrés, faisant 8 morts et 29 blessés.",
+        "L’armée libanaise et des ONG sont mobilisées pour déminer et sensibiliser les populations."
+      ],
+      "publishedAt": "2027-01-02T05:30:15+00:00",
+      "updatedAt": "2027-01-02T05:30:15+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "0f4f4ef747610402d6afba94e0898c61e37c7b8a945628c872f5592284712557",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1b85fe74d84e32e65d",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
+      "bullets": [
+        "RÉCIT - La reprise des bombardements, moins de quarante-huit heures avant que le Congrès ne passe sous le contrôle d’une majorité démocrate, est un geste de défi du président américain à ses adversaires."
+      ],
+      "publishedAt": "2027-01-02T01:17:33+00:00",
+      "updatedAt": "2027-01-02T01:17:33+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "a4ba96140dbf9a5c16aceb2c8de1e1d80dd915a6fcdadf973d43985bbe7825be",
       "detailLevel": "preview"
     },
     {
@@ -634,7 +651,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "4fd40a849873ebdb551f3477e0ef2d16d72e9fe75db51fff490689fa7e6fa7a4",
       "detailLevel": "preview"
@@ -659,7 +676,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "3462da74350da8c84445bc3e1171e4bfddbe9083c07071689f69e404af553d1e",
       "detailLevel": "preview"
@@ -676,7 +693,7 @@
       ],
       "publishedAt": "2027-01-01T18:19:16+00:00",
       "updatedAt": "2027-01-01T18:19:16+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -684,7 +701,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "cc3471935249a88ab84c2bdaab39dec6c1026fa8d8647cd4a73f6b9137142a2e",
       "detailLevel": "preview"
@@ -702,7 +719,7 @@
       ],
       "publishedAt": "2027-01-01T15:54:27+00:00",
       "updatedAt": "2027-01-01T15:54:27+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -710,39 +727,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "235bce2aa8599a6847c9894363f282b1cdf7136bd61c38b3c4bf70e976fb21b9",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-7c7b06827e9f69f702",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
-      "bullets": [
-        "Quinze personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien.",
-        "De son côté, l'hôpital al-Chifa a dit avoir reçu les corps de sept personnes appartenant à une même famille, les al-Khalili, dont ceux d'un enfant de 4 ans et d'un adolescent de 15 ans.",
-        "Interrogée par l'AFP, l'armée israélienne a dit \"avoir mené deux frappes contre des terroristes\", une à Deir al-Balah et l'autre dans la ville de Gaza, sans donner plus de détails."
-      ],
-      "publishedAt": "2027-01-01T14:01:17+00:00",
-      "updatedAt": "2027-01-01T14:01:17+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "article-extract",
-      "summaryInput": "4073e6408ebf02784860c9ceeca9790e5c02bd1c3ed41037159919aebfec8e7c",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -757,7 +746,7 @@
       ],
       "publishedAt": "2026-12-31T17:50:22+00:00",
       "updatedAt": "2026-12-31T17:50:22+00:00",
-      "importance": 95,
+      "importance": 94,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -765,7 +754,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "c412e90922aa45de37a1188ac8cfef1bf1fc2814ab911de741e2c49b9a9b7873",
       "detailLevel": "preview"
@@ -790,11 +779,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "7a34d906af3b17fb40767a189b8a38e5bd9a02507d11aaa7e20187a1ac62385e",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -808,7 +797,7 @@
       ],
       "publishedAt": "2026-12-31T15:00:00+00:00",
       "updatedAt": "2026-12-31T15:00:00+00:00",
-      "importance": 63,
+      "importance": 62,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -816,35 +805,38 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "5b67de2924e337a777271038a904f20165cb43e1c9a11b1020efd79bce76fa48",
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9799abe045f899f97c",
+      "id": "rss-be3c5b4048bb702663",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Les mortiers d’artifice, crainte grandissante des autorités pour des fêtes de fin d’année",
+      "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
       "bullets": [
-        "Les arrêtés préfectoraux se sont multipliés ces dernières semaines pour interdire la vente et le transport d’engins pyrotechniques de plus en plus détournés en projectiles, notamment contre les forces de l’ordre.",
-        "La loi Ripost, votée le 21 juillet, a renforcé les sanctions, mais les achats en ligne à l’étranger sont…"
+        "À partir du 1er janvier, l'Assurance-maladie remboursera moins certains médicaments, frais dentaires et transports sanitaires.",
+        "Les médicaments dont l'efficacité est jugée \"modérée\" ne seront plus remboursés à 30% par la Sécurité sociale, mais à 15%.",
+        "Pour certains de ces médicaments, 5% de remboursement cela représente moins d'un euro."
       ],
-      "publishedAt": "2026-12-31T05:00:18+00:00",
-      "updatedAt": "2026-12-31T05:00:18+00:00",
-      "importance": 72,
+      "publishedAt": "2027-01-01T08:15:29+00:00",
+      "updatedAt": "2027-01-01T08:15:29+00:00",
+      "importance": 74,
       "sources": [
         {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/31/les-mortiers-d-artifice-crainte-grandissante-des-autorites-pour-des-fetes-de-fin-d-annee_6826848_3224.html",
-          "access": "extrait"
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html",
+          "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "45d35b475fc8ff0db19ef0559f1ce0664420bbb5c851133e1418c41978c9ab26",
-      "detailLevel": "preview"
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "a1c759e676f22da92b31e854317d6df413556b87b558a22baab356f02d70e451",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
+      "context": null
     },
     {
       "id": "rss-99909581f6a08a41ee",
@@ -857,7 +849,7 @@
       ],
       "publishedAt": "2026-12-30T15:51:32+00:00",
       "updatedAt": "2026-12-30T15:51:32+00:00",
-      "importance": 75,
+      "importance": 74,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -865,7 +857,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "5c62778ea2542eb3e972dcce765a57efef18c59794c6c74a4969e65cfec47d8f",
       "detailLevel": "preview"
@@ -883,7 +875,7 @@
       ],
       "publishedAt": "2027-01-01T12:40:06+00:00",
       "updatedAt": "2027-01-01T12:40:06+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -891,36 +883,36 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "59b7ebfd1c3dce87c1299f79641e10abeb794e4bb85f7726a5d75575c0a03e33",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
-      "id": "rss-52e87efe2a3578d35d",
+      "id": "rss-8a29b41f5709f0e5c9",
       "revision": 1,
       "category": "france",
       "topic": "Culture",
-      "title": "Philomena Lee, militante pour les droits des victimes d’adoptions forcées en Irlande, est morte",
+      "title": "Des ruines de Grozny aux bombes sur Beyrouth, les victimes oubliées du reporter de guerre Stanley Greene",
       "bullets": [
-        "Tombée enceinte à 18 ans, elle avait été envoyée dans un foyer pour mères célibataires, où son fils lui avait été retiré contre sa volonté puis remis à une famille catholique aux Etats-Unis.",
-        "Son histoire avait été portée à l’écran, en 2013, dans le film « Philomena »."
+        "Mort en 2017 à l’âge de 68 ans, le reporter américain Stanley Greene est une légende du photojournalisme.",
+        "Une vaste rétrospective lui est consacrée à Tours."
       ],
-      "publishedAt": "2026-12-30T23:12:55+00:00",
-      "updatedAt": "2026-12-30T23:12:55+00:00",
-      "importance": 55,
+      "publishedAt": "2027-01-02T05:00:27+00:00",
+      "updatedAt": "2027-01-02T05:00:27+00:00",
+      "importance": 67,
       "sources": [
         {
           "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/31/philomena-lee-militante-pour-les-droits-des-victimes-d-adoptions-forcees-en-irlande-est-morte-a-l-age-de-93-ans_6826647_3210.html",
+          "url": "https://www.lemonde.fr/m-le-mag/article/2027/01/02/des-ruines-de-grozny-aux-bombes-sur-beyrouth-les-victimes-oubliees-du-reporter-de-guerre-stanley-greene_6827449_4500055.html",
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "4c8c130d28fa72706cb905669c2800e4021bcfbe3d9e0d4b5f7189a934e2956b",
+      "summaryInput": "c9187fc014d3b7b0e419f1e2a5f5bbda2ccde86324926da1c4fa9808728460ff",
       "detailLevel": "preview"
     },
     {
@@ -942,7 +934,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "10c11c4494e82e886a78333d91215b2239c611d7ae0086b2b77102151084be8e",
       "detailLevel": "preview"
@@ -959,7 +951,7 @@
       ],
       "publishedAt": "2027-01-01T04:00:08+00:00",
       "updatedAt": "2027-01-01T04:00:08+00:00",
-      "importance": 76,
+      "importance": 75,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -967,9 +959,34 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "ac549b76ac1c9c21b942b787daef8ce5254371527d7c3afb1e7005673e10e22b",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-143b9b9fcb2192ed87",
+      "revision": 1,
+      "category": "france",
+      "topic": "Politique",
+      "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+      "bullets": [
+        "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt.",
+        "La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements."
+      ],
+      "publishedAt": "2026-12-31T13:00:02+00:00",
+      "updatedAt": "2026-12-31T13:00:02+00:00",
+      "importance": 74,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "b99d3a64113b0cfc88bfa54332601ba0dee581387b3ed9665bac386fc1d8b005",
       "detailLevel": "preview"
     },
     {
@@ -983,7 +1000,7 @@
       ],
       "publishedAt": "2027-01-01T06:16:43+00:00",
       "updatedAt": "2027-01-01T06:16:43+00:00",
-      "importance": 72,
+      "importance": 71,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -991,9 +1008,34 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "85ad690ce38da205091eb8065e5ede4721a627469f36bd634526ca8650391895",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-9799abe045f899f97c",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "Les mortiers d’artifice, crainte grandissante des autorités pour des fêtes de fin d’année",
+      "bullets": [
+        "Les arrêtés préfectoraux se sont multipliés ces dernières semaines pour interdire la vente et le transport d’engins pyrotechniques de plus en plus détournés en projectiles, notamment contre les forces de l’ordre.",
+        "La loi Ripost, votée le 21 juillet, a renforcé les sanctions, mais les achats en ligne à l’étranger sont…"
+      ],
+      "publishedAt": "2026-12-31T05:00:18+00:00",
+      "updatedAt": "2026-12-31T05:00:18+00:00",
+      "importance": 71,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/31/les-mortiers-d-artifice-crainte-grandissante-des-autorites-pour-des-fetes-de-fin-d-annee_6826848_3224.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "45d35b475fc8ff0db19ef0559f1ce0664420bbb5c851133e1418c41978c9ab26",
       "detailLevel": "preview"
     },
     {
@@ -1017,11 +1059,11 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "b807ad690d04d10a0aeee69f2b7b18630b64d7da25a998587125455536368aa0",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
     },
     {
@@ -1036,7 +1078,7 @@
       ],
       "publishedAt": "2027-01-01T16:31:14+00:00",
       "updatedAt": "2027-01-01T16:31:14+00:00",
-      "importance": 67,
+      "importance": 66,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1044,7 +1086,7 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "8483ae437f546dfc1fc096f344267e27a2cecc6895933606596b4d56aeedf6ce",
       "detailLevel": "preview"
@@ -1062,7 +1104,7 @@
       ],
       "publishedAt": "2027-01-01T11:51:21+00:00",
       "updatedAt": "2027-01-01T11:51:21+00:00",
-      "importance": 65,
+      "importance": 64,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1070,36 +1112,12 @@
           "access": "public"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
       "summaryInput": "abad60a1d0a626bc948e80e66907b7f25fde2d6dceab328c419376f49b1f09cf",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T17:27:30.823740+00:00",
+      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
       "context": null
-    },
-    {
-      "id": "rss-95a9b431c7c362a38d",
-      "revision": 2,
-      "category": "france",
-      "topic": "Politique",
-      "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
-      "bullets": [
-        "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué le ministre de l’intérieur, jeudi."
-      ],
-      "publishedAt": "2026-12-31T08:53:53+00:00",
-      "updatedAt": "2026-12-31T08:53:53+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "7e94802df5b7f0513f1617aab28a39afed7e7be0c783614f94ced2e2af635041",
-      "detailLevel": "preview"
     },
     {
       "id": "rss-50be00dd70201bf209",
@@ -1121,33 +1139,9 @@
           "access": "extrait"
         }
       ],
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
       "summaryInput": "a7517525f2586ca8b301daae53ccff5f768ddbf2f67b14db54dc4d9103b4fc43",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-a415a674bb1427fcbe",
-      "revision": 1,
-      "category": "france",
-      "topic": "Éducation",
-      "title": "Mouvement étudiant : « Le gouvernement veut contraindre les universités à un recours systématique à la police »",
-      "bullets": [
-        "Un collectif d’universitaires, de représentants syndicaux et d’associations dénonce, dans une tribune au « Monde », la remise en question des franchises universitaires par l’exécutif et met en garde contre ses effets sur la liberté académique."
-      ],
-      "publishedAt": "2026-12-31T11:30:08+00:00",
-      "updatedAt": "2026-12-31T11:30:08+00:00",
-      "importance": 62,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-01",
-      "provenance": "rss-excerpt",
-      "summaryInput": "b28a0b629252157f15fb275980eedeb980f3de7794dd23366d83dc60513c4710",
       "detailLevel": "preview"
     }
   ],
@@ -1162,7 +1156,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "publisher": "Franceinfo",
@@ -1228,7 +1222,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 11
+      "candidates": 8
     },
     {
       "publisher": "Le Monde",
@@ -1240,7 +1234,7 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 18
+      "candidates": 17
     },
     {
       "publisher": "Le Monde",
