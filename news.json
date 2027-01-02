@@ -1,11 +1,39 @@
 {
   "schemaVersion": 1,
   "edition": "2027-01-02",
-  "preparedAt": "2027-01-02T06:22:47.997246+00:00",
+  "preparedAt": "2027-01-02T14:30:34.424403+00:00",
   "generationMode": "rss-rules",
   "automaticAI": false,
   "automationStatus": "hourly-rss",
   "items": [
+    {
+      "id": "rss-ccbb5d1aa0783a6668",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Un pirate revendique une vaste cyberattaque contre le ministère du Logement et de la Ville",
+      "bullets": [
+        "Le ministère du Logement et de la Ville aurait été la cible d’une vaste cyberattaque.",
+        "Un pirate informatique a revendiqué, ce vendredi 1er janvier, le vol de près de 1,5 milliard d’enregistrements issus des systèmes informatiques de la direction générale de l’aménagement, du logement et de la nature (DGALN), rapporte FrenchBreaches, un site spécialisé dans le recensement des fuites de données.",
+        "Quelque 13,3 millions de profils nominatifs seraient concernés."
+      ],
+      "publishedAt": "2027-01-01T21:26:01+00:00",
+      "updatedAt": "2027-01-01T21:26:01+00:00",
+      "importance": 96,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/un-pirate-revendique-une-vaste-cyberattaque-contre-le-ministere-du-logement-et-de-la-ville-20270101",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "515642d701ec86016e90d8263fd8c606c869a4c1a7035b86818ff3af25148821",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
+    },
     {
       "id": "rss-09bf9fac9050a7c3d1",
       "revision": 1,
@@ -41,7 +69,7 @@
       ],
       "publishedAt": "2027-01-01T09:22:45+00:00",
       "updatedAt": "2027-01-01T09:22:45+00:00",
-      "importance": 88,
+      "importance": 87,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -65,7 +93,7 @@
       ],
       "publishedAt": "2027-01-01T07:18:57+00:00",
       "updatedAt": "2027-01-01T07:18:57+00:00",
-      "importance": 80,
+      "importance": 79,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -89,7 +117,7 @@
       ],
       "publishedAt": "2027-01-01T01:56:54+00:00",
       "updatedAt": "2027-01-01T01:56:54+00:00",
-      "importance": 79,
+      "importance": 78,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -114,7 +142,7 @@
       ],
       "publishedAt": "2027-01-01T12:30:28+00:00",
       "updatedAt": "2027-01-01T12:30:28+00:00",
-      "importance": 78,
+      "importance": 77,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -128,194 +156,164 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-b3497e86b549a019ea",
+      "id": "rss-5d68a618294dc23079",
       "revision": 1,
       "category": "eco",
       "topic": "Économie",
-      "title": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électrique",
+      "title": "« Un lobbying de folie » : malgré des critiques sur son coût, le texte «Territoires zéro chômeur de longue durée » entre en vigueur au 1er janvier",
       "bullets": [
-        "Selon la Plateforme Automobile, qui regroupe les acteurs du secteur, les immatriculations de voitures neuves ont progressé de 6,5%, avec un peu plus de 1,7 million d’exemplaires écoulés.",
-        "Plusieurs facteurs expliquent cette tendance, à commencer par l'offre, devenue plus étendue et variée chez les différents constructeurs, notamment pour des modèles compris en dessous des 25 000 euros une fois le bonus écologique déduit.",
-        "Un cap symbolique a même été franchi : pour la première fois les groupes Renault et Stellantis ont cumulé un tout petit peu moins de 50% des ventes totales."
+        "La proposition de loi visant à pérenniser le dispositif, jusqu’alors au stade d’expérimentation, a été adoptée à la quasi-unanimité à l’Assemblée nationale le 19 novembre 2026."
       ],
-      "publishedAt": "2027-01-01T16:11:15+00:00",
-      "updatedAt": "2027-01-01T16:11:15+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "article-extract",
-      "summaryInput": "1827f41472495b1a32cae716e05cfcdbd68939372eadb00056c8c07dcc727b93",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-1e309f652621cd6491",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Cyberattaque : le site France Titres suspendu à la suite d’un vol de données",
-      "bullets": [
-        "Le site France Titres (ANTS), qui gère notamment les cartes d’identité, les passeports et les permis de conduire, a été suspendu «temporairement» à la suite d’un vol de données, a annoncé jeudi 31 décembre le ministère de l’Intérieur dans un communiqué.",
-        "Selon le site d’alertes sur les fuites de données FrenchBreaches, un pirate a revendiqué «le vol de 120,4 millions de lignes de données issues du système de gestion des permis de conduire», affirmant également «détenir 70.000 scans de cartes nationales d’identité et de passeports»."
-      ],
-      "publishedAt": "2026-12-31T15:52:18+00:00",
-      "updatedAt": "2026-12-31T15:52:18+00:00",
-      "importance": 64,
+      "publishedAt": "2027-01-01T18:07:21+00:00",
+      "updatedAt": "2027-01-01T18:07:21+00:00",
+      "importance": 76,
       "sources": [
         {
           "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "article-extract",
-      "summaryInput": "065134289b1cbda4e1ea7e40da8da6e8d7cc735c1a02e225ccc0e65e6f224d59",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-247bd747db2fac9fe2",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Cyberattaque : le site d’information de Parcoursup ciblé à son tour",
-      "bullets": [
-        "Le site d'information de Parcoursup, distinct de la plateforme d'accès à l'enseignement supérieur sur laquelle les lycéens formulent leurs vœux, a fait l'objet d'une cyberattaque qui n'a pas concerné de données personnelles de candidats, mais celles de personnels, annonce jeudi 31 décembre le ministère de l'Enseignement supérieur.",
-        "Les données personnelles concernées -nom, prénom, adresse électronique professionnelle- par cette intrusion «sont celles de personnels de Parcoursup et de prestataires intervenant sur le site d'information», et ces derniers en «sont informés»."
-      ],
-      "publishedAt": "2026-12-31T14:54:29+00:00",
-      "updatedAt": "2026-12-31T14:54:29+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-d-information-de-parcoursup-cible-a-son-tour-20261231",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "article-extract",
-      "summaryInput": "4043ff7808514cf582ab19625277acb337c28ba62c44272d05d903fe2223108e",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-70e3c43ccdcd09830c",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Cyberattaques : le site des impôts mis hors ligne «par précaution» jusqu’au matin du lundi 4 janvier",
-      "bullets": [
-        "Interrogé sur ce sujet, Bercy n’est pas encore revenu vers nous.",
-        "Normalement, certains contribuables avaient des tâches à effectuer jusqu’au 31 décembre, notamment pour déclarer un don permettant de réduire leur impôt, ou pour déclarer les paiements réalisés pour l’emploi de personnels à domicile.",
-        "LIRE AUSSI - «Peu de ministères sont au niveau requis» : face à l’intensification des cyberattaques, les inquiétantes failles de l’État Le site impots.gouv.fr n’est pas le seul à être concerné par une suspension."
-      ],
-      "publishedAt": "2026-12-31T11:55:43+00:00",
-      "updatedAt": "2026-12-31T11:55:43+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-le-site-des-impots-mis-hors-ligne-par-precaution-jusqu-au-matin-du-lundi-4-janvier-20261231",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "article-extract",
-      "summaryInput": "dd089f8137d6fbdc9b80e0f65da59c1b50acb2c76070b1707c8462c33c9938c2",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-a039e18d4bac78b7df",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Le simulateur de cotisation de l'Urssaf mis hors service, des \"vérifications en cours\" sur une possible erreur de calcul",
-      "bullets": [
-        "Le simulateur de cotisations de l'Urssaf a été mis hors service mercredi 30 décembre par l'organisme, a rapporté jeudi l'Urssaf à l'Agence Radio France.",
-        "Cette suspension intervient après une alerte lancée par un internaute concernant une possible erreur de calcul.",
-        "Ces simulateurs sont mis à jour chaque année avec les derniers barèmes fiscaux et sociaux en vigueur, notamment les taux applicables en 2026 et la réduction générale dégressive."
-      ],
-      "publishedAt": "2026-12-31T09:59:23+00:00",
-      "updatedAt": "2026-12-31T09:59:23+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/le-simulateur-de-cotisation-de-l-urssaf-mis-hors-service-des-verifications-en-cours-sur-une-possible-erreur-de-calcul_8351123.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "article-extract",
-      "summaryInput": "0734529c4b15d26dd9fbc93caa010de323a268c52fa2caadca34217475152b84",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-b84877bfbd72438a6e",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Guerre en Iran : la menace de nouvelles attaques américaines fait s’envoler le pétrole de plus de 5%",
-      "bullets": [
-        "Son équivalent américain, le baril de West Texas Intermediate, pour livraison en janvier, gagnait 5,55 % à 80,60 dollars.",
-        "Certes, les cours étaient ces derniers jours sous pression face à la hausse des stocks de pétrole brut aux États-Unis - qui ont augmenté de 8,5 millions de barils la semaine dernière.",
-        "Repli de Hong Kong en 2026 La Bourse de Hong Kong a enregistré un recul de 11,15% sur l'année, pénalisée entre autres par une économie chinoise poussive, pénalisée par une consommation intérieure atone et les tensions douanières entre Pékin et Washington."
-      ],
-      "publishedAt": "2026-12-31T09:35:31+00:00",
-      "updatedAt": "2026-12-31T09:35:31+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/marches-le-petrole-bondit-avec-le-risque-de-nouvelles-frappes-en-iran-20261231",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "article-extract",
-      "summaryInput": "af2f8c50828d31b18292b75c39c077df5cf429759d09fff2b223289f9cf2ab9a",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-940b9cb1acc2885e3b",
-      "revision": 1,
-      "category": "eco",
-      "topic": "Économie",
-      "title": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
-      "bullets": [
-        "Dans une tribune au « Monde », l’Américain connu pour avoir prédit la grande crise de 2008, explique que, pour échapper à la menace d’un effondrement dû à un chômage technologique massif, une distribution à tous les citoyens d’une part de la richesse créée par l’intelligence artificielle pourrait être envisagée."
-      ],
-      "publishedAt": "2027-01-02T05:25:09+00:00",
-      "updatedAt": "2027-01-02T05:25:09+00:00",
-      "importance": 63,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
+          "url": "https://www.lefigaro.fr/social/un-lobbying-de-folie-malgre-des-critiques-sur-son-cout-le-texte-territoires-zero-chomeur-de-longue-duree-entre-en-vigueur-au-1er-janvier-20270101",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "b90b8c681c1704c53906b3608333663a2357b5cc41e97a4e120098e21d0044b3",
+      "summaryInput": "731ed98affe6c8ed3ea35f7cc27599d3dcecd3fb58be9d5d1cb602cd14d2678b",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-be3c5b4048bb702663",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
+      "bullets": [
+        "À partir du 1er janvier, l'Assurance-maladie remboursera moins certains médicaments, frais dentaires et transports sanitaires.",
+        "Les médicaments dont l'efficacité est jugée \"modérée\" ne seront plus remboursés à 30% par la Sécurité sociale, mais à 15%.",
+        "Pour certains de ces médicaments, 5% de remboursement cela représente moins d'un euro."
+      ],
+      "publishedAt": "2027-01-01T08:15:29+00:00",
+      "updatedAt": "2027-01-01T08:15:29+00:00",
+      "importance": 73,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "a1c759e676f22da92b31e854317d6df413556b87b558a22baab356f02d70e451",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-e35c76eb9c33294540",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Pouvoir d’achat, finances publiques, guerre commerciale, IA… Les grands enjeux de 2027 vus par quatre économistes",
+      "bullets": [
+        "Alors que le monde vient de tourner la page de 2026, quatre experts de l’économie mondiale ont accepté de dresser auprès du Figaro les perspectives pour l’année à venir."
+      ],
+      "publishedAt": "2027-01-02T11:50:13+00:00",
+      "updatedAt": "2027-01-02T11:50:13+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/pouvoir-d-achat-finances-publiques-guerre-commerciale-ia-les-grands-enjeux-de-2027-vus-par-quatre-economistes-20270102",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "ca6a420ee41f22ec53589e39b8f3cb23850d5965372fb9531b1e391f61e9c8b1",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-37444a58919624ef80",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient après les frappes américano-israéliennes en Iran",
+      "bullets": [
+        "Les vols vers ou en provenance de Riyad, en Arabie saoudite, restent suspendus jusqu'au 28 février inclus, détaille Air France dans un communiqué.",
+        "Quant à la compagnie allemande Lufthansa, premier groupe de transport aérien européen, elle a également annoncé la suspension de ses vols vers plusieurs aéroports de la région, dont ceux d'Erbil et de Bagdad (Irak), dans un premier temps jusqu'au 4 janvier inclus.",
+        "L'Irak a déclaré la fermeture de son espace aérien pour 24 heures, tandis qu'en Syrie, les autorités ont fermé temporairement la partie sud de leur espace aérien."
+      ],
+      "publishedAt": "2027-01-02T11:05:02+00:00",
+      "updatedAt": "2027-01-02T11:05:02+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "3aad645c2ddbeb624e9fbbb63e45ed0536f8cee0cf3746a89e1ec07cd7084b38",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-da0976ef17d79129f0",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
+      "bullets": [
+        "Les vols à destination ou au départ de Dubaï, Tel-Aviv et Beyrouth sont suspendus jusqu'au 4 janvier inclus et ceux vers ou en provenance de Riyad restent suspendus jusqu'au 28 février 2027 inclus, détaille Air France dans un communiqué.",
+        "Lufthansa a annoncé suspendre ses vols vers les aéroports de Tel-Aviv, de Beyrouth, de Dubaï, d’Amman en Jordanie, d’Erbil et de Bagdad en Irak, dans un premier temps jusqu’au 4 janvier inclus.",
+        "L’Irak a annoncé la fermeture de son espace aérien pour 24 heures."
+      ],
+      "publishedAt": "2027-01-02T10:34:02+00:00",
+      "updatedAt": "2027-01-02T10:34:02+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "d0157f8a6f726559aeb5df6f5b6e135e7715073f87450cc96e0b757f2a3d7636",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-fb89d49371eca53218",
+      "revision": 1,
+      "category": "eco",
+      "topic": "Économie",
+      "title": "VIDEO. Catastrophe de Liévin : cinquante ans plus tard, \"Affaires sensibles\" a retrouvé l'homme à l'origine de l'attaque contre le patron des Charbonnages de France.",
+      "bullets": [
+        "Le 27 décembre 1974 à Liévin, dans le Pas-de-Calais, il est 6h19 quand une violente explosion retentit sous le puits numéro 3 bis, à la fosse Saint-Amé.",
+        "A 700 mètres sous terre, les galeries de la mine de charbon s’embrasent et s’effondrent sur les mineurs déjà au travail, faisant 42 morts et 5 blessés.",
+        "Depuis les années 1960, la France organise progressivement le déclin de l'industrie charbonnière, avec les plans Jeanneney et Bettencourt qui prévoient la fermeture des mines."
+      ],
+      "publishedAt": "2027-01-02T09:38:37+00:00",
+      "updatedAt": "2027-01-02T09:38:37+00:00",
+      "importance": 67,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-catastrophe-de-lievin-cinquante-ans-plus-tard-affaires-sensibles-a-retrouve-l-homme-a-l-origine-de-l-attaque-contre-le-patron-des-charbonnages-de-france_8335710.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "5e7349fe09bb7866a0f2f64ab3030965369c8952a41e184f1bc14651c0bfeef2",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
     },
     {
       "id": "rss-b3300877f3b42e049c",
@@ -330,7 +328,7 @@
       ],
       "publishedAt": "2026-12-31T13:08:10+00:00",
       "updatedAt": "2026-12-31T13:08:10+00:00",
-      "importance": 72,
+      "importance": 71,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -342,7 +340,7 @@
       "provenance": "article-extract",
       "summaryInput": "ec50958247f5ec72f2d560da85b5e7c61cc5ffa55d99780a61c594e81fce7ef7",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
       "context": null
     },
     {
@@ -358,7 +356,7 @@
       ],
       "publishedAt": "2026-12-31T09:14:41+00:00",
       "updatedAt": "2026-12-31T09:14:41+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -386,7 +384,7 @@
       ],
       "publishedAt": "2027-01-01T13:00:00+00:00",
       "updatedAt": "2027-01-01T13:00:00+00:00",
-      "importance": 62,
+      "importance": 61,
       "sources": [
         {
           "publisher": "BFM Bourse",
@@ -430,309 +428,318 @@
       "context": null
     },
     {
-      "id": "rss-03719831f0ce73d3e9",
+      "id": "rss-2c3946539eaf3801d8",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
+      "title": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
       "bullets": [
-        "Le président des États-Unis a dépoussiéré jeudi 31 décembre une loi anticommuniste datée de 1954 afin d'identifier et de cibler toute personne affilée au régime cubain, seulement quatre jours après avoir lancé un bombardement sur l'île communiste.",
-        "Cette loi, mise en œuvre par le président américain Dwight D.",
-        "La formation a en effet condamné \"sans équivoque\" l'attaque américaine dans un communiqué publié le 29 décembre ce qu'elle qualifie d'\"acte de guerre illégal contre Cuba\" et juge le blocus pétrolier imposé à l'île de \"génocide contre le peuple cubain\"."
+        "Dans une tribune au « Monde » rédigée avant l’annonce de la nouvelle offensive américano-israélienne en Iran, l’économiste dit craindre que le rejet de Donald Trump aux élections de mi-mandat n’entraîne, en 2027, une paralysie politique aux Etats-Unis, ce qui pèserait sur l’économie mondiale.",
+        "Selon lui, quatre crises menacent …"
       ],
-      "publishedAt": "2027-01-01T14:33:53+00:00",
-      "updatedAt": "2027-01-01T14:33:53+00:00",
-      "importance": 96,
+      "publishedAt": "2027-01-02T06:53:34+00:00",
+      "updatedAt": "2027-01-02T06:53:34+00:00",
+      "importance": 97,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "c3cffe8c8995ff5d4052d0978f1bae1bfe5716e64f93545dbcdeb369b7b19684",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1326ac84cfe49bfd8f",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L'Iran riposte aux attaques des Etats-Unis et d'Israël en visant ses voisins du Golfe et l'Etat hébreu",
+      "bullets": [
+        "En Arabie saoudite, la défense civile a annoncé que \"la chute de débris provenant de l'interception de deux missiles balistiques tirés depuis l'Iran en direction de la région de Riyad a fait 12 morts et 13 blessés, ainsi que des dégâts matériels\" dans le sud de la capitale.",
+        "Téhéran a demandé une réunion d'urgence du Conseil de sécurité de l'ONU et annoncé que tout pétrolier qui se ravitaillerait dans le Golfe serait considéré comme une \"cible légitime\" à partir de 14h30 (heure de Paris) samedi."
+      ],
+      "publishedAt": "2027-01-02T13:35:45+00:00",
+      "updatedAt": "2027-01-02T13:35:45+00:00",
+      "importance": 87,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-riposte-aux-attaques-des-etats-unis-et-d-israel-en-visant-ses-voisins-du-golfe-et-l-etat-hebreu_8353508.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
-      "summaryInput": "283d8ae1a54446f2411943ae0920d5fff1520a51aa1a331c7eefd3248caef26b",
+      "summaryInput": "2cffd7c01a816ea627f45b9cf3f43afabcbd0aba3a28c47deaf5006e1ad7186d",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
       "context": null
     },
     {
-      "id": "rss-0213c1c46f22909539",
+      "id": "rss-0b802381d6147f6c09",
       "revision": 1,
       "category": "world",
       "topic": "International",
-      "title": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+      "title": "\"La mère de toutes les bombes\" : la GBU-43, l'arme des États-Unis contre le régime iranien",
       "bullets": [
-        "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ».",
-        "Téhéran a répliqué avec des tirs visant l’Etat hébreu, ainsi que les Emirats arabes unis, le Koweït, Bahreïn et l’Arabie saoudite…"
+        "Surnommée \"la mère de toutes les bombes\", elle est l'arme non atomique la plus puissante de l'arsenal américain.",
+        "Neuf mètres de long, plus de huit tonnes d'explosifs, son souffle détruit tout, à 150 mètres à la ronde.",
+        "Pour justifier ces frappes, Donald Trump évoque une conduite effrontée de l'Iran et l'accuse de menace : \"Campagne de complots et d'assassinats visant le président, son cabinet, des parlementaires américains.\" Selon Trump, l'Iran fomenterait aussi des attaques chimiques contre des civils."
       ],
-      "publishedAt": "2027-01-02T05:54:45+00:00",
-      "updatedAt": "2027-01-02T05:54:45+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "57e4361eda33368ee702c02be0332efdbd9025b8db7dd259f94ee00fa72e9ae8",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-6729fc238240776a56",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle",
-      "bullets": [
-        "« ONU, le multilatéralisme en crise » (2/5). Les Nations unies traversent la crise la plus grave de leur histoire, ce dont les guerres à Gaza et en Ukraine sont les symboles les plus criants. Malgré ce constat douloureux, les défenseurs du droit international ne veulent pas abdiquer, convaincus que…"
-      ],
-      "publishedAt": "2027-01-02T05:30:12+00:00",
-      "updatedAt": "2027-01-02T05:30:12+00:00",
-      "importance": 79,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "1514e24709fba3288b97fd4d6fdeb245f6599a7c78accf63fad329270f8963c0",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-fa1bc33fd84c82e8a7",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Donald Trump exhume une loi anticommuniste de la guerre froide, un message envoyé à la formation de Zohran Mamdani et Alexandria Ocasio-Cortez",
-      "bullets": [
-        "Le Communist Control Act, un texte ayant interdit le Parti communiste aux Etats-Unis et criminalisé l’appartenance à des organisations menant des « actions communistes », a été relayé dans un mémo du président américain."
-      ],
-      "publishedAt": "2027-01-01T16:39:07+00:00",
-      "updatedAt": "2027-01-01T16:39:07+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-un-message-envoye-a-la-formation-de-zohran-mamdani-et-alexandria-ocasio-cortez_6827326_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "9b67708fa7f044937d7784450b78bf40e60ca9d307d4f26624e6e923ebb90ff0",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-0943aff2dad90f742b",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
-      "bullets": [
-        "Dans un entretien au « Monde », la spécialiste des questions stratégiques revient sur l’architecture d’un système international en pleine recomposition."
-      ],
-      "publishedAt": "2027-01-01T13:00:02+00:00",
-      "updatedAt": "2027-01-01T13:00:02+00:00",
-      "importance": 78,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "72196eabb63df71d938957bab6c7e1743b87d89ee287769668c3bc053779e5b9",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-3609b722aa3bd3ec4e",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "En Pologne, la droitisation de Donald Tusk pour contrer les partis nationalistes",
-      "bullets": [
-        "DÉCRYPTAGE - Alors qu’il promettait de sortir le pays de la dérive conservatrice des années PiS, le premier ministre polonais, europhile, est contraint de durcir sa ligne."
-      ],
-      "publishedAt": "2027-01-01T18:30:00+00:00",
-      "updatedAt": "2027-01-01T18:30:00+00:00",
-      "importance": 77,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/en-pologne-la-droitisation-de-donald-tusk-pour-contrer-les-partis-nationalistes-20270101",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "140f5e6e8d398f28748f6dd7a89b3f143159661312f66cfbe59df2d6d3a870e0",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-7b9fc1e47d12ea14ce",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel : « Si je passe un appel, est-ce que je ne risque pas de déclencher la bombe ? »",
-      "bullets": [
-        "Depuis le cessez-le-feu entré en vigueur le 20 juin 2026, 16 accidents liés à des munitions explosives ont été enregistrés, faisant 8 morts et 29 blessés.",
-        "L’armée libanaise et des ONG sont mobilisées pour déminer et sensibiliser les populations."
-      ],
-      "publishedAt": "2027-01-02T05:30:15+00:00",
-      "updatedAt": "2027-01-02T05:30:15+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "0f4f4ef747610402d6afba94e0898c61e37c7b8a945628c872f5592284712557",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-1b85fe74d84e32e65d",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
-      "bullets": [
-        "RÉCIT - La reprise des bombardements, moins de quarante-huit heures avant que le Congrès ne passe sous le contrôle d’une majorité démocrate, est un geste de défi du président américain à ses adversaires."
-      ],
-      "publishedAt": "2027-01-02T01:17:33+00:00",
-      "updatedAt": "2027-01-02T01:17:33+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "a4ba96140dbf9a5c16aceb2c8de1e1d80dd915a6fcdadf973d43985bbe7825be",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-e269a0e1c17bb4b8c5",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-      "bullets": [
-        "Plusieurs médias américains ont rapporté mercredi que le président américain, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran."
-      ],
-      "publishedAt": "2027-01-01T20:33:00+00:00",
-      "updatedAt": "2027-01-01T20:33:00+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
-          "access": "extrait"
-        },
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "4fd40a849873ebdb551f3477e0ef2d16d72e9fe75db51fff490689fa7e6fa7a4",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-6e02cb833962ccc8f0",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
-      "bullets": [
-        "Au cours des trois derniers jours de l’année 2026, « Le Monde » a sillonné les rues de la capitale ukrainienne, en guerre depuis près de cinq ans.",
-        "Rencontre avec des habitants d’une ville plongée dans le noir, à la suite des intenses bombardements russes qui ont précédé la trêve…"
-      ],
-      "publishedAt": "2027-01-01T19:00:09+00:00",
-      "updatedAt": "2027-01-01T19:00:09+00:00",
-      "importance": 67,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "3462da74350da8c84445bc3e1171e4bfddbe9083c07071689f69e404af553d1e",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-d94a0e04cd2f7c1ff3",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
-      "bullets": [
-        "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts.",
-        "La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-siècle."
-      ],
-      "publishedAt": "2027-01-01T18:19:16+00:00",
-      "updatedAt": "2027-01-01T18:19:16+00:00",
-      "importance": 66,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "cc3471935249a88ab84c2bdaab39dec6c1026fa8d8647cd4a73f6b9137142a2e",
-      "detailLevel": "preview"
-    },
-    {
-      "id": "rss-1e564e29b304ff17f8",
-      "revision": 1,
-      "category": "world",
-      "topic": "International",
-      "title": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
-      "bullets": [
-        "Mise en place depuis le 31 décembre, cette mesure concerne plus de 200 établissements bancaires et cinq millions d'utilisateurs privés de leurs accès.",
-        "Selon l'Agence nationale de cybersécurité transalpine, au cours des trois derniers mois, 1 422 incidents informatiques ont été recensés en Italie contre 137 l'année dernière pour la même période.",
-        "La Banque d'Italie a ainsi été attaquée deux fois dans l'année, comme le 6 décembre dernier avec le vol de données de ses employés, tels que des formulaires de déclaration de revenus."
-      ],
-      "publishedAt": "2027-01-01T15:54:27+00:00",
-      "updatedAt": "2027-01-01T15:54:27+00:00",
-      "importance": 66,
+      "publishedAt": "2027-01-02T12:50:08+00:00",
+      "updatedAt": "2027-01-02T12:50:08+00:00",
+      "importance": 87,
       "sources": [
         {
           "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html",
+          "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/la-mere-de-toutes-les-bombes-la-gbu-43-l-arme-des-etats-unis-contre-le-regime-iranien_8353550.html",
           "access": "public"
         }
       ],
       "verifiedAt": "2027-01-02",
       "provenance": "article-extract",
-      "summaryInput": "235bce2aa8599a6847c9894363f282b1cdf7136bd61c38b3c4bf70e976fb21b9",
+      "summaryInput": "449bd3995fc6b7d0c9d756799bf09d5c73e97b93df7d473f5bc2658ecf74e3b2",
       "detailLevel": "article",
-      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
       "context": null
+    },
+    {
+      "id": "rss-c5d827ec208640a386",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Bombardements en Iran : qu’est-ce que la GBU-43, dite MOAB, « mère de toutes les bombes », que les Etats-Unis disent avoir utilisée contre une île iranienne ?",
+      "bullets": [
+        "Cet engin de près de 10 tonnes, que les Etats-Unis disent avoir largué samedi sur une île iranienne, est la plus puissante bombe non nucléaire de l’arsenal américain.",
+        "Jusqu’ici, elle n’avait été utilisée qu’une seule fois, en 2017."
+      ],
+      "publishedAt": "2027-01-02T12:06:24+00:00",
+      "updatedAt": "2027-01-02T12:06:24+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/02/bombardements-en-iran-qu-est-ce-que-la-gbu-43-la-mere-de-toutes-les-bombes-que-les-etats-unis-disent-avoir-utilisee-contre-une-ile-iranienne_6827477_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "cd079bd3998f745cb48e3adabbe31eb1e7c6560d36e808d4e06665818faeaebe",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-1d338362e3a3527a90",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Qu'est-ce que la \"mère de toutes les bombes\", utilisée par les Etats-Unis contre l'Iran ?",
+      "bullets": [
+        "Les Etats-Unis ont largué une bombe guidée GBU-43, surnommée \"Mother of all bombs\" (MOAB, \"mère de toutes les bombes\"), pendant la nouvelle vague de bombardements massifs contre l'Iran menée conjointement avec Israël, dans la nuit du vendredi 1er au samedi 2 janvier.",
+        "During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.",
+        "forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz."
+      ],
+      "publishedAt": "2027-01-02T11:48:37+00:00",
+      "updatedAt": "2027-01-02T11:48:37+00:00",
+      "importance": 87,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "e8ff7309c9e7b8488295e8176f20dd9eff5800420000f7c53eeb64ea03e15286",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-29c1d0d3ce31ddf68b",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "En Israël, Gadi Eisenkot un général aux commandes contre l’Iran",
+      "bullets": [
+        "L’État hébreu a attaqué pour la troisième fois le régime des mollahs, sous la direction cette fois-ci du nouveau premier ministre et ex-chef d’état-major de Tsahal, au pouvoir depuis moins d’un mois."
+      ],
+      "publishedAt": "2027-01-02T11:33:35+00:00",
+      "updatedAt": "2027-01-02T11:33:35+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-un-general-aux-commandes-contre-l-iran-20270102",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "24fa93c9b69fc06024b600efd850bffa378df7f5cbf8ab0e9616486a3b047747",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-9b8978de786484d604",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Israël : face à l’Iran, la première guerre de Gadi Eisenkot",
+      "bullets": [
+        "Israël est de nouveau plongé dans un « état d’urgence », après la nouvelle offensive menée contre Téhéran dans la nuit du 1ᵉʳ au 2 janvier. Cette fois-ci davantage portée par Washington, cette opération est le premier grand défi du nouveau premier ministre. Elle pourrait renforcer son autorité et lui…"
+      ],
+      "publishedAt": "2027-01-02T07:38:02+00:00",
+      "updatedAt": "2027-01-02T07:38:02+00:00",
+      "importance": 85,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "8a2d7e69c59149f9b34be7f6df61019854df7880ef0564642b54fbc833c35f69",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-8e659a320363ffb207",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+      "bullets": [
+        "L’Etat hébreu siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne.",
+        "Une participation qui suscite la polémique pour un pays dont la guerre a coûté la vie à plus de 22 050 enfants à Gaza depuis le massacre du 7-Octobre."
+      ],
+      "publishedAt": "2027-01-01T19:07:49+00:00",
+      "updatedAt": "2027-01-01T19:07:49+00:00",
+      "importance": 84,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "b714c1744fe27ddb7c12a56e26db86c45388f6163fee4d4b9431066a76be0e9a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-d6c9b139ce052dd046",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
+      "bullets": [
+        "De nouvelles frappes américano-israéliennes ont visé l'Iran, samedi 2 janvier, ont annoncé les deux pays dans la nuit.",
+        "Ces frappes surviennent moins d'un an après le début d'une première opération conjointe entre les Etats-Unis et Israël, le 28 février 2026, dans laquelle le père du guide suprême iranien, Ali Khamenei, avait été tué, ainsi que plusieurs hauts dirigeants du régime.",
+        "D'après le Croissant-Rouge, au moins 27 provinces iraniennes sur 31 ont été visées dans la nuit."
+      ],
+      "publishedAt": "2027-01-02T13:49:51+00:00",
+      "updatedAt": "2027-01-02T13:49:51+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "11af98544df9dbfd938130f4bd98803d52103e1dbf1bb6d0d6df77057431ab54",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-2f81596535fe4384cf",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Emmanuel Macron demande à l'Iran de \"ne pas étendre davantage la guerre\" et annonce un conseil de défense et de sécurité nationale \"consacré à la situation\" dimanche",
+      "bullets": [
+        "Le président de la République a réagi, dans un message publié samedi 2 janvier sur X, au lancement d'une nouvelle opération militaire des Etats-Unis et d'Israël en Iran.",
+        "\"Les opérations militaires que les Etats-Unis et Israël mènent actuellement contre l'Iran ajoutent à l'instabilité au Moyen-Orient\" et \"doivent cesser au plus vite\", a déclaré Emmanuel Macron.",
+        "Dans cet objectif, j’engage l’Iran à ne pas étendre davantage la guerre."
+      ],
+      "publishedAt": "2027-01-02T13:27:31+00:00",
+      "updatedAt": "2027-01-02T13:27:31+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/emmanuel-macron-demande-a-l-iran-de-ne-pas-etendre-davantage-la-guerre-et-annonce-un-conseil-de-defense-et-de-securite-nationale-consacre-a-la-situation-demain_8353532.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "b9001e75e984f61d55203b71bc94a9db285b80489874a6fdb0bb9fb9a27fe006",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-0dcf531763141781d8",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+      "bullets": [
+        "Les Etats-Unis et Israël ont lancé une nouvelle série de bombardements massifs contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier, près d'un an après le début de la guerre au Moyen-Orient fin février, et après quelques mois d'accalmie.",
+        "L'attaque a débuté vers 1h30 heure locale (23 heures à Paris).",
+        "Téhéran a également demandé une réunion d'urgence du Conseil de sécurité de l'ONU, et a annoncé que tout pétrolier qui se ravitaillerait dans le Golfe serait considéré comme une \"cible légitime\" à partir de 14h30 (heure de Paris) samedi."
+      ],
+      "publishedAt": "2027-01-02T13:20:42+00:00",
+      "updatedAt": "2027-01-02T13:20:42+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "2eede1fbabfba7838f1f65f8d431ddcf5533ed431a8ccb997170ab89a116fe90",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
+    },
+    {
+      "id": "rss-0da9fdf859f50a5415",
+      "revision": 1,
+      "category": "world",
+      "topic": "International",
+      "title": "Les premières images de l’attaque des Etats-Unis et d’Israël en Iran",
+      "bullets": [
+        "Dans la nuit du 1ᵉʳ au 2 janvier, les deux Etats ont mené une nouvelle attaque en Iran, près d’un an après le début de la guerre."
+      ],
+      "publishedAt": "2027-01-02T12:58:30+00:00",
+      "updatedAt": "2027-01-02T12:58:30+00:00",
+      "importance": 79,
+      "sources": [
+        {
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/international/video/2027/01/02/les-premieres-images-de-l-attaque-des-etats-unis-et-d-israel-en-iran_6827481_3210.html",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "bd9bf8c1aa2eff067d58bd02b729c662311611749d5d33aa96990b608fbc0978",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-0ece1a16d966e8a796",
@@ -771,7 +778,7 @@
       ],
       "publishedAt": "2027-01-01T10:42:51+00:00",
       "updatedAt": "2027-01-01T10:42:51+00:00",
-      "importance": 84,
+      "importance": 83,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -811,32 +818,29 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-be3c5b4048bb702663",
+      "id": "rss-9799abe045f899f97c",
       "revision": 1,
       "category": "france",
       "topic": "Santé",
-      "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
+      "title": "Les mortiers d’artifice, crainte grandissante des autorités pour des fêtes de fin d’année",
       "bullets": [
-        "À partir du 1er janvier, l'Assurance-maladie remboursera moins certains médicaments, frais dentaires et transports sanitaires.",
-        "Les médicaments dont l'efficacité est jugée \"modérée\" ne seront plus remboursés à 30% par la Sécurité sociale, mais à 15%.",
-        "Pour certains de ces médicaments, 5% de remboursement cela représente moins d'un euro."
+        "Les arrêtés préfectoraux se sont multipliés ces dernières semaines pour interdire la vente et le transport d’engins pyrotechniques de plus en plus détournés en projectiles, notamment contre les forces de l’ordre.",
+        "La loi Ripost, votée le 21 juillet, a renforcé les sanctions, mais les achats en ligne à l’étranger sont…"
       ],
-      "publishedAt": "2027-01-01T08:15:29+00:00",
-      "updatedAt": "2027-01-01T08:15:29+00:00",
-      "importance": 74,
+      "publishedAt": "2026-12-31T05:00:18+00:00",
+      "updatedAt": "2026-12-31T05:00:18+00:00",
+      "importance": 71,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html",
-          "access": "public"
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/31/les-mortiers-d-artifice-crainte-grandissante-des-autorites-pour-des-fetes-de-fin-d-annee_6826848_3224.html",
+          "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-02",
-      "provenance": "article-extract",
-      "summaryInput": "a1c759e676f22da92b31e854317d6df413556b87b558a22baab356f02d70e451",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-01T23:40:53.428975+00:00",
-      "context": null
+      "provenance": "rss-excerpt",
+      "summaryInput": "45d35b475fc8ff0db19ef0559f1ce0664420bbb5c851133e1418c41978c9ab26",
+      "detailLevel": "preview"
     },
     {
       "id": "rss-99909581f6a08a41ee",
@@ -875,7 +879,7 @@
       ],
       "publishedAt": "2027-01-01T12:40:06+00:00",
       "updatedAt": "2027-01-01T12:40:06+00:00",
-      "importance": 64,
+      "importance": 63,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -900,8 +904,8 @@
         "Mort en 2017 à l’âge de 68 ans, le reporter américain Stanley Greene est une légende du photojournalisme.",
         "Une vaste rétrospective lui est consacrée à Tours."
       ],
-      "publishedAt": "2027-01-02T05:00:27+00:00",
-      "updatedAt": "2027-01-02T05:00:27+00:00",
+      "publishedAt": "2027-01-02T05:00:17+00:00",
+      "updatedAt": "2027-01-02T05:00:17+00:00",
       "importance": 67,
       "sources": [
         {
@@ -926,7 +930,7 @@
       ],
       "publishedAt": "2027-01-01T09:25:24+00:00",
       "updatedAt": "2027-01-01T09:25:24+00:00",
-      "importance": 46,
+      "importance": 45,
       "sources": [
         {
           "publisher": "Le Figaro",
@@ -976,7 +980,7 @@
       ],
       "publishedAt": "2026-12-31T13:00:02+00:00",
       "updatedAt": "2026-12-31T13:00:02+00:00",
-      "importance": 74,
+      "importance": 73,
       "sources": [
         {
           "publisher": "Le Monde",
@@ -1014,31 +1018,6 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-9799abe045f899f97c",
-      "revision": 1,
-      "category": "france",
-      "topic": "Santé",
-      "title": "Les mortiers d’artifice, crainte grandissante des autorités pour des fêtes de fin d’année",
-      "bullets": [
-        "Les arrêtés préfectoraux se sont multipliés ces dernières semaines pour interdire la vente et le transport d’engins pyrotechniques de plus en plus détournés en projectiles, notamment contre les forces de l’ordre.",
-        "La loi Ripost, votée le 21 juillet, a renforcé les sanctions, mais les achats en ligne à l’étranger sont…"
-      ],
-      "publishedAt": "2026-12-31T05:00:18+00:00",
-      "updatedAt": "2026-12-31T05:00:18+00:00",
-      "importance": 71,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/31/les-mortiers-d-artifice-crainte-grandissante-des-autorites-pour-des-fetes-de-fin-d-annee_6826848_3224.html",
-          "access": "extrait"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "rss-excerpt",
-      "summaryInput": "45d35b475fc8ff0db19ef0559f1ce0664420bbb5c851133e1418c41978c9ab26",
-      "detailLevel": "preview"
-    },
-    {
       "id": "rss-f93ab0ac6fed72cd9c",
       "revision": 1,
       "category": "france",
@@ -1051,7 +1030,7 @@
       ],
       "publishedAt": "2027-01-01T08:34:35+00:00",
       "updatedAt": "2027-01-01T08:34:35+00:00",
-      "importance": 70,
+      "importance": 69,
       "sources": [
         {
           "publisher": "Franceinfo",
@@ -1092,57 +1071,80 @@
       "detailLevel": "preview"
     },
     {
-      "id": "rss-0ee2c874518494577d",
+      "id": "rss-4e5576d1ae3f270ce2",
       "revision": 1,
       "category": "france",
-      "topic": "Faits divers",
-      "title": "Une nuit chargée d’émotion à Crans-Montana",
+      "topic": "Justice",
+      "title": "Journalistes matraqués en 2020 : procès requis contre le commissaire S., haut gradé de la Préfecture de police de Paris, pour violences aggravées",
       "bullets": [
-        "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
-        "Crans-Montana : le témoignage poignant de Charlotte, 17 ans",
-        "La Grèce interdit les réseaux sociaux aux moins de 15 ans"
+        "Le parquet demande un procès contre ce fonctionnaire toujours en poste, acteur-clé des réformes du maintien de l’ordre dans la capitale, accusé de violences contre quatre journalistes en marge d’une manifestation, en novembre 2020."
       ],
-      "publishedAt": "2027-01-01T11:51:21+00:00",
-      "updatedAt": "2027-01-01T11:51:21+00:00",
-      "importance": 64,
+      "publishedAt": "2027-01-02T12:37:45+00:00",
+      "updatedAt": "2027-01-02T12:37:45+00:00",
+      "importance": 65,
       "sources": [
         {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/une-nuit-chargee-d-emotion-a-crans-montana_8352431.html",
-          "access": "public"
-        }
-      ],
-      "verifiedAt": "2027-01-02",
-      "provenance": "article-extract",
-      "summaryInput": "abad60a1d0a626bc948e80e66907b7f25fde2d6dceab328c419376f49b1f09cf",
-      "detailLevel": "article",
-      "enrichedAt": "2027-01-02T06:22:47.997246+00:00",
-      "context": null
-    },
-    {
-      "id": "rss-50be00dd70201bf209",
-      "revision": 2,
-      "category": "france",
-      "topic": "France",
-      "title": "Nouvel An : face aux risques de pillages et de violences urbaines, policiers et gendarmes mobilisés en nombre",
-      "bullets": [
-        "RÉCIT - Alors que les islamistes appellent à des « attaques solitaires » pour frapper la France, Laurent Nuñez a annoncé la mise en place d’un dispositif de sécurité «très important».",
-        "Au total, 93.000 policiers et gendarmes sont mobilisés."
-      ],
-      "publishedAt": "2026-12-31T08:09:08+00:00",
-      "updatedAt": "2026-12-31T08:09:08+00:00",
-      "importance": 64,
-      "sources": [
-        {
-          "publisher": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/nouvel-an-90-000-policiers-et-gendarmes-mobilises-pour-securiser-le-reveillon-20261230",
+          "publisher": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2027/01/02/journalistes-matraques-en-2020-proces-requis-contre-le-commissaire-s-haut-grade-de-la-prefecture-de-police-de-paris-pour-violences-aggravees_6827480_3224.html",
           "access": "extrait"
         }
       ],
       "verifiedAt": "2027-01-02",
       "provenance": "rss-excerpt",
-      "summaryInput": "a7517525f2586ca8b301daae53ccff5f768ddbf2f67b14db54dc4d9103b4fc43",
+      "summaryInput": "91e49de16a88a2520f271901488a33faff94c253e40863c1ae6921fce2051500",
       "detailLevel": "preview"
+    },
+    {
+      "id": "rss-8f6036c4b27fd72ef7",
+      "revision": 1,
+      "category": "france",
+      "topic": "France",
+      "title": "Aulnay : le Conseil d’État valide la dissolution de l’association gérant une mosquée fermée pour extrémisme",
+      "bullets": [
+        "Le 24 décembre, le juge des référés de la plus haute juridiction administrative a rejeté la demande de suspension du décret ayant dissous l’association gestionnaire de la mosquée de Chanteloup, accusée d’appeler à la discrimination et à la haine."
+      ],
+      "publishedAt": "2027-01-02T12:00:00+00:00",
+      "updatedAt": "2027-01-02T12:00:00+00:00",
+      "importance": 65,
+      "sources": [
+        {
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/aulnay-le-conseil-d-etat-valide-la-dissolution-de-l-association-gerant-une-mosquee-fermee-pour-extremisme-20270102",
+          "access": "extrait"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "rss-excerpt",
+      "summaryInput": "6bdc940a19d83285434360567aedf23e047af8f49b79b5576a88e16489dd0b5a",
+      "detailLevel": "preview"
+    },
+    {
+      "id": "rss-95bd2501c069b7d84c",
+      "revision": 1,
+      "category": "france",
+      "topic": "Santé",
+      "title": "Des médicaments moins bien remboursés",
+      "bullets": [
+        "La Bétadine, le Spasfon ou encore le Gaviscon, jusqu'ici remboursés à hauteur de 15 %, ne le sont désormais plus qu'à 5 %.",
+        "Chez le dentiste, le taux de remboursement passe ainsi de 60 à 50%.",
+        "Au total, l'État transfère 1,5 milliard d'euros de dépenses vers les complémentaires santé."
+      ],
+      "publishedAt": "2027-01-02T07:16:00+00:00",
+      "updatedAt": "2027-01-02T07:16:00+00:00",
+      "importance": 63,
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/des-medicaments-moins-bien-rembourses_8353310.html",
+          "access": "public"
+        }
+      ],
+      "verifiedAt": "2027-01-02",
+      "provenance": "article-extract",
+      "summaryInput": "ad843e4f1acbf9020479ed2ca1eca2049cebba2a43c7539f42581a7e2cb68dcc",
+      "detailLevel": "article",
+      "enrichedAt": "2027-01-02T14:30:34.424403+00:00",
+      "context": null
     }
   ],
   "feedHealth": [
@@ -1156,7 +1158,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/economie.rss",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "publisher": "Franceinfo",
@@ -1180,7 +1182,7 @@
       "publisher": "Franceinfo",
       "url": "https://www.franceinfo.fr/monde.rss",
       "ok": true,
-      "candidates": 18
+      "candidates": 19
     },
     {
       "publisher": "Franceinfo",
@@ -1222,19 +1224,19 @@
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/economie/rss_full.xml",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/education/rss_full.xml",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "ok": true,
-      "candidates": 17
+      "candidates": 16
     },
     {
       "publisher": "Le Monde",
